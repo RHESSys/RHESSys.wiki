@@ -1,4 +1,4 @@
-The source for RHESSys and various tools for use with RHESSys is hosted on GitHub.
+The source for RHESSys and the various tools for use with RHESSys are hosted on GitHub.
 
 ## How to get RHESSys
 ### Users
