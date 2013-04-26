@@ -1,4 +1,4 @@
-**How to get RHESSys**
+How to get RHESSys
 
 The source for RHESSys and various tools for use with RHESSys is hosted on GitHub.
 
