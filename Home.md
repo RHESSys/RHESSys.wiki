@@ -1,4 +1,9 @@
 Welcome to the RHESSys wiki!
 
+[How to get RHESSys](https://github.com/RHESSys/RHESSys/wiki/How-to-get-RHESSys)
+
+[Installing RHESSys and associated programs](https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs)
+
+[For Developers - Using Git with the RHESSys code](https://github.com/RHESSys/RHESSys/wiki/Developers---Using-Git-with-the-RHESSys-code)
 
 
