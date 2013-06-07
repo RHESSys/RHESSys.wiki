@@ -4,10 +4,28 @@ With version 10 of createflowpaths (CF10), we added the ability to create a surf
 
 Creating Surface flow tables using CF10
 ---------------------------------------
-Currently, CF10 will only generate a surface flow table, in addition to a topographical subsurface flow table, if a rooftop connectivity raster layer is specified on the CF command line.  The rooftop connectivity layer is a floating point GRASS raster with values ranging from 0.0 to 1.0.  A value of 0.0 means that 0% of the surface flow from a particular cell should be routed directly to the nearest impervious surface; a value of 0.5 means that 50% of surface flow should be routed directly to the nearest impervious surface, with the remaining 50% of surface flow routed directly to the nearest pervious surface.  Non-rooftop area must have the 'no data' value (typically -9999).
+Currently, CF10 will only generate a surface flow table, in addition to a topographical subsurface flow table, if a rooftop connectivity raster layer is specified on the CF command line.  The rooftop connectivity layer is a floating point GRASS raster with values ranging from 0.0 to 1.0.  A value of 0.0 means that 0% of the surface flow from a particular cell should be routed directly to the nearest impervious surface; a value of 0.5 means that 50% of surface flow should be routed directly to the nearest impervious surface, with the remaining 50% of surface flow routed directly to the nearest pervious surface.  Non-rooftop areas must have the 'no data'/NULL value.  Areas without roofs will be routed topographically.
 
 In addition the rooftop layer, an impervious surface raster layer must also be specified on the command line.  The impervious surface raster must be an integer GRASS raster with values either 0 or 1; a value of 1 indicating impervious, 0 pervious.  The impervious layer allows CF10 to identify the impervious and pervious surface nearest to a given roof.  CF10 supports rooftop routing for both grid- and non-grid-based patch maps.  For both grid- and non-grid patches, the roof and impervious layers should correspond to the same land cover map.  
 
 Here is an example command line:
 
     cf10.0b2 output=flow/myflow template=templates/mytemplate stream=streams road=roads dem=dem slow=slope roof=roofs impervious=impervious
+
+This will result in a surface flow table named "myflow_surface.flow" in the "flow" directory, and a subsurface flow table in the same directory named "myflow_subsurface.flow".
+
+To create a single flow table, simply omit the roof and impervious arguments:
+
+    cf10.0b2 output=flow/myflow template=templates/mytemplate stream=streams road=roads dem=dem slow=slope
+
+This will result in a flow table named "myflow.flow" in the "flow" directory.
+
+Using a surface flow table in RHESSys
+-------------------------------------
+To use a surface flow routing in RHESSys, you must be running RHESSys with routing turned on (i.e. using the "-r" command line argument).  Specify the surface flow table as follows in your RHESSys command line (using the filenames output from the above CF example):
+    -r flow/myflow_subsurface.flow flow/myflow_surface.flow 
+
+If you want RHESSys to use a single flow table to route both surface and subsurface flows, do the following:
+    -r flow/myflow.flow
+
+Here, RHESSys will behave as in previous versions.
