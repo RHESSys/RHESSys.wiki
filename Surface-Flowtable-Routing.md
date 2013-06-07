@@ -23,9 +23,9 @@ This will result in a flow table named "myflow.flow" in the "flow" directory.
 Using a surface flow table in RHESSys
 -------------------------------------
 To use a surface flow routing in RHESSys, you must be running RHESSys with routing turned on (i.e. using the "-r" command line argument).  Specify the surface flow table as follows in your RHESSys command line (using the filenames output from the above CF example):
-'''-r flow/myflow_subsurface.flow flow/myflow_surface.flow'''
+> -r flow/myflow_subsurface.flow flow/myflow_surface.flow
 
 If you want RHESSys to use a single flow table to route both surface and subsurface flows, do the following:
-    -r flow/myflow.flow
+> -r flow/myflow.flow
 
 Here, RHESSys will behave as in previous versions.
