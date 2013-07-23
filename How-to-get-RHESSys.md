@@ -2,8 +2,8 @@ The source for RHESSys and the various tools for use with RHESSys are hosted on 
 
 ## How to get RHESSys
 ### Users
-For Users - if you just want to run the model (you are not a developer of the code), then download the latest version of the code here: https://github.com/RHESSys/RHESSys/archive/master.zip
-* download of file RHESSys-master.zip (should be automatic)
+For Users - if you just want to run the model (you are not a developer of the code), then download the latest version of the code here: https://github.com/RHESSys/RHESSys/releases
+* link will take you to the most recently released versions
 * move the file to the directory where you want to keep the RHESSys files , i.e. create a RHESSys directory on your hard drive 
 * untar/unzip the master.zip file 
 * contents:
@@ -50,4 +50,3 @@ that described in "A successful Git branching model"
 (http://nvie.com/posts/a-successful-git-branching-model/).  This short document also
 explains how Git works; it is highly recommended that RHESSys developers read this
 document.  The following instructions draw heavily on the above branching model.
-
