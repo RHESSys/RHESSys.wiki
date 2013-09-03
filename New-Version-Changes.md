@@ -2,7 +2,7 @@
 ## Definition files
 Definition files (i.e. veg_douglasfir.def) are now read by exact parameter name rather than by line position.
 
-For additional information and tools to correct existing def files:
+For additional information and tools to correct existing def files, see the [Definition Parameter Files](https://github.com/RHESSys/RHESSys/wiki/Definition-Parameter-Files) page.
 
 ## Worldfile
 The header information is now in a separate header file. Grass_to_World will now produce two files:
