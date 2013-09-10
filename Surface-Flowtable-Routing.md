@@ -10,22 +10,22 @@ In addition the rooftop layer, an impervious surface raster layer must also be s
 
 Here is an example command line:
 
-    cf10.0b2 output=flow/myflow template=templates/mytemplate stream=streams road=roads dem=dem slope=slope roof=roofs impervious=impervious cellsize=30
+    cf10.0b2 output=flowtables/myflow template=templates/mytemplate stream=streams road=roads dem=dem slope=slope roof=roofs impervious=impervious cellsize=30
 
 This will result in a surface flow table named "myflow_surface.flow" in the "flow" directory, and a subsurface flow table in the same directory named "myflow_subsurface.flow".
 
 To create a single flow table, simply omit the roof and impervious arguments:
 
-    cf10.0b2 output=flow/myflow template=templates/mytemplate stream=streams road=roads dem=dem slope=slope cellsize=30
+    cf10.0b2 output=flowtables/myflow template=templates/mytemplate stream=streams road=roads dem=dem slope=slope cellsize=30
 
 This will result in a flow table named "myflow.flow" in the "flow" directory.
 
 Using a surface flow table in RHESSys
 -------------------------------------
 To use a surface flow routing in RHESSys, you must be running RHESSys with routing turned on (i.e. using the "-r" command line argument).  Specify the surface flow table as follows in your RHESSys command line (using the filenames output from the above CF example):
-> -r flow/myflow_subsurface.flow flow/myflow_surface.flow
+> -r flowtables/myflow_subsurface.flow flowtables/myflow_surface.flow
 
 If you want RHESSys to use a single flow table to route both surface and subsurface flows, do the following:
-> -r flow/myflow.flow
+> -r flowtables/myflow.flow
 
 Here, RHESSys will behave as in previous versions.
