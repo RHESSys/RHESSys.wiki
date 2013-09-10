@@ -10,13 +10,13 @@ In addition the rooftop layer, an impervious surface raster layer must also be s
 
 Here is an example command line:
 
-    cf10.0b2 output=flow/myflow template=templates/mytemplate stream=streams road=roads dem=dem slow=slope roof=roofs impervious=impervious
+    cf10.0b2 output=flow/myflow template=templates/mytemplate stream=streams road=roads dem=dem slope=slope roof=roofs impervious=impervious cellsize=30
 
 This will result in a surface flow table named "myflow_surface.flow" in the "flow" directory, and a subsurface flow table in the same directory named "myflow_subsurface.flow".
 
 To create a single flow table, simply omit the roof and impervious arguments:
 
-    cf10.0b2 output=flow/myflow template=templates/mytemplate stream=streams road=roads dem=dem slow=slope
+    cf10.0b2 output=flow/myflow template=templates/mytemplate stream=streams road=roads dem=dem slope=slope cellsize=30
 
 This will result in a flow table named "myflow.flow" in the "flow" directory.
 
