@@ -1,13 +1,15 @@
-The reproduction branch is under-development - but once release it will allow users to include reproduction in the C/N cycling - 
-A summary of how this works, code changes and 'to be completed' is given here
+The reproduction branch is under-development - but once released it will allow users to include reproduction in the C/N cycling - 
+The current code is its own feature branch called reproduction - I did a merge with newstrata on Friday so it should include our most recent updates to phenology etc.
 
-Reproduction model includes both reproduction pools that are vegetation stores in the stata (cs.reprodc, cs.reprodc_store, cs.reprodc_transfer and parallel nitrogen state variable) AND a seed pool (cs.seedc and ns.seedn) 
-The seed pools are still associated with the strata object, but function in the same way as coarse woody debris (cwd) - so when reprodc and reprodn pools turnover they go first to the seed pool, seed pools
+A summary of how the reproduction code works, the code changes and the 'to be completed' is given here
+
+The reproduction model includes both reproduction pools that are vegetation C and N stores in the strata (cs.reprodc, cs.reprodc_store, cs.reprodc_transfer and parallel nitrogen state variables) AND a seed pool (cs.seedc and ns.seedn) 
+The seed C&N pools are still associated with the strata object, but function in the same way as coarse woody debris (cwd) - so when reprodc and reprodn pools turnover they go first to the seed pool, seed pools
 then decay over time
 Seed pools can also be used to resprout (but this has not be coded yet)
 
 Reproduction only occurs if -reproduction flag is included on the command line
-If so then the worldfile must include 4 additional carbon state variables at the strata level
+If the flag is included then the worldfile must include 4 additional carbon state variables at the strata level
 and 4 addtional nitrogen state variables 
 The carbon variables cs.reprodc, cs.reprodc_store, cs.reprodc_transfer, cs.seedc are added immediately following cs.cwdc
 The corresponding nitrogen variables after ns.retransn
@@ -36,7 +38,7 @@ epc.ndays_seedfall (default 30) days
 
 Allocation to reproduction only occurs when current NSC (cpool) is above this threshold
 epc.cpool_fract_reprod_thresh  (default 0.01) fraction
-If threshold is exceeded then the following proportion of netPSN that would have gone to NSC one that day goes to reprodc (N-pools follow)
+If threshold is exceeded then the following proportion of netPSN that would have gone to NSC on that day now goes to reprodc (N-pools use the same fraction)
 epc.alloc_cpool_reprodc (default 0) fraction
 
 The basic model has been implemented
@@ -58,7 +60,7 @@ compute_reprod_litfall.c
 
 I have done some initial testing and it seems to work
 However two areas still need some final coding
-
+**To be completed**
 in cn/update_mortality.c
 (mortality also needs to kill off reproduction pools - I have added if statements and commments where this should be go but it needs to be completed - probably for both reprodc and seedc (and N) pools - in parallel to how other c, n pools are dealt with in this routine)
 
