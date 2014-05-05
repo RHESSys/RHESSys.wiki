@@ -41,17 +41,29 @@ epc.alloc_cpool_reprodc (default 0) fraction
 
 The basic model has been implemented
 see
-for reading new state/default variables
+**__for reading new state/default variables__**
 construct_canopy_strata.c
 construct_stratum_defaults.c
-for outputing or inputting current state
+**for outputing or inputting current state**
 output_canopy_strata.c
 input_new_strata.c
-for daily and reproduction C allocation
-allocate_daily_growth
-allocation_annual_growth
-for reproduction phenology see new routine
-update_reprod_phenology
+**for daily and reproduction C allocation**
+allocate_daily_growth.c
+allocate_annual_growth.c
+**for reproduction phenology see new routine**
+update_reprod_phenology.c
 (this routines call several additional new routines that deal with turnovers)
-compute_seed_decay
-compute_reprod_litfall
+compute_seed_decay.c
+compute_reprod_litfall.c
+
+I have done some initial testing and it seems to work
+However two areas still need some final coding
+
+in cn/update_mortality.c
+(mortality also needs to kill off reproduction pools - I have added if statements and commments where this should be go but it needs to be completed - probably for both reprodc and seedc (and N) pools - in parallel to how other c, n pools are dealt with in this routine)
+
+a bigger issue is to code how seed pool is used in resprouting
+this will go in cn/allocate_annual_growth.c
+again I have added comments to show where - a present seed pool is not used for resprouting
+
+THen testing, including carbon and nitrogen balance check should be done
