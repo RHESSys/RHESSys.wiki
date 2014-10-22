@@ -155,13 +155,13 @@ The climate variable files will look similar to those from the standard met stat
 
 (1) The first line specifies the total number of grid cells at the top of the climate file. 
 
-(2) The third line (after the start date, which is now your second line) specifies the grid cell index for each column of data. These numbers must match up with the values of the GIS map specified as the base_station_ID variable in your template file. 
+(2) The third line (date on the second line) specifies the grid cell index for each column of data. These numbers must match up with the values of the GIS map specified as the base_station_ID variable in your template file. 
 
 (3) The fourth line is the elevation for the grid cell, which will also match the values of your zone elevations within your world file.
 
 The following is a climate file with four grid cells with index numbers 1-4, their elevations, and four climate data values specific to their cell:
 
-Grid Cell Index	Elevation	Climate Data for Grid Cell Index
+_Grid Cell Index	Elevation and the	Climate Data for Grid Cell Index_
 
 1	 100.1	 24, 24, 21, 19	
 
@@ -170,6 +170,10 @@ Grid Cell Index	Elevation	Climate Data for Grid Cell Index
 3	 300.3	 27, 25, 22, 19	
 
 4	 400.4	 23, 21, 22, 18	
+
+
+
+### _What the climate variable files look like:_
 
 4
 
