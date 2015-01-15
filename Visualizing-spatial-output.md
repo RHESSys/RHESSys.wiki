@@ -38,15 +38,16 @@ Content of text file called gamma.awk:
 {a = 0;} ($11>0) {printf("%f %f\n",$1,$10); a=1;}
 
 Type the following command to invoke the awk script:    
-awk -f gamma.awk <flow.test> test.gama    
+U> awk -f gamma.awk <flow.test> test.gama    
 
 You can create the text file only including patch number and Gamma value.    
 Then, you use R program to read 'test.gamma' text file:
-testg = read.table("../flowtables/test.gamma",header=F)    
-test_gama=sprintf("%d:%d:%f",testg$V1,testg$V1,testg$V2);     write.table(test_gama,file="../flowtables/test.gamma.txt",row.names=F,col.names=F,quote=F);    
+R> testg = read.table("../flowtables/test.gamma",header=F)    
+R> test_gama=sprintf("%d:%d:%f",testg$V1,testg$V1,testg$V2);    
+R> write.table(test_gama,file="../flowtables/test.gamma.txt",row.names=F,col.names=F,quote=F);    
 
 To display the spatial distribution of Gamma at the patch level, you bring the 'b201.gamma.txt' into the grass program by using 'r.recode' command:    
-r.recode input=patch.cl output=test.gama<test.gama.txt
+G> r.recode input=patch.cl output=test.gama<test.gama.txt
 
 To plot the distribution of Gamma at the watershed level, you use the R program.    
-hist(testg$V2,main="Test watershed")
+R> hist(testg$V2,main="Test watershed")
