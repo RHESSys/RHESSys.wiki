@@ -1,4 +1,4 @@
-Default files    
+_Default files_    
 The default files describe characteristics of the variables associated with each object (level) of the spatial hierarchy. The default parameters are assigned values that stay constant through time and describe the performance of the parameters associated with an object. For example, the patch object would have default files associated with it that describe the characteristics of the soil type identified in that patch. Such parameter files are associated with each level of the spatial hierarchy. A library of commonly used parameter files assigned to specific soil, vegetation, and land use types have been developed, based on extensive literature research.    
 The basin and hillslope default file structures contain no parameters beyond the default file identifier. The default identifier maintains consistency of every object from basin through strata that has that basin/hillslope default identifier.    
 The zone default file contains atmospheric parameters associated with zone objects. The values provided in the standard zone default file are likely to be reasonably invariant for many environments, therefore, is a good first source in the absence of atmospheric research specific to a study site.    
@@ -9,7 +9,7 @@ unix> more veg_conifer.def
 unix> more sandyloam.def    
 Notice the first line for each default file assigns a default_ID. Every parameter type has a numerical identification, which corresponds to the ID's assigned in the GIS spatial layers, and is defined within the levels of the landscape representation. For details on the file structure and variable descriptions, see the Default files page.    
 
-Worldfiles    
+_Worldfiles_    
 The worldfile defines the landscape representation within RHESSys. It is based on the hierarchical structure that describes each spatial level containing progressively finer units. The worldfile is generated with a GRASS interface program that references the input maps and a text document defining initial state variables (starting point for each variable). Within the worldfile, each spatial level is associated with the following items:
 Identifier: each instance within a level is assigned an ID based on the map used to partition that level.    
 State Variables: values for stores and fluxes organized at each spatial level are initialized at the start of the simulation, typically changing as the simulation runs (ie. saturation deficit within the patch level)    
