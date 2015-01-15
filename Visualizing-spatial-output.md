@@ -13,23 +13,23 @@ Now you can use the AWK program to extract the LAI column in the format necessar
 
 Move into the out directory.    
 
-unix> awk –f extmonth.awk mth=8 year=2000 col=14 < w8nc_patch.monthly > w8nc.lai    
-unix> awk –f extmonth.awk mth=8 year=1985 col=14 < w8cut_patch.monthly > w8cut5.lai    
-unix> awk –f extmonth.awk mth=8 year=2000 col=14 < w8cut_patch.monthly > w8cut20.lai   
+U> awk –f extmonth.awk mth=8 year=2000 col=14 < w8nc_patch.monthly > w8nc.lai    
+U> awk –f extmonth.awk mth=8 year=1985 col=14 < w8cut_patch.monthly > w8cut5.lai    
+U> awk –f extmonth.awk mth=8 year=2000 col=14 < w8cut_patch.monthly > w8cut20.lai   
  
 This will create 3 new text files: w8nc.lai = LAI from a mature w8 forest (nc = no cut) w8cut5.lai = LAI from the w8 forest 5 years after harvesting w8cut20.lai = LAI from the w8 forest 20 years after harvesting
 Start GRASS. The GRASS r.recode command is used to map the LAI values to the patch map. Input is the name of the map you are recoding the LAI values to, output is the new LAI map you are creating, and < indicates the text file you are inputting. You can use any output name you like (the examples given simply indicate to fill in a map name for each scenario.)
 
-grass> r.recode input=w8dem.cl output=nc_map_name < w8nc.lai    
-grass> r.recode input=w8dem.cl output=cut5_map_name < w8cut5.lai    
-grass> r.recode input=w8dem.cl output=cut20_map_name < w8cut20.lai
+G> r.recode input=w8dem.cl output=nc_map_name < w8nc.lai    
+G> r.recode input=w8dem.cl output=cut5_map_name < w8cut5.lai    
+G> r.recode input=w8dem.cl output=cut20_map_name < w8cut20.lai
 
 Display the maps:    
-grass> d.rast new_map_name (a map you just created with r.recode)    
+G> d.rast new_map_name (a map you just created with r.recode)    
 Include a legend
-grass> d.legend map=new_map_name    
+G> d.legend map=new_map_name    
 You can create a new ‘difference’ map that shows the change in LAI at 5 and 20 years after harvesting with the r.mapcalc command.    
-grass> r.mapcalc ‘diff_map_name = nc_map_name – cut5_map_name’
+G> r.mapcalc ‘diff_map_name = nc_map_name – cut5_map_name’
 
 Examples 1)    
 Display the Gamma value at patch level    
