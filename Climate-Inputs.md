@@ -6,51 +6,53 @@ Climate inputs are linked to particular zones by the climate station ID affiliat
 
 **Example Base Station File:**
 
-101 base_station_id    
-100.0 x_coordinate    
-100.0 y_coordinate    
-22.9 z_coordinate    
-2.0 effective_lai    
-22.9 screen_height    
-clim\rbw_prime_annual annual_climate_prefix    
-0 number_non_critical_annual_sequences    
-clim\rbw_prime_monthly monthly_climate_prefix    
-0 number_non_critical_monthly_sequences    
-clim\rbw daily_climate_prefix    
-2    
-ndep_NO3    
-ndep_NH4    
-0    
-clim\rbw_prime_hourly hourly_climate_prefix    
-0 number_non_critical_hourly_sequences    
+|Input|Description|
+|---------|---------|    
+101| base_station_id    
+100.0| x_coordinate    
+100.0| y_coordinate    
+22.9| z_coordinate    
+2.0| effective_lai    
+22.9| screen_height    
+clim\rbw_prime_annual| annual_climate_prefix    
+0 |number_non_critical_annual_sequences    
+clim\rbw_prime_monthly| monthly_climate_prefix    
+0 |number_non_critical_monthly_sequences    
+clim\rbw |daily_climate_prefix    
+2   |number of optional inputs| 
+ndep_NO3 |extension of optional input|   
+ndep_NH4   |extension of optional input| 
+0  |number_non_critical_hourly_sequences  
+clim\rbw_prime_hourly| hourly_climate_prefix    
+0| number_non_critical_hourly_sequences    
 
-## Climate Input        
-###File Extension -- Description -- Units    
-(required climate inputs)        
-.rain -- precipitation (rain + snow) -- meters    
-.tmin -- minimum daily temperature -- °C    
-.tmax -- maximum daily temperature -- °C    
-(optional climate inputs)    
-.tavg -- average daily temperature -- °C    
-.dayl -- day length -- seconds    
-.daytime_rain_duration -- duration of rainfall -- hours    
-.LAI_scalar -- zone and seasonal scaling of LAI; only applied to stratum of non-zero height -- Unitless    
-.Ldown -- incoming longwave radiation -- KJ (meters2/day)    
-.Kdown_direct -- incoming direct shortwave radiation -- KJ (meters2/day)    
-.Kdown_diffuse -- incoming diffuse shortwave radiation -- KJ (meters2/day)    
-.ndep_NO3 -- nitrogen deposition as NO3 -- kg (meters2/day)    
-.ndep_NH4 -- nitrogen deposition as NH4 -- kg (meters2/day)    
-.PAR_direct -- incoming direct PAR radiation -- KJ (meters2/day)    
-.PAR_diffuse --	incoming diffuse PAR radiation -- KJ (meters2/day)    
-.relative_humidity -- Relative Humidity -- Range (0-1)    
-.tday -- Mean Daytime Temperature -- °C    
-.tnightmax -- Night time temperature at sundown (used for soil heat flux) -- °C    
-.tsoil -- Soil temperature -- °C    
-.vpd -- Vapour pressure deficit -- Pa    
-.wind -- Wind speed -- meters/sec    
-.CO2 -- Carbon Dioxide -- parts per million/year    
-.lapse_rate_tmin -- minimum daily temperature lapse rate with elevation -- °C/m    
-.lapse_rate_tmax -- maximum daily temperature lapse rate with elevation -- °C/m
+## Climate Input
+
+|File Extension | Description | Units    
+|----------------|-------------|---------|    
+.rain (REQUIRED)| precipitation (rain + snow) | meters     
+.tmin (REQUIRED)| minimum daily temperature | °C    
+.tmax (REQUIRED)| maximum daily temperature | °C    
+.tavg | average daily temperature | °C    
+.dayl | day length | seconds    
+.daytime_rain_duration | duration of rainfall | hours    
+.LAI_scalar | zone and seasonal scaling of LAI; only applied to stratum of non-zero height | Unitless    
+.Ldown | incoming longwave radiation | KJ (meters2/day)    
+.Kdown_direct | incoming direct shortwave radiation | KJ (meters2/day)    
+.Kdown_diffuse | incoming diffuse shortwave radiation | KJ (meters2/day)    
+.ndep_NO3 | nitrogen deposition as NO3 | kg (meters2/day)    
+.ndep_NH4 | nitrogen deposition as NH4 | kg (meters2/day)    
+.PAR_direct | incoming direct PAR radiation | KJ (meters2/day)    
+.PAR_diffuse |	incoming diffuse PAR radiation | KJ (meters2/day)    
+.relative_humidity | Relative Humidity | Range (0-1)    
+.tday | Mean Daytime Temperature | °C    
+.tnightmax | Night time temperature at sundown (used for soil heat flux) | °C    
+.tsoil | Soil temperature | °C    
+.vpd | Vapour pressure deficit | Pa    
+.wind | Wind speed | meters/sec    
+.CO2 | Carbon Dioxide | parts per million/year    
+.lapse_rate_tmin | minimum daily temperature lapse rate with elevation | °C/m    
+.lapse_rate_tmax | maximum daily temperature lapse rate with elevation | °C/m
 
 All possible base station filenames must be listed in the worldfile header, as described in the discussion of grass2world below.
 
@@ -70,23 +72,25 @@ Climate data in gridded form is not tied to any particular met station, but is a
 
 Gridded climate data will have only a single base file, and a single file for each climate variable. The base file is identical to that of non-gridded climate data, except that the first line that set the base station id is replaced with a line specifying the total number of grid cells. So if you had a gridded climate dataset identical to the one specified above, but with 4 cells, your climate base file would be:
 
-4 grid_cells    
-100.0 x_coordinate    
-100.0 y_coordinate    
-22.9 z_coordinate    
-2.0 effective_lai    
-22.9 screen_height    
-clim\rbw_prime_annual annual_climate_prefix    
-0 number_non_critical_annual_sequences    
-clim\rbw_prime_monthly monthly_climate_prefix    
-0 number_non_critical_monthly_sequences    
-clim\rbw daily_climate_prefix    
-2    
-ndep_NO3    
-ndep_NH4    
-0    
-clim\rbw_prime_hourly hourly_climate_prefix    
-0 number_non_critical_hourly_sequences    
+|Input|Description|    
+|---------|---------|    
+4| grid_cells    
+100.0| x_coordinate    
+100.0| y_coordinate    
+22.9| z_coordinate    
+2.0| effective_lai    
+22.9| screen_height    
+clim\rbw_prime_annual| annual_climate_prefix    
+0| number_non_critical_annual_sequences    
+clim\rbw_prime_monthly| monthly_climate_prefix    
+0| number_non_critical_monthly_sequences    
+clim\rbw |daily_climate_prefix    
+2    | number of optional inputs
+ndep_NO3  | extension of optional input  
+ndep_NH4   |extension of optional input 
+0    | number of non critical hourly sequences
+clim\rbw_prime_hourly| hourly_climate_prefix    
+0| number_non_critical_hourly_sequences    
 
 ******************
 The climate variable files will look similar to those from the standard met station based climate input with three important differences.     
@@ -97,29 +101,28 @@ The climate variable files will look similar to those from the standard met stat
 The following is a climate file with four grid cells with index numbers 1-4, their elevations, and four climate data values specific to their cell:
 
 The Data:    
-_Grid Cell Index -- Elevation -- Climate Data for each Grid Cell_
 
-1	 100.1	 24, 24, 21, 19	
-
-2	 200.2	 26, 25, 23, 21	
-
-3	 300.3	 27, 25, 22, 19	
-
-4	 400.4	 23, 21, 22, 18	
+|Grid Cell Index | Elevation | Climate Data for each Grid Cell|    
+|----------------|-----------|--------------------------------|      
+1	| 100.1	| 24, 24, 21, 19	    
+2	| 200.2	| 26, 25, 23, 21	    
+3	 |300.3	| 27, 25, 22, 19    
+4	| 400.4	| 23, 21, 22, 18    
 
 
 
 ### _What the formatted input climate files look like:_
 
-4    
-1986 1 1 1    
-1 2 3 4    
-100.1 200.2 300.3 400.4    
-24 26 27 23    
-24 25 25 21    
-21 23 22 22    
-19 21 19 18    
-…
+  
+    4        
+    1986 1 1 1        
+    1 2 3 4    
+    100.1 200.2 300.3 400.4    
+    24 26 27 23    
+    24 25 25 21    
+    21 23 22 22    
+    19 21 19 18    
+    …
 
 ### Running RHESSys with ASCII Gridded Climate Data    
 Edit your template file to refer to the climate base file.    
@@ -218,30 +221,32 @@ createbas_netcdf cellid.asc lai.asc dem.asc screen.asc id_xy.txt netcdf_base.txt
 
 Your base station file should look something like the sample below. Edit lines 2-12 as needed:
 
-1111 grid_cells    
-708 location_searching_distance (* Max distance that the routine will search for a NetCDF grid cell in native units. This value is for a 1000-m grid cell resolution. *)    
-1980 year_start_index (* In DAYMET, the time index counts up from 1/1/1980. Change this year to start the index at another year (on 1/1/XXXX). *)    
-0 day_offset  (* If you need to offset the day index. There is some issue with NetCDF4 where this should be 1 (left in from orig mingliang code). *)    
-1 leap_year_include   (* Whether or not to include leap year additional days (1=include, 0=clip to 365). *)    
+|Input|Description|    
+|---------|---------|   
+1111| grid_cells    
+708  |location_searching_distance (* Max distance that the routine will search for a NetCDF grid cell in native units. This value is for a 1000-m grid cell resolution. *)    
+1980 |year_start_index (* In DAYMET, the time index counts up from 1/1/1980. Change this year to start the index at another year (on 1/1/XXXX). *)    
+0 |day_offset  (* If you need to offset the day index. There is some issue with NetCDF4 where this should be 1 (left in from orig mingliang code). *)    
+1 |leap_year_include   (* Whether or not to include leap year additional days (1=include, 0=clip to 365). *)    
 0.001 precip_multiplier          (* Precip multiplier if needed (e.g., this value converts from NetCDF precip in mm to RHESSys precip in m). *)    
-../clim/daymet_netcdf/tmax_19802011.nc netcdf_tmax_filename          (* Pathname to the Tmax NetCDF file. *)    
+../clim/daymet_netcdf/tmax_19802011.nc netcdf_tmax_filename |         (* Pathname to the Tmax NetCDF file. *)    
 tmax netcdf_var_tmax          (* Variable name for tmax in the NetCDF file. *)    
-../clim/daymet_netcdf/tmin_19802011.nc netcdf_tmin_filename          (* Pathname to the Tmin NetCDF file. *)    
+../clim/daymet_netcdf/tmin_19802011.nc netcdf_tmin_filename |         (* Pathname to the Tmin NetCDF file. *)    
 tmin netcdf_var_tmin          (* Variable name for tmin in the NetCDF file. *)    
-../clim/daymet_netcdf/prcp_19802011.nc netcdf_rain_filename          (* Pathname to the Precip NetCDF file. *)    
+../clim/daymet_netcdf/prcp_19802011.nc netcdf_rain_filename  |        (* Pathname to the Precip NetCDF file. *)    
 prcp netcdf_var_rain          (* Variable name for precip in the NetCDF file. *)    
-1 base_station_id    
--1609500.000000 x_coordinate    
--432500.000000 y_coordinate    
-1892.823486 z_coordinate    
-2.900000 effective_lai    
-2.000000 screen_height    
-2 base_station_id    
--1608500.000000 x_coordinate    
--432500.000000 y_coordinate    
-1856.814819 z_coordinate    
-2.900000 effective_lai    
-2.000000 screen_height    
+1 |base_station_id    
+-1609500.000000 |x_coordinate    
+-432500.000000| y_coordinate    
+1892.823486| z_coordinate    
+2.900000 |effective_lai    
+2.000000 |screen_height    
+2| base_station_id    
+-1608500.000000| x_coordinate    
+-432500.000000| y_coordinate    
+1856.814819 |z_coordinate    
+2.900000 |effective_lai    
+2.000000 |screen_height    
 
 ************************************
 Go to your main project GRASS location (where your patch map, etc. live).    
