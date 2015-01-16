@@ -1,3 +1,5 @@
+RHESSys allows the user to redefine the state of the world. This may be useful if, for instance, the user wants to add a new development or other land use scenario in the middle of their RHESSys simulation. When creating a template file for redefining the world, the user can specify which parameters they want to change and which parameters they want to keep from the current state of the world. When using grass2world to generate an input file for a world redefinition, the same basic organization of the template file is used. In this case, however, the header and values of state variables for all levels are omitted. grass2world must be run with the -nh option to prevent input of header information from template file.
+
 ## Instructions for applying _homogeneous_ changes to an existing worldfile with AWK        
 (For instructions on making an initial worldfile – refer to module 1 for instructions on creating input maps and module 2 on editing the template and creating the worldfile).
 
