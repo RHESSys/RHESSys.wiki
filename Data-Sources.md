@@ -58,3 +58,12 @@ csvread in matlab and plot Ksat for each soil unit (21 for Silver Fork, 3 are la
 determine m (how?) from Ksat in MATLAB    
 5) Soil Physical Properties: %Clay, %Sand, %Silt (used in RHESSys only for carbon cycling)    
 a) Focus is not on carbon cycling - simplify and use WA, lower and upper were the same for all 3 variable Clay -     range is 2.7% to 12.7% Sand - range is 66.3% to 80.4% Silt - range is 15.9% to 24.1%
+
+
+####Incorporating LANDSAT data into GRASS    
+Getting LANDSAT Data    
+Landsat imagery can be downloaded using the USGS Glovis website From inside grass, use the r.in.gdal program to import the TIF files into your GRASS location.
+
+Generating LAI maps from LANDSAT DATA
+
+Running lairead
