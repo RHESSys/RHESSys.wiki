@@ -38,7 +38,9 @@ A generic template file would be layed out like so:
 
 
 ###State Variables for each level of the hierarchy    
-Basin Vars|	Hillslope Vars|	Zone Vars|	Patch Vars|	Statum Vars|
+(use scroll bar at bottom of table to see Stratum variables)    
+    
+Basin Vars|	Hillslope Vars|	Zone Vars|	Patch Vars|	Stratum Vars|
 |-------------|----------------|-------------|-------------|----------------|
 x|	x|	x|	x|	default_ID
 y|	y|	y|	y|	cover_fraction
