@@ -228,13 +228,13 @@ Your base station file should look something like the sample below. Edit lines 2
 1980 |year_start_index (* In DAYMET, the time index counts up from 1/1/1980. Change this year to start the index at another year (on 1/1/XXXX). *)    
 0 |day_offset  (* If you need to offset the day index. There is some issue with NetCDF4 where this should be 1 (left in from orig mingliang code). *)    
 1 |leap_year_include   (* Whether or not to include leap year additional days (1=include, 0=clip to 365). *)    
-0.001 precip_multiplier          (* Precip multiplier if needed (e.g., this value converts from NetCDF precip in mm to RHESSys precip in m). *)    
-../clim/daymet_netcdf/tmax_19802011.nc netcdf_tmax_filename |         (* Pathname to the Tmax NetCDF file. *)    
-tmax netcdf_var_tmax          (* Variable name for tmax in the NetCDF file. *)    
-../clim/daymet_netcdf/tmin_19802011.nc netcdf_tmin_filename |         (* Pathname to the Tmin NetCDF file. *)    
-tmin netcdf_var_tmin          (* Variable name for tmin in the NetCDF file. *)    
-../clim/daymet_netcdf/prcp_19802011.nc netcdf_rain_filename  |        (* Pathname to the Precip NetCDF file. *)    
-prcp netcdf_var_rain          (* Variable name for precip in the NetCDF file. *)    
+0.001 |precip_multiplier          (* Precip multiplier if needed (e.g., this value converts from NetCDF precip in mm to RHESSys precip in m). *)    
+../clim/daymet_netcdf/tmax_19802011.nc| netcdf_tmax_filename          (* Pathname to the Tmax NetCDF file. *)    
+tmax| netcdf_var_tmax          (* Variable name for tmax in the NetCDF file. *)    
+../clim/daymet_netcdf/tmin_19802011.nc| netcdf_tmin_filename          (* Pathname to the Tmin NetCDF file. *)    
+tmin| netcdf_var_tmin          (* Variable name for tmin in the NetCDF file. *)    
+../clim/daymet_netcdf/prcp_19802011.nc| netcdf_rain_filename          (* Pathname to the Precip NetCDF file. *)    
+prcp| netcdf_var_rain          (* Variable name for precip in the NetCDF file. *)    
 1 |base_station_id    
 -1609500.000000 |x_coordinate    
 -432500.000000| y_coordinate    
