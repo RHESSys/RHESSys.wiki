@@ -3,8 +3,9 @@ Be warned that the grass2world parser program is not flexible when it comes to f
 WARNING!
 Worldfiles are currently incompatible between minor version releases of RHESSys. This means if your worldfile is formatted to run under 5.12 , it will probably not run under 5.19 as additional state variables were added.
 
-A world file consists of three parts. First, there are two dates giving the start and end time of the simulation.     Second, is a list of support files, such as definition files and meteorological station information that grass2world must incorporate.    
-The last, and largest section, sets initial values for various parameters at various spacial levels.    
+A world file consists of three parts. First, there are two dates giving the start and end time of the simulation (the dates no longer exist in the worldfile as of version 5.18).    
+Second, is a list of support files, such as definition files and meteorological station information that grass2world must incorporate (the header information).    
+The last, and largest section, sets initial values for various parameters (state variables) at various spacial levels.    
 A generic template file would be layed out like so:
 
 
@@ -36,7 +37,7 @@ A generic template file would be layed out like so:
 
 
 
-###Variables    
+###State Variables for each level of the hierarchy    
 Basin Vars|	Hillslope Vars|	Zone Vars|	Patch Vars|	Statum Vars|
 |-------------|----------------|-------------|-------------|----------------|
 x|	x|	x|	x|	default_ID
@@ -94,7 +95,7 @@ n_basestations|	n_basestations|	slope|	a_area|	rain_stored|
 |||||n_basestations
 
 
-###Functions    
+###Functions available for use in worldfile creation    
 Name|	Parameters|	Description    
 |---------------|-----------------|---------------|
 daver|	map|	Outputs the average integer value in map
