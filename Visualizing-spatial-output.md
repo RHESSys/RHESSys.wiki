@@ -1,32 +1,58 @@
 RHESSys output variables can be viewed spatially in GRASS by replacing raster map ID numbers with values for a particular output variable. This requires using a map that has multiple ID’s so that spatial variation exists, such as the hillslope or patch maps. For instance, you wouldn’t use the basin map as it only has a single ID of 1; therefore, there is no spatial variation. You match the spatial aggregation of generated RHESSys output (i.e. patch output) to the map used to define that spatial level (i.e. the patch map). 
 
-For example, to display monthly patch output, first you must extract the data you are interested in viewing spatially from the patch.monthly RHESSys output file, and convert it to a format that can be read into GRASS (it needs the patch ID and values for the variable you want to view spatially). You can use a command language called AWK to extract the data in the correct format. AWK is a programming language designed to search for and match patterns, and allows you to manipulate files containing columns of data and strings. AWK is very useful for general operation of UNIX commands and for reducing data files, and comes with all UNIX operating systems. For information on AWK, see the on-line help and information pages (you may also want to look at a similar UNIX command called SED).
+For example, to display daily patch output, first you must extract the data you are interested in viewing spatially from the patch.daily RHESSys output file, and convert it to a format that can be read into GRASS (it needs the patch ID and values for the variable you want to view spatially). You can use a command language called AWK to extract the data in the correct format. AWK is a programming language designed to search for and match patterns, and allows you to manipulate files containing columns of data and strings. AWK is very useful for general operation of UNIX commands and for reducing data files, and comes with all UNIX operating systems. For information on AWK, see the on-line help and information pages (you may also want to look at a similar UNIX command called SED). AWK can be run from a single command line at the UNIX prompt, or commands can be executed from a file. 
+___
+Note: keeping with the established convention of these notes:  
+U> indicates a command executed on the terminal window command line  
+G> indicates a command executed in GRASS GIS  
+R> indicates a command executed in the R statistical program  
+___
+**1) Visualize a RHESSys variable taken from the RHESSys output file:**
 
-AWK can be run from a single command line at the UNIX prompt. For example, following is an AWK command line script to extract data from a RHESSys patch.monthly output file :
+If you just want to take an output variable straight from the RHESSys output and visualize it spatially (i.e. patch level output), you can use an AWK script that formats the data as necessary to read into GRASS. Write the following AWK command line in a file, and save it with the file name extdaily.awk:
 
-(($1 == mth)&&($2==year)){printf("\n%d:%d:%f",$6,$6,$col)}
-
-Write this command line into a text file, call it extmonth.awk. This will extract the patch ID (column 6), and the user supplied info for the month, year, and column of interest.
-
-You must decide what variable you want to look at spatially, and what the column number of that data is in the output file. (A list of output headings is available on the RHESSys website, or read the output into a program such as R to see the output columns). For example, in the Patch Monthly Output File Column Contents, average monthly LAI is in column 14. 
-
-Now you can use the AWK program to extract the LAI column in the format necessary to be read into GRASS. AWK is a pattern matching program, so you must give this AWK command some conditional information so it is able to extract what you want from patch.monthly file. Spatial output is only viewed for a single temporal period, i.e. one day or one month. So you need to know what time period of data your output file contains. 
-
-Move into the directory where your output resides (i.e. the out directory). Run the AWK script file extmonth.awk, supply the command line with the month/year of the data you want to extract, and the column number for the variable you want to extract (i.e. column 14 for LAI):    
-
-U> awk –f extmonth.awk mth=8 year=2005 col=14 < example_patch.monthly > Aug05.lai    
+ (($1 == day) && ($2 == mth) && ($3 == year)) {printf("\n%d:%d:%f",$7,$7,$col)}
  
-This will create a text file called Aug05.lai.  
-Start GRASS. The GRASS r.recode command is used to map the LAI values to the patch map. Supply the GRASS r.recode command option input= with the name of the map you are recoding the LAI values to, and supply the GRASS r.recode command option output= with the new LAI map you are creating, and after the < character, provide the text file of values you are inputting. You can assign the new map of LAI any output name you like (the example given below simply indicate to fill in a map name for each scenario.)
+At the shell prompt, execute the AWK file as follows:
+U> awk -f extdaily.awk  col=X  day=X  mth=X  year=XXXX  
+   < filename_patch.daily > outputfilename.txt
+ 
+Where col is the column number you want to extract from the RHESSys patch output file; give the day, month, and year of the time period you want to extract, give the name of the RHESSys patch output file you want to extract the variable from between the < > symbols, and give the resulting text output file a name - this is the file you will read into grass. 
 
-G> r.recode input=patch_map output=new_map < text_file_of_extracted_date  
-i.e.  
-G> r.recode input=w8dem.cl output=Aug05LAI < Aug05.lai 
+For example: where column 14 in the RHESSys patch output file is LAI):
 
-Display the map:    
-G> d.rast new_map_name (a map you just created with r.recode)    
+U> awk -f extdaily.awk col=14 day=15 mth=8 year=2000 
+   < example_patch.daily > aug_lai.txt
+ 
+Start GRASS. To recode the GRASS raster patch map with the extracted LAI values (aug_lai.txt):
 
+G> r.recode input=name_of_patch_map output=new_map_name
+   < outputfilename.txt
 
+Example:
+G> r.recode input=dem30m.cl output=aug_lai < aug_lai.txt
+ 
+  
+2) Perform calculations on RHESSys output variables before visualizing spatially:
+
+If you have calculations that you want to do on the RHESSys patch output data first (i.e. calculate ET by adding evap and trans, or do some other sort of aggregation, etc...), bring the RHESSys patch output into R with read.table, ie:
+
+R> pd.w8 = read.table("w8_patch.daily", header=T)
+ 
+(where pd.w8 is the new R object being created (pd indicates patch daily output, w8 represents the watershed the output was produced for), and w8_patch.daily is the RHESSys output file)
+
+Perform whatever calculations you need and/or create the new variables.  Then extract and write the data you want to visualize spatially to a text file. The following command will format the data in the format necessary to be read into GRASS with r.recode:
+
+R> newRobject = sprintf("%d:%d:%f", Robject$column_for_ID,
+    Robject$column_for_ID, Robject$variable_column_name)
+
+Example:
+R> Aug.lai = sprintf("%d:%d:%f", pd.w8$patchID, pd.w8$patchID,
+   pd.w8$lai)
+R> write.table(Aug.lai, file="Aug.lai", row.names=F,
+   col.names=F, quote=F)
+ 
+Then start GRASS and use the r.recode command as above in option 1 to recode the RHESSys output values onto the patch map.
 
 
 
