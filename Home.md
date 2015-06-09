@@ -6,8 +6,9 @@ Welcome to the RHESSys wiki!
 
 [For Developers - Using Git with the RHESSys code](https://github.com/RHESSys/RHESSys/wiki/Developers---Using-Git-with-the-RHESSys-code)
 
+[Developers who have added new fuctionality](https://github.com/RHESSys/RHESSys/wiki/For-developers-who-have-created-new-functionality-in-RHESSys)
+
 [Surface Flowtable Routing] (https://github.com/RHESSys/RHESSys/wiki/Surface-Flowtable-Routing)
 
 [New Version Changes](https://github.com/RHESSys/RHESSys/wiki/New-Version-Changes)
 
-[Developers who have added new fuctionality](https://github.com/RHESSys/RHESSys/wiki/For-developers-who-have-created-new-functionality-in-RHESSys)
