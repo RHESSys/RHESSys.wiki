@@ -9,3 +9,5 @@ Welcome to the RHESSys wiki!
 [Surface Flowtable Routing] (https://github.com/RHESSys/RHESSys/wiki/Surface-Flowtable-Routing)
 
 [New Version Changes](https://github.com/RHESSys/RHESSys/wiki/New-Version-Changes)
+
+[Developers who have added new fuctionality](https://github.com/RHESSys/RHESSys/wiki/For-developers-who-have-created-new-functionality-in-RHESSys)
