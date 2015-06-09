@@ -1,3 +1,4 @@
+For developers who have created new functionality in RHESSys.
 Please provide information on new functionality added to RHESSys by filling out the form in the following link:
 [Access Form](https://docs.google.com/forms/d/1OlzuKe03lqCzbChfF3aqCu7HnK2N57oHAIWT9qlR764/viewform?usp=send_form)
 
