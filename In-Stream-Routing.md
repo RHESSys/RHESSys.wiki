@@ -1,4 +1,3 @@
-# In Stream Routing
 **Purpose:** The streamtable is only necessary if stream routing is going to be incorporated into the model.
 
 **Approach:** The streamtable describes connectivity between reaches within the stream. A GRASS interface program (_cst_) generates the streamtable from the set of images that describe the stream, DEM and landscape partitioning. The _cst_ program describes each reach's cross section, upstream and downstream reaches and lateral patches, which are used to model stream routing. The _cst_ program uses GRASS raster images to create the streamtable.
