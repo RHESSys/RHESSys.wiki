@@ -133,6 +133,14 @@ Similar to the ASCII gridded climate strategy described above, RHESSys can read 
 
 There is a bit of setup required to use NetCDF climate inputs. In particular, you need to create a unique ID map to match zone IDs to NetCDF cells and you need to create ID, elevation, lai, and screen height ascii maps to use as inputs to the createbas_netcdf script to create a NetCDF base station file. Specific steps are described below.
 
+You must install NetCDF libraries to use this functionality. Follow these steps:    
+1) Download the latest netcdf source code from github: http://github.com/Unidata/netcdf-c/releases    
+2) Extract somewhere. Go into that directory in terminal.    
+3) Setup the config file: ./configure --prefix=/usr/local --disable-netcdf-4 --disable-dap    
+4) Install: make check install (NOTE: if you get a permission error, try: sudo make check install)    
+5) Now compile RHESSys with the NetCDF cabability with: make netcdf=T    
+This will create a RHESSys executable with NetCDF cababilities. You may want to change the executable name to something like rhessys5.19.netcdf to distinguish it from the regular RHESSys executable.
+ 
 ### Steps to generate x and y maps for using netcdf climate files:    
 Run gdal steps to convert from netcdf to TIF for one variable.    
 Create new GRASS location using TIF file as region/projection.    
