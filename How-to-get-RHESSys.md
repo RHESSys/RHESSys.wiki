@@ -1,8 +1,10 @@
 The source for RHESSys and information on how to download the various tools for use with RHESSys are hosted on GitHub.
 
 ### Users
-For Users - if you just want to run the model (you are not a developer of the code), then download the latest version of the code here: https://github.com/RHESSys/RHESSys/releases
-* link will take you to the most recently released versions
+For Users - if you just want to run the model (you are not a developer of the code), then download the latest version of the code here: https://github.com/RHESSys/RHESSys
+* the above link will take you to the most recently released versions
+* make sure the branch is on **MASTER**
+* in the right hand column, click **Download ZIP**
 * move the file to the directory where you want to keep the RHESSys files , i.e. create a RHESSys directory on your hard drive 
 * untar/unzip the master.zip file 
 * contents:
