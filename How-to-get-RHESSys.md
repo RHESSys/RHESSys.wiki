@@ -5,6 +5,7 @@ For Users - if you just want to run the model (you are not a developer of the co
 * the above link will take you to the most recently released versions
 * make sure the branch is on **MASTER**
 * in the right hand column, click **Download ZIP**
+![](https://cloud.githubusercontent.com/assets/3721146/10035929/c5e6fa48-6154-11e5-94ba-aa615928ff6b.jpg)
 * move the file to the directory where you want to keep the RHESSys files , i.e. create a RHESSys directory on your hard drive 
 * untar/unzip the master.zip file 
 * contents:
