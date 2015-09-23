@@ -15,7 +15,7 @@ For Users - if you just want to run the model (you are not a developer of the co
 <br />utils (contains additional helpful utilities)
 <br />makefile (to be used for global installation - you must be signed in as root to use this makefile. each program subdirectory contains an independent makefile to compile each program individually, can be used for local installation and is the recommended method).
 <br />README.md (documentation)
-* See the [Installing RHESSys and associated programs](https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs) page for instructions on how to compile the binaries in order to run RHESSys
+* See the [Installing RHESSys and associated programs](https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs---Mac-OS-X) page for instructions on how to compile the binaries in order to run RHESSys
 
 
 ### Developers
