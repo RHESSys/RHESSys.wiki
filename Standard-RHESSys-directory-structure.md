@@ -1,29 +1,7 @@
-Generally you will set up a main directory workspace. Within that directory, set up the following sub-directories:
-worldfiles
+By convention, the directory structure that holds all your RHESSys files and GRASS mapsets should be set up in a particular format. We have developed tools to make routine procedures more efficient, and they require this standard directory structure setup. This also establishes compatibility with other RHESSys users, so any RHESSys user can easily identify what your directories and files contain (in the event of multiple users on a project, the project is turned over to a new user, or assistance is needed for problem solving).
 
-worldfiles/templates
+Create a workspace - this will usually be the name of a place or the project name/purpose (i.e. the working directory name might be the place name Sierra, or LULCC for the ‘land use land cover change project’). This main working directory will store 1) all directories containing the necessary RHESSys sub-directories and files (you will create these directories manually), and 2) a GRASS directory containing the spatial data mapsets (directory created by GRASS automatically when you go through the GRASS set up process – you do not need to manually create a GRASS directory).
 
-flowtables
+When a GRASS database is initially created, GRASS uses the provided input information to automatically create a new LOCATION workspace (within the user provided directory - should be the main project directory), and generate a PERMANENT mapset within that LOCATION to hold maps accessible to all project users. Additional user defined mapsets for that LOCATION can be created after the PERMANENT mapset has been established.
 
-tecfiles
 
-clim
-
-defs
-
-scripts
-
-out
-
-out/cal
-
-out/cal/sims
-
-obs
-
-post
-
-auxdata
-
-When you create a mapset in GRASS, you will tell GRASS where to store it (within this same main directory workspace), and an additional sub-directory that contains the GRASS mapset will be created for you at the same level as the above.
-Many of the utilities and tools that have been developed for RHESSys users are dependent on this directory structure. It also helps other RHESSys users to identify and locate files more efficiently.
