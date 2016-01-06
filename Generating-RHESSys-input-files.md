@@ -1,17 +1,21 @@
 ####Definition files    
-The definition (aka default) files describe characteristics of the variables associated with each object (level) of the spatial hierarchy. The default parameters are assigned values that stay constant through time and describe the performance of the parameters associated with an object. For example, the patch object would have default files associated with it that describe the characteristics of the soil type identified in that patch. Such parameter files are associated with each level of the spatial hierarchy. A library of commonly used parameter files assigned to specific soil, vegetation, and land use types have been developed, based on extensive literature research.    
-The basin and hillslope default file structures contain no parameters beyond the default file identifier. The default identifier maintains consistency of every object from basin through strata that has that basin/hillslope default identifier.    
+The definition (aka default) files describe characteristics of the variables associated with each object (level) of the spatial hierarchy. The definition parameters are assigned values that stay constant through time and describe the performance of the parameters associated with an object. For example, the _patch_ object would have definition files associated with it that describe the characteristics of the soil type identified in each _patch_. Such parameter files are associated with each level of the spatial hierarchy. A library of commonly used parameter files assigned to specific soil, vegetation, and land use types have been developed based on extensive literature research. These can be obtained from the RHESSys Parameter Database (https://github.com/RHESSys/ParamDB)
 
-The zone default file contains atmospheric parameters associated with zone objects. The values provided in the standard zone default file are likely to be reasonably invariant for many environments, therefore, is a good first source in the absence of atmospheric research specific to a study site.  
-  
-The soil and land use default files associated with the patch object address the routing and input of water at the patch level. Soil default files describe characteristics of particular soil types. Land use default files account for additional nitrogen and water inputs from developed areas.    
-
-The stratum default files describe characteristics of different vegetation types and associated processes such as carbon allocation, radiation interception, respiration, stomatal physiology, phenology, etc...
+The standard naming convention is to include the extension _.def_ to all definition files - all soil type _.def_ files should begin with the prefix _soil_, all vegetation type _.def_ files should begin with the prefix _veg_, i.e.:    
+basin.def, hill.def, zone.def, lu_undev.def, soil_sandyloam.def, veg_douglasfir.def 
     
-A set of default files has been provided with the tutorial exercise data, which you should have copied into your defs directory. Open a few of these default files to see the structure and content.    
-unix> more veg_conifer.def    
-unix> more sandyloam.def    
-Notice the first line for each default file assigns a default_ID. Every parameter type has a numerical identification, which corresponds to the ID's assigned in the GIS spatial layers, and is defined within the levels of the landscape representation. For details on the file structure and variable descriptions, see the Default files page.    
+At minimum, definition files must include a default_ID parameter. If no other parameters are defined in a _def_ file, then predetermined values defined in the RHESSys code will be used for all other parameters. RHESSys code defines _zone_ parameter values based on ‘standard’ atmospheric values, vegetation values are defined for a conifer, soil values are set to a sandy loam, and land use is set to undeveloped. You can include all available applicable parameters in a _def_ file, or include just the ones that you want to differ from the value set as the default value in the code. Parameters included in the _def_ files must contain the value you want to assign to a parameter, and the exact parameter name (if the parameter name is incorrect, then RHESSys will use the default value set in the code). Format for all _def_ files is a value followed by the parameter name. Example of a definition file (zone.def):
+
+  
+This structure applies to all def files (basin, hill, zone, soil, land use, veg)
+
+* The basin and hillslope definition file structures primarily contain definition file identifiers (ID). The definition identifier maintains consistency of every object from basin through strata associated with that basin/hillslope definition identifier. Hillslope def files have optional groundwater and routing timestep parameters that can be included.
+
+* The zone default file contains atmospheric parameters associated with zone objects.  The values provided in the standard zone default file (and set in the code) are likely to be reasonably invariant for many environments, therefore, is a good first source in the absence of atmospheric research specific to a study site.
+
+* The soil and land use default files associated with the patch object address the routing and input of water at the patch level.  Soil default files describe characteristics of particular soil types. Land use default files account for additional nitrogen and water inputs from developed areas.
+
+* The stratum default files describe characteristics of different vegetation types and associated processes such as carbon allocation, radiation interception, respiration, stomatal physiology, phenology, etc... 
 
 ####Worldfiles    
 The worldfile defines the landscape representation within RHESSys. It is based on the hierarchical structure that describes each spatial level containing progressively finer units. The worldfile is generated with a GRASS interface program that references the input maps and a text document defining initial state variables (starting point for each variable). Within the worldfile, each spatial level is associated with the following items:
