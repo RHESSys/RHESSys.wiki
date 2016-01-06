@@ -6,6 +6,24 @@ basin.def, hill.def, zone.def, lu_undev.def, soil_sandyloam.def, veg_douglasfir.
     
 At minimum, definition files must include a default_ID parameter. If no other parameters are defined in a _def_ file, then predetermined values defined in the RHESSys code will be used for all other parameters. RHESSys code defines _zone_ parameter values based on ‘standard’ atmospheric values, vegetation values are defined for a conifer, soil values are set to a sandy loam, and land use is set to undeveloped. You can include all available applicable parameters in a _def_ file, or include just the ones that you want to differ from the value set as the default value in the code. Parameters included in the _def_ files must contain the value you want to assign to a parameter, and the exact parameter name (if the parameter name is incorrect, then RHESSys will use the default value set in the code). Format for all _def_ files is a value followed by the parameter name. Example of a definition file (zone.def):
 
+     1.000000           zone_default_ID    
+     0.000029           atm_trans_lapse_rate    
+     0.001500           dewpoint_lapse_rate    
+     10.000000          max_effective_lai    
+     0.006400           lapse_rate    
+     0.025400           pptmin    
+     0.750000           sea_level_clear_sky_trans    
+     0.400000           temcf    
+     1.000000           wind    
+     0.000000           max_snow_temp    
+     -1.000000          min_rain_temp    
+     0.001600           n_deposition (kg/m2/yr)    
+
+This file could include:    
+•	Only the zone_default_ID (so the default values are used for each parameter)    
+•	zone_default_ID + all zone parameters    
+•	zone_default_ID + just a few parameters where you want to use a value other than the value set in RHESSys code    
+
   
 This structure applies to all def files (basin, hill, zone, soil, land use, veg)
 
