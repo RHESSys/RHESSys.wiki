@@ -1,6 +1,15 @@
 ####Definition files    
 The definition (aka default) files describe characteristics of the variables associated with each object (level) of the spatial hierarchy. The definition parameters are assigned values that stay constant through time and describe the performance of the parameters associated with an object. For example, the _patch_ object would have definition files associated with it that describe the characteristics of the soil type identified in each _patch_. Such parameter files are associated with each level of the spatial hierarchy. A library of commonly used parameter files assigned to specific soil, vegetation, and land use types have been developed based on extensive literature research. These can be obtained from the RHESSys Parameter Database (https://github.com/RHESSys/ParamDB)
 
+
+* The basin and hillslope definition file structures primarily contain definition file identifiers (ID). The definition identifier maintains consistency of every object from basin through strata associated with that basin/hillslope definition identifier. Hillslope def files have optional groundwater and routing timestep parameters that can be included.
+
+* The zone default file contains atmospheric parameters associated with zone objects.  The values provided in the standard zone default file (and set in the code) are likely to be reasonably invariant for many environments, therefore, is a good first source in the absence of atmospheric research specific to a study site.
+
+* The soil and land use default files associated with the patch object address the routing and input of water at the patch level.  Soil default files describe characteristics of particular soil types. Land use default files account for additional nitrogen and water inputs from developed areas.
+
+* The stratum default files describe characteristics of different vegetation types and associated processes such as carbon allocation, radiation interception, respiration, stomatal physiology, phenology, etc... 
+
 The standard naming convention is to include the extension _.def_ to all definition files - all soil type _.def_ files should begin with the prefix _soil_, all vegetation type _.def_ files should begin with the prefix _veg_, i.e.:    
 basin.def, hill.def, zone.def, lu_undev.def, soil_sandyloam.def, veg_douglasfir.def 
     
@@ -20,47 +29,40 @@ At minimum, definition files must include a default_ID parameter. If no other pa
      0.001600           n_deposition (kg/m2/yr)    
 
 This file could include:    
-•	Only the zone_default_ID (so the default values are used for each parameter)    
-•	zone_default_ID + all zone parameters    
-•	zone_default_ID + just a few parameters where you want to use a value other than the value set in RHESSys code    
+* Only the zone_default_ID (so the default values are used for each parameter)    
+* zone_default_ID + all zone parameters    
+* zone_default_ID + just a few parameters where you want to use a value other than the value set in RHESSys code    
 
   
 This structure applies to all def files (basin, hill, zone, soil, land use, veg)
 
-* The basin and hillslope definition file structures primarily contain definition file identifiers (ID). The definition identifier maintains consistency of every object from basin through strata associated with that basin/hillslope definition identifier. Hillslope def files have optional groundwater and routing timestep parameters that can be included.
-
-* The zone default file contains atmospheric parameters associated with zone objects.  The values provided in the standard zone default file (and set in the code) are likely to be reasonably invariant for many environments, therefore, is a good first source in the absence of atmospheric research specific to a study site.
-
-* The soil and land use default files associated with the patch object address the routing and input of water at the patch level.  Soil default files describe characteristics of particular soil types. Land use default files account for additional nitrogen and water inputs from developed areas.
-
-* The stratum default files describe characteristics of different vegetation types and associated processes such as carbon allocation, radiation interception, respiration, stomatal physiology, phenology, etc... 
 
 ####Worldfiles    
-The worldfile defines the landscape representation within RHESSys. It is based on the hierarchical structure that describes each spatial level containing progressively finer units. The worldfile is generated with a GRASS interface program that references the input maps and a text document defining initial state variables (starting point for each variable). Within the worldfile, each spatial level is associated with the following items:
-Identifier: each instance within a level is assigned an ID based on the map used to partition that level.    
-State Variables: values for stores and fluxes organized at each spatial level are initialized at the start of the simulation, typically changing as the simulation runs (ie. saturation deficit within the patch level)    
-A link to a climate station: link between the zone level and a particular climate station and the climate time series input information.    
+The **worldfile** defines the landscape representation within RHESSys. It is based on the hierarchical structure that describes each spatial level containing progressively finer units. The worldfile is generated with a GRASS interface program that references the input maps and a text document defining initial state variables (starting point for each variable). Within the worldfile, each spatial level is associated with the following items:    
+* Identifier: each instance within a level is assigned an ID based on the map used to partition that level.        
+* State Variables: values for stores and fluxes organized at each spatial level are initialized at the start of the simulation, typically changing as the simulation runs (ie. saturation deficit within the patch level)        
+* A link to a climate station: link between the zone level and a particular climate station and the climate time series input information.    
 
 Because the worldfile for a complex landscape may contain hundreds of lines, a program called grass2world (g2w) is used to automatically generate the worldfile from spatial data layers within GRASS GIS. To create a worldfile with g2w, you need a text file (by convention, beginning with the prefix template) to be in your home working directory. The template is essentially a set of instructions that tells the GRASS interface program (g2w) how to create the initial values for each of the state variables in a spatial object at each level of the spatial hierarchy. Within the template file are initial values for variables such as carbon and nitrogen stores, or references to images (maps) that hold those values. grass2world expands the template file to assign values for every basin, hillslope, zone, patch, and stratum within the geographic extent of your modeled landscape. 
 
-grass2world must be run from inside the GRASS GIS system. The program will look for the template file you designate on the command line in the calling directory, along with the associated maps in the GRASS database.
+g2w must be run from inside the GRASS GIS system. The program will look for the template file you designate on the command line in the calling directory, along with the associated maps in the GRASS database.
 
 #####Template    
 There are 3 things that need to be initialized in the template:  
   
-1. Definition of the spatial layers    
-Spatial definition of the world objects (ie. basin, hillslope, zone, patch, and stratum) can be identified by looking at the lines beginning with an underscore (ie. _basin). Each level in the spatial hierarchy is defined using a raster map (which you created in GRASS in module I). A specific format must be used to define the various partitions as follows: 
+###### 1. Definition of the spatial layers    
+Spatial definition of the world objects (ie. basin, hillslope, zone, patch, and stratum) can be identified by looking at the lines beginning with an underscore (ie. _basin). Each level in the spatial hierarchy is defined using a raster map. A specific format must be used to define the various partitions as follows: 
    
-        spatial_level| map_name |extent    
-  |-------|-------|------| 
+spatial_level| map_name |extent    
+|-------|-------|------| 
 
 Spatial level indicates the level of the spatial heirarchy, and map_name identifies the GRASS raster map which defines the spatial partition. Extent specifies the number of vertical layers defined at that particular level of the spatial hierarchy. The extent parameter allows for non-spatial partitioning at a given level in the spatial hierarchy. The current version of RHESSys only allows non-spatial partitioning to occur at the stratum level. Thus, for all levels other than canopy stratum, extent should be equal to 1.  
   
-2. Initialization of state variables    
+######2. Initialization of state variables    
 Generally, there are two ways to initialize state variables: assign a constant value, or use a map to assign values. This allows soil or vegetation to either be of one homogenous coverage or vary throughout the landscape, in which case you would reference a map containing multiple ID's. The default ID's used to identify soil and vegetation types in a map correspond to the ID's in the default files. The format for variables in the template is as follows:    
 
-    Variable_name| Function| Constant_Value/Map    
-    |-------|-------|------|    
+Variable_name| Function| Constant_Value/Map    
+|-------|-------|------|    
 
 A. Assign a constant value    
 Example:    
@@ -71,22 +73,24 @@ soil_default_ID| value| 3.0
 Assigning a constant value of 3 (the default ID for sandyloam) to the variable soil_default_id within the _patch level would indicate a constant soil type (sandyloam) across the landscape.
 
 B. Use a map to assign values    
-Example:    
-     soil_default_ID mode variable_soils (variable_name) (function) (map)    
+Example:   
+
+soil_default_ID| mode| variable_soils    
+|-------|-------|------|  
+(variable_name)| (function)| (map name)    
 The map variable_soils is a map of soils that vary across the landscape. The function mode takes the modal values from the map used. There are different ways to use maps (mode, averages, with an equation – see website for more information). Note that for map ID's with variables that should not be averaged, mode must be used.
 
-3. Assigning default ID's and base-stations The beginning (header) of the template file lists the default and climate station files that will be used to describe the parameters associated with the world objects. Each level of the spatial hierarchy (basin, hillslope, zone, patch, and stratum) has default files associated with it. A climate base station that links to the climate data files must also be listed. The template format lists the number of default files that correspond to a given variable (i.e. number of soil or vegetation types), as well as the number of climate base stations, followed by the location and name of the default file or base station file.
+######3. Assigning default ID's and base-stations    
+The beginning (header) of the template file lists the default and climate station files that will be used to describe the parameters associated with the world objects. Each level of the spatial hierarchy (basin, hillslope, zone, patch, and stratum) has default files associated with it. A climate base station that links to the climate data files must also be listed. The template format lists the number of default files that correspond to a given variable (i.e. number of soil or vegetation types), as well as the number of climate base stations, followed by the location and name of the default file or base station file.    
 Climate inputs are linked to particular zones by the climate station ID affiliated with that zone. A single climate station (or base station) will typically serve multiple zones within the landscape.    
-See the attached annotated template at the end of this module for further description of the template structure and content (under construction – I will distribute soon!). It denotes the most commonly edited lines within the template.
-
-The following exercises will take you through editing the fields most commonly edited in the template file, and creating a worldfile.
 
 #####Editing the Template    
-If you have not already done so, copy the template file to your working directory (contained in grassdata/templates), then open it for editing:    
-unix> vi template    
-If necessary, edit the header by directing the default and climate base station files to the correct path and file names. For this exercise, change the default file patch.def to sandyloam.def to change the soil type default file that RHESSys will look for.    
-Note the format of the line: ../defs/patch.def This is the format that will be listed at the top of the worldfile, after g2w uses the template information to create the expanded worldfile. UNIX format is used to direct RHESSys back one directory relative to where it is being run from (which will be the scripts directory), into the defs directory, and to read patch.def.    
-Edit each level of the spatial hierarchy (using the same process of vi commands described above) to correspond with the appropriate map you created in module I (don't worry about extent for now, for this exercise extent should be left at 1 for all layers). For example, if you are using the w8 mapset, you would edit as follows:
+ 
+If necessary, edit the header by including the correct paths to and the file names of the default and climate base station files to use.       
+Note the format of the lines: ../defs/basin.def This is the format that will be listed at the top of the worldfile header, after g2w uses the template information to create the expanded worldfile and the header file. UNIX format is used to direct RHESSys back one directory relative to where it is being run from (which will be the scripts directory), into the defs directory, and to read patch.def.    
+Edit each level of the spatial hierarchy to correspond with the appropriate map.    
+(don't worry about extent - extent should be left at 1 for all layers).    
+For example, if you are using the w8 mapset, you would edit as follows:
     
 	_world w8basin 1    
 		_basin w8basin 1    
@@ -112,10 +116,11 @@ You can save the template with any extension name you choose. This should be som
 
 #####Creating the worldfile    
 You are now ready to run Grass2World, which must be run from within GRASS. Start GRASS and make sure you have the correct LOCATION, MAPSET and DATABASE set.    
-Make sure you have the appropriate mask set for the watershed you are creating the worldfile for (i.e. w8 or the watershed you created)    
-grass> r.mask
-At the GRASS prompt, type the command:    
-grass> g2w -w new_worldfile_name -t template_name
+Make sure you have the appropriate mask set for the watershed you are creating the worldfile for:    
+grass> g.copy rast=basin_map_name,MASK    
+
+At the GRASS prompt, type the command:        
+grass> g2w -w new_worldfile_name -t template_name    
 This will create a worldfile in your working directory (the directory you are currently in) with the output name you indicated on the gw2 command line. By convention, all worldfiles should begin with the prefix world to identify the file as a worldfile. You can use any name you want after the prefix world, however, it should be a name representative of its location, structure, etc... For this exercise I suggest calling it world.tutorial.
 Move the worldfile into your worldfiles directory.
 
