@@ -1,4 +1,13 @@
-### Command line options and format:     
+
+
+#### Example RHESSys command line structure:    
+(this command line is set up to be run from within the _scripts_ directory - so it is looking for input files in their associated directories - back one directory relative to where the command is being run from, i.e.    
+if running this command line from within the _scripts_ directory, RHESSys will look back one directory (..) then into the _worldfiles_ directory to find the file _world.name_)    
+ 
+rhessys5.19  **-t** ../tecfiles/tec.name  **-w** ../worldfiles/world.name  **-whdr** ../worldfiles/world.name.hdr  **-r** ../flowtables/flow.name    
+**-st** year month day hour **-ed** year month day hour **-pre** ../out/prefix_name **-s** # # **-sv** # # **-svalt** # # **-gw** # # **-b** **-g**      
+
+## Command line options and format:    
 
 **-w** _Name of the worldfile (and path to the file)_ **(REQUIRED)**     
 
