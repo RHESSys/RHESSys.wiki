@@ -39,30 +39,39 @@ This will create a new directory (within the current directory) that contains th
 ## 2. Check it out: Changing to the develop branch
 To switch to the develop branch, use the "checkout" Git command:
 	
-	U> git checkout develop
-	
-	You can always check what branch you are currently sitting in using the "branch" command as
-	follows:
-	
-	U> git branch --all
-	
-	The active branch will be labeled with a "*"
+```Shell
+git checkout develop
+```
 
-3. Branching out: Creating a feature branch
+You can always check what branch you are currently sitting in using the "branch" command as follows:
+	
+```Shell
+git branch --all
+```
+	
+The active branch will be labeled with a "*"
 
-	The develop branch already exists in the GitHub RHESSys repository, so you can set
-	this branch as active once you clone the repository to you computer.  While you can
-	commit your changes to the develop branch in your local repository, you may wish
-	to create a feature branch to organize the code for a particular feature.  To create
-	feature branch, use the "checkout" command as follows:
+
+## 3. Branching out: Creating a feature branch
+
+The develop branch already exists in the GitHub RHESSys repository, so you can set
+this branch as active once you clone the repository to you computer.  **You should never commit your changes to the develop branch in your local repository**.  Instead, you must create a feature branch to organize the code for a particular feature or bug fix.  To create feature branch based on the develop branch, do the following:
 	
-	U> git checkout -b myfeature develop
+```Shell
+git checkout develop
+git pull
+git checkout -b $ISSUE_NUMBER-$DESCRIPTION
+```
+
+Where $ISSUE_NUMBER is the number of the issue that describes this branch (see above), and $DESCRIPTION is a short description of the branch (use the dash character, '-', to separate words in the description.
 	
-	This will create a branch, off of the "develop" branch, named "myfeature", and will
-	switch into the new branch.  Note that a feature branch is meant only to exist
-	in your local repository, and not pushed to the remote GitHub repository.
-	
-4. Managing your affairs: Working with files under version control in your local repository
+This will create the new branch only in your local copy of the RHESSys Git repository.  Do the following to push this new branch to the repository on GitHub:
+
+```Shell
+git push --set-upstream origin $ISSUE_NUMBER-$DESCRIPTION
+```
+
+# 4. Managing your affairs: Working with files under version control in your local repository
 	
 	To add a file (or a directory of files and directories) to your local repository, use
 	the "add" command:
