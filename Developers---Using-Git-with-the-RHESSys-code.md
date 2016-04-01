@@ -6,7 +6,11 @@ The RHESSys Git repository contains at least two permanent branches named, "mast
 > When a bug fix feature branch is merged into *master*, it must also be merged into *develop* to 
 > ensure that the experimental version of RHESSys (which will someday become the next official release) also 
 > receives the bug fix (unless the bug fix is not needed or has already been fixed in *develop* by some other 
-> means).
+> means).  The best way to do this is to first merge the branch into master.  Then create another branch based 
+> on the bug fix branch that was just merged into master (make sure not to delete the initial bug fix feature 
+> branch yet).  Into this new branch you will need to merge the develop branch, resolve any conflicts that 
+> arrise, and then push this branch to GitHub.  Once pushed, you can create a new pull request to merge the new 
+> feature branch into develop.
 
 Before creating a feature branch, that is before starting to do work on a new feature or bug fix, developers should create a new "issue" in GitHub (see [here](https://guides.github.com/features/issues/) for more information).  The purpose of the issue is to document the purpose of your feature or bug fix.  Issues can be short, or can involve lengthly conversation over the proposed design and implementation approach of a feature or bug fix.  Issues can also be labeled (e.g. "bug fix", "enhancement"), associated with milestones (i.e. a collection of issues with a due date attached), and assigned to people.  Using labels, milestones, and assignees, GitHub issues provide a simple by powerful team management tool for smaller projects like RHESSys.
 
