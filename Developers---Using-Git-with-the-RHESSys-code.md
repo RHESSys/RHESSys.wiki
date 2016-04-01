@@ -71,24 +71,27 @@ This will create the new branch only in your local copy of the RHESSys Git repos
 git push --set-upstream origin $ISSUE_NUMBER-$DESCRIPTION
 ```
 
-# 4. Managing your affairs: Working with files under version control in your local repository
+## 4. Managing your affairs: Working with files under version control in your local repository
 	
-	To add a file (or a directory of files and directories) to your local repository, use
-	the "add" command:
+To add a file (or a directory of files and directories) to your local repository, use the "add" command:
 	
-	U> git add <file>
+```Shell
+git add <file>
+```
 	
-	To change the name (i.e. move) of a file under version control, use the "git mv" 
-	command:
+To change the name (i.e. move) of a file under version control, use the "git mv" command:
 	
-	U> git mv <file>
+```Shell
+git mv <file>
+```
 	
-	Note that Git doesn't track directories, but you can still change the name of a 
-	directory that has files under version control using "git mv"
+Note that Git doesn't track directories, but you can still change the name of a directory that has files under version control using "git mv"
 	
-	To delete files under version control, use the "git rm" command:
+To delete files under version control, use the "git rm" command:
 	
-	U> git rm <file>
+```Shell
+git rm <file>
+```
 	
 5. Making a commitment: Committing changes to your local repository
 
