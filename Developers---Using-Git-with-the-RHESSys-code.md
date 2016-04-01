@@ -23,6 +23,7 @@ Feature branches under pull request cannot be merged unless they are up-to-date 
 
 Once the version of RHESSys in *develop* has been tested sufficiently to warrant a new release, the *develop* branch can be merged into *master*, and then the current state of the master branch can be tagged with the version number, which will associate a specific commit with that release of RHESSys.  See [here](https://help.github.com/articles/working-with-tags/) for more information about tags and releases.
 
+# Working with the RHESSys Git repository and GitHub
 
 1. Attack of the clones: Cloning the RHESSys repository
 To create a clone of the RHESSys repository on your local computer, do the following:
