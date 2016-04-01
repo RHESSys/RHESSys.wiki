@@ -141,6 +141,7 @@ Use the "push" command to "push" the work you've done in your local RHESSys Git 
 
 ```Shell
 git push origin $ISSUE_NUMBER-$DESCRIPTION
+```
 	
 This pushes the changes made to your local develop branch into the branch named $ISSUE_NUMBER-$DESCRIPTION on the remote repository hosted at GitHub.
 
