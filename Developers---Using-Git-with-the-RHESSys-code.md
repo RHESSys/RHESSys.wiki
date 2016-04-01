@@ -1,3 +1,5 @@
+This page provides information about using Git to manage RHESSys source code. 
+
 # Introduction
 The RHESSys Git repository contains at least two permanent branches named, "master", and "develop".  There can also be temporary branches known as feature branches.  In general, feature branches are used to represent one or more commits that implement a new feature or a bug fix.  In most cases, a feature branch representing new features will be merged into the *develop* branch when they are deemed ready for testing by a wider group than those who have written the feature.  Alternately, feature branches for bug fixes will usually be merged into the *master* branch to facilitate quick testing and release of the official bug fix release of RHESSys.
 
@@ -25,7 +27,7 @@ Once the version of RHESSys in *develop* has been tested sufficiently to warrant
 
 # Working with the RHESSys Git repository and GitHub
 
-1. Attack of the clones: Cloning the RHESSys repository
+## 1. Attack of the clones: Cloning the RHESSys repository
 To create a clone of the RHESSys repository on your local computer, do the following:
 
 ```bash
@@ -34,8 +36,7 @@ git clone https://github.com/RHESSys/RHESSys.git
 This will create a new directory (within the current directory) that contains the repository.  
 
 
-2. Check it out: Changing to the develop branch
-
+## 2. Check it out: Changing to the develop branch
 To switch to the develop branch, use the "checkout" Git command:
 	
 	U> git checkout develop
