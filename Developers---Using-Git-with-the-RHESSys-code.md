@@ -93,100 +93,66 @@ To delete files under version control, use the "git rm" command:
 git rm <file>
 ```
 	
-5. Making a commitment: Committing changes to your local repository
+## 5. Making a commitment: Committing changes to your local repository
 
-	Unlike in a centralized version control system, each Git user has their own 
-	local repository and can make numerous commits to this local repository before pushing
-	your changes to the repository stored at GitHub, thereby sharing your changes with
-	others.
+Unlike in a centralized version control system, each Git user has their own local repository and can make numerous commits to this local repository before pushing your changes to the repository stored at GitHub, thereby sharing your changes with others.
 	
-	Before you commit to your local repository, it is always a good idea to check the 
-	status of your repository:
+Before you commit to your local repository, it is always a good idea to check the status of your repository:
 	
-	U> git status
+```Shell
+git status
+```
 	
-	The status command will list what files have been modified since the last commit, it
-	will also list any files that are not under version control (i.e. any new files you
-	you may have created).
-	
-	To stage a file or files for committing, use the "add" command:
-	
-	U> git add <file1> <file2> ... <fileN>
-	
-	Once you have staged new and existing files for commit, you can use the "commit" 
-	command:
-	
-	U> git commit
-	
-	This will commit changes to all files in your local repository currently staged for commit;
-	the commit will be made to the active branch in your local repository (i.e. either to a 
-	feature branch or to the develop branch).  You can also commit individual files as 
-	follows:
-	
-	U> git commit <file1> <file2> ... <fileN>
-	
-	You will be prompted to enter a commit message; you can also include a one-line commit 
-	message from the command line:
-	
-	U> git commit -m "My commit message"
-	
-	No matter how you specify the commit message, this message should succinctly describe 
-	the changes you made to each file included in the commit.  Note that you can reference
-	issue numbers in the RHESSys GitHub issue tracker in your commit messages, to do so
-	type one of the following words in your message--fixes, fixed, close, closes, closed--
-	followed by the issue number, for example "fixes #2".  We strongly recommend the use
-	of the GitHub issue tracker to help track feature enhancements and bug fixes.
-	
-	Once you have saved the commit message and exited your editor (if the message was not 
-	specified on the command line) the commit will complete.  Note that this commit was 
-	done against the active branch in your local repository.  Most developers will only make 
-	commits against the "develop" repository.  Typically only the release manager will 
-	make commits against the "master" repository.
+The status command will list what files have been modified since the last commit, it will also list any files that are not under version control (i.e. any new files you you may have created).
 
-6. Pulling yourself together: Merging your feature branch back to develop
+Before staging a file(s) for commit, it is a good idea to perform a "diff" on the file to make sure you know what changes you will be committing:
 
-	When you've tested the code for your new feature and committed all the changes to
-	your feature branch, you can merge your feature branch with the local develop branch;
-	this will allow you to integrate your feature into the develop branch on the GitHub
-	repository, and therefore allow others to use your new feature.
-	
-	When merging branches in Git, you always merge into the active branch.  To merge into
-	the develop branch, first activate that branch:
-	
-	U> git checkout develop
-	
-	Now to merge your feature branch:
-	
-	U> git merge myfeature
-	
-	When you are have merged the feature, you can delete by:
-	
-	U> git branch -d myfeature
-	
-7. Think local, act remote: Pushing your changes to GitHub
+```Shell
+git diff <file1> <file2> ... <fileN>
+```
 
-	When you have code that you wish to contribute back to the RHESSys develop branch
-	on the repository hosted on GitHub, you "push" your changes using the "git push"
-	command:
+You can also omit the file arguments to see a list of differences for all files.
 	
-	U> git push origin develop
+To stage a file or files for committing, use the "add" command:
 	
-	This pushes the changes made to your local develop branch into the develop branch
-	on the remote repository hosted at GitHub.
+```Shell
+git add <file1> <file2> ... <fileN>
+```
+	
+Once you have staged new and existing files for commit, you can use the "commit" command:
+	
+```Shell
+git commit
+```
+	
+This will commit changes to all files in your local repository currently staged for commit; the commit will be made to the active branch in your local repository (i.e. to a feature branch).  You will be prompted to enter a commit message; you can also include a one-line commit message from the command line:
+	
+```Shell
+git commit -m "My commit message"
+```
+	
+No matter how you specify the commit message, this message should succinctly describe the changes you made to each file included in the commit.  Note that you can reference issue numbers in the RHESSys GitHub issue tracker in your commit messages, to do so type one "#" followed by the issue number, for example "Addresses #2".  We strongly recommend referencing issue numbers in commit messages as doing so will enable GitHub will to link these commits to your issues.
+	
+Once you have saved the commit message and exited your editor (if the message was not specified on the command line) the commit will complete.  Note that this commit was done against the active branch in your local repository.
 
-8. You've got a pull on me: Updating your repository to reflect changes to the remote
-   GitHub repository
+## 6. Think local, act remote: Pushing your changes to GitHub
 
-	From time to time it is necessary to update your local repository with changes from
-	the remote repository hosted on GitHub; do this with the "pull" command:
+Use the "push" command to "push" the work you've done in your local RHESSys Git repository to the repository hosted on GitHub:
+
+```Shell
+git push origin $ISSUE_NUMBER-$DESCRIPTION
 	
-	U> git pull
+This pushes the changes made to your local develop branch into the branch named $ISSUE_NUMBER-$DESCRIPTION on the remote repository hosted at GitHub.
+
+
+## 7. You've got a pull on me: Updating your repository to reflect changes to the remote GitHub repository
+
+If you are collaborating with one or more other developers on a particular feature branch, from time to time it is necessary to update your local repository with changes from the remote repository hosted on GitHub; do this with the "pull" command:
 	
-	It is also often necessary to perform a pull when you are pushing changes from your
-	local repository to the remote GitHub repository.  This happens when the remote
-	repository has changed since you cloned it to your local machine, or since you have
-	last performed a pull.
+```Shell
+git pull
+```
 	
-	If you have committed to your local repository changes to files that have also 
-	changed in the remote repository, Git will mark these files as conflicted.  You will
-	have to manually reconcile these conflicts before you can take further actions.
+It is also often necessary to perform a pull when you are pushing changes from your local repository to the remote GitHub repository.  This happens when the remote repository has changed since you cloned it to your local machine, or since you have last performed a pull.
+	
+If you have made commits involving files in your local repository changes, and these files have also changed been modified by commits in the remote repository, Git will mark these files as conflicted.  You will have to manually reconcile these conflicts before you can take further actions.
