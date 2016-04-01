@@ -1,12 +1,45 @@
-To first download the code, see the "How to get RHESSys" page, under the Developers section
+# Introduction
+The RHESSys Git repository contains at least two permanent branches named, "master", and "develop".  There can also be temporary branches known as feature branches.  In general, feature branches are used to represent one or more commits that implement a new feature or a bug fix.  In most cases, a feature branch representing new features will be merged into the *develop* branch when they are deemed ready for testing by a wider group than those who have written the feature.  Alternately, feature branches for bug fixes will usually be merged into the *master* branch to facilitate quick testing and release of the official bug fix release of RHESSys.
+
+> When a bug fix feature branch is merged into *master*, it must also be merged into *develop* to 
+> ensure that the experimental version of RHESSys (which will someday become the next official release) also 
+> receives the bug fix (unless the bug fix is not needed or has already been fixed in *develop* by some other 
+> means).
+
+Before creating a feature branch, that is before starting to do work on a new feature or bug fix, developers should create a new "issue" in GitHub (see [here](https://guides.github.com/features/issues/) for more information).  The purpose of the issue is to document the purpose of your feature or bug fix.  Issues can be short, or can involve lengthly conversation over the proposed design and implementation approach of a feature or bug fix.  Issues can also be labeled (e.g. "bug fix", "enhancement"), associated with milestones (i.e. a collection of issues with a due date attached), and assigned to people.  Using labels, milestones, and assignees, GitHub issues provide a simple by powerful team management tool for smaller projects like RHESSys.
+
+> Issues will be assigned numbers when created.  We'll use this number in several ways, including to name our 
+> feature branches (See below).
+
+Feature branches must be merged by creating a "pull request" in GitHub (see [here](https://help.github.com/articles/using-pull-requests/) for more information on pull requests).  The purpose of the pull request is to provide an opportunity for other RHESSys developers to review code before it is merged into either *develop* or *master*.  Code review can help to improve software quality by providing a formal mechanism for peers to comment on the quality and style of code being submitted.
+
+> RHESSys uses continuous integration (CI) tools to ensure that RHESSys code always passes basic tests (e.g. 
+> compiles, maintains mass balance).  The CI tests are run for each branch when a pull request is created.  No 
+> branch should be merged if the CI tests are failing, or the CI tests may need to be updated if the RHESSys 
+> has changed significantly enough make the test datasets (e.g. worldfile) are no longer compatible with the 
+> current version of the model.
+
+Feature branches under pull request cannot be merged unless they are up-to-date with the branch they would be merged with.  A feature branch can become out-of-date with its base branch (i.e. *develop* if the feature branch was created based off of the development branch, see below) if the base branch has had changes merged into it since the time the feature branch was created (e.g. via an un-related pull request).
+
+Once the version of RHESSys in *develop* has been tested sufficiently to warrant a new release, the *develop* branch can be merged into *master*, and then the current state of the master branch can be tagged with the version number, which will associate a specific commit with that release of RHESSys.  See [here](https://help.github.com/articles/working-with-tags/) for more information about tags and releases.
+
+
+1. Attack of the clones: Cloning the RHESSys repository
+To create a clone of the RHESSys repository on your local computer, do the following:
+
+```bash
+git clone https://github.com/RHESSys/RHESSys.git
+```
+This will create a new directory (within the current directory) that contains the repository.  
+
 
 2. Check it out: Changing to the develop branch
 
-	To switch to the develop branch, use the "checkout" Git command:
+To switch to the develop branch, use the "checkout" Git command:
 	
 	U> git checkout develop
 	
-	You can always check what branch you are currently sitting in using the "branch" 	command as
+	You can always check what branch you are currently sitting in using the "branch" command as
 	follows:
 	
 	U> git branch --all
