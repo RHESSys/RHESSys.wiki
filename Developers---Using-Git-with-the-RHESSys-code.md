@@ -30,7 +30,7 @@ Once the version of RHESSys in *develop* has been tested sufficiently to warrant
 ## 1. Attack of the clones: Cloning the RHESSys repository
 To create a clone of the RHESSys repository on your local computer, do the following:
 
-```bash
+```Shell
 git clone https://github.com/RHESSys/RHESSys.git
 ```
 This will create a new directory (within the current directory) that contains the repository.  
