@@ -75,6 +75,8 @@ This will create the new branch only in your local copy of the RHESSys Git repos
 git push --set-upstream origin $ISSUE_NUMBER-$DESCRIPTION
 ```
 
+> If you are creating a bug fix branch, substitute *master* for *develop* in the above.
+
 ## 4. Managing your affairs: Working with files under version control in your local repository
 	
 To add a file (or a directory of files and directories) to your local repository, use the "add" command:
