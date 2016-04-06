@@ -1,4 +1,3 @@
-### ASCII Gridded Climate Data    
 Climate data in gridded form is not tied to any particular met station, but is a grid of climate data over the watershed such as an interpolation between multiple climate stations, or downscaled data from a climate model. While it is possible to fake gridded climate data by representing each grid cell as a unique climate station, using gridded climate files is easier to work with.
 
 Gridded climate data will have only a single base file, and a single file for each climate variable. The base file is identical to that of non-gridded climate data, except that the first line that set the base station id is replaced with a line specifying the total number of grid cells. So if you had a gridded climate dataset identical to the one specified above, but with 4 cells, your climate base file would be:
