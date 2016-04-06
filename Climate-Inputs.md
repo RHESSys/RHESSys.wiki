@@ -1,3 +1,7 @@
+1. [Standard Climate Input](#met station based climate data)
+1. [Gridded Climate Input](#ASCII Gridded Climate Data)
+
+
 ## Met Station Based Climate Data
 
 Climate data in this form is based on having a single file for each meteorological station available. Each base station is represented by it's own base station file, and separate files for each climate variable as listed in the base station file. At the very least, daily time series of tmin, tmax, and rain are required.
