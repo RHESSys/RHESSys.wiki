@@ -1,4 +1,4 @@
 Climate Input
-- [[Met Station Based Climate Data]]
+- [[Met Station Climate Data]]
 - [[ASCII Gridded Climate Data]]
 - [[NetCDF Gridded Climate Data]]
