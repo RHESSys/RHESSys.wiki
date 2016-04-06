@@ -2,7 +2,7 @@
 
 1. [Standard Climate Input](#met-station-based-climate-data)    
 2. [Gridded Climate Input](#ascii-gridded-climate-data)
-3. [NetCDF](#netcdf-gridded-climate-data
+3. [NetCDF](#netcdf-gridded-climate-data)
 
 
 ## Met Station Based Climate Data
