@@ -1,4 +1,3 @@
-### NetCDF Gridded Climate Data    
 Similar to the ASCII gridded climate strategy described above, RHESSys can read NetCDF files as spatially distributed climate inputs. The method to implement is also similar: (1) setup a unique ID grid based on your NetCDF grid cells and assign zone IDs, (2) use a script to setup a NetCDF base station file, (3) run RHESSys with the NetCDF grid flag.
 
 There is a bit of setup required to use NetCDF climate inputs. In particular, you need to create a unique ID map to match zone IDs to NetCDF cells and you need to create ID, elevation, lai, and screen height ascii maps to use as inputs to the createbas_netcdf script to create a NetCDF base station file. Specific steps are described below.
