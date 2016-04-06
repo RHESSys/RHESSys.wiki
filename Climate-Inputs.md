@@ -1,5 +1,5 @@
-1. [Standard Climate Input](#met station based climate data)
-1. [Gridded Climate Input](#ASCII-Gridded-Climate-Data)
+[Standard Climate Input](#met station based climate data)
+[Gridded Climate Input](#ASCII-Gridded-Climate-Data)
 
 
 ## Met Station Based Climate Data
