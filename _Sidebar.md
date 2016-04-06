@@ -1,1 +1,1 @@
-climate[climate](https://github.com/RHESSys/RHESSys/wiki/Climate-Inputs)
+[climate](https://github.com/RHESSys/RHESSys/wiki/Climate-Inputs)
