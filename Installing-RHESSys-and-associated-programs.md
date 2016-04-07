@@ -9,7 +9,10 @@
 # Mac OS X
 
 Below are instructions for installing the GRASS 6.4 binary, RHESSys, and R on Mac OS X.    
-(There may be differences on Linux or a virtual machine, but hopefully the procedures will be the same/similar, or users of these other platforms can find the installation information to aid them. At this time we do not provide support for PC users, as not all RHESSys/GRASS interface programs are PC compatible).    
+(There may be differences on Linux or between different versions of Linux. Hopefully the procedures will be the same/similar, or users of other platforms can find the necessary installation information to aid them.    
+At this time we do not provide support for PC users, as not all RHESSys/GRASS interface programs are PC compatible.    
+PC users - recommend installing a virtual machine with a Linux operating system on it, i.e. Virtual Box with Ubuntu operating system).    
+    
 In order to install certain RHESSys programs (g2w and CF), GRASS libraries and header files must first be installed, therefore, you must first install GRASS.    
 
 ## 1. Installing GRASS GIS
