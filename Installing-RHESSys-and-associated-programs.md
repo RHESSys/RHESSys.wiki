@@ -69,7 +69,7 @@ then the program is successfully being called by the commands included in the .b
 
 [Back to the top](#top)
 
-## 4. R Statistical Program
+## 3. R Statistical Program
 R is a free software environment for statistical computing and graphics. It compiles and runs on a wide variety of UNIX platforms, Windows and Mac OS X. You can download R at http://www.r-project.org/    
 Choose the preferred CRAN mirror, download and install.    
 You will need to add a particular R package that handles dates and times. To add this package, start R, under the menu item Packages & Data - open package installer, click get list - select a CRAN mirror, search for _chron_, when it comes up in the list, highlight _chron_ and click **install selected**. To load the library into the current R workspace, at the R window prompt, type:    
