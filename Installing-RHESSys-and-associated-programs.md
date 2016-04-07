@@ -1,6 +1,7 @@
 1. [Installation - Mac OS X](#mac-os-x)    
 2. [GRASS GIS](#installing-grass-gis)
 3. [RHESSys](#local-installation-of-rhessys)
+4. [R](#r-statistical-program)
 
 
 # Mac OS X
@@ -9,14 +10,14 @@ Below are instructions for installing the GRASS 6.4 binary, RHESSys, and R on Ma
 (There may be differences on Linux or a virtual machine, but hopefully the procedures will be the same/similar, or users of these other platforms can find the installation information to aid them. At this time we do not provide support for PC users, as not all RHESSys/GRASS interface programs are PC compatible).    
 In order to install certain RHESSys programs (g2w and CF), GRASS libraries and header files must first be installed, therefore, you must first install GRASS.    
 
-##Installing GRASS GIS##
+## 1. Installing GRASS GIS
 Frameworks of various Unix image format and GIS libraries are the base requirements for GRASS on Mac OS X. GRASS requires that the frameworks packages be installed prior to installation of GRASS.    
 (At this time, g2w works with GRASS 6.4. Please use GRASS 6.4 until updates are made for compatibility with GRASS 7.0)    
 You can find the link to download the frameworks packages for Mac OS X at: https://grass.osgeo.org/download/software/mac-osx/    
 After installing the frameworks packages, install the GRASS 6.4 binary. You can find the link to download GRASS at:  https://grass.osgeo.org/download/software/mac-osx/    
 You can download GRASS for other platforms at: http://grass.fbk.eu/download/software.php (unknown if these downloads include the frameworks packages.) You may want to look here for additional assistance: http://grass.fbk.eu/grass64/source/REQUIREMENTS.html
 
-##Locating GRASS GISBASE##
+###_Locating GRASS GISBASE_
 OS X    
 Some RHESSys programs will look for certain GRASS libraries and headers. You must set some environmental variables by pointing the GISBASE to where the libraries and headers are installed. On Mac OS X this should be /Applications/GRASS-6.4.app/Contents/MacOS (assuming you downloaded GRASS version 6.4; if you download a different version, then edit the command for the version you installed).    
 If you are running GRASS from the applications folder (default), your GISBASE will be /Applications/<GRASS application name>/Contents/MacOS. For example, if your GRASS application is named GRASS-6.4, you would type the command (Open a terminal window, and at the terminal window command prompt, type) :
@@ -26,7 +27,7 @@ $> export GISBASE=/Applications/GRASS-6.4.app/Contents/MacOS
 (Recommend including the above command in your .bash_profile file in your users directory)    
 If you are working on a platform other than Mac OS X, then point the GISBASE to wherever the GRASS libraries and headers are located.
 
-##Local Installation of RHESSys##
+## 2. Local Installation of RHESSys
 These are instructions for installing RHESSys programs **locally** on a machine. (If you wish to install globally (i.e. executables to reside in /usr/local/bin directory), you will need to do so as root.)    
 For local installation, I recommend creating a directory where you will store the executable files (i.e. you may want to make a RHESSys directory on the hard drive). For example, create a RHESSys directory on the hard drive and create a subdirectory within this RHESSys directory called _bin_. You may also want to put the file(s) downloaded from Github within this RHESSys directory as well.   
 
@@ -63,7 +64,7 @@ $> source .bash_profile
 FATAL ERROR: Cannot open world file    
 then the program is successfully being called by the commands included in the .bash_profile text file, but it will error as no input information (worldfile) has been provided.)
 
-##R Statistical Program##
+## 4. R Statistical Program
 R is a free software environment for statistical computing and graphics. It compiles and runs on a wide variety of UNIX platforms, Windows and Mac OS X. You can download R at http://www.r-project.org/    
 Choose the preferred CRAN mirror, download and install.    
 You will need to add a particular R package that handles dates and times. To add this package, start R, under the menu item Packages & Data - open package installer, click get list - select a CRAN mirror, search for _chron_, when it comes up in the list, highlight _chron_ and click **install selected**. To load the library into the current R workspace, at the R window prompt, type:    
