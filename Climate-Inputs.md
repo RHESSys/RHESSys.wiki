@@ -1,3 +1,5 @@
+<a name="top"></a>
+
 ## Implementing different types of climate data
 
 1. [Standard Climate Input](#met-station-based-climate-data)    
@@ -74,7 +76,7 @@ The first line of each input time series file must give the start date of the ti
 0.0157    
 0.000 
 
-[Top](#implementing-different-types-of-climate-data)    
+[Back to the top](#top)
 
 ## ASCII Gridded Climate Data   
 Climate data in gridded form is not tied to any particular met station, but is a grid of climate data over the watershed such as an interpolation between multiple climate stations, or downscaled data from a climate model. While it is possible to fake gridded climate data by representing each grid cell as a unique climate station, using gridded climate files is easier to work with.
@@ -137,7 +139,7 @@ The Data:
 Edit your template file to refer to the climate base file.    
 When running RHESSys, use the command line option '-asciigrid' and RHESSs will properly deal with your ASCII gridded climate data.
 
-[Top](#implementing-different-types-of-climate-data) 
+[Back to the top](#top)
 
 ## NetCDF Gridded Climate Data    
 Similar to the ASCII gridded climate strategy described above, RHESSys can read NetCDF files as spatially distributed climate inputs. The method to implement is also similar: (1) setup a unique ID grid based on your NetCDF grid cells and assign zone IDs, (2) use a script to setup a NetCDF base station file, (3) run RHESSys with the NetCDF grid flag.
