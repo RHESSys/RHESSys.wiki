@@ -3,7 +3,8 @@
 * [Installation - Mac OS X](#mac-os-x)        
 * [GRASS](#1-installing-grass-gis)    
 * [RHESSys](#2-local-installation-of-rhessys)    
-* [R](#3-r-statistical-program)    
+* [R](#3-r-statistical-program)
+* [Installation - Linux](#linux)    
 
 # Mac OS X
 
@@ -82,7 +83,8 @@ Each time you start R, it will then automatically load the _chron_ package. Late
 
 [Back to the top](#top)
 
-# Installing on Linux (Mint/Ubuntu) machines    
+# Linux    
+**(Mint/Ubuntu)**   
 
 Written by Tung Nguyen - WSU    
 Spring 2014    
@@ -131,10 +133,6 @@ $> emacs ~/.profile
 export GISBASE=/usr/lib/grass64    
 export PATH=.:$RHESSYSENV/bin:$PATH:~/RHESSys/bin    
 export RHESSYS_BIN=~/RHESSys/bin    
-
-
-
- 
 
 3.	Download RHESSys    
 
@@ -195,6 +193,8 @@ $> make; make install
 [Back to the top](#top)
 
 ##Global Building of RHESSys##
+**Must be done as root. See above for local install** 
+   
 The RHESSys source tree contains three separate tools: RHESSys, CF (create flowpaths), and g2w (GrassToWorld). Note that default values are specified in the makefiles. This means if you choose to override them you must specify the -e option when running make.    
 As a convenience there is a makefile at the main source tree that will build and install all RHESSys programs in a global install (this will require root access to the machine - see above for instructions on how to install locally). Before running that file, make sure that you have set all necessary environment variables as listed below.
     
@@ -236,4 +236,5 @@ Name|	Description|	Default
 RHESSYS_BIN|	 The path of the RHESSys installation location|	 /usr/local/bin
 PGM|	 Name of the grass2world executable|	 g2w
 GISBASE|	Base GRASS install|	none, this variable must be set
-CC|	C Compiler to use|	gcc
+CC|	C Compiler to use|	gcc    
+[Back to the top](#top)
