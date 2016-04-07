@@ -25,6 +25,8 @@ $> export GISBASE=/Applications/GRASS-6.4.app/Contents/MacOS
 (Recommend including the above command in your .bash_profile file in your users directory)    
 If you are working on a platform other than Mac OS X, then point the GISBASE to wherever the GRASS libraries and headers are located.
 
+[Top](#installing-rhessys-and-associated-programs)
+
 ## 2. Local Installation of RHESSys
 These are instructions for installing RHESSys programs **locally** on a machine. (If you wish to install globally (i.e. executables to reside in /usr/local/bin directory), you will need to do so as root.)    
 For local installation, I recommend creating a directory where you will store the executable files (i.e. you may want to make a RHESSys directory on the hard drive). For example, create a RHESSys directory on the hard drive and create a subdirectory within this RHESSys directory called _bin_. You may also want to put the file(s) downloaded from Github within this RHESSys directory as well.   
