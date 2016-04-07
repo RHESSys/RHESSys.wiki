@@ -1,6 +1,6 @@
 ## **Installing RHESSys**
 - [[How To Get RHESSys]]
-- [[Installing RHESSys and associated programs on Mac OS X]]
+- [[Installing RHESSys and associated programs]]
 
 ## **Climate Input**
 - [[Met Station Climate Data]]
