@@ -1,8 +1,6 @@
 1. [Installation - Mac OS X](#mac-os-x)    
-2. [GRASS GIS](#installing-grass-gis)
+2. [GRASS](#installing-grass-gis)
 3. [RHESSys](#local-installation-of-rhessys)
-4. [R](#r-statistical-program)
-
 
 # Mac OS X
 
