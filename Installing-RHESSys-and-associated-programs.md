@@ -80,6 +80,8 @@ load(chron)
 
 Each time you start R, it will then automatically load the _chron_ package. Later, once the RHESSys package is ready, you can include the command to automatically load it as well.
 
+[Back to the top](#top)
+
 # Installing on Linux (Mint/Ubuntu) machines    
 
 Written by Tung Nguyen - WSU    
@@ -190,6 +192,7 @@ $> make; make install
 5.	Enjoy your RHESSys!!!    
 
 
+[Back to the top](#top)
 
 ##Global Building of RHESSys##
 The RHESSys source tree contains three separate tools: RHESSys, CF (create flowpaths), and g2w (GrassToWorld). Note that default values are specified in the makefiles. This means if you choose to override them you must specify the -e option when running make.    
