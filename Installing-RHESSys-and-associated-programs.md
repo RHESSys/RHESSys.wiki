@@ -1,4 +1,9 @@
-# Installing on Mac OS X
+1. [Installation - Mac OS X](#mac-os-x)    
+2. [GRASS GIS](#installing-grass-gis)
+3. [RHESSys](#local-installation-of-rhessys)
+
+
+# Mac OS X
 
 Below are instructions for installing the GRASS 6.4 binary, RHESSys, and R on Mac OS X.    
 (There may be differences on Linux or a virtual machine, but hopefully the procedures will be the same/similar, or users of these other platforms can find the installation information to aid them. At this time we do not provide support for PC users, as not all RHESSys/GRASS interface programs are PC compatible).    
