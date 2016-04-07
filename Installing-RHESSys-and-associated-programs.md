@@ -66,6 +66,8 @@ $> source .bash_profile
 FATAL ERROR: Cannot open world file    
 then the program is successfully being called by the commands included in the .bash_profile text file, but it will error as no input information (worldfile) has been provided.)
 
+[Back to the top](#top)
+
 ## 4. R Statistical Program
 R is a free software environment for statistical computing and graphics. It compiles and runs on a wide variety of UNIX platforms, Windows and Mac OS X. You can download R at http://www.r-project.org/    
 Choose the preferred CRAN mirror, download and install.    
