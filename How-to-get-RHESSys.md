@@ -1,9 +1,11 @@
-The source code for RHESSys and information on how to download the various tools for use with RHESSys are hosted on GitHub.    
-1. [Users](#users)    
-2. [Developers](#developers)
+The source code for RHESSys and information on how to download the various tools for use with RHESSys are hosted on GitHub.
 
-### Users
-For Users - if you just want to run the model (you are not a developer of the code), then download the latest version of the code here: https://github.com/RHESSys/RHESSys
+Download the code:    
+1. [Zip file via webpage](#zip-file)    
+2. [Clone the code via the GitHub client](#clone-via-github-client)
+
+### Zip file    
+For users that simply want to download the most recent version of the code for use - and are not interested in code development or reqular code updates, you can download a zip file of the latest version of the code here: https://github.com/RHESSys/RHESSys
 * the above link will take you to the most recently released versions
 * make sure the branch is on **MASTER**
 * in the right hand column, click **Download ZIP**
@@ -15,12 +17,13 @@ For Users - if you just want to run the model (you are not a developer of the co
 <br />g2w (grass to world) 
 <br />rhessys (rhessys code file) 
 <br />utils (contains additional helpful utilities)
-<br />makefile (to be used for global installation - you must be signed in as root to use this makefile. each program subdirectory contains an independent makefile to compile each program individually, can be used for local installation and is the recommended method).
+<br />makefile (To be used for global installation - you must be signed in as root to use this makefile, not the recommended method. This makefile is not regularly updated.    
+Recommended: Local installation - each program subdirectory contains an independent makefile to compile each program individually).
 <br />README.md (documentation)
 * See the [Installing RHESSys and associated programs](https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs---Mac-OS-X) page for instructions on how to compile the binaries in order to run RHESSys
 
 
-### Developers
+### Clone via GitHub client
 RHESSys now uses Git for version control.  These instructions assume that you have 
 installed Git.  We recommend you use your operating system's package manager (For OS X 
 you can use either Homebrew or MacPorts). You can also download Git binaries from 
