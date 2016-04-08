@@ -6,7 +6,7 @@
 
 [Installing RHESSys and associated programs](https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs---Mac-OS-X)
 
-[For Developers - Using Git with the RHESSys code](https://github.com/RHESSys/RHESSys/wiki/Developers---Using-Git-with-the-RHESSys-code)
+[RHESSys Git Repository](https://github.com/RHESSys/RHESSys/wiki/Developers---Using-Git-with-the-RHESSys-code)
 
 [Developer design form](https://github.com/RHESSys/RHESSys/wiki/For-developers-who-have-created-new-functionality-in-RHESSys)
 
