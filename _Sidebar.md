@@ -21,3 +21,10 @@
   * [[Met Station Point Data|climate-inputs#met-station-based-climate-data]]
   * [[ASCII Grid|climate-inputs#ascii-gridded-climate-data]]
   * [[NetCDF|climate-inputs#netcdf]]
+
+
+## **Non Standard Functionality**
+* [[Adding (aspatial) variance to soil moisture or saturation deficit]]
+* [[In Stream Routing]]
+* [[Implementing Reservoir Operations]]
+* [Implementing forest thinning / insect mortality](https://github.com/RHESSys/RHESSys/wiki/Implementing-forest-thinning-%5C--insect-mortality)
