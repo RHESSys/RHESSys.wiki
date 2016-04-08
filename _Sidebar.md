@@ -8,7 +8,7 @@
   [[Mac OS X|installing-rhessys-and-associated-programs#mac-os-x]]
   * [[GRASS|installing-rhessys-and-associated-programs#1-installing-grass-gis]]
   * [[RHESSys|installing-rhessys-and-associated-programs#2-local-installation-of-rhessys]]
-  * [[R/Rstudio|installing-rhessys-and-associated-programs#3-r-statistical-program]]
+  * [[R/Rstudio|installing-rhessys-and-associated-programs#3-r-statistical-program]]    
   [[Linux|installing-rhessys-and-associated-programs#linux]]
 
 ## **Climate Data**
