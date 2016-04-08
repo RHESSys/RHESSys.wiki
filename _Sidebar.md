@@ -1,6 +1,6 @@
 * [[Home]]
 
-## **Essentials**
+## **Getting Started**
 * [[How To Get RHESSys]]
   * [[Zip file|how-to-get-rhessys#zip-file]]
   * [[Clone|how-to-get-rhessys#clone-via-github-client]]
