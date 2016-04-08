@@ -6,3 +6,4 @@
 - [[Met Station Climate Data]]
 - [[ASCII Gridded Climate Data]]
 - [[NetCDF Gridded Climate Data]]
+- [[NetCDF|climate-inputs#netcdf]]
