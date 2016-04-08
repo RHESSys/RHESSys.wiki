@@ -5,9 +5,9 @@
   * [[Zip file|how-to-get-rhessys#zip-file]]
   * [[Clone|how-to-get-rhessys#clone-via-github-client]]
 * [[Installing RHESSys and associated programs]]
-  * [[GRASS|installing-rhessys-and-associated-programs#installing-grass-gis]]
-  * [[RHESSys|installing-rhessys-and-associated-programs#local-istallation-of-rhessys]]
-  * [[R/Rstudio|installing-rhessys-and-associated-programs#r-statistical-program]]
+  * [[GRASS|installing-rhessys-and-associated-programs#1-installing-grass-gis]]
+  * [[RHESSys|installing-rhessys-and-associated-programs#2-local-istallation-of-rhessys]]
+  * [[R/Rstudio|installing-rhessys-and-associated-programs#3-r-statistical-program]]
 
 ## **Climate Data**
 * [[Climate Inputs]]
