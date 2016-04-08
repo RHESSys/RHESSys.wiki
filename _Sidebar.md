@@ -5,12 +5,17 @@
   * [[Zip file|how-to-get-rhessys#zip-file]]
   * [[Clone|how-to-get-rhessys#clone-via-github-client]]
 * [[Installing RHESSys and associated programs]]    
- [[1. Mac OS X|installing-rhessys-and-associated-programs#mac-os-x]]
+ [[1. Mac OS X|installing-rhessys-and-associated-programs#mac-os-x]] 
   * [[GRASS|installing-rhessys-and-associated-programs#1-installing-grass-gis]]
   * [[RHESSys|installing-rhessys-and-associated-programs#2-local-installation-of-rhessys]]
   * [[R/Rstudio|installing-rhessys-and-associated-programs#3-r-statistical-program]] 
      
- [[2. Linux|installing-rhessys-and-associated-programs#linux]]
+ [[2. Linux|installing-rhessys-and-associated-programs#linux]]    
+* [[RHESSys Git repository|rhessys-git-repository]]
+  * [[Introduction|rhessys-git-repository#introduction]]
+  * [[Working with the RHESSys Git repository|rhessys-git-repository#working-with-the-rhessys-git-repository-and-github]]    
+  * [[Developer Design Form|developer-design-form]]
+
 
 ## **Climate Data**
 * [[Climate Inputs]]
