@@ -20,7 +20,7 @@ For users that simply want to download the most recent version of the code for u
 <br />makefile (To be used for global installation - you must be signed in as root to use this makefile, not the recommended method. This makefile is not regularly updated.    
 Recommended: Local installation - each program subdirectory contains an independent makefile to compile each program individually).
 <br />README.md (documentation)
-* See the [Installing RHESSys and associated programs](https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs---Mac-OS-X) page for instructions on how to compile the binaries in order to run RHESSys
+* See the [Installing RHESSys and associated programs](https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs) page for instructions on how to compile the binaries in order to run RHESSys
 
 
 ### Clone via GitHub client
