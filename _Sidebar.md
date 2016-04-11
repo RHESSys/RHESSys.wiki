@@ -22,6 +22,8 @@
 ## **Using RHESSys**
   * [[Introduction|calibrating-and-running-rhessys#introduction]]
   * [[Basin Run|calibrating-and-running-rhessys#basic-run]]
+  * [[Spin-up|calibrating-and-running-rhessys#model-spin-up]]
+  * [[Calibration|calibrating-and-running-rhessys#model-calibration]]
 
 
 ## **Climate Data**
