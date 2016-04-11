@@ -1,4 +1,4 @@
-## Introduction
+### Introduction
 
 A number of models are embedded in RHESSys that use mathematical representations of the key controls on ecosystem processes. While these relatively simple models are unable to capture every process in a forested ecosystem, they can help explain key mechanisms and responses. RHESSys uses many parameters to describe typical soil, vegetation, and land use characteristics. These parameters, stored in the default files, have values that stay constant through a model run. Literature based estimates have been used to compile values for common vegetation and soil types. If your site requires a vegetation or soil type for which a default file has not been developed, you will need to develop your own default files by researching the relevant literature (see special module Developing soil and vegetation parameters).    
 
