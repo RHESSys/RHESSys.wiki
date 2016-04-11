@@ -20,6 +20,7 @@
 * [[New Version Changes]]
 
 ## **Using RHESSys**
+  * [[Introduction|calibrating-and-running-rhessys#basic-run]]
   * [[Basin Run|calibrating-and-running-rhessys#basic-run]]
 
 
