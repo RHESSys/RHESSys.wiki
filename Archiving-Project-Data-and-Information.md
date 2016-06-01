@@ -12,7 +12,7 @@ Maps used to create RHESSys input files (as ascii files), and projection/resolut
 * Soil/Vegetation 
 * Roads
 * Landuse
-* Any other maps used in the creation of the worldfile/flowtable
+* Any other maps used in the creation of the worldfile/flowtable    
 Worldfile    
 Flowtable    
 Definition file parameters    
