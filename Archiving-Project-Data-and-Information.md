@@ -3,16 +3,16 @@
 Maps used to create RHESSys input files (as ascii files), and projection/resolution information    
   * DEM
   * Basin
-* Hillslope
-* Zone
-* Patch
-* Canopy Strata
-* Slope/Aspect
-* East/West Horizons
-* Soil/Vegetation 
-* Roads
-* Landuse
-* Any other maps used in the creation of the worldfile/flowtable  
+  * Hillslope
+  * Zone
+  * Patch
+  * Canopy Strata
+  * Slope/Aspect
+  * East/West Horizons
+  * Soil/Vegetation 
+  * Roads
+  * Landuse
+  * Any other maps used in the creation of the worldfile/flowtable  
   
 Worldfile    
 Flowtable    
