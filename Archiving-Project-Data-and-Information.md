@@ -2,7 +2,7 @@
 
 Maps used to create RHESSys input files (as ascii files), and projection/resolution information    
   * DEM
-* Basin
+  * Basin
 * Hillslope
 * Zone
 * Patch
