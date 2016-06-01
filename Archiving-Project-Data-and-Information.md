@@ -19,5 +19,6 @@ Flowtable
 Definition file parameters    
 Climate Files    
 RHESSys command line script   
+Identifier for RHESSys version    
 R dataset containing top calibration results and output used to make figures/tables    
 R Command line scripts to create figures/tables
