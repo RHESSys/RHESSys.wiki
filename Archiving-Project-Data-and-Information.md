@@ -1,7 +1,7 @@
 ## What to save
 
 Maps used to create RHESSys input files (as ascii files), and projection/resolution information    
-* DEM
+  * DEM
 * Basin
 * Hillslope
 * Zone
