@@ -6,7 +6,7 @@
 * Observed Files
 * RHESSys command line script   
 * SHA ID (Secure Hash Algorithm) for the RHESSys version used (in a text file? or the link to the version?)   
-* R dataset containing top calibration results and output used to make figures/tables, and the R code to produce the figures/tables (suggest using Rstudio)    
+* R dataset containing top calibration results and output used to make figures/tables, and the R code to produce the figures/tables (suggest using Rstudio - Rstudio is integrated with Github)    
 * Maps used to create RHESSys input files (as ascii files), and projection/resolution information    
   * DEM
   * Basin
@@ -28,4 +28,5 @@ r.out.ascii input=p.30m.h200.cl output=patch.asc (export the patch map)
 v.out.ascii input=clim_stations output=climstations.asc    
 
 ## Where to save    
-Use a service such as figshare
+Use a service such as Figshare or Zenodo to create your research data repository. You can upload your data to one of these services and then have a DOI assigned to it for publication purposes.    
+Figshare and Zenodo are also integrated with Github - and Rstudio is also integrated with Github - so you may want to create your data repository on Github, then use the integration capabilities with Figshare or Zenodo to assign the DOI.
