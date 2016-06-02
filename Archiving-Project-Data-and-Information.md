@@ -12,13 +12,14 @@ Maps used to create RHESSys input files (as ascii files), and projection/resolut
   * Soil/Vegetation 
   * Roads
   * Landuse
-  * Any other maps used in the creation of the worldfile/flowtable  
+  * Any other maps used in the creation of the worldfile/flowtable    
+(This script can be used to export the standard maps, edit to include the correct map names for your project)  
   
 Worldfile    
 Flowtable    
 Definition file parameters    
 Climate Files    
 RHESSys command line script   
-Identifier for RHESSys version    
+RHESSys version    
 R dataset containing top calibration results and output used to make figures/tables    
 R Command line scripts to create figures/tables
