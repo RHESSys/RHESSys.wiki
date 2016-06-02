@@ -1,0 +1,2 @@
+r.out.ascii input=XXX output=basin.txt
+r.out.ascii input=XXX output=dem.txt
