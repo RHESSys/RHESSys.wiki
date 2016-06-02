@@ -12,10 +12,14 @@ Maps used to create RHESSys input files (as ascii files), and projection/resolut
   * Soil/Vegetation 
   * Roads
   * Landuse
-  * Any other maps used in the creation of the worldfile/flowtable    
-(This script can be used to export the standard maps, edit to include the correct map names for your project, and to export an additional maps pertinent to the project)  
+  * Any other maps used in the creation of the worldfile/flowtable 
+  * Important vector maps, i.e. gage and/or climate station locations       
+(Maps can be exported from GRASS with the r.out.ascii (rasters) and v.out.ascii (vectors) commands, i.e.:
+r.out.ascii input=dem30m output=dem30m.asc (export 30m DEM raster)
+r.out.ascii input=basin.w8 ouput=w8basin.asc
+r.out.ascii input=p.30m.h200.cl output=patch.asc 
+v.out.ascii input=clim_stations output=climstations.asc
 
-  
 Worldfile    
 Flowtable    
 Definition file parameters    
