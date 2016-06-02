@@ -29,4 +29,4 @@ v.out.ascii input=clim_stations output=climstations.asc
 
 ## Where to save    
 Use a service such as Figshare or Zenodo to create your research data repository. You can upload your data to one of these services and then have a DOI assigned to it for publication purposes.    
-Figshare and Zenodo are also integrated with Github - and Rstudio is also integrated with Github - so you may want to create your data repository on Github, then use the integration capabilities with Figshare or Zenodo to assign the DOI.
+Figshare and Zenodo are also integrated with Github - and Rstudio is also integrated with Github - so you may want to create your data repository on Github, then use the integration capabilities with Figshare or Zenodo to assign the DOI and make your data citable.
