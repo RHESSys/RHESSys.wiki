@@ -44,3 +44,5 @@
   * [[Why archive|Archiving-Project-Data-and-Information#why-archive]]
   * [[What to save|Archiving-Project-Data-and-Information#what-to-save]]    
   * [[Where to save|Archiving-Project-Data-and-Information#where-to-save]]
+  * [[Let's Keep Track!|Archiving-Project-Data-and-Information#let's-keep-track]]
+  * [[DOI Lookup|Archiving-Project-Data-and-Information#look-up-a-doi-online]]
