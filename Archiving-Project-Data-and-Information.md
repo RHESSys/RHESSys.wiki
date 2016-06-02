@@ -1,4 +1,4 @@
-## Why archive
+## Why archive?
 Many journals (e.g. PLOS ONE) and funding agencies (e.g. NSF) are requiring that data and methods used in research be archived. As RHESSys users, we also want to preserve our work so that they can be used for future projects, whether for ourselves or by others. In the past, an individual user has generally maintained data and methods. Moving forward, we would like data and methods to be archived on public repositories. 
 
 ## What to save
@@ -47,3 +47,5 @@ Example using Github and Zenodo:
 * Assign a version number and Create a New Release.    
 * Publish Release.    
 * In Zenodo, click Sync now to create a DOI.   
+
+
