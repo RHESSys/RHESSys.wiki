@@ -48,4 +48,13 @@ Example using Github and Zenodo:
 * Publish Release.    
 * In Zenodo, click Sync now to create a DOI.   
 
+## Let's Keep Track!
+Google doc? Wiki page?    
+Once you have a DOI - please send the following information to Janet Choate at jsc.eco@gmail.com:
+Your Name    
+DOI    
+Watershed/Project Name    
+Date of Archive    
 
+## Look up a DOI online    
+In an internet browser - type https://doi.org/[DOI Here]
