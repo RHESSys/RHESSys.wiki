@@ -22,7 +22,7 @@ For users that simply want to download the most recent version of the code for u
 <br />4. utils (contains additional special programs and helpful utilities)
 <br />5. *makefile (To be used for global installation - you must be signed in as root to use this makefile, not the recommended method. This 'global' makefile is not regularly updated.    
 RECOMMENDED: Local installation - each program subdirectory contains an independent makefile to compile each program individually).
-* See the [Installing RHESSys and associated programs](https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs) page for instructions on how to compile the binaries in order to run RHESSys
+* See the [Installing RHESSys and associated programs](https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs#2-local-installation-of-rhessys) page for instructions on how to compile the binaries in order to run RHESSys
 
 
 ### Clone via GitHub client
@@ -66,7 +66,7 @@ that described in "A successful Git branching model"
 explains how Git works; it is highly recommended that RHESSys developers read this
 document.  The following instructions draw heavily on the above branching model.    
 
-2. See the [Installing RHESSys and associated programs](https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs) page for instructions on how to compile the binaries in order to run RHESSys
+2. See the [Installing RHESSys and associated programs](https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs#2-local-installation-of-rhessys) page for instructions on how to compile the binaries in order to run RHESSys
 
 33. For information on using Git to manage RHESSys source code:    
 https://github.com/RHESSys/RHESSys/wiki/RHESSys-Git-Repository    
