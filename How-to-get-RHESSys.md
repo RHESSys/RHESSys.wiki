@@ -39,14 +39,13 @@ http://git.or.cz/course/svn.html).
 This will allow you to easily retrieve updates to parts of the code, contribute changes to the main code, develop your own branches, merge back in sync with other developers, maintain your own source code that you can easily keep up to date without downloading the whole thing each time and writing over your own changes, etc.    
 A ZIP file won't let you do that.    
 
-Once Git is installed on your system:
+Once Git is installed on your system:    
 
-1. Downloading RHESSys code using Git: Cloning the repository
+Downloading RHESSys code using Git by Cloning the repository    
+Before you can start developing RHESSys, you must clone the RHESSys source
+	code from the Git repository hosted on GitHub.    
 	
-	Before you can start developing RHESSys, you must clone the RHESSys source
-	code from the Git repository hosted on GitHub.
-	
-	To clone to a directory named rhessys_git, type the following:
+1. To clone the code to a directory that will be named rhessys_git on your local computer, type the following:
 	
 	U> git clone https://github.com/RHESSys/RHESSys.git rhessys_git
 	
@@ -54,15 +53,21 @@ Once Git is installed on your system:
 	RHESSys repository as a remote repository named "origin". By convention, the RHESSys
 	repository located on GitHub is the authoritative source of the RHESSys sourcecode.
 	
-RHESSys code is organized in two main branches within the Git repository.  Day-to-day 
+  RHESSys code is organized in two main branches within the Git repository.  Day-to-day 
 development takes place in the "develop" branch.  RHESSys releases are periodically
 made by merging the develop branch with the "master" branch; each release is signified
 by a tag number.  Both the develop and master branches exist on each developer's local 
 repository as well on the GitHub repository.  Developers may wish to create "feature"
 branches on their local repositories to help better organize the work they are doing.
 
-This branching model--master, develop, and feature branches--is a simplified version of
+  This branching model--master, develop, and feature branches--is a simplified version of
 that described in "A successful Git branching model" 
 (http://nvie.com/posts/a-successful-git-branching-model/).  This short document also
 explains how Git works; it is highly recommended that RHESSys developers read this
-document.  The following instructions draw heavily on the above branching model.
+document.  The following instructions draw heavily on the above branching model.    
+
+2. See the [Installing RHESSys and associated programs](https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs) page for instructions on how to compile the binaries in order to run RHESSys
+
+33. For information on using Git to manage RHESSys source code:    
+https://github.com/RHESSys/RHESSys/wiki/RHESSys-Git-Repository    
+  For instructions on working with the rhessys/git repository on your computer: https://github.com/RHESSys/RHESSys/wiki/RHESSys-Git-Repository#working-with-the-rhessys-git-repository-and-github
