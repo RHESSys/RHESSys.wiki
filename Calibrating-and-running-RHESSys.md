@@ -6,7 +6,7 @@ In an ideal process based model, all parameters would represent directly measura
 
 The four independent parameters that are typically calibrated in RHESSys are the decay of hydraulic conductivity with depth (m), saturated soil hydraulic conductivity at the surface – Ksat0 (K), and two groundwater parameters which control the proportion of infiltrated water that bypasses soil (via macropores and fractures) to a deeper groundwater table (gw1), and the rate of lateral flow from a hillslope scale groundwater table (modeled as a linear reservoir) to the stream channel (gw2). This module will take you through the process of calibration to establish a set of parameters to use in a basic RHESSys simulation. However, prior to calibrating or running model simulations for predictive purposes, values for the state variables in the worldfile must be initialized.
 
-####Model spin-up    
+###Model spin-up    
 One way to initialize the model is to 'spin it up'. This is a preliminary RHESSys simulation you will run to establish values for the state variables in the worldfile. The 'spin-up' period in RHESSys is the time of adjustment it takes for the model to reach a state of equilibrium in vegetation and soil carbon (C) and nitrogen (N) stores. The period of time required for the model to reach equilibrium will vary depending on the characteristics of the landscape you are spinning up (i.e. type of climate, vegetation and soil). A spin-up period of several hundred years is often necessary, due to the slow development of soil organic matter pools, which may have turnover times on the order of decades. Vegetation is an important spatial and temporal dynamic component in the vegetation-soil-water relationship. Therefore, when spinning-up a worldfile, the model should be run as a dynamic system to allow vegetation to adapt, evolve and respond to the seasonal and interannual cycles of climate, water redistribution in the system, and soil organic matter pools. RHESSys has the ability to output the current value of all state variables at any particular point of a simulation, thus, generating a new worldfile. For example, at the end of a 100-year spin-up simulation, a new worldfile can be output, reflecting estimates of C and N values (as well as all other state variables) attained after 100 years of processing. The resultant worldfile produced by the spin-up process can then be used as the input worldfile (starting point) for subsequent RHESSys simulations. By using the 'output_current_state' option in the TEC file a new worldfile can be output at the end of the spin-up period.    
 
 _Spin-up strategies_    
@@ -77,7 +77,7 @@ plot(SuGrow75$soiln,ylim=c(min(SuGrow75$soiln), max(SuGrow225$soiln)),col="red")
 To quit an R session:    
 R> q()
 
-####Model Calibration    
+###Model Calibration    
 Model calibration consists of modifying values of model input parameters in an attempt to match field conditions within some acceptable criteria. Observed streamflow data is available and easily obtained for many watersheds. Determining reasonable values for the calibrated parameters (m, K, gw1 and gw2 in this calibration) in RHESSys is done by measuring the correspondence of modeled streamflow to observed streamflow for goodness of fit. There may be many hydrologic parameter sets that acceptably reproduce observed ecosystem behavior. Equifinality refers to an observation that different initial conditions (combinations of parameter values) may generate similar, or equivalent, output from a model. The interactions between the components of such a complex system cannot be considered independently, and so different parameter combinations may arrive at the same end result. Testing a large number of parameter sets across a wide range of possible parameter space helps to reduce uncertainty. Methods (such as GLUE) exist to assess the behaviour of acceptable parameter sets, however, these will not be discussed here.
 
 There are different methods of generating and sampling from the possible parameter space and calculating uncertainty. RHESSys generally employs the Monte Carlo method - a statistical sampling technique used to generate random parameter values from probability distributions, and the Nash-Sutcliffe efficiency metric - which measures the correspondence of modeled streamflow to observed streamflow for goodness of fit.
@@ -102,7 +102,7 @@ Antecedent soil moisture should be allowed to stabilize by running the model for
 
 Parameter  & typical range    
  m	.01 - 20    
-Ksat0	1 - 150    
+Ksat0	1 - 600    
 gw1	.001 - .3    
 gw2	.01 - .9
 
@@ -138,7 +138,7 @@ Repeat this process with eff.w8sum to see how the parameter range was restricted
 Quit out of R:    
 R> q()    
 
-####Basic Run    
+###Basic Run    
 In order to get a feel for how changing the hydrologic parameter values affects modeled streamflow prediction, run RHESSys to produce output (for the same time period used in calibration) and plot modeled and observed streamflow (follow the RHESSy User Interface instructions to create basin_daily output). Choose a parameter set (or two) from the calibration result data file (the eff file) that appears to have low correspondence to observed streamflow (output from some ‘high’ performing parameters has already been provided for you).
 
 To run RHESSys and generate output, start the RHESSys User Interface from within the scripts directory:    
