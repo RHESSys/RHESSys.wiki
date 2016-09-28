@@ -19,6 +19,9 @@
 ## **What's New**
 * [[New Version Changes]]
 
+## **RHESSys Input Files**
+* [[Flowtable|surface-flowtable-routing]]
+
 ## **Using RHESSys**
   * [[Introduction|calibrating-and-running-rhessys#introduction]]
   * [[Basic Run|calibrating-and-running-rhessys#basic-run]]
