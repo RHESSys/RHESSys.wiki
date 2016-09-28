@@ -23,6 +23,7 @@
 * [[Worldfile|worldfile]]
 * [[Flowtable|flowtable]]
 * [[TEC file|temporal-event-control-file-(TEC-file)]]
+* [[Definition Files|definition-files]]
 
 ## **Using RHESSys**
   * [[Introduction|calibrating-and-running-rhessys#introduction]]
