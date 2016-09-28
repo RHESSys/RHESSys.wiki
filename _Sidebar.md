@@ -20,6 +20,7 @@
 * [[New Version Changes]]
 
 ## **RHESSys Input Files**
+* [[Flowtable|flowtable]]
 * [[Surface Flowtable Routing|surface-flowtable-routing]]
 
 ## **Using RHESSys**
