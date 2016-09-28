@@ -3,9 +3,11 @@
 #### Example RHESSys command line structure:    
 (the example command line below is set up following the standard RHESSys directory structure, i.e. command line to be run in a terminal window from within the _scripts_ directory - so it is looking for input files in their associated directories - back one directory relative to where the command is being run from, i.e.    
 if running this command line from within the _scripts_ directory, RHESSys will look back one directory (..) then into the _worldfiles_ directory to find the file _world.name_)    
- 
-rhessys5.19  **-t** ../tecfiles/tec.name  **-w** ../worldfiles/world.name  **-whdr** ../worldfiles/world.name.hdr  **-r** ../flowtables/flow.name **-st** year month day hour **-ed** year month day hour     
-**-pre** ../out/prefix_name **-s** # # **-sv** # # **-svalt** # # **-gw** # # **-b** **-g**      
+
+    rhessys5.19  -t ../tecfiles/tec.name  -w ../worldfiles/world.name  -whdr ../worldfiles/world.name.hdr  -r ../flowtables/flow.name -st year month day hour -ed year month day hour  -pre ../out/prefix_name -s # # -sv # # -svalt # # -gw # # -b -g  
+For Example    
+    
+    rhessys5.19  -t ../tecfiles/tec.spinup  -w ../worldfiles/world.hja.30m  -whdr ../worldfiles/world.hja.hdr  -r ../flowtables/flow.hja.30m  -st 1960 10 1 1  -ed 2015 10 1 1  -pre ../out/hja.30m.su55yr  -s 1.2 204  -sv 1.2 204  -svalt .84 1.8  -gw .14 .62  -b  -g      
 
 ## Command line options and format:    
 
