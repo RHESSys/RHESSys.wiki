@@ -20,8 +20,8 @@
 * [[New Version Changes]]
 
 ## **RHESSys Input Files**
+* [[Worldfile|worldfile]]
 * [[Flowtable|flowtable]]
-* [[Surface Flowtable Routing|surface-flowtable-routing]]
 
 ## **Using RHESSys**
   * [[Introduction|calibrating-and-running-rhessys#introduction]]
@@ -43,6 +43,7 @@
 * [[In Stream Routing]]
 * [[Implementing Reservoir Operations]]
 * [Implementing forest thinning / insect mortality](https://github.com/RHESSys/RHESSys/wiki/Implementing-forest-thinning-%5C--insect-mortality)
+* [[Surface Flowtable Routing|surface-flowtable-routing]]
 
 ## **Data Archiving**
   * [[Why archive|Archiving-Project-Data-and-Information#why-archive]]
