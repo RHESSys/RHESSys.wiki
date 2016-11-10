@@ -32,7 +32,8 @@ For example, this line in the AWK script:
 tells the program to look for the text “east_horizon” and change it to “e_horizon”.
  
 In most cases, the names in the AWK script will match the names of existing worldfiles – as they were taken from standard ‘old’ state variable names. In some cases a few state variable names have fluctuated from worldfile to worldfile, i.e. the ‘old’ name may be soil_default or it may be soil_default_ID, landuse_default or landuse_default_ID. This AWK script accounts for both of those possibilities. However, if you made any changes to the state variable names for some reason, you will need to change the name in the AWK file accordingly. 
-
+<br>
+<br>
 ## Redefine world events with new RHESSys version X    
 With RHESSys version X, the template used to redefine the composition of a worldfile (i.e. reduce C & N stores, change the vegetation type, include development) can now just include each of the hierarchal levels, the n_basestations state variable under each level, and the base_station_ID under the zone level. You must only include the optional state variable(s) where you want a change to occur. 
 
@@ -40,10 +41,8 @@ For example, if you simply want to change the vegetation cover fraction of each 
 
 If no change is being applied to the required state variables (base_station_ID and n_basestations), give them a value of -9999 to keep the original value. List the new value (or map of values) for the optional state variables where a change is to occur.
 
-Example redefine template:  
+Example redefine template: 
 
-|-------|--------|--------|--------|
-|_world |basin.map|1|Required|
   
     _world   basin.map   1     	                                     Required hierarchal level  
   
@@ -67,7 +66,7 @@ Example redefine template:
   
                            _stratum   patch.map   1    	             Required hierarchal level  
   
-                                 cover_fraction   value   .5   	     *Optional state variable*  
+                    --->        cover_fraction   value   .5          Optional state variable    <---  
   
                                  n_basestations   value   -9999	     Required state variable    
 
