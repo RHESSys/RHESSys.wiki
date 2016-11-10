@@ -17,7 +17,7 @@
 * [[Data Sources]]
 
 ## **What's New**
-* [[New Version Changes]]
+* [[RHESSys6.0 new functionality]]
 * [[New Version Changes]]
 
 ## **RHESSys Input Files**
