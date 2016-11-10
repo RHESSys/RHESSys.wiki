@@ -41,19 +41,19 @@ For example, if you simply want to change the vegetation cover fraction of each 
 If no change is being applied to the required state variables (base_station_ID and n_basestations), give them a value of -9999 to keep the original value. List the new value (or map of values) for the optional state variables where a change is to occur.
 
 Example redefine template:    
-_world   basin.map   1	Required hierarchal level    
-  _basin   basin.map   1	Required hierarchal level    
-       n_basestations   value   -9999	Required state variable    
-       _hillslope   hill.map   1	Required hierarchal level    
-            n_basestations   value   -9999	Required state variable    
-             _zone   zone.map   1	Required hierarchal level    
-                 n_basestations   value   -9999	Required state variable    
-                 base_station_ID   value   -9999	Required state variable    
-                  _patch    patch.map   1	Required hierarchal level    
-                       n_basestations   value   -9999	Required state variable    
-                       _stratum   patch.map   1	Required hierarchal level    
-                             cover_fraction   value   .5	Optional state variable    
-                             n_basestations   value   -9999	Required state variable    
+    _world   basin.map   1	Required hierarchal level    
+      _basin   basin.map   1	Required hierarchal level    
+           n_basestations   value   -9999	Required state variable    
+           _hillslope   hill.map   1	Required hierarchal level    
+                n_basestations   value   -9999	Required state variable    
+                 _zone   zone.map   1	Required hierarchal level    
+                     n_basestations   value   -9999	Required state variable    
+                     base_station_ID   value   -9999	Required state variable    
+                      _patch    patch.map   1	Required hierarchal level    
+                           n_basestations   value   -9999	Required state variable    
+                           _stratum   patch.map   1	Required hierarchal level    
+                                 cover_fraction   value   .5	Optional state variable    
+                                 n_basestations   value   -9999	Required state variable    
 
 
 Example: If you wanted to reduce C&N vegetation stores, as in the case of fire/clearing, then you would include each of the _canopy_strata C&N state variables with the new value, or map of values. However, you would not need to include optional state variables from any of the other hierarchal levels.
