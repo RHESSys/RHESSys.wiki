@@ -1,5 +1,9 @@
 * [[Home]]
 
+## **What's New**
+* [[RHESSys6.0 new functionality]]
+* [[New Version Changes]]
+
 ## **Getting Started**
 * [[How To Get RHESSys]]
   * [[Zip file|how-to-get-rhessys#zip-file]]
@@ -16,9 +20,7 @@
   * [[Developer Design Form|developer-design-form]]
 * [[Data Sources]]
 
-## **What's New**
-* [[RHESSys6.0 new functionality]]
-* [[New Version Changes]]
+
 
 ## **RHESSys Input Files**
 * [[Worldfile|worldfile]]
