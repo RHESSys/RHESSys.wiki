@@ -71,7 +71,7 @@ Start date (-st command line option must be followed by the simulation start dat
 End date (-ed command line option must be followed by the simulation end date in the format: Year Month Day Hour); this overrides any end date used in older worldfiles 
     
 **-snowdistb** _value_    
-If this flag is used RHESSys will run snow redistribution for each patch. To use this option there must be an additional state variable at the patch level in the worldfile. An optional tolerance parameter can be included with the command line to limit change in the water balance associated with snow redistribution. 
+If this command line flag is used RHESSys will run snow redistribution for each patch. To use this option the optional state variable  _snow_redist_scale_ must be added immediately after the state variable _snowpack.energy_deficit_ within the patch level in the worldfile. An optional tolerance parameter can be included with the command line to limit change in the water balance associated with snow redistribution. 
    
 **-th** _value value_    
 The first value is the threshold value for saturation deficit (it allows output of the number of days patch saturation falls below the threshold (water stress days), which can be used an annual water stress index). The second value is the threshold value for streamflow (it allows output of the number of low flow days below some set threshold). The -th option is meant to be used with yearly output - which requires the print_yearly_on event in the tecfile.
