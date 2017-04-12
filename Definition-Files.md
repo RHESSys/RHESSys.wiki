@@ -1,5 +1,6 @@
 ###Zones    
-|Variable Name|	Description|	Units|
+
+Variable Name|	Description|	Units
 |--------------|----------------------------|-----------|
 zone_default_ID| Identifier used by zone objects to indicate their zone definition files| unique value for each default file    
 atm_trans_lapse_rate|	Lapse rate of atmospheric transmissivity with elevation|	1/metre    
@@ -20,6 +21,7 @@ lapse_rate_tmax**|	Maximum temperature lapse rate with elevation (defaults to la
 ** optional parameters - if not included then default value set in code is used
 
 ##Soils
+
 Variable Name| Description|Units    
 ----------------|----------------------------------|---------------    
 patch_default_ID | Identifier used by patch objects to indicate their patch default files |	unique value for each default file
@@ -52,6 +54,7 @@ silt|	Fraction of the soil that is silt, where sand + clay + silt must equal 1|	
 sat_to_gw_coeff| the amount of water moving from the saturated store to the groundwater store; bypasses roots|%
 
 ##Landuse    
+
 Variable Name| Description|Units    
 ----------------|----------------------------------|--------------- 
 landuse_default_ID|	Identifier used by land use objects to indicate their land use default files|	unique value for each default file
@@ -63,6 +66,7 @@ septic_water_load|	Septic tank water load|	m/m2/year
 detention_store_size|	Detention pond storage size|
 
 ##Canopy Strata    
+
 Variable Name| Description|Units    
 ----------------|----------------------------------|---------------
 stratum_default_ID|	Identifier used by stratum objects to indicate their stratum default files|	unique value for each default file
