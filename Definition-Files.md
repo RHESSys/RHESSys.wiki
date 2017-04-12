@@ -1,8 +1,8 @@
 ###Zones    
 |Variable Name|	Description|	Units|
 |--------------|----------------------------|-----------|
-zone_default_ID| Identifier used by zone objects to indicate their zone definition files|	unique value for each default file
-atm_trans_lapse_rate|	Lapse rate of atmospheric transmissivity with elevation|	1/metre
+zone_default_ID| Identifier used by zone objects to indicate their zone definition files| unique value for each default file    
+atm_trans_lapse_rate|	Lapse rate of atmospheric transmissivity with elevation|	1/metre    
 dewpoint_lapse_rate|	Lapse rate of dewpoint with elevation|	º C /metre
 max_effective_lai |Maximum effective lai to be used with lai temperature adjustment|	metres/metres
 lapse_rate|	Temperature lapse rate with elevation|	º C /metre
