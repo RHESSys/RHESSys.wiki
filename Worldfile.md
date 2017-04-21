@@ -3,6 +3,16 @@ Be warned that the grass2world parser program is not flexible when it comes to f
 WARNING!
 Worldfiles are currently incompatible between minor version releases of RHESSys. This means if your worldfile is formatted to run under 5.12 , it will probably not run under 5.19 as additional state variables were added.
 
+### To create a worldfile    
+you run the grass2world (g2w) program from within the GRASS program.    
+You must either be within the same directory where the template resides, or you will need to furnish g2w with the path to where your template resides. i.e.:    
+>GRASS> g2w -t template_name -w worldfile_name
+    
+>for example: g2w -t template.hja -w world.hja.30m
+
+(GRASS> indicates that you should be running the g2w command from within the GRASS terminal window; g2w calls the program (so you must have set up your system to automatically find the program, or you will need to give the full path to where the g2w executable resides); -t is the command line input option for the template followed by the template name (that you have edited to include all the correct map names that exist in your GRASS dataset); -w is the command line output option for the worldfile that will be created by g2w followed by the name you want it to have)
+
+### Format (template/worldfile)    
 A world file consists of three parts. First, there are two dates giving the start and end time of the simulation (the dates no longer exist in the worldfile as of version 5.18).    
 Second, is a list of support files, such as definition files and meteorological station information that grass2world must incorporate (the header information).    
 The last, and largest section, sets initial values for various parameters (state variables) at various spacial levels.    
@@ -97,7 +107,8 @@ n_basestations|	n_basestations|	slope|	a_area|	rain_stored|
 |||||n_basestations
 
 
-###Functions available for use in worldfile creation    
+###Functions available for use in worldfile creation 
+   
 Name|	Parameters|	Description    
 |---------------|-----------------|---------------|
 daver|	map|	Outputs the average integer value in map
