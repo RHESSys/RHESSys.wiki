@@ -49,8 +49,7 @@ ____
 ### 2) Perform calculations on RHESSys output variables before visualizing spatially:
 
 If you have calculations that you want to do on the RHESSys output data first (i.e. calculate _ET_ by adding _evap_ and _trans_, or do some other sort of aggregation, etc...), bring the RHESSys output into R with the R command ```read.table```, ie:
-
-    R> pd.w8 = read.table("w8_patch.daily", header=T)
+````R> pd.w8 = read.table("w8_patch.daily", header=T)````
  
 (where _pd.w8_ is the new user defined R object being created (_pd_ indicates patch daily output, _w8_ represents the watershed the output was produced for), and _w8_patch.daily_ is the RHESSys output file)
 
