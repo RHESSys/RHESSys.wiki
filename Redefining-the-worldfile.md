@@ -82,39 +82,39 @@ Note: make sure to edit this new worldfile so that it includes all the definitio
 (usually used to initialize stratum state variables based on an LAI image). 
 
 I. Create an allometric table text file (i.e. allometric.txt)    
-The first row of the text file is only one column – containing the number of entries, i.e. the number of vegetation types that will be included in the file – therefore, if you only have the two vegetation types Douglas fir and Red alder, then the number would be 2. The subsequent rows will consist of ten columns for the following items:    
-1) vegetation id    
-2) sla    
-3) leaf:root    
-4) leaf:stem    
-5) stem:coarseroot    
-6) livestem:deadstem    
-7) cn_leaf    
-8) cn_froot    
-9) cn_livewood    
-10) cn_deadwood    
+The first row of the text file is only one column – containing the number of entries, i.e. the number of vegetation types that will be included in the file – therefore, if you only have the two vegetation types Douglas fir and Red alder, then the number would be 2. Then a row will follow for each of the veg types, consisting of a value for 10 specific characteristics:    
 
+|2| | | | | | | | | |
+|------|---|---------|---------|---------------|-----------------|-------|--------|-----------|-----------|
+veg_ID|sla|leaf:root|leaf:stem|stem:coarseroot|livestem:deadstem|cn_leaf|cn_froot|cn_livewood|cn_deadwood    
+veg_ID|sla|leaf:root|leaf:stem|stem:coarseroot|livestem:deadstem|cn_leaf|cn_froot|cn_livewood|cn_deadwood   
+  
 Each of the successive rows in the allometric text file (a separate row for each vegetation entry) will include 10 values – one value used for each of the above columns headings for each vegetation type. While you will include a value for each column, you will not include the headings in the allometric text file.    
 
 Column definitions:    
-1. vegetation ID – the stratum_default_ID in the vegetation definition file    
-2. sla – specific leaf area, found in the vegetation definition file    
+ 1) vegetation ID – the stratum_default_ID in the vegetation definition file    
+ 2) sla – specific leaf area, found in the vegetation definition file    
+
 Columns 3-6 are defined by allometric relationships and are DIFFERENT than what is in the vegetation definition file - which specifies NEW carbon allocation, while the lairead program requires values for the existing carbon allocation on a fully formed tree:    
-3. leaf:root - allometric relationship found in literature, assume if cannot find another value    
-4. leaf:stem - allometric relationship, varies by type, important to get from literature if possible    
-5. stem:coarseroot – allometric relationship found in literature    
-6. livestem:deadstem – allometric relationship found in literature    
+
+ 3) leaf:root - allometric relationship found in literature, assume if cannot find another value    
+ 4) leaf:stem - allometric relationship, varies by type, important to get from literature if possible    
+ 5) stem:coarseroot – allometric relationship found in literature    
+ 6) livestem:deadstem – allometric relationship found in literature    
+
 Columns 7-10 reflect C:N ratio values; these you can base on the values in the veg def file:    
-7. cn_leaf - carbon to nitrogen ratio    
-8. cn_froot - carbon to nitrogen ratio    
-9. cn_livewood - carbon to nitrogen ratio    
-10. cn_deadwood - carbon to nitrogen ratio (same value of 333.333 can be used for all vegetation types)  
 
-The resultant file ‘allometric.txt’ will look something like this:    
+ 7) cn_leaf - carbon to nitrogen ratio    
+ 8) cn_froot - carbon to nitrogen ratio    
+ 9) cn_livewood - carbon to nitrogen ratio    
+ 10) cn_deadwood - carbon to nitrogen ratio (same value of 333.333 can be used for all vegetation types)  
 
-2    
-1 1.83 0.0141 1.5 0.7071 40 82.4 50 333.3333333    
-25 17 1.65 0.0268 1.8 0.5102 50 73.2 40 333.3333333    
+The resultant ‘allometric.txt’ text file will look something like this:    
+
+```2```    
+```1 1.83 0.0141 1.5 0.7071 40 82.4 50 333.3333333```    
+```25 17 1.65 0.0268 1.8 0.5102 50 73.2 40 333.3333333```    
+   
 (first line with the number 2 indicates the number of vegetation type entries, the following two lines give the values for the associated vegetation elements)
 
 II. You must have an existing worldfile (it can have values for the _stratum_ state variables or they can all be 0, it doesn't matter as these will change after applying the redefine worldfile created by lairead).    
