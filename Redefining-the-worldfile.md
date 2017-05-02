@@ -1,16 +1,19 @@
-RHESSys allows the user to redefine the state of the world. This may be useful if, for instance, the user wants to add a new development or other land use scenario in the middle of their RHESSys simulation. When creating a template file for redefining the world, the user can specify which parameters they want to change and which parameters they want to keep from the current state of the world. When using grass2world to generate an input file for a world redefinition, the same basic organization of the template file is used. In this case, however, the header and values of state variables for all levels are omitted. grass2world must be run with the -nh option to prevent input of header information from template file.
+RHESSys allows the user to redefine the state of the world. This may be useful if, for instance, the user wants to change characteristics of the world, or add new development or other land use scenario in the middle of their RHESSys simulation. When creating a redefine template file for redefining the world, the user can specify which state variables they want to change and which state variables they want to maintain from the current state of the world. When using grass2world (_g2w_) to generate an input file for a world redefinition, the same basic organization of the template file is used. However, the header must be omitted and values of all state variables for all levels that are to be maintained must be changed to -9999. grass2world must be run with the -nh option to signify that input of header information from template file should be ignored.
 
 ## Instructions for applying _homogeneous_ changes to an existing worldfile with AWK        
-(For instructions on making an initial worldfile – refer to module 1 for instructions on creating input maps and module 2 on editing the template and creating the worldfile).
 
-To make a homogeneous change to worldfile state variables (i.e. reducing all vegetation carbon and nitrogen stores evenly across the landscape to simulate complete clear cutting or fire, or simply changing the default ID of a state variable for purposes of changing something like the soil type), you can use the Awk program to make changes to worldfile state variables.
-Write a text file containing an Awk command script to make the wanted changes to the state variables of interest. I’ve included an example here to change the soil type:
+To make a homogeneous change to worldfile state variables (i.e. reducing all vegetation carbon and nitrogen stores evenly across the landscape to simulate complete clear cutting or fire, or simply changing the default ID of a state variable for purposes of changing something like the soil type), you can use the AWK program to make changes to worldfile state variables. So in this case, running g2w to create a redefine template is not necessary.    
+Write a text file containing an Awk command script to make the wanted changes to the worldfile state variables of interest. I’ve included an example here to change the soil type:
 
 {a = 0;}
-($2 == "soil_default_ID") {printf("%f %s\n",$1=4,$2); a=1;} (a == 0) {printf("%s %s\n",$1,$2);}
+($2 == "soil_parm_ID") {printf("%f %s\n",$1=4,$2); a=1;} (a == 0) {printf("%s %s\n",$1,$2);}
 
-This Awk command searches the second column of text in the worldfile for each instance of the state variable called “soil_default_ID” ($2 == "soil_default_ID"), then changes the value in the first column to the new value supplied ($1=4), in this example, to a 4 (in bold in the above command line). To use this Awk script to change the soil default ID to a different soil type, simply edit the number (i.e. 4) to reflect the soil type ID that corresponds to the type you want (the number will match the patch_default_ID in the soil definition file that you need).    
-Note – remember to include the definition file name of the new soil type in the header of the worldfile.
+This Awk command searches the second column ($2) of text in the worldfile for each instance of the state variable called “soil_parm_ID” ($2 == "soil_parm_ID"), then changes the value in the first column ($1) to the new value supplied ($1=4), in this example, to a 4. To use this Awk script to change the _soil_parm_ID_ to a different soil type, simply edit the number (i.e. $1=4) to reflect the soil type ID that corresponds to the type you want (the number will need match the _patch_default_ID_ in the soil definition file that you want to use).    
+Note – also be sure to include (change) the new definition file name of the new soil type in the existing worldfile header.    
+For example, your current worldfile state variable for the soil type is 3 (_soil_parm_ID_), which corresponds to the  _soil_sandyloam.def_ definition file (with a _patch_default_ID_ of 3) - you use the above Awk script to change the worldfile soil type state variable to 4, which corresponds to the _soil_siltyloam.def_ definition file (with a patch_default_ID of 4) - so you will also need to change the definition file name in the header so that it looks for soil_siltyloam.def instead of soil_sandylaom.def, i.e. in the worldfile header:    
+change: ../defs/soil_sandyloam.def    
+to:     ../defs/soil_siltyloam.def
+
 Partial example of reducing the vegetation carbon/nitrogen stores (under stratum level):    
 
 ($2 == "cs_leafc") {printf("%f %s\n",$1*0.5,$2); a=1;}
@@ -29,7 +32,7 @@ Note – have a look at the value of the state variable in both the old & new wo
 
 
 
-##Instructions for applying spatially _heterogeneous_ changes to an existing worldfile using a ‘Redefine Worldfile’        
+## Instructions for applying spatially _heterogeneous_ changes to an existing worldfile using a ‘Redefine Worldfile’        
 To make spatially heterogeneous changes to worldfile state variables (i.e. land use changes in just selected areas of the watershed, or a vegetation species change in certain areas), you can use a redefine worldfile.    
 Create the redefine worldfile with a modified template. This template does not include a header, but does include each level of the spatial hierarchy and it’s associated state variables (example redefine template attached, template.redef).    
 Each level of the spatial hierarchy in the redefine template must still be defined by the same associated map used to create the existing worldfile, i.e. _world, _basin, _hill, _zone, _patch, _stratum. Specify which state variables are to change and which state variables are to maintain the present values of from the existing worldfile.    
@@ -73,7 +76,7 @@ Note: make sure to edit this new worldfile so that it includes all the definitio
 
 ../defs/lu_undev.def ../defs/lu_developed.def
 
-##Instructions for altering stratum (vegetation) state variable values in an existing worldfile using the _LAI read program_    
+## Instructions for altering stratum (vegetation) state variable values in an existing worldfile using the _LAI read program_    
 (usually used to initialize stratum state variables based on an LAI image). 
 
 I. Create an allometric table text file (i.e. allometric.txt)    
