@@ -16,17 +16,19 @@ to:     ../defs/soil_siltyloam.def
 
 Partial example of reducing the vegetation carbon/nitrogen stores (under stratum level):    
 
-($2 == "cs_leafc") {printf("%f %s\n",$1*0.5,$2); a=1;}
+($2 == "cs_leafc") {printf("%f %s\n",$1*0.5,$2); a=1;}    
 ($2 == "cs_dead_leafc") {printf("%f %s\n",$1*0.5,$2); a=1;}    
 (continue the list for each of the state variables under the stratum level)
 
-This Awk script will reduce the state variables “cs_leafc” and “cs_dead_leafc” by 50% ($1*0.5). You could edit the 0.5 (in bold in the above command line) to a different value to reduce/increase the values in an existing worldfile (i.e. to reduce all C/N stores to zero, you would simply edit the number to 0).
+This Awk script will reduce the state variables “cs_leafc” and “cs_dead_leafc” by 50% ($1*0.5). You could edit the 0.5 to a different value to reduce/increase the values in an existing worldfile (i.e. to reduce all C/N stores to zero, you would simply edit the number to 0).
 
 We have a library of Awk scripts already written for the purposes of making changes to different worldfile state variables. 
 
 To invoke the Awk program, at the command prompt in a shell window (Mac/Unix), type:(format)    
-U> awk –f file_name.awk < existing_worldfile_name > new_worldfile_name (example)    
-U> awk –f changeCN.awk < world.example > world.changeCN
+U> awk –f file_name.awk < existing_worldfile_name > new_worldfile_name    
+(example)    
+U> awk –f changeCN.awk < world.name > world.name.changeCN    
+```(where changeCN.awk is the list of Awk commands with your desired changes to state variables, world.example is the worldfile you want to make changes to, and world.name.changeCN is the new output worldfile that has been changed)```
 
 Note – have a look at the value of the state variable in both the old & new worldfiles to make sure your desired change occurred.
 
