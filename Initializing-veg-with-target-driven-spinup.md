@@ -13,13 +13,13 @@ The new approach merges the two existing methods for initializing vegetation car
 * Stemwood C
 * Stand Age
 
-<img src="https://cloud.githubusercontent.com/assets/4107356/26176014/87f093d0-3b09-11e7-92a1-fe96ec854fcf.png" width="300" height="450" />
+<img src="https://cloud.githubusercontent.com/assets/4107356/26176014/87f093d0-3b09-11e7-92a1-fe96ec854fcf.png" width="400" height="650" />
 
 2. A spinup def file (stored in the defs directory). This includes 2 parameters:
 * Max years = the maximum number of years to allow the spin-up to run (e.g. 200 years), generally corresponds with the fire return interval for the ecosystem
 * Tolerance = . how close the modeled value should come to its target before the target is considered to be met.
 
-<img src="https://cloud.githubusercontent.com/assets/4107356/26176018/89e9d566-3b09-11e7-84db-23b7b7f9a36c.png" width="300" height="85" />
+<img src="https://cloud.githubusercontent.com/assets/4107356/26176018/89e9d566-3b09-11e7-84db-23b7b7f9a36c.png" width="400" height="125" />
 
 3. Near the end of the command line (before -g -b, etc.) a the following:
 -vegspinup ../path_to_target_file_location
@@ -28,7 +28,7 @@ The new approach merges the two existing methods for initializing vegetation car
 
 5. Separate worldfile header that includes your spinup def file (and appropriate path)
 
-<img src="https://cloud.githubusercontent.com/assets/4107356/26176013/8639f4be-3b09-11e7-9c31-fe6d5cd92f2c.png" width="300" height="225" />
+<img src="https://cloud.githubusercontent.com/assets/4107356/26176013/8639f4be-3b09-11e7-9c31-fe6d5cd92f2c.png" width="400" height="300" />
 
 When all patches have met their targets, or reached the maximum number of years, RHESSys will output a worldfile with the correct C and N stores for each patch. 
 
