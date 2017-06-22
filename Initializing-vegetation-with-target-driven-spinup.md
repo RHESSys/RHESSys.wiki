@@ -50,7 +50,7 @@ Example:
 
 4. Separate worldfile that includes a spinup_default_ID (with the appropriate ID number) at the stratum level (under each line that defines the veg_parm_ID).
 
-5. Separate worldfile header that includes your spinup def file (and appropriate path)
+5. Separate worldfile header that includes your spin-up def file (and appropriate path)
 
 Example:
 
@@ -59,6 +59,6 @@ Example:
 When all patches have met their targets, or reached the maximum number of years, RHESSys will output a worldfile with the correct C and N stores for each patch. 
 
 ## Important notes:
-* When you are running in spinup mode, you should not include output_world_state in the tecfile, because this will output a worldfile that includes C and N stores assuming the entire basin was spun-up the full length of time. In spin-up mode, RHESSys will automatically output a world state that includes homogeneously aged patches.
+* When you are running in spin-up mode, you should not include output_world_state in the tecfile, because this will output a worldfile that includes C and N stores assuming the entire basin was spun up the full length of time. In spin-up mode, RHESSys will automatically output a world state that includes homogeneously aged patches.
 
-* On the command line, you must set your end date to be a full year longer than the max years defined in your def file (otherwise RHESSys won't output a world state, and you will have to redo your spinup run). 
+* On the command line, you must set your end date to be a full year longer than the max years defined in your def file (otherwise RHESSys won't output a world state, and you will have to redo your spin-up run). 
