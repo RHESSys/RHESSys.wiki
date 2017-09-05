@@ -8,7 +8,8 @@ RHESSys process models have been adapted from several pre-existing models. Speci
    *  TOPMODEL (Beven and Kirkby, 1979) is a quasi distributed model. TOPMODEL distributes hillslope soil moisture based on a distribution of a topographically defined wetness index.    
    * An explicit routing model is adapted from DHSVM (Wigmosta et al., 1994) which models saturated subsurface throughflow and overland flow via explicit connectivity. An important modification from the grid-based routing in DHSVM is the ability to route water between arbitrarily shaped surface elements. This allows greater flexibility in defining surface patches and varying shape and density of surface tessellation.    
 
-Associated with the RHESSys simulation are a number of interface programs which organize input data into the format required by the RHESSys simulation model. These include a standard GIS-based terrain partitioning program, r.watershed, and other basic GIS routines as part of the GRASS GIS system and two RHESSys specific programs:    
-GRASS2WORLD (derives landscape representation from GIS images)    
-CREATE_FLOWPATHS (establishes connectivity between spatial units)    
+Associated with the RHESSys simulation are a number of GRASS interface programs which organize input data into the format required by the RHESSys simulation model. These include a standard GIS-based terrain partitioning program, r.watershed, and other basic GIS routines as part of the GRASS GIS system and two RHESSys specific programs:    
+1. GRASS2WORLD (derives landscape representation from GIS images)    
+2. CREATE_FLOWPATHS (establishes connectivity between spatial units)    
+
 These programs include methods for partitioning a landscape into hydrologically distinct units, establishing the connectivity between the units and determining how input data should be assigned to the RHESSys framework.
