@@ -47,7 +47,7 @@ A generic template file would be layed out like so:
 
 
 
-###State Variables for each level of the hierarchy    
+### State Variables for each level of the hierarchy    
 (use scroll bar at bottom of table to see Stratum variables)    
     
 Basin Vars|	Hillslope Vars|	Zone Vars|	Patch Vars|	Stratum Vars|
@@ -107,7 +107,7 @@ n_basestations|	n_basestations|	slope|	a_area|	rain_stored|
 |||||n_basestations
 
 
-###Functions available for use in worldfile creation 
+### Functions available for use in worldfile creation 
    
 Name|	Parameters|	Description    
 |---------------|-----------------|---------------|
