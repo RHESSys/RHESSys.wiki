@@ -1,4 +1,4 @@
-####STATSGO2-soil data
+# STATSGO2-soil data
 
 Step 1: Get soil data    
 Download state data from here: [1]    
