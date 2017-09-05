@@ -1,4 +1,5 @@
 * [[Home]]
+* [[About RHESSys]]
 
 ## **What's New**
 * [[RHESSys6.0 new functionality]]
