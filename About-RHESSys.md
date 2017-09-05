@@ -4,7 +4,7 @@ RHESSys process models have been adapted from several pre-existing models. Speci
 
  * The MTN-Clim model (Running et al, 1987) uses topography and user supplied base station information to derive spatially variable climate variables such as radiation and to extrapolate input climate variables over topographically varying terrain.    
  * An ecophysiological model is adapted from BIOME-BGC (Running and Coughlan, 1988; Running and Hunt, 1993) to estimate carbon, water and potentially nitrogen fluxes from different canopy cover types.    
- * Distributed hydrologic models � The original RHESSys utilized a single approach, TOPMODEL, to model soil moisture redistribution and runoff production. We now include two approaches:    
+ * Distributed hydrologic models - The original RHESSys utilized a single approach, TOPMODEL, to model soil moisture redistribution and runoff production. We now include two approaches:    
    *  TOPMODEL (Beven and Kirkby, 1979) is a quasi distributed model. TOPMODEL distributes hillslope soil moisture based on a distribution of a topographically defined wetness index.    
    * An explicit routing model is adapted from DHSVM (Wigmosta et al., 1994) which models saturated subsurface throughflow and overland flow via explicit connectivity. An important modification from the grid-based routing in DHSVM is the ability to route water between arbitrarily shaped surface elements. This allows greater flexibility in defining surface patches and varying shape and density of surface tessellation.    
 
