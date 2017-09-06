@@ -1,28 +1,30 @@
-[Basin Hourly Output](#basin-hourly-output)
-[Basin Hourly Growth Output](#basin-hourly-growth-output)
-[Basin Daily Output](#basin-daily-output)
-[Basin Daily Growth Output](#basin-daily-growth-output)
-[Basin Monthly Output](#basin-monthly-output)
-[Basin Yearly Output](#basin-yearly-output)
-[Basin Yearly Growth Output](#basin-yearly-growth-output)
-[Hillslope Daily Output](#hillslope-daily-output)
-[Hillslope Daily Growth Output](#hillslope-daily-growth-output)
-[Hillslope Monthly Output](#hillslope-monthly-output)
-[Hillslope Yearly Output](#hillslope-yearly-output)
-[Zone Hourly Output](#zone-hourly-output)
-[Zone Daily Output](#zone-daily-output)
-[Zone Daily Growth Output](#zone-daily-growth-output)
-[Zone Monthly Output](#zone-monthly-output)
-[Patch Daily Output](#patch-daily-output)
-[Patch Daily Growth Output](#patch-daily-growth-output)
-[Patch Monthly Output](#patch-monthly-output)
-[Patch Yearly Output](#patch-yearly-output)
-[Patch Yearly Growth Output](#patch-yearly-growth-output)
-[Stratum Daily Output](#stratum-daily-output)
-[Stratum Daily Growth Output](#stratum-daily-growth-output)
-[Stratum Monthly Output](#stratum-monthly-output)
-[Stratum Yearly Output](#stratum-yearly-output)
-[Stratum Yearly Growth Output](#stratum-yearly-growth-output)
+[Generating R
+
+[Basin Hourly Output](#basin-hourly-output)    
+[Basin Hourly Growth Output](#basin-hourly-growth-output)    
+[Basin Daily Output](#basin-daily-output)    
+[Basin Daily Growth Output](#basin-daily-growth-output)    
+[Basin Monthly Output](#basin-monthly-output)    
+[Basin Yearly Output](#basin-yearly-output)    
+[Basin Yearly Growth Output](#basin-yearly-growth-output)    
+[Hillslope Daily Output](#hillslope-daily-output)    
+[Hillslope Daily Growth Output](#hillslope-daily-growth-output)    
+[Hillslope Monthly Output](#hillslope-monthly-output)    
+[Hillslope Yearly Output](#hillslope-yearly-output)    
+[Zone Hourly Output](#zone-hourly-output)    
+[Zone Daily Output](#zone-daily-output)    
+[Zone Daily Growth Output](#zone-daily-growth-output)    
+[Zone Monthly Output](#zone-monthly-output)    
+[Patch Daily Output](#patch-daily-output)    
+[Patch Daily Growth Output](#patch-daily-growth-output)    
+[Patch Monthly Output](#patch-monthly-output)    
+[Patch Yearly Output](#patch-yearly-output)    
+[Patch Yearly Growth Output](#patch-yearly-growth-output)    
+[Stratum Daily Output](#stratum-daily-output)    
+[Stratum Daily Growth Output](#stratum-daily-growth-output)    
+[Stratum Monthly Output](#stratum-monthly-output)    
+[Stratum Yearly Output](#stratum-yearly-output)    
+[Stratum Yearly Growth Output](#stratum-yearly-growth-output)    
 
 # Generating RHESSys output     
 TOGETHER, the TEC file events **+** RHESSys command line options determine the type of results that are written to the output files (temporally and spatially). 
@@ -98,7 +100,8 @@ To print output for a single spatial unit, you must give the full ID to that uni
 -p  1  321  1234  1234
     
 
-# Output Variables
+# Output Variables    
+The following tables contain the output file content description, the units, and the output header name (if different from the description). These tables reflect the output headings as of the most current release of a rhessys version. As a result, if you are running an older version of rhessys than the most current release, the headings in your result files may be in a slightly different order, as additional outputs may have been added after the version you are running was created.
 
 ## Basin Hourly Output 
    
