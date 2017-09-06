@@ -1,7 +1,16 @@
 ## TEC File Instructions and Format
 
-### Tecfile (Temporal Event Control File)    
-RHESSys is structured as an event driven simulation, where most of the process modeling occurs between events. The _tecfile_ tells RHESSys when certain events occur. An event may be: A) when to start or stop generating output for a specific temporal aggregation, or B) a redefinition of the state variables (i.e. removal of vegetation due to harvesting or fire), or C) redefinition of land use (i.e. in the event of development, inclusion of roads).  
+# Tecfile (Temporal Event Control File)    
+RHESSys is structured as an event driven simulation, where most of the process modeling occurs between events. RHESSys execution is based on a _Temporal Event Control_ or TEC file which must be specified on the command line as an input file. TEC events are used specify printing hourly, daily, monthly, yearly and state-of-the-world output options, redefinition of state variables, and redefinition of water flow routing. The TEC file, as its name may imply, is not used to specify the modeling of certain processes as events.
+
+Simulation Timing - RHESSys continues to simulate daily and hourly routines between the events specified in the TEC file. At present, RHESSys performs most of its processes at a daily time step with the exception of climate simulation. Radiation estimation routines execute at an hourly timestep and then are summed to give daily radiation values. All other routines execute at a daily time step. The structure exists, however, for other hourly, monthly or yearly routines to be incorporated in the future. At present, there is a set of routines which execute at the beginning of the day, a set of routines which execute hourly and another set which execute at the end of the day.
+
+RHESSys simulation begins on the command line start date and runs on a daily or hourly timestep (depending on the process being simulated) through the end date on the command line - and the TEC file events determine when something happens during the simulation (i.e. print out results). The simulation continues until the next TEC event (e.g. print daily output) and then executes the TEC command. Once finished with the TEC command, RHESSys simulation continues until reaching either another TEC event or the end date. If there are no events specified in the TEC file, the simulation simply proceeds from the start date to the end date specified on the command line. No events in the TEC file is not normal operation - if no print events are included in the TECfile, then results will not be printed to an output file. 
+
+Simulation of a particular set of routines (i.e. start of the day, hourly, and end of the day routines) is hierarchical. All world execution routines (e.g. _world_daily_I_ - start of the day) call subroutines in their child containers (e.g. _world_daily_I_ calls _basin_daily_I_ which calls _hillslope_daily_I_,...,etc.). Temporal events refer to events which initiate a change or new processes in the simulation sequence. Events currently implemented are shown in the table below. Numerous options can be specified and all options must be preceded by the date (year month day hour) on which the event needs to occur.
+
+
+The _tecfile_ tells RHESSys when certain events occur. An event may be: A) when to start or stop generating output for a specific temporal aggregation, or B) a redefinition of the state variables (i.e. removal of vegetation due to harvesting or fire), or C) redefinition of land use (i.e. in the event of development, inclusion of roads).  
    
 * Temporal events occur dynamically while a simulation is running    
 * Tells RHESSys when to print results to an output file (start and/or stop date)    
@@ -12,7 +21,7 @@ RHESSys is structured as an event driven simulation, where most of the process m
 TEC events are used to specify printing at an hourly, daily, monthly, or yearly timestep. The tecfile does not specify the level of processing or spatial aggregation for the output (i.e. average basin conditions, or the condition of a single hillslope, patch, or stratum). Spatial outputs are addressed with options on the RHESSys command line when you run a simulation. Rather, the tecfile tells RHESSys when something should occur (i.e. date to start printing out results or redefine the structure of something), and how often it should occur (i.e. daily or monthly).   
 
 
-The TEC file is just a text file of events created in a text editor. Events in the TEC file must be listed in order of execution. Only one event per line is allowed. The format for events in the TEC file is as follows: 
+The TEC file is simply a text file of events created in a text editor. Events in the TEC file must be listed in order of execution. Only one event per line is allowed. The format for events in the TEC file is as follows: 
 
 Tecfile formatting:
 1. The TEC file is created in a text editor 
@@ -28,27 +37,11 @@ When executing several printing events that start on the same day, the events mu
 	1979 10 1 3 print_monthly_on
 	2005 9 30 1 output_current_state
 
-By convention, all tecfiles should begin with the prefix tec followed by a user defined by name (i.e. pertaining to your project or task). A list of other TEC event options is available on the RHESSys website.
+By convention, all tecfiles should begin with the prefix tec followed by a user defined by name (i.e. pertaining to your project or task), for example: tec.spinup, tec.redef.    
 
-   
-Year Month Day Hour Event
 
-Example:    
-1981 1 1 1 print_daily_on    
-1982 4 2 1 output_current_state    
-1982 4 3 1 redefine_strata    
-1984 12 30 1 print_daily_off    
+### TEC Event Options    
 
-TEC File Description    
-RHESSys is structured as an event driven simulation, where most of the process modeling occurs between events. RHESSys execution is based on a temporal event control or TEC file which must be specified in the command line. These events are used specify printing hourly, daily, monthly, yearly and state output options, redefinition of strata and road construction. The TEC file, as its name may imply, is not used to specify the modelling of certain processes as events.
-
-RHESSys simulates daily and hourly routines between the events specified in the TEC file. At present, RHESSys performs most of its processes at a daily time step with the exception of climate simulation. Radiation estimation routines execute at an hourly timestep and then are summed to give daily radiation values. All other routines execute at a daily time step. The structure exists, however, for other hourly, monthly or yearly routines to be incorporated in the future. At present, there is a set of routines which execute at the beginning of the day, a set of routines which execute hourly and another set which execute at the end of the day.
-
-RHESSys simulation begins at the start date and runs on a daily or hourly timestep (depending on the process being simulated). The simulation continues until a the next TEC event (e.g. print daily output) and then executes the TEC command. Once finished with the TEC command, RHESSys simulation continues until reaching either another TEC event or the end date. If there are no events specified in the TEC file, the simulation simply proceeds from the start date to the end date specified in the worldfile. No events in the TEC file is not normal operation. 
-
-Simulation of a particular set of routines (i.e. start of the day, hourly and end of the day routines) is hierarchical. All world execution routines (e.g. world_daily_I - start of the day) call subroutines in their child containers (e.g. world_daily_I calls basin_daily_I which calls hillslope_daily_I,...,etc.) Temporal events refer to events which initiate a change or new processes in the simulation sequence. Events currently implemented are shown in Table 7 below. Numerous options can be specified and all options must be preceeded by the date (year month day hour) on which the event needs to occur.
-
-####TEC Event Options    
 |TEC Event|	Description
 |-------------------|-------------------------------|
 print_daily_on|	Begin daily printing for regular or custom output
@@ -72,9 +65,9 @@ redefine_strata	|Redefinition of strata (e.g. needed logging event)
 output_current_state|	Outputs current state in worldfile format
 
 
-####Important Notes    
+#### Important Notes    
 The tec_file should not contain any blank lines. This will interfere with the parsing of the file and a run-time error may occur. Please make sure there are no blank lines, especially those at the end of the file.
-print_?_on and print_?_off control the flow of output in RHESSys. They will cause RHESSys to print data to the output files for specific levels in the hierarchy as chosen on the command line. These print options also control the temporal level of output data aggregation. That is, print_yearly_on will start the printing of yearly accumulated data.
+print_X_on and print_X_off control the flow of output in RHESSys. They will cause RHESSys to print data to the output files for specific levels in the hierarchy as chosen on the command line. These print options also control the temporal level of output data aggregation. That is, print_yearly_on will start the printing of yearly accumulated data.
 
 roads_on switches on routing of subsurface throughflow and overland flow via the road network. Prior to roads_on, roads are ignored in flow routing. Flow routing uses a flow_table to determine the pattern of flow across the landscape. Roads can potentially alter this pattern. When a road_on command is given; RHESSys reads in a new flow_table with a specific name. The name of the new "roads_on" flow_table must be the flow_table name that was specified on the command line appended by the date of the road event using the following format:
 
