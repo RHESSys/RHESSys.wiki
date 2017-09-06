@@ -1,17 +1,19 @@
-Definition files (also sometimes referred to as default files) can be thought of as parameters describing typical soil, vegetation, and land use characteristics. The specific definition files that will be used, and the values used for each variable within those definition files will vary depending on the project at hand.
+Definition files (also sometimes referred to as default files) can be thought of as parameters describing typical soil, vegetation, and land use characteristics. The specific definition files that will be used, and the values used for each variable within those definition files, will vary depending on the project at hand.
 
-As of RHESSys version 5.16, all definition file parameter values will be read in and set by the precise parameter name labeling the value (as defined within RHESSys code), rather than by an expected order. In versions of the code prior to 5.16, RHESSys expects definition file parameter values to be listed in a specific order within the definition files, i.e. in soil def files, the value listed on the first line would correspond to the parameter patch_default_ID, the value listed on the second line would correspond to the parameter theta_psi_curve, etc…, regardless of the accuracy of the parameter name that labels that value. 
+As of RHESSys version 5.16, all parameter values included in a definition file will be read in and set by the precise parameter name labeling the value (as defined within RHESSys code), rather than by an expected order. In versions of the code prior to 5.16, RHESSys expects all definition file parameter values to be listed in the definition files, and they must be in a specific order, i.e. in soil def files, the value listed on the first line would correspond to the parameter _patch_default_ID_, the value listed on the second line would correspond to the parameter _theta_psi_curve_, etc…, regardless of the accuracy of the parameter name that labels that value. 
 
-In RHESSys code after version 5.16 - the _label_ attached to a value, rather than the _order_ in which it occurs, is used to define the definition file parameter value. Therefore, inaccurate/misspelled parameter names in a definition file will be ignored by RHESSys code, and the default value set in the code will automatically be used for the mislabeled parameter.    
+In RHESSys code after version 5.16 - the _label_ attached to a value, rather than the _order_ in which it occurs, is used to define the definition file parameter value. Therefore, inaccurate/misspelled parameter names in a definition file will be ignored by RHESSys code, and the default value set in the code will automatically be used for the mislabeled parameter.  
 
 For example, the default vegetation parameter values within the code are set to an evergreen (conifer) vegetation type. The default value set in the code for the _direct radiation absorption coefficient_ (K_absorptance) parameter found within the vegetation definition file is 0.80. However, if you are running your model with a vegetation type of grass - you want the model to run with a K_absorptance value of 0.65. If the parameter name in your grass definition file for the _direct radiation absorption coefficient_ is not included or misspelled (i.e. K_apsorbtance rather than the correct spelling of K_absorptance - as has often found to be the case!), then the conifer tree default value for K_absorptance of 0.80 will be used rather than the 0.65 you want for grass.    
 
 The default values defined in the code for each definition file parameter are listed below (note: within the RHESSys code - _vegetation_ default values are set to those for a _conifer_, _soil_ default values are set to those for the soil type _sandyloam_, _land use_ default values are set to _non-developed_, and _hillslope/zone_ default values are set to _general/standard_ values.) 
 
+
+
 ### Zones    
 
-Variable Name|	Description|	Units
-|--------------|----------------------------|-----------|
+Variable Name|	Description|	Units| Default Value    
+|-------|----------------------------|-----------|----------|
 zone_default_ID| Identifier used by zone objects to indicate their zone definition files| unique value for each default file    
 atm_trans_lapse_rate|	Lapse rate of atmospheric transmissivity with elevation|	1/metre    
 dewpoint_lapse_rate|	Lapse rate of dewpoint with elevation|	º C /metre
@@ -30,7 +32,9 @@ lapse_rate_tmin**|	Minimum temperature lapse rate with elevation (defaults to la
 lapse_rate_tmax**|	Maximum temperature lapse rate with elevation (defaults to lapse rate)|	º C/meter      
 ** optional parameters - if not included then default value set in code is used
 
-##Soils
+
+
+### Soils
 
 Variable Name| Description|Units    
 ----------------|----------------------------------|---------------    
@@ -63,7 +67,9 @@ clay|	Fraction of the soil that is clay, where sand + clay + silt must equal 1|	
 silt|	Fraction of the soil that is silt, where sand + clay + silt must equal 1|	range (0 - 1)
 sat_to_gw_coeff| the amount of water moving from the saturated store to the groundwater store; bypasses roots|%
 
-##Landuse    
+
+
+### Landuse    
 
 Variable Name| Description|Units    
 ----------------|----------------------------------|--------------- 
@@ -75,7 +81,10 @@ septic_NO3_load|	Septic tank NO3 load|	kg/m2/year
 septic_water_load|	Septic tank water load|	m/m2/year
 detention_store_size|	Detention pond storage size|
 
-##Canopy Strata    
+
+
+
+### Canopy Strata    
 
 Variable Name| Description|Units    
 ----------------|----------------------------------|---------------
