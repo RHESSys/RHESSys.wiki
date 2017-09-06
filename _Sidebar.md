@@ -27,7 +27,7 @@
 * [[Worldfile|worldfile]]
 * [[Flowtable|flowtable]]
 * [[TEC file|temporal-event-control-file-(TEC-file)]]
-* [[Definition Files|definition-files]]
+* [[Parameter Definition Files|definition-files]]
 * [[Climate Files|climate-inputs]]
 
 ## **Using RHESSys**
