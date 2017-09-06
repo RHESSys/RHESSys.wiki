@@ -1,28 +1,35 @@
-# Output and Run-time options    
-TOGETHER, the TEC file and options on the RHESSys command line determine what results are written to the output files (temporally and spatially).       
-TEC file – determines the TIMING of output    
-RHESSys command line options – determine the SPATIAL scale of output     
-   	    -b = basin output    
-	    -g = growth output    
-	    -h = hillslope output    
-	    -z = zone output    
-	    -p = patch output    
-	    -c = stratum output 
+# Generating RHESSys output     
+TOGETHER, the TEC file events **+** RHESSys command line options determine the type of results that are written to the output files (temporally and spatially). 
 
-Output files for each of the four TEMPORAL levels will **always** be built and written to the output directory.    
-Temporal output file extensions:        
-.hourly    
-.daily    
-.monthly    
-.yearly    
+TEC file events – determine the timing of output, TEMPORAL data aggregation   
+RHESSys command line options – determine the SPATIAL scale of output
 
-However, result data will not be written to a temporal output file unless it is specified in the TEC file. For example, if only print_daily_on is included in the TEC file, only the .daily file will have results written to it, and the .hourly, .monthly, and .yearly files will be empty.
+Combinations of temporal print events and spatial run options produce different output variables (i.e. basin daily growth output variables are very different from monthly patch output variables).    
 
-Additionally, SPATIAL level output files will only be constructed when the corresponding command line option is included on the RHESSys command line (basin, hill, zone, patch, stratum, and growth output is also available for a number of the spatial/temporal combinations). If only the -b command line option is included on the command line, then only the basin output files will be built.
+RHESSys has more than 100 state variables that can be looked at. Different RHESSys command line options in combination with different printing TEC events (tecfile) produce output files with specific variables aggregated to specific spatial/temporal scales.  Be sure to consider what type of output you are interested in, as each combination of tecfile and command line options will output different variables. 
+
+Output files for each of the four TEMPORAL levels will **always** be built and written to the output directory (however, if no event for a temporal level is included in the tecfile, then no results will be written to the output file for that level - it will essentially be a 'dummy' file (i.e. if only daily is requested, then hourly/monthly/yearly will be empty).    
+
+Temporal output file extensions: 
+       
+     .hourly    
+     .daily    
+     .monthly    
+     .yearly 
+
+Command line options determine the SPATIAL scale of output. Spatial level output files will only be constructed when the corresponding command line option is included on the RHESSys command line (i.e. if only the –b command line option is included, then only basin output files will be built). 
+Spatial level of output:
+    
+    basin output    
+    growth output    
+    hillslope output    
+    zone output    
+    patch output    
+    stratum output    
+
 
 **Example:**    
-TEC events print_daily_on & print_daily_growth_on are included in the tecfile.    
-Options -b & -g are included on the RHESSys command line.   
+If TEC events _print_daily_on_ & _print_daily_growth_on_ are included in the _tecfile_ AND command line options -b & -g are included on the RHESSys command line, then the result will be:   
  
 Output files constructed | Data written
 |-------------------------|--------------|    
@@ -35,21 +42,17 @@ Prefix_grow_basin.daily|Results
 Prefix_grow_basin.monthly|empty
 Prefix_grow_basin.yearly|empty   
 
-(Output files for each definition file used as input are also constructed.)
-
-To see what variables are associated with each spatial/temporal output file:    
-http://fiesta.bren.ucsb.edu/~rhessys/appendices/appendix_c_output/appendixc.html    
-
 Maintenance is suggested on a regular basis to eliminate empty files (the output directory can get very crowded!)
 
-Suggestion for organizing output automatically    
-In the RHESSys command line script file, include commands to automatically delete empty files (ie. if only daily output is being written to the out directory, include the following commands:    
+Suggestion for organizing output automatically
+In the RHESSys command line script file, include commands to automatically delete files that no data will be written to (ie. if only daily output is being written to the out directory, include the following commands:
 
     rm ../out/*hourly    
     rm ../out/*monthly    
-    rm ../out/*yearly    
+    rm ../out/*yearly  
 
-Output files are constructed for each definition parameter file used as input. So if you have one basin def file, one hillslope def file, one zone def file, two landuse def files, three different soil def files and seven different vegetation def files as input - then fifteen different output parameter files will be constructed. Each of these will output parameter values that were used in the simulation, which is wonderful for documentation/records - but can over populate the output directory.    
+Output files are also constructed for each parameter definition file used as input. So - if you have one basin.def file, one hillslope.def file, one zone.def file, two landuse.def files, three different soil.def files and seven different vegetation.def files as input - then fifteen different output parameter files will be constructed. Each of these will output the parameter values that were used in the simulation, which is wonderful for documentation/records - but can over populate the output directory.    
+
 One way to manage these files is to include commands in the RHESSys command line script file that automatically write all of this data to just one file rather than fifteen separate files.    
 To write all parameter data to one file, include the following commands:    
 
@@ -57,6 +60,22 @@ To write all parameter data to one file, include the following commands:
     rm ../out/output_prefix*params        
     (where output_prefix is the prefix name you assigned to the output with the -pre command line option)
 
+Note: There are typically many spatial units in a landscape representation. Printing out data for every variable for every spatial unit on a daily basis over the course of many years would create very large output files - for example: printing results for the a watershed composed of 100,000 patches 
+
+Therefore, it may be best to: 
+* determine a particular time period you want to look at results for - either 1 day or 1 month - when requesting output for a finer spatial level output (i.e. patch), or 
+* request output for only a particular spatial unit 
+For example, if you want to look at the spatial distribution of spring and summer soil moisture, you may want to print all patch output just for the months of April and August. Or, you can print out results for just a single spatial unit, i.e. a single patch, for every day over a longer period of time. 
+
+To print output for a single spatial unit, you must give the full ID to that unit, which includes the ID’s for the parent containers it resides in. For example, if you want to print results for a single patch – you must give its patch ID as well as the ID’s for the zone, hillslope and basin it resides in, with the format: basinID hillID zoneID patchID.
+-p  1  321  1234  1234
+    
+
+
+
+
+
+# Output Variables
 
 ## Basin Hourly Output 
    
@@ -346,9 +365,86 @@ month year basinID hillID zoneID precip K_direct K_diffuse tmax tmin
 
 ## Patch Daily Output 
    
-RHESSys Output Abbreviation|Description|Units     
-|--------------|----------------|-------------|
-day month year basinID hillID zoneID patchID rain_thr detention_store sat_def_z sat_def rz_storage potential_rz_store rz_field_capacity rz_wilting_point unsat_stor rz_drainage unsat_drain sublimation return evap evap_surface soil_evap snow snow_melt trans_sat trans_unsat Qin Qout psn root_zone.S root.depth litter.rain_stor litter.S area pet lai baseflow streamflow pcp recharge Kdowndirpch Kdowndiffpch Kupdirpch Kupdifpch Luppch Kdowndirsubcan Kdowndifsubcan Ldownsubcan Kstarcan Kstardirsno Kstardiffsno Lstarcanopy Lstarsnow Lstarsoil wind windsnow windzone ga gasnow trans_reduc_perc pch_field_cap overland_flow height ustar snow_albedo Kstarsoil Kdowndirsurf Kdowndifsurf exfil_unsat snow_Rnet snow_QLE snow_QH snow_Qrain snow_Qmelt LEcanopy SED snow_age
+Column|RHESSys Output Abbreviation|Description|Units     
+|----|--------------|----------------|-------------|
+1|day 
+2|month 
+3|year 
+4|basinID 
+5|hillID 
+6|zoneID 
+7|patchID 
+8|rain_thr 
+9|detention_store 
+10|sat_def_z 
+11|sat_def 
+12|rz_storage 
+13|potential_rz_store 
+14|rz_field_capacity 
+15|rz_wilting_point 
+16|unsat_stor 
+17|rz_drainage 
+18|unsat_drain 
+19|sublimation 
+20|return 
+21|evap 
+22|evap_surface 
+23|soil_evap 
+24|snow 
+25|snow_melt 
+26|trans_sat 
+27|trans_unsat 
+28|Qin 
+29|Qout 
+30|psn 
+31|root_zone.S 
+32|root.depth 
+33|litter.rain_stor 
+34|litter.S 
+35|area 
+36|pet 
+37|lai 
+38|baseflow 
+39|streamflow 
+40|pcp 
+41|recharge 
+42|Kdowndirpch 
+43|Kdowndiffpch 
+44|Kupdirpch 
+45|Kupdifpch 
+46|Luppch 
+47|Kdowndirsubcan 
+48|Kdowndifsubcan 
+49|Ldownsubcan 
+50|Kstarcan 
+51|Kstardirsno 
+52|Kstardiffsno 
+53|Lstarcanopy 
+54|Lstarsnow 
+55|Lstarsoil 
+56|wind 
+57|windsnow 
+58|windzone 
+59|ga 
+60|gasnow 
+61|trans_reduc_perc 
+62|pch_field_cap 
+63|overland_flow 
+64|height 
+65|ustar 
+66|snow_albedo 
+67|Kstarsoil 
+68|Kdowndirsurf 
+69|Kdowndifsurf 
+70|exfil_unsat 
+71|snow_Rnet 
+72|snow_QLE 
+73|snow_QH 
+74|snow_Qrain 
+75|snow_Qmelt 
+76|LEcanopy 
+77|SED 
+78|snow_age
 
 ## Patch Daily Growth Output 
    
