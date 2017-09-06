@@ -1,30 +1,32 @@
-[Generating R
-
-[Basin Hourly Output](#basin-hourly-output)    
-[Basin Hourly Growth Output](#basin-hourly-growth-output)    
-[Basin Daily Output](#basin-daily-output)    
-[Basin Daily Growth Output](#basin-daily-growth-output)    
-[Basin Monthly Output](#basin-monthly-output)    
-[Basin Yearly Output](#basin-yearly-output)    
-[Basin Yearly Growth Output](#basin-yearly-growth-output)    
-[Hillslope Daily Output](#hillslope-daily-output)    
-[Hillslope Daily Growth Output](#hillslope-daily-growth-output)    
-[Hillslope Monthly Output](#hillslope-monthly-output)    
-[Hillslope Yearly Output](#hillslope-yearly-output)    
-[Zone Hourly Output](#zone-hourly-output)    
-[Zone Daily Output](#zone-daily-output)    
-[Zone Daily Growth Output](#zone-daily-growth-output)    
-[Zone Monthly Output](#zone-monthly-output)    
-[Patch Daily Output](#patch-daily-output)    
-[Patch Daily Growth Output](#patch-daily-growth-output)    
-[Patch Monthly Output](#patch-monthly-output)    
-[Patch Yearly Output](#patch-yearly-output)    
-[Patch Yearly Growth Output](#patch-yearly-growth-output)    
-[Stratum Daily Output](#stratum-daily-output)    
-[Stratum Daily Growth Output](#stratum-daily-growth-output)    
-[Stratum Monthly Output](#stratum-monthly-output)    
-[Stratum Yearly Output](#stratum-yearly-output)    
-[Stratum Yearly Growth Output](#stratum-yearly-growth-output)    
+1. [Generating RHESSys Output](#generating-rhessys-output)    
+2. [Output File Maintenance](#output-file-maintenance)    
+3. [Output Design](#output-design)    
+4. [Output Variables](#output-variables)
+* [Basin Hourly Output](#basin-hourly-output)    
+* [Basin Hourly Growth Output](#basin-hourly-growth-output)    
+* [Basin Daily Output](#basin-daily-output)    
+* [Basin Daily Growth Output](#basin-daily-growth-output)    
+* [Basin Monthly Output](#basin-monthly-output)    
+* [Basin Yearly Output](#basin-yearly-output)    
+* [Basin Yearly Growth Output](#basin-yearly-growth-output)    
+* [Hillslope Daily Output](#hillslope-daily-output)    
+* [Hillslope Daily Growth Output](#hillslope-daily-growth-output)    
+* [Hillslope Monthly Output](#hillslope-monthly-output)    
+* [Hillslope Yearly Output](#hillslope-yearly-output)    
+* [Zone Hourly Output](#zone-hourly-output)    
+* [Zone Daily Output](#zone-daily-output)    
+* [Zone Daily Growth Output](#zone-daily-growth-output)    
+* [Zone Monthly Output](#zone-monthly-output)    
+* [Patch Daily Output](#patch-daily-output)    
+* [Patch Daily Growth Output](#patch-daily-growth-output)    
+* [Patch Monthly Output](#patch-monthly-output)    
+* [Patch Yearly Output](#patch-yearly-output)    
+* [Patch Yearly Growth Output](#patch-yearly-growth-output)    
+* [Stratum Daily Output](#stratum-daily-output)    
+* [Stratum Daily Growth Output](#stratum-daily-growth-output)    
+* [Stratum Monthly Output](#stratum-monthly-output)    
+* [Stratum Yearly Output](#stratum-yearly-output)    
+* [Stratum Yearly Growth Output](#stratum-yearly-growth-output)    
 
 # Generating RHESSys output     
 TOGETHER, the TEC file events **+** RHESSys command line options determine the type of results that are written to the output files (temporally and spatially). 
@@ -70,6 +72,7 @@ Prefix_grow_basin.daily|Results
 Prefix_grow_basin.monthly|empty
 Prefix_grow_basin.yearly|empty   
 
+# Output File Maintenance    
 Maintenance is suggested on a regular basis to eliminate empty files (the output directory can get very crowded!)
 
 Suggestion for organizing output automatically
@@ -88,7 +91,8 @@ To write all parameter data to one file, include the following commands:
     rm ../out/output_prefix*params        
     (where output_prefix is the prefix name you assigned to the output with the -pre command line option)
 
-Note: There are typically many spatial units in a landscape representation. Printing out data for every variable for every spatial unit on a daily basis over the course of many years would create very large output files. For example: printing results for all patches for a watershed composed of 100,000 patch units for every day over 20 years would result in a massive amount of output data: the patch.daily output file contains 78 variables, so 78 variables would be output for each of one the 100,000 patches for each day over 20 years (7300 days) = each patch alone would have 569,400 instances of output over the course of 20 years. 
+# Output Design    
+There are typically many spatial units in a landscape representation. Printing out data for every variable for every spatial unit on a daily basis over the course of many years would create very large output files. For example: printing results for all patches for a watershed composed of 100,000 patch units for every day over 20 years would result in a massive amount of output data: the patch.daily output file contains 78 variables, so 78 variables would be output for each of one the 100,000 patches for each day over 20 years (7300 days) = each patch alone would have 569,400 instances of output over the course of 20 years. 
 
 Therefore, it may be best to: 
 * determine a particular time period for which you want to look at results - maybe just a single day or particular days, or  monthly rather than daily - when requesting output for a finer spatial level output (i.e. zone/patch/stratum), or 
