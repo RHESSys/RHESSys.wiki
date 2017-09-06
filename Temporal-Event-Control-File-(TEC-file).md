@@ -1,6 +1,35 @@
-###Tec File Instructions and Format
+## TEC File Instructions and Format
 
-The TEC file is created in a text editor such as Notepad (NT) or VI (UNIX). Events in the TEC file must be listed in order of execution. Only one event per line is allowed. The format for events in the TEC file is as follows: 
+### Tecfile (Temporal Event Control File)    
+RHESSys is structured as an event driven simulation, where most of the process modeling occurs between events. The _tecfile_ tells RHESSys when certain events occur. An event may be: A) when to start or stop generating output for a specific temporal aggregation, or B) a redefinition of the state variables (i.e. removal of vegetation due to harvesting or fire), or C) redefinition of land use (i.e. in the event of development, inclusion of roads).  
+   
+* Temporal events occur dynamically while a simulation is running    
+* Tells RHESSys when to print results to an output file (start and/or stop date)    
+* Used to redefine the worldfile: dynamic disturbances, changing state variables at a specific point in the simulations (e.g. reduction of carbon stores to simulate fire)    
+* Used to output conditions of all state variables at any given point of the simulation (used to spin model up for use in subsequent simulations)    
+* Can be used to redefine the flowtable: changing drainage topology, use to simulate road, sewer network construction 
+
+TEC events are used to specify printing at an hourly, daily, monthly, or yearly timestep. The tecfile does not specify the level of processing or spatial aggregation for the output (i.e. average basin conditions, or the condition of a single hillslope, patch, or stratum). Spatial outputs are addressed with options on the RHESSys command line when you run a simulation. Rather, the tecfile tells RHESSys when something should occur (i.e. date to start printing out results or redefine the structure of something), and how often it should occur (i.e. daily or monthly).   
+
+
+The TEC file is just a text file of events created in a text editor. Events in the TEC file must be listed in order of execution. Only one event per line is allowed. The format for events in the TEC file is as follows: 
+
+Tecfile formatting:
+1. The TEC file is created in a text editor 
+2. Events must be listed in order of execution
+3. Only one event per line is allowed, no blank lines are allowed
+4. The format for events in the TEC file is as follows:
+		Year Month Day Hour Printing_event
+
+When executing several printing events that start on the same day, the events must be sequential. Two events cannot be scheduled to happen at the same time. Therefore, if you have two printing events scheduled on the same day, make the first printing event start on hour 1, the second on hour 2, etc..., for example:
+
+	1979 10 1 1 print_daily_on
+	1979 10 1 2 print_daily_growth_on
+	1979 10 1 3 print_monthly_on
+	2005 9 30 1 output_current_state
+
+By convention, all tecfiles should begin with the prefix tec followed by a user defined by name (i.e. pertaining to your project or task). A list of other TEC event options is available on the RHESSys website.
+
    
 Year Month Day Hour Event
 
