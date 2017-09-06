@@ -130,24 +130,24 @@ day
 month 
 year 
 basinID 
-pot_surface_infil 
-sat_def_z 
-sat_def 
-rz_stor 
-unsat_stor 
-rz_drainage 
-unsat_drainage 
-subsur2stream_flow 
-sur2stream_flow 
-streamflow 
-gw.Qout 
-gw.storage 
-detention_store 
-%sat_area 
-litter_store 
-canopy_store 
-precip 
-routedstreamflow
+pot_surface_infil | Rain Throughfall | mm
+sat_def_z | Saturation deficit with depth | mm of depth
+sat_def | Saturation Deficit - volume | mm of water
+rz_stor | Rooting Zone Storage | mm of water
+unsat_stor | Unsaturated Storage | mm
+rz_drainage | Rooting Zone Drainage | mm
+unsat_drainage | Unsaturated Drainage | mm
+subsur2stream_flow |  |
+sur2stream_flow |  |
+streamflow | Total Stream Outflow | mm
+gw.Qout | Groundwater Output | mm
+gw.storage | Groundwater Store |mm
+detention_store | Detention Store | mm
+%sat_area | Percent Saturated Area | m2/m2
+litter_store | Litter Store | m2/m2
+canopy_store | Canopy Store | m2/m2
+precip | Precipitation | mm
+routedstreamflow | |
 
 [Back to top](#output-options)    
 
@@ -160,7 +160,7 @@ day
 month 
 year 
 basinID 
-gwNO3 
+gwNO3 | Groundwater Nitrate | 
 gwNH4 
 gwDON 
 gwDOC 
