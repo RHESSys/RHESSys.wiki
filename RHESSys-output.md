@@ -105,8 +105,16 @@ Therefore, it may be best to:
  
 For example, if you want to look at the spatial distribution of spring and summer soil moisture, you may want to print all patch output just for the months of April and August. Or, you can print out results for just a single spatial unit, i.e. a single patch, for every day over a longer period of time. 
 
-To print output for a single spatial unit, you must give the full ID to that unit, which includes the ID’s for the parent containers it resides in. For example, if you want to print results for a single patch – you must give its patch ID as well as the ID’s for the zone, hillslope and basin it resides in, with the format: basinID hillID zoneID patchID.
--p  1  321  1234  1234
+To print output for a single spatial unit, you must give the full ID to that unit, which includes the ID’s for the parent containers it resides in. For example, if you want to print results for a single patch – you must give its patch ID as well as the ID’s for the zone, hillslope and basin it resides in after the patch command line option _-p_, with the format:    
+-p 1 321 1234 1234        
+    
+command line option|basinID|hillID|zoneID|patchID 
+|----|----|----|----|----|   
+-p | 1 | 321 | 1234 | 1234
+    
+Where patch 1234 resides within zone 1234,    
+zone 1234 resides within hillslope 321,    
+hillslope 321 resides within basin 1
 
 [Back to top](#output-options)     
 
