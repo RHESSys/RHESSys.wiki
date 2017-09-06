@@ -160,20 +160,20 @@ day
 month 
 year 
 basinID 
-gwNO3 | Groundwater Nitrate | 
-gwNH4 
-gwDON 
-gwDOC 
-streamflow_NO3 
-streamflow_NH4 
-streamflow_DON 
-streamflow_DOC 
-gwNO3out 
-gwNH4out 
-gwDONout 
-gwDOCout 
-StreamNO3_from_surface 
-StreamNO3_from_sub    
+gwNO3 | Groundwater Nitrate Store | mm
+gwNH4 | Groundwater Ammonium Store | mm
+gwDON | Groundwater Dissolved Organic Nitrogen | 
+gwDOC | Groundwater Dissolved Organic Carbon | 
+streamflow_NO3 | Streamflow Nitrate | gN/m2/day
+streamflow_NH4 | Streamflow Ammonium | gN/m2/day
+streamflow_DON | Streamflow Dissolved Organic Nitrogen | 
+streamflow_DOC | Streamflow Dissolved Organic Carbon | 
+gwNO3out | Groundwater Nitrate Export |
+gwNH4out | Groundwater Ammonium Export | 
+gwDONout | Groundwater Dissolved Organic Nitrogen Loss |
+gwDOCout | Groundwater Dissolved Organic Carbon Loss
+StreamNO3_from_surface |  |
+StreamNO3_from_sub  |  |  
 
 [Back to top](#output-options) 
 
@@ -314,17 +314,17 @@ RHESSys Output Abbreviation|Description|Units
 month 
 year 
 basinID 
-streamflow 
-streamflow_NO3 
-denitrif 
-DOC 
-DON 
-et 
-psn 
-lai 
-nitrif 
-mineralized 
-uptake
+streamflow | Total Stream Outflow | mm 
+streamflow_NO3 | Nitrate to Stream | gN/m2
+denitrif | Denitrification | gN/m2
+DOC | Dissolved Organic Carbon Loss | gC/m2
+DON | Dissolved Organic Nitrogen Loss | gN/m2
+et | Evapotranspiration | mm/m2
+psn | Net Photosythesis | gC/m2
+lai | Leaf Area Index | m2/m2
+nitrif | Nitrification | gN/m2
+mineralized | Mineralized Nitrate | gN/m2
+uptake | Vegetation Nitrogen Uptake | gN/m2
 
 [Back to top](#output-options)   
 
@@ -334,7 +334,7 @@ RHESSys Output Abbreviation|Description|Units
 |--------------|----------------|-------------|
 year 
 basinID 
-streamflow 
+streamflow | Total Stream Outflow | mm
 streamflow_NO3 
 denitrif 
 DOC 
