@@ -57,4 +57,7 @@ To write all parameter data to one file, include the following commands:
     rm ../out/output_prefix*params        
     (where output_prefix is the prefix name you assigned to the output with the -pre command line option)
 
+Basin Daily Output
+RHESSys Output Abbreviation|
+
    
