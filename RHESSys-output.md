@@ -1,3 +1,5 @@
+# Output Options    
+
 1. [Generating RHESSys Output](#generating-rhessys-output)    
 2. [Output File Maintenance](#output-file-maintenance)    
 3. [Output Design](#output-design)    
@@ -72,6 +74,8 @@ Prefix_grow_basin.daily|Results
 Prefix_grow_basin.monthly|empty
 Prefix_grow_basin.yearly|empty   
 
+[Back to top](#output-options)    
+
 # Output File Maintenance    
 Maintenance is suggested on a regular basis to eliminate empty files (the output directory can get very crowded!)
 
@@ -91,6 +95,7 @@ To write all parameter data to one file, include the following commands:
     rm ../out/output_prefix*params        
     (where output_prefix is the prefix name you assigned to the output with the -pre command line option)
 
+[Back to top](#output-options) 
 # Output Design    
 There are typically many spatial units in a landscape representation. Printing out data for every variable for every spatial unit on a daily basis over the course of many years would create very large output files. For example: printing results for all patches for a watershed composed of 100,000 patch units for every day over 20 years would result in a massive amount of output data: the patch.daily output file contains 78 variables, so 78 variables would be output for each of one the 100,000 patches for each day over 20 years (7300 days) = each patch alone would have 569,400 instances of output over the course of 20 years. 
 
@@ -102,7 +107,8 @@ For example, if you want to look at the spatial distribution of spring and summe
 
 To print output for a single spatial unit, you must give the full ID to that unit, which includes the ID’s for the parent containers it resides in. For example, if you want to print results for a single patch – you must give its patch ID as well as the ID’s for the zone, hillslope and basin it resides in, with the format: basinID hillID zoneID patchID.
 -p  1  321  1234  1234
-    
+
+[Back to top](#output-options)     
 
 # Output Variables    
 The following tables contain the output file content description, the units, and the output header name (if different from the description). These tables reflect the output headings as of the most current release of a rhessys version. As a result, if you are running an older version of rhessys than the most current release, the headings in your result files may be in a slightly different order, as additional outputs may have been added after the version you are running was created.
@@ -135,6 +141,8 @@ canopy_store
 precip 
 routedstreamflow
 
+[Back to top](#output-options)    
+
 ## Basin Hourly Growth Output 
    
 RHESSys Output Abbreviation|Description|Units     
@@ -157,8 +165,9 @@ gwNH4out
 gwDONout 
 gwDOCout 
 StreamNO3_from_surface 
-StreamNO3_from_sub
+StreamNO3_from_sub    
 
+[Back to top](#output-options) 
 
 ## Basin Daily Output 
    
@@ -238,6 +247,7 @@ Lstar_strat
 canopydrip 
 ga
 
+[Back to top](#output-options) 
 
 ## Basin Daily Growth Output 
    
@@ -285,8 +295,9 @@ grazingC
 StreamNO3_from_surface 
 StreamNO3_from_sub 
 N_dep 
-fertilizer_store   
+fertilizer_store  
 
+[Back to top](#output-options) 
 
 ## Basin Monthly Output 
    
@@ -307,6 +318,7 @@ nitrif
 mineralized 
 uptake
 
+[Back to top](#output-options)   
 
 ## Basin Yearly Output 
    
@@ -328,6 +340,8 @@ uptake
 num_thresh 
 pet
 
+[Back to top](#output-options)   
+
 ## Basin Yearly Growth Output 
    
 RHESSys Output Abbreviation|Description|Units     
@@ -343,11 +357,15 @@ denitrif
 root_depth 
 mortf
 
+[Back to top](#output-options) 
+
 ## Hillslope Daily Output 
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
 day month year basinID hillID rain_thr snow_thr sat_def_z sat_def unsat_stor unsat_drain cap evap snow trans baseflow return streamflow psn lai gw.Qout gw.storage area
+
+[Back to top](#output-options) 
 
 ## Hillslope Daily Growth Output 
    
@@ -355,17 +373,24 @@ RHESSys Output Abbreviation|Description|Units
 |--------------|----------------|-------------|
 day month year basinID lai gpsn plant_resp soil_resp nitrate sminn surfaceN plantc plantn cpool npool litrc litrn soilc soiln gwNO3 gwNH4 gwDON gwDOC streamflow_NO3 streamflow_NH4 streamflow_DON streamflow_DOC gwNO3out gwNH4out gwDONout gwDOCout denitrif nitrif DOC DON root_depth nfix nuptake grazingC StreamNO3_from_surface StreamNO3_from_sub
 
+[Back to top](#output-options) 
+
 ## Hillslope Monthly Output 
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
 month year basinID hillslopeID streamflow streamflow_NO3 snowpack denitrif DOC DON et psn lai nitrif mineralized uptake area
 
+[Back to top](#output-options) 
+
 ## Hillslope Yearly Output 
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
 year basinID hillslopeID streamflow streamflow_NO3 denitrif DOC DON et psn lai nitrif mineralized uptake area
+
+
+[Back to top](#output-options) 
 
 ## Zone Hourly Output 
    
@@ -374,11 +399,16 @@ RHESSys Output Abbreviation|Description|Units
 day month year hour basinID hillID ID rain snow tday tavg vpd Kdown_direct Kdown_diffuse PAR_direct PAR_diffuse
 
 
+[Back to top](#output-options) 
+
 ## Zone Daily Output 
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
 day month year basinID hillID ID rain snow tmax tmin vpd Kdown_direct Kdown_diffuse PAR_direct PAR_diffuse Ldown relH aspect z slope ehr whr tdew edew transmis wind deltaT clearskytransmis tcoeff1 cloudfrac
+
+
+[Back to top](#output-options) 
 
 ## Zone Daily Growth Output 
    
@@ -386,11 +416,16 @@ RHESSys Output Abbreviation|Description|Units
 |--------------|----------------|-------------|
 day month year basinID hillID ID rain snow tday tavg vpd Kdown_direct Kdown_diffuse PAR_direct PAR_diffuse
 
+
+[Back to top](#output-options) 
+
 ## Zone Monthly Output 
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
 month year basinID hillID zoneID precip K_direct K_diffuse tmax tmin
+
+[Back to top](#output-options) 
 
 
 ## Patch Daily Output 
@@ -476,11 +511,16 @@ Column|RHESSys Output Abbreviation|Description|Units
 77|SED 
 78|snow_age
 
+[Back to top](#output-options) 
+
+
 ## Patch Daily Growth Output 
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
 day month year basinID hillID zoneID patchID lai plantc plantn net_psn plant_resp soil_resp litr1c litr2c litr3c litr4c litr1n litr2n litr3n litr4n lit.rain_cap soil1c soil2c soil3c soil4c soil1n soil2n soil3n soil4n soilDON soilDOC denitrif netleach DON_loss DOC_loss soilNO3 soilNH4 streamNO3 streamNH4 streamDON streamDOC surfaceNO3 surfaceNH4 surfaceDOC surfaceDON height nuptake root_depth nfix grazingC area
+
+[Back to top](#output-options) 
 
 ## Patch Monthly Output 
    
@@ -489,11 +529,16 @@ RHESSys Output Abbreviation|Description|Units
 month year basinID hillID zoneID patchID leach denitrif soil_moist_deficit et psn DOC DON lai nitrif mineralized uptake theta snow area nitrate sminn
 
 
+[Back to top](#output-options) 
+
 ## Patch Yearly Output 
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
 year basinID hillID zoneID patchID num_threshold_sat_def peaksweday meltday leach denitrif DOC_loss DON_loss psn trans et lai nitrif mineralized uptake Theta sd pkswe pktrans pkpet streamflow Qin Qout rec.wyd rec.pet.wyd ndays_sat ndays_sat70 midsm_wyd area pet pcp burn snowin pot_recharge recharge recharge.wyd pot_recharge.wyd
+
+
+[Back to top](#output-options) 
 
 ## Patch Yearly Growth Output 
    
@@ -501,11 +546,19 @@ RHESSys Output Abbreviation|Description|Units
 |--------------|----------------|-------------|
 year basinID hillID zoneID patchID litter_c soil_c litter_n soil_n nitrate sminn root_depth
 
+
+[Back to top](#output-options) 
+
+
 ## Stratum Daily Output 
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
 day month year basinID hillID zoneID patchID stratumID lai evap APAR_direct APAR_diffuse sublim trans ga gsurf gs psi leaf_day_mr psn_to_cpool rain_stored snow_stored rootzone.S m_APAR m_tavg m_LWP m_CO2 m_tmin m_vpd dC13 Kstar_dir Kstar_dif Lstar surf_heat height covfrac vegID
+
+
+[Back to top](#output-options) 
+
 
 ## Stratum Daily Growth Output 
    
@@ -514,11 +567,15 @@ RHESSys Output Abbreviation|Description|Units
 day month year basinID hillID zoneID patchID stratumID proj_lai leafc leafn cpool npool dead_leafc frootc frootn live_stemc live_stemn leafc_store leafn_store dead_stemc dead_stemn live_crootc live_crootn dead_crootc dead_crootn cwdc mresp gresp psn_to_cpool age root_depth gwseasonday lfseasonday gsi nlimit fleaf froot fwood Nuptake smin2pl retrans2pl mort_fract
 
 
+[Back to top](#output-options) 
+
 ## Stratum Monthly Output 
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
 month year basinID hillID zoneID patchID stratumID lai psn lwp
+
+[Back to top](#output-options) 
 
 ## Stratum Yearly Output 
    
@@ -526,8 +583,12 @@ RHESSys Output Abbreviation|Description|Units
 |--------------|----------------|-------------|
 year basinID hillID zoneID patchID stratumID psn lwp root_depth
 
+[Back to top](#output-options) 
+
 ## Stratum Yearly Growth Output 
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
 year basinID hillID zoneID patchID stratumID proj_lai leafc leafn frootc frootn stemc stemn cwdc cwdn psn cpool mortfract
+
+[Back to top](#output-options) 
