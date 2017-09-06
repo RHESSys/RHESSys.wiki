@@ -60,20 +60,17 @@ To write all parameter data to one file, include the following commands:
     rm ../out/output_prefix*params        
     (where output_prefix is the prefix name you assigned to the output with the -pre command line option)
 
-Note: There are typically many spatial units in a landscape representation. Printing out data for every variable for every spatial unit on a daily basis over the course of many years would create very large output files - for example: printing results for the a watershed composed of 100,000 patches 
+Note: There are typically many spatial units in a landscape representation. Printing out data for every variable for every spatial unit on a daily basis over the course of many years would create very large output files. For example: printing results for all patches for a watershed composed of 100,000 patch units for every day over 20 years would result in a massive amount of output data: the patch.daily output file contains 78 variables, so 78 variables would be output for each of one the 100,000 patches for each day over 20 years (7300 days) = each patch alone would have 569,400 instances of output over the course of 20 years. 
 
 Therefore, it may be best to: 
-* determine a particular time period you want to look at results for - either 1 day or 1 month - when requesting output for a finer spatial level output (i.e. patch), or 
-* request output for only a particular spatial unit 
+* determine a particular time period for which you want to look at results - maybe just a single day or particular days, or  monthly rather than daily - when requesting output for a finer spatial level output (i.e. zone/patch/stratum), or 
+* request output for only a particular spatial unit (i.e. a single patch rather than all patches)    
+ 
 For example, if you want to look at the spatial distribution of spring and summer soil moisture, you may want to print all patch output just for the months of April and August. Or, you can print out results for just a single spatial unit, i.e. a single patch, for every day over a longer period of time. 
 
 To print output for a single spatial unit, you must give the full ID to that unit, which includes the ID’s for the parent containers it resides in. For example, if you want to print results for a single patch – you must give its patch ID as well as the ID’s for the zone, hillslope and basin it resides in, with the format: basinID hillID zoneID patchID.
 -p  1  321  1234  1234
     
-
-
-
-
 
 # Output Variables
 
