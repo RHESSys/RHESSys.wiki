@@ -185,75 +185,75 @@ day
 month 
 year 
 basinID 
-pot_surface_infil 
-snow_thr
-sat_def_z 
-sat_def 
-rz_storage 
-unsat_stor 
-rz_drainage 
-unsat_drain 
-cap 
-evap 
-snowpack 
-trans 
-baseflow 
-return 
-streamflow 
-psn 
-lai 
-gw.Qout 
-gw.storage 
-detention_store 
-%sat_area 
-litter_store 
-canopy_store 
-%snow_cover 
-snow_subl 
-trans_var 
-acc_trans 
-acctransv_var 
-pet 
-dC13 
-precip 
-pcp_assim 
-mortf 
-tmax 
-tmin 
-tavg 
-vpd 
-snowfall 
-recharge 
-gpsn 
-resp 
-gs 
-rootdepth 
-plantc 
-snowmelt 
-canopysubl 
-routedstreamflow 
-canopy_snow 
-height 
-evap_can 
-evap_lit 
-evap_soil 
-litrc 
-Kdown 
-Ldown 
-Kup 
-Lup 
-Kstar_can 
-Kstar_soil 
-Kstar_snow 
-Lstar_can 
-Lstar_soil 
-Lstar_snow 
-LE_canopy 
-LE_soil 
-LE_snow 
-Lstar_strat 
-canopydrip 
-ga
+pot_surface_infil| Rain Throughfall|mm 
+snow_thr|Snow Throughfall|mm
+sat_def_z|Saturation Deficit with depth| mm of depth 
+sat_def | Saturation Deficit - volume| mm of water
+rz_storage| Rooting Zone Storage| mm of water 
+unsat_stor| Unsaturated Storage| mm 
+rz_drainage| Rooting Zone Drainage|mm 
+unsat_drain| Unsaturated Storage|mm 
+cap| Capillary Rise|mm 
+evap|Evaporation|mm 
+snowpack|Snow Water Equivalent (SWE)|mm 
+trans| Transpiration|mm 
+baseflow |Baseflow|mm
+return |Return flow|mm
+streamflow | Total Stream Outflow|mm (normalized by basin area)
+psn |Net Photosynthesis|kgC/m2
+lai | Leaf Area Index| m2/m2
+gw.Qout | Groundwater Output|mm
+gw.storage |Groundwater Store| mm
+detention_store | Detention Store| mm
+%sat_area | Percent Saturated Area| m2/m2
+litter_store | _Litter ? Store_|m2/m2
+canopy_store | _Canopy ? Store_ |m2/m2
+%snow_cover | Percent Snow Cover| m2/m2
+snow_subl | Snow Sublimation|
+trans_var | |
+acc_trans | |
+acctransv_var | |
+pet | Potential Evapotranspiration|mm
+dC13 | |
+precip | Precipitation | mm
+pcp_assim | |
+mortf | |
+tmax |Maximum Temperature |&deg;C
+tmin |Minimum Temperature |&deg;C
+tavg |Average Temperature |&deg;C
+vpd |Vapor Pressure Deficit|Pa
+snowfall |Snowfall|
+recharge| _Recharge What?_ |
+gpsn |Gross Photosynthesis|kgC/m2
+resp |_gross or net Respiration_|kgC/m2
+gs | Canopy Conductance| _mm/s?_
+rootdepth |Rooting depth|
+plantc |Plant Carbon|kgC/m2
+snowmelt |Snow Melt|
+canopysubl |Canopy Sublimation|
+routedstreamflow | |
+canopy_snow | |
+height | |
+evap_can | _?Canopy Evaporation?_|
+evap_lit | _Litter Evaporation_ |
+evap_soil | _Soil Evaporation_ |
+litrc  | _Litter Carbon_ |
+Kdown | _Radiation_ |
+Ldown | _Radiation_ |
+Kup | _Radiation_ |
+Lup | _Radiation_ |
+Kstar_can |  |
+Kstar_soil | |
+Kstar_snow | |
+Lstar_can | |
+Lstar_soil | |
+Lstar_snow | |
+LE_canopy | |
+LE_soil | |
+LE_snow | |
+Lstar_strat | |
+canopydrip | |
+ga | Aerodynamic Conductance| mm/s
 
 [Back to top](#output-options) 
 
@@ -265,45 +265,45 @@ day
 month 
 year 
 basinID 
-lai 
-gpsn 
-plant_resp 
-soil_resp 
-nitrate 
-sminn 
-surfaceN 
-plantc 
-plantn 
-cpool 
-npool 
-litrc 
-litrn 
-soilc 
-soiln 
-gwNO3 
-gwNH4 
-gwDON 
-gwDOC 
-streamflow_NO3 
-streamflow_NH4 
-streamflow_DON 
-streamflow_DOC 
-gwNO3out 
-gwNH4out 
-gwDONout 
-gwDOCout 
-denitrif 
-nitrif 
-DOC 
-DON 
-root_depth 
-nfix 
-nuptake 
-grazingC 
-StreamNO3_from_surface 
-StreamNO3_from_sub 
-N_dep 
-fertilizer_store  
+lai | Leaf Area Index |m2/m2
+gpsn | Gross Photosynthesis | gC/m2
+plant_resp | Plant Maintenance Respiration|mC/m2
+soil_resp | Soil Respiration|gC/m2/day
+nitrate | Nitrate | gN/m2
+sminn | Mineralized Nitrate |gN/m2
+surfaceN |_Surface Nitrate_ |gN/m2
+plantc |Plant Carbon|
+plantn |Plant Nitrogen|
+cpool |_Carbon Pool_ | 
+npool | _Nitrogen Pool_ |
+litrc | Litter Carbon |kgC/m2
+litrn | Litter Nitrogen | kgN/m2
+soilc | Soil Carbon | kgC/m2
+soiln | Soil Nitrogen | kgN/m2
+gwNO3 | Groundwater Nitrate |
+gwNH4 | Groundwater Ammonium |
+gwDON | Groundwater Dissolved Organic Nitrogen|
+gwDOC | Groundwater Dissolved Organic Carbon|
+streamflow_NO3 | Streamflow Nitrate | gN/m2/day
+streamflow_NH4 | Streamflow Ammonium | 
+streamflow_DON | Streamflow Dissolved Organic Nitrogen |
+streamflow_DOC | Streamflow Dissolved Organic Carbon |
+gwNO3out | Groundwater Nitrate Export | 
+gwNH4out | Groundwater Ammonium Export |
+gwDONout | Groundwater Dissolved Organic Nitrogen loss | 
+gwDOCout | Groundwater Dissolved Organic Carbbon loss |
+denitrif | Denitrification | gN/m2/day
+nitrif | Nitrification | gN/m2/day
+DOC | Dissolved Organic Carbon Loss | gC/m2/day
+DON | Dissolved Organic Nitrogen loss | gN/m2/day
+root_depth | Root Depth |
+nfix | _Nitrogen Fixation_|
+nuptake | Nitrogen Uptake |
+grazingC | ? |
+StreamNO3_from_surface | |
+StreamNO3_from_sub | |
+N_dep | Nitrogen Deposition |
+fertilizer_store | | 
 
 [Back to top](#output-options) 
 
