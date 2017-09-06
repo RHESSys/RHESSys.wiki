@@ -9,8 +9,21 @@ For example, the default vegetation parameter values within the code are set to 
 The default values defined in the code for each definition file parameter are listed below (note: within the RHESSys code - _vegetation_ default values are set to those for a _conifer_, _soil_ default values are set to those for the soil type _sandyloam_, _land use_ default values are set to _non-developed_, and _hillslope/zone_ default values are set to _general/standard_ values.) 
 
 
+Other than the required default_ID for each definition file type, all parameters are optional - if a parameter is not included then the default value set in the code is used    
 
-### Zones    
+## Hillslopes Definition File Parameters    
+  
+Variable Name|	Description|	Units| Default Value    
+|-------|----------------------------|-----------|----------|
+hillslope_default_ID|Identifier used by hillslope objects to indicate hillslope definition files|unique value for each default file| 
+gw_loss_coeff|  |  |
+n_routing_timesteps|  |  |
+gw_loss_fast_threshold|  |  |
+gw_loss_fast_coeff|  |  |
+
+
+
+## Zone Definition File Parameters   
 
 Variable Name|	Description|	Units| Default Value    
 |-------|----------------------------|-----------|----------|
@@ -22,22 +35,41 @@ lapse_rate|	Temperature lapse rate with elevation|	º C /metre
 pptmin|	Minimum precipitation to intiate cloud cover|	metres
 sea_level_clear_sky_trans|	Sea level clear sky transmissivity|	range (0 - 1)
 temcf|	Daylight average temperature coefficient|	dimensionless (0.212 if sine from assumed)
-trans_coeff1|	Coefficients used in calculation of atm. transmissivity adjustment|	dimensionless
-trans_coeff2|	Coefficients used in calculation of atm. transmissivity adjustment|	dimensionless
-wind|	Wind speed|	metres / s
+wind| Wind speed | metres/s |  |
 max_snow_temp|	Maximum temperature at which precip falls as snow|	º C
 min_rain_temp|	Minimum temperature at which precip falls as rain|	º C
-ndep_NO3|	Nitrogen depostion as NO3|	kg m-2 yr-1
-lapse_rate_tmin**|	Minimum temperature lapse rate with elevation (defaults to lapse rate)|	º C/meter
-lapse_rate_tmax**|	Maximum temperature lapse rate with elevation (defaults to lapse rate)|	º C/meter      
-** optional parameters - if not included then default value set in code is used
+n_deposition|  |  |  |
+wet_lapse_rate|  |  |  |
+psen.ptypelow|  |  |  |
+psen.p1low|  |  |  |
+psen.p2low|  |  |  |
+psen.ptypehigh|  |  |  |
+psen.p1high|  |  |  |
+psen.p2high|  |  |  |
+lapse_rate_precip_default|  |  |  |
+trans_coeff1|  |  |  |
+trans_coeff2|  |  |  |
+trans_coeff1_sum|  |  |  |
+trans_coeff2_sum|  |  |  |
+trans_startmonth_sum|  |  |  |
+trans_coeff1_win|  |  |  |
+trans_coeff2_win|  |  |  |
+trans_startmonth_win|  |  |  |
+wind_direction|  |  |  |
+lapse_rate_tmax| Maximum temperature lapse rate with elevation (defaults to lapse rate)|	º C/meter 
+lapse_rate_tmin| Minimum temperature lapse rate with elevation (defaults to lapse rate)|	º C/meter
+psen.pthresh|  |  |  |
+ravg_days|  |  |  |
+atm_C02|  |  |  |
+     
 
 
 
-### Soils
 
-Variable Name| Description|Units    
-----------------|----------------------------------|---------------    
+## Soil Definition File Parameters    
+
+Variable Name| Description|Units|Default Value    
+----------------|----------------------------------|---------------|-------------|    
 patch_default_ID | Identifier used by patch objects to indicate their patch default files |	unique value for each default file
 theta_psi_curve|	Choice of theta-psi curve|	1 or 2
 Ksat_0|	Saturated hydraulic conductivity at surface|	metres/day
@@ -60,16 +92,33 @@ snow_melt_Tcoef|	Temperature melt coefficient|	metres of water / º C
 max_heat_capacity|	Maximum soil heat capacity - 0 will ignore heat flux model|	J/m3/º K
 min_heat_capacity|	Minimum soil heat capacity - 0 will ignore heat flux model|	J/m3/º K
 albedo|	Soil albedo|	range (0 - 1)
-mobile_N_proportion|	The proportion of available N that can be leached i.e. % nitrate N that is temorary and should be replaced|	range (0 - 1)
-N_decay_rate|	The decay rate of nitrogen throughout the profile|	kg N/m
+N03_adsorption_rate|	_The proportion of available N that can be leached i.e. % nitrate N that is temorary and should be replaced_|	range (0 - 1)
+N_decay|	The decay rate of nitrogen throughout the profile|	kg N/m
 sand|	Fraction of the soil that is sand, where sand + clay + silt must equal 1|	range (0 - 1)
 clay|	Fraction of the soil that is clay, where sand + clay + silt must equal 1|	range (0 - 1)
 silt|	Fraction of the soil that is silt, where sand + clay + silt must equal 1|	range (0 - 1)
 sat_to_gw_coeff| the amount of water moving from the saturated store to the groundwater store; bypasses roots|%
+snow_albedo_flag|age| | |
+bats_b
+bats_r3
+fs_spill
+fs_percolation
+fs_threshold
+theta_mean_std_p1
+theta_mean_std_p2
+gl_c
+gsurf_slope
+gsurf_intercept
+p4
+DOM_decay_rate
+NH4_adsorption_rate
+DON_production_rate
+DOC_adsorption_rate
+DON_adsorption_rate
+interval_size
 
 
-
-### Landuse    
+## Landuse Definition File Parameters  
 
 Variable Name| Description|Units    
 ----------------|----------------------------------|--------------- 
@@ -80,15 +129,20 @@ fertilizer_NH4|	Fertilizer input rate as NH4|	kg/m2/year
 septic_NO3_load|	Septic tank NO3 load|	kg/m2/year
 septic_water_load|	Septic tank water load|	m/m2/year
 detention_store_size|	Detention pond storage size|
+PH|           |
+landuse.percent_impervious|      |
+grazing_Closs      |
 
 
 
 
-### Canopy Strata    
 
-Variable Name| Description|Units    
-----------------|----------------------------------|---------------
+## Canopy Strata Definition File Parameters    
+
+Variable Name| Description|Units|Default Value    
+----------------|----------------------------------|---------------|-----------|
 stratum_default_ID|	Identifier used by stratum objects to indicate their stratum default files|	unique value for each default file
+epc.veg.type|Vegetation type|	TREE or GRASS
 K_absorptance|	Direct radiation absorption coefficient|	range (0 - 1)
 K_reflectance|	Direct radiation reflection coefficient i.e albedo|	range (0 - 1)
 K_transmittance|	Direct radiation transmittance coefficient|	range (0 - 1)
@@ -117,9 +171,8 @@ epc.gl_smax|	Maximum stomatal conductance|	metres / s
 epc.gl_c|	Leaf-scale cuticular conductance|	metres/ s
 gsurf_slope|	Slope of nonvascular conductance vs storage curve - use 0 for vascular strata|	dimensionless
 gsurf_intercept|	Intercept for nonvascular conductance vs storage curve -|	dimensionless
-epc.veg_type|	Vegetation type|	TREE or GRASS
 epc.phenology_flag|	Phenology flag (currently must be static, not modeled)|	STATIC or DYNAMIC
-epc.phenology_type|	Phenology type|	EVERGREEN or DECIDUOUS
+epc.phenology.type|	Phenology type|	EVERGREEN or DECIDUOUS
 epc.max_lai|	Maximum leaf area|	meters2 / kg C
 epc.proj_sla|	Specific leaf area|	meters2 / kg C
 epc.lai_ratio|	All-sided LAI / one-sided LAI ratio|	dimensionless
@@ -136,3 +189,63 @@ max_heat_capacity|	Minimum stratum heat capacity - 0 will ignore heat flux model
 epc.allocation_flag|	Carbon Allocation strategy|	Constant, Dickenson, Waring
 epc.storage_transfer_prop|	Amount of this year's annual allocation to be used - value < 1.0 will maintain a carbon store for use in bad years	|range (0-1)
 epc.froot_turnover|	Annual fine root turnover fraction (percent carbon per year)|	range (0-1)
+epc.livewood_turnover
+epc.kfrag_base
+epc.froot_cn63.700000 epc.livewood_cn
+epc.leaflitr_flab
+epc.leaflitr_fcel
+epc.leaflitr_flig
+epc.frootlitr_flab
+epc.frootlitr_fcel
+epc.frootlitr_flig
+epc.deadwood_fcel
+epc.deadwood_flig
+epc.alloc_frootc_leafc
+epc.alloc_crootc_stemc
+epc.alloc_stemc_leafc
+epc.alloc_livewoodc_woodc
+epc.maxlgf
+epc.alloc_prop_day_growth
+epc.daily_fire_turnover
+epc.height_to_stem_exp
+epc.height_to_stem_coef
+epc.gs_tmin
+epc.gs_tmax
+epc.gs_vpd_min
+epc.gs_vpd_max
+epc.gs_dayl_min
+epc.gs_dayl_max
+epc.gs_psi_min
+epc.gs_psi_max
+epc.gs_ravg_days
+epc.root_growth_direction
+epc.root_distrib_parm
+epc.branch_turnover
+epc.crown_ratio
+epc.max_daily_mortality
+epc.min_daily_mortality
+epc.daily_mortality_threshold
+epc.dyn_alloc_prop_day_growth
+epc.min_leaf_carbon
+epc.max_years_resprout
+epc.resprout_leaf_carbon
+epc.litter_gsurf_slope
+epc.litter_gsurf_intercept
+epc.coef_CO2
+epc.max_storage_percent
+epc.min_percent_leafg
+epc.dickenson_pa
+epc.waring_pa
+epc.waring_pb
+epc.Tacclim
+epc.Tacclim_intercpt
+epc.Tacclim_slp
+epc.Tacclim_days
+epc.litter_moist_coef
+epc.litter_density
+epc.nfix
+epc.edible
+epc.psi_curve
+epc.psi_threshold
+epc.psi_slp
+epc.psi_intercpt
