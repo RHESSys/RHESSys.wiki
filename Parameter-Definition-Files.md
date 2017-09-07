@@ -1,10 +1,11 @@
 Definition files (also sometimes referred to as default files) can be thought of as parameters describing typical soil, vegetation, and land use characteristics. The specific definition files that will be used, and the values used for each variable within those definition files, will vary depending on the project at hand.
 
-1. [Hillslope Definition File Parameters](#hillslope-definition-file-parameters)    
-2. [Zone Definition File Parameters](#zone-definition-file-parameters) 
-3. [Soil Definition File Parameters](#soil-definition-file-parameters)
-4. [Landuse Definition File Parameters](#landuse-definition-file-parameters)
-5. [Canopy Strata Definition File Parameters](#canopy-strata-definition-file-parameters)
+1. [Basin Definition File Parameters](#basin-definition-file-parameters)  
+2. [Hillslope Definition File Parameters](#hillslope-definition-file-parameters)    
+3. [Zone Definition File Parameters](#zone-definition-file-parameters) 
+4. [Soil Definition File Parameters](#soil-definition-file-parameters)
+5. [Landuse Definition File Parameters](#landuse-definition-file-parameters)
+6. [Canopy Strata Definition File Parameters](#canopy-strata-definition-file-parameters)
 
 
 As of RHESSys version 5.16, all parameter values included in a definition file will be read in and set by the precise parameter name labeling the value (as defined within RHESSys code), rather than by an expected order. In versions of the code prior to 5.16, RHESSys expects all definition file parameter values to be listed in the definition files, and they must be in a specific order, i.e. in soil def files, the value listed on the first line would correspond to the parameter _patch_default_ID_, the value listed on the second line would correspond to the parameter _theta_psi_curve_, etc…, regardless of the accuracy of the parameter name that labels that value. 
@@ -16,15 +17,21 @@ For example, the default vegetation parameter values within the code are set to 
 The default values defined in the code for each definition file parameter are listed below (note: within the RHESSys code - _vegetation_ default values are set to those for a _conifer_, _soil_ default values are set to those for the soil type _sandyloam_, _land use_ default values are set to _non-developed_, and _hillslope/zone_ default values are set to _general/standard_ values.) 
 
 
-Other than the required default_ID for each definition file type, all parameters are optional - if a parameter is not included then the default value set in the code is used    
+Other than the required default_ID for each definition file type, all parameters are optional - if a parameter is not included then the default value set in the code is used.
+
+## Basin Definition File Parameters    
+  
+Variable Name|	Description|	Units| Default Value    
+|-------|----------------------------|-----------|----------|    
+basin_default_ID|Unique identifier used by basin objects to indicate basin definition files|unique value for each definition file
 
 ## Hillslope Definition File Parameters    
   
 Variable Name|	Description|	Units| Default Value    
 |-------|----------------------------|-----------|----------|
-hillslope_default_ID|Identifier used by hillslope objects to indicate hillslope definition files|unique value for each default file| 
-gw_loss_coeff|  |  |
-n_routing_timesteps|  |  |
+hillslope_default_ID|Identifier used by hillslope objects to indicate hillslope definition files|unique value for each definition file| 
+gw_loss_coeff| Percent of groundwater store lost to stream |  |
+n_routing_timesteps|Number of routing timesteps  |  |
 gw_loss_fast_threshold|  |  |
 gw_loss_fast_coeff|  |  |
 
