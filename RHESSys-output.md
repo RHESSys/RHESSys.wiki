@@ -535,21 +535,21 @@ Kdown_direct | Direct Radiation | KJ/m2
 Kdown_diffuse | Diffuse Radiation | KJ/m2
 PAR_direct | Direct Photosynthetically Active Radiation | KJ/m2
 PAR_diffuse | Diffuse Photosynthetically Active Radiation| KJ/m2
-Ldown | |
+Ldown | Downward longwave (from atmosphere)|
 relH | Relative Humidity |
-aspect | |
-z | |
-slope | | 
+aspect | Aspect |
+z | Elevation|
+slope | Slope| 
 ehr | East Horizon|
 whr | West Horizon|
-tdew  | |
+tdew  | Dewpoint temperature |
 edew | |
-transmis | | 
-wind | |
+transmis | Atmospheric transmissivity | 
+wind | Windspeed|
 deltaT | |
-clearskytransmis | | 
+clearskytransmis | Clear sky atmospheric transmissivity | 
 tcoeff1 | |
-cloudfrac | |
+cloudfrac | Fraction of day with cloud cover |
 
 
 [Back to top](#output-options) 
@@ -640,7 +640,7 @@ Column|RHESSys Output Abbreviation|Description|Units
 39|streamflow 
 40|pcp 
 41|recharge 
-42|Kdowndirpch 
+42|Kdowndirpch | downward direct shortwave at litter/soil surface 
 43|Kdowndiffpch 
 44|Kupdirpch 
 45|Kupdifpch 
@@ -657,26 +657,26 @@ Column|RHESSys Output Abbreviation|Description|Units
 56|wind 
 57|windsnow 
 58|windzone 
-59|ga 
+59|ga |
 60|gasnow 
-61|trans_reduc_perc 
-62|pch_field_cap 
+61|trans_reduc_perc | percent that potential transpiration is reduced by storage limitations 
+62|pch_field_cap | patch field capacity
 63|overland_flow 
 64|height 
-65|ustar 
-66|snow_albedo 
+65|ustar | 
+66|snow_albedo  
 67|Kstarsoil 
 68|Kdowndirsurf 
 69|Kdowndifsurf 
-70|exfil_unsat 
-71|snow_Rnet 
-72|snow_QLE 
-73|snow_QH 
-74|snow_Qrain 
-75|snow_Qmelt 
-76|LEcanopy 
+70|exfil_unsat | exfiltrated water from unsat zone
+71|snow_Rnet | net incoming radiation on snowpack
+72|snow_QLE | latent heat into snowpack
+73|snow_QH | sensible heat into snowpack
+74|snow_Qrain | advected energy from rain into snowpack
+75|snow_Qmelt | energy lost due to  melt 
+76|LEcanopy | latent heat by canopy
 77|SED 
-78|snow_age
+78|snow_age 
 
 [Back to top](#output-options) 
 
