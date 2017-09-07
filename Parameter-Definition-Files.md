@@ -45,29 +45,29 @@ temcf|	Daylight average temperature coefficient|	dimensionless (0.212 if sine fr
 wind| Wind speed | metres/s |  |
 max_snow_temp|	Maximum temperature at which precip falls as snow|	º C
 min_rain_temp|	Minimum temperature at which precip falls as rain|	º C
-n_deposition|  |  |  |
-wet_lapse_rate|  |  |  |
+n_deposition|  | Nitrogen Deposition |  |
+wet_lapse_rate| Temperature lapse rate with elevation when its raining  |  |  |
 psen.ptypelow|  |  |  |
 psen.p1low|  |  |  |
 psen.p2low|  |  |  |
 psen.ptypehigh|  |  |  |
 psen.p1high|  |  |  |
 psen.p2high|  |  |  |
-lapse_rate_precip_default|  |  |  |
-trans_coeff1|  |  |  |
-trans_coeff2|  |  |  |
-trans_coeff1_sum|  |  |  |
+lapse_rate_precip_default| Increase in precipitation with elevation |  |  |
+trans_coeff1|  Coefficient on atmospheric transmissivity calculation|  |  |
+trans_coeff2|  | Coefficient on atmospheric transmissivity calculation |  |
+trans_coeff1_sum| Coefficient on atmospheric transmissivity calculation in summer |  |  |
 trans_coeff2_sum|  |  |  |
 trans_startmonth_sum|  |  |  |
 trans_coeff1_win|  |  |  |
 trans_coeff2_win|  |  |  |
-trans_startmonth_win|  |  |  |
+trans_startmonth_win|  What month do you switch to using winter transmissivity coefficients|  |  |
 wind_direction|  |  |  |
 lapse_rate_tmax| Maximum temperature lapse rate with elevation (defaults to lapse rate)|	º C/meter 
 lapse_rate_tmin| Minimum temperature lapse rate with elevation (defaults to lapse rate)|	º C/meter
 psen.pthresh|  |  |  |
 ravg_days|  |  |  |
-atm_C02|  |  |  |
+atm_C02| Atmospheric CO2 concentration |  |  |
      
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)
 
@@ -109,15 +109,15 @@ bats_r3
 fs_spill
 fs_percolation
 fs_threshold
-theta_mean_std_p1
-theta_mean_std_p2
+theta_mean_std_p1 | relationship between mean soil moisture and its variance ()
+theta_mean_std_p2 | relationship between mean soil moisture and its variance ()
 gl_c
-gsurf_slope
-gsurf_intercept
+gsurf_slope | slope of soil moisture vs soil moisture conductance (to evaporation) curve
+gsurf_intercept | intercept of soil moisture vs soil moisture conductance (to evaporation) curve
 p4
-DOM_decay_rate
+DOM_decay_rate | decay of dissolved organic matter with soil depth (distribution of total with depth) 
 NH4_adsorption_rate
-DON_production_rate
+DON_production_rate | DON production as a function of mineralization rate
 DOC_adsorption_rate
 DON_adsorption_rate
 interval_size
