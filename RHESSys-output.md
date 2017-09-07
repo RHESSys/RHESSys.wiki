@@ -206,50 +206,50 @@ gw.Qout | Groundwater Output|mm
 gw.storage |Groundwater Store| mm
 detention_store | Detention Store| mm
 %sat_area | Percent Saturated Area| m2/m2
-litter_store | _Litter ? Store_|m2/m2
-canopy_store | _Canopy ? Store_ |m2/m2
+litter_store | _Litter intercepted water Store_|m2/m2
+canopy_store | _Canopy Intercepted water Store_ |m2/m2
 %snow_cover | Percent Snow Cover| m2/m2
 snow_subl | Snow Sublimation|
-trans_var | |
+trans_var | Spatial variation in transpiration |
 acc_trans | |
 acctransv_var | |
 pet | Potential Evapotranspiration|mm
 dC13 | |
 precip | Precipitation | mm
 pcp_assim | |
-mortf | |
+mortf | Fraction of Basin that have tree mortality |
 tmax |Maximum Temperature |&deg;C
 tmin |Minimum Temperature |&deg;C
 tavg |Average Temperature |&deg;C
 vpd |Vapor Pressure Deficit|Pa
 snowfall |Snowfall|
-recharge| _Recharge What?_ |
+recharge| _Recharge of water to soil |
 gpsn |Gross Photosynthesis|kgC/m2
-resp |_gross or net Respiration_|kgC/m2
+resp |_ Respiration_|kgC/m2
 gs | Canopy Conductance| _mm/s?_
 rootdepth |Rooting depth|
 plantc |Plant Carbon|kgC/m2
 snowmelt |Snow Melt|
 canopysubl |Canopy Sublimation|
 routedstreamflow | |
-canopy_snow | |
-height | |
-evap_can | _?Canopy Evaporation?_|
-evap_lit | _Litter Evaporation_ |
-evap_soil | _Soil Evaporation_ |
-litrc  | _Litter Carbon_ |
-Kdown | _Radiation_ |
-Ldown | _Radiation_ |
-Kup | _Radiation_ |
-Lup | _Radiation_ |
-Kstar_can |  |
-Kstar_soil | |
-Kstar_snow | |
-Lstar_can | |
-Lstar_soil | |
-Lstar_snow | |
-LE_canopy | |
-LE_soil | |
+canopy_snow | Snow Intercepted on Canopy |
+height | Canopy height|
+evap_can | _Canopy Evaporation?_|
+evap_lit | Litter Evaporation_ |
+evap_soil | Soil Evaporation_ |
+litrc  | Litter Carbon_ |
+Kdown | Downward (from atmosphere) Direct Shortwave Radiation_ |
+Ldown | Downward (from atmosphere) Longwave Radiation_ |
+Kup | Reflected (upward) Shortwave Radiation_ |
+Lup | Reflected (upward) Longwave Radiation_ |
+Kstar_can | Absorbed shortwave by canopy |
+Kstar_soil | Absorbed shortwave by soil |
+Kstar_snow | Absorbed shortwave bysnow|
+Lstar_can | Absorbed longwave by canopy|
+Lstar_soil | Absorbed longwave by soil |
+Lstar_snow | Absorbed longwave by snow|
+LE_canopy | Latent heat evaporated by canopy|
+LE_soil | La|
 LE_snow | |
 Lstar_strat | |
 canopydrip | |
@@ -271,7 +271,7 @@ plant_resp | Plant Maintenance Respiration|mC/m2
 soil_resp | Soil Respiration|gC/m2/day
 nitrate | Nitrate | gN/m2
 sminn | Mineralized Nitrate |gN/m2
-surfaceN |_Surface Nitrate_ |gN/m2
+surfaceN | Surface Nitrate_ |gN/m2
 plantc |Plant Carbon|
 plantn |Plant Nitrogen|
 cpool |_Carbon Pool_ | 
@@ -299,11 +299,11 @@ DON | Dissolved Organic Nitrogen loss | gN/m2/day
 root_depth | Root Depth |
 nfix | _Nitrogen Fixation_|
 nuptake | Nitrogen Uptake |
-grazingC | ? |
-StreamNO3_from_surface | |
-StreamNO3_from_sub | |
+grazingC | Carbon lost by grazing |
+StreamNO3_from_surface | Streamflow nitrate that came from surface runoff |
+StreamNO3_from_sub | Streamflow nitrate that came from subsurface runoff |
 N_dep | Nitrogen Deposition |
-fertilizer_store | | 
+fertilizer_store | Fertilizer N in ? | 
 
 [Back to top](#output-options) 
 
@@ -359,11 +359,11 @@ basinID
 gpsn | Gross Photosynthesis | gC/m2
 plantresp | Plant Respiration | gC/m2
 newC | New Carbon | mC/m2
-soilhr |  |
-strN | | 
+soilhr | Soil respiration   |
+strN |  | 
 denitrif | Denitrification | gN/m2
 root_depth | Rooting Depth |
-mortf |  |
+mortf | Fraction of watershed that had mortality  |
 
 [Back to top](#output-options) 
 
@@ -411,7 +411,7 @@ plant_resp | Plant Respiration | mC/m2
 soil_resp | Soil Respiration | mC/m2
 nitrate | Nitrate | gN/m2
 sminn | Mineralized Nitrate | gN/m2
-surfaceN | |
+surfaceN | Nitrogen stored on surface |
 plantc | Plant Carbon | kgC/m2
 plantn | Plant Nitrogen | kgN/m2
 cpool | Carbon Pool |
