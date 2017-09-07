@@ -335,18 +335,18 @@ RHESSys Output Abbreviation|Description|Units
 year 
 basinID 
 streamflow | Total Stream Outflow | mm
-streamflow_NO3 
-denitrif 
-DOC 
-DON 
-et 
-psn 
-lai 
-nitrif 
-mineralized 
-uptake 
-num_thresh 
-pet
+streamflow_NO3 | Nitrate to Stream | gN/m2
+denitrif | Denitrification | gN/m2
+DOC | Dissolved Organic Carbon Loss | gC/m2
+DON | Dissolved Organic Nitrogen Loss | gN/m2
+et | Evapotranspiration | mm/m2
+psn | Net Photosynthesis | gC/m2
+lai | Leaf Area Index | m2/m2
+nitrif | Nitrification | gN/m2
+mineralized | Mineralized Nitrate | gN/m2
+uptake | Vegetation Nitrogen Uptake | gN/m2
+num_thresh |  |
+pet | Potential Evapotranspiration |
 
 [Back to top](#output-options)   
 
@@ -356,14 +356,14 @@ RHESSys Output Abbreviation|Description|Units
 |--------------|----------------|-------------|
 year 
 basinID 
-gpsn 
-plantresp 
-newC 
-soilhr 
-strN 
-denitrif 
-root_depth 
-mortf
+gpsn | Gross Photosynthesis | gC/m2
+plantresp | Plant Respiration | gC/m2
+newC | New Carbon | mC/m2
+soilhr |  |
+strN | | 
+denitrif | Denitrification | gN/m2
+root_depth | Rooting Depth |
+mortf |  |
 
 [Back to top](#output-options) 
 
@@ -371,7 +371,29 @@ mortf
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
-day month year basinID hillID rain_thr snow_thr sat_def_z sat_def unsat_stor unsat_drain cap evap snow trans baseflow return streamflow psn lai gw.Qout gw.storage area
+day 
+month 
+year 
+basinID 
+hillID 
+rain_thr  | Rain Throughfall | mm 
+snow_thr |Snow Throughfoall | mm
+sat_def_z |Saturation Deficit with depth |mm of depth
+sat_def | Saturation Deficit - volume | mm of water
+unsat_stor | Unsaturated Storage |mm
+unsat_drain |Unsaturated Drainage | mm
+cap | Capillary Rise | mm
+evap  | Evaporation | mm
+snow | Snowpack Depth | mm
+trans | Transpiration  | mm
+baseflow | Baseflow | mm
+return | Return Flow | mm
+streamflow | Total Stream Outflow | mm 
+psn | Net Photosynthesis |kgC/m2
+lai | Leaf Area Index |m2/m2
+gw.Qout | Groundwater Output | mm 
+gw.storage  | Groundwater Store | mm
+area | |
 
 [Back to top](#output-options) 
 
@@ -379,7 +401,47 @@ day month year basinID hillID rain_thr snow_thr sat_def_z sat_def unsat_stor uns
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
-day month year basinID lai gpsn plant_resp soil_resp nitrate sminn surfaceN plantc plantn cpool npool litrc litrn soilc soiln gwNO3 gwNH4 gwDON gwDOC streamflow_NO3 streamflow_NH4 streamflow_DON streamflow_DOC gwNO3out gwNH4out gwDONout gwDOCout denitrif nitrif DOC DON root_depth nfix nuptake grazingC StreamNO3_from_surface StreamNO3_from_sub
+day | |
+month |  | 
+year 
+basinID 
+lai | Leaf Area Index |m2/m2
+gpsn | Gross Photosynthesis | gC/m2
+plant_resp | Plant Respiration | mC/m2 
+soil_resp | Soil Respiration | mC/m2
+nitrate | Nitrate | gN/m2
+sminn | Mineralized Nitrate | gN/m2
+surfaceN | |
+plantc | Plant Carbon | kgC/m2
+plantn | Plant Nitrogen | kgN/m2
+cpool | Carbon Pool |
+npool | Nitrogen Pool|
+litrc | Litter Carbon |kgC/m2
+litrn | Litter Nitrogen | kgN/m2
+soilc | Soil Carbon | kgC/m2
+soiln | Soil Nitrogen | kgN/m2
+gwNO3 | Groundwater Nitrate |
+gwNH4 | Groundwater Ammonium|
+gwDON | Groundwater Dissolved Organic Nitrogen | gN/m2/day
+gwDOC | Groundwater Dissolved Organic Carbon | gC/m2/day
+streamflow_NO3 | Streamflow Nitrate | gN/m2/day 
+streamflow_NH4 | Streamflow Ammonium | gN/m2/day|
+streamflow_DON | Streamflow Dissolved Organic Nitrogen |gN/m2/day
+streamflow_DOC | Streamflow Dissolved Organic Carbon | gC/m2/day
+gwNO3out | Groundwater Nitrate export  |gN/m2/day
+gwNH4out | Groundwater Ammonium export |gN/m2/day
+gwDONout | Groundwater Dissolved Organic Nitrogen loss| gN/m2/day
+gwDOCout | Groundwater Dissolved Organic Carbon loss | gC/m2/day
+denitrif | Denitrification | gN/m2/day|
+nitrif | Nitrification | gN/m2/day
+DOC  | Dissolved Organic Carbon loss | gC/m2/day
+DON | Dissolved Organic Nitrogen loss | gN/m2/day
+root_depth | Rooting Depth | m
+nfix |  |
+nuptake |Nitrogen Uptake |
+grazingC | |
+StreamNO3_from_surface | | 
+StreamNO3_from_sub | |
 
 [Back to top](#output-options) 
 
@@ -387,7 +449,23 @@ day month year basinID lai gpsn plant_resp soil_resp nitrate sminn surfaceN plan
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
-month year basinID hillslopeID streamflow streamflow_NO3 snowpack denitrif DOC DON et psn lai nitrif mineralized uptake area
+month 
+year 
+basinID 
+hillslopeID 
+streamflow | Total Stream Outflow | mm
+streamflow_NO3 | Streamflow Nitrate | gN/m2/day 
+snowpack  | Snow Water Equivalent (SWE) | mm
+denitrif | Denitrification | gN/m2/day
+DOC  | Dissolved Organic Carbon Loss | gC/m2/day
+DON | Dissolved Organic Nitrogen Loss | gN/m2/day
+et | Evapotranspiration | mm/m2
+psn | Net Photosythesis | gC/m2
+lai | Leaf Area Index | m2/m2
+nitrif | Nitrification | gN/m2
+mineralized | Mineralized Nitrate | gN/m2 
+uptake | Vegetation Nitrogen Uptake | gN/m2
+area | |
 
 [Back to top](#output-options) 
 
@@ -395,7 +473,21 @@ month year basinID hillslopeID streamflow streamflow_NO3 snowpack denitrif DOC D
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
-year basinID hillslopeID streamflow streamflow_NO3 denitrif DOC DON et psn lai nitrif mineralized uptake area
+year 
+basinID 
+hillslopeID 
+streamflow | Total Stream Outflow | mm 
+streamflow_NO3 | Nitrate to Stream | gN/m2
+denitrif | Denitrification | gN/m2|
+DOC | Dissolved Organic Carbon Loss | gC/m2
+DON | Dissolved Organic Nitrogen Loss | gN/m2
+et | Evapotranspiration | mm/m2
+psn | Net Photosynthesis |gC/m2
+lai | Leaf Area Index | m2/m2
+nitrif | Nitrification | gN/m2
+mineralized | Mineralized Nitrogen | gN/m2
+uptake | Vegetation Nitrogen Uptake | gN/m2
+area | |
 
 
 [Back to top](#output-options) 
@@ -404,7 +496,22 @@ year basinID hillslopeID streamflow streamflow_NO3 denitrif DOC DON et psn lai n
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
-day month year hour basinID hillID ID rain snow tday tavg vpd Kdown_direct Kdown_diffuse PAR_direct PAR_diffuse
+day 
+month 
+year 
+hour 
+basinID 
+hillID 
+ID | Zone ID |
+rain | Rainfall | mm
+snow | Snowfall | mm
+tday | Daytime Mean Air Temperature | &deg;C
+tavg | Average Daily Temperature | &deg;C
+vpd | Vapor Pressure Deficit | Pa
+Kdown_direct | Direct Radiation | KJ/m2 
+Kdown_diffuse | Diffuse Radiation | KJ/m2|
+PAR_direct | Direct Photosynthetically Active Radiation | KJ/m2
+PAR_diffuse | Diffuse Photosynthetically Active Radiation | KJ/m2
 
 
 [Back to top](#output-options) 
@@ -413,7 +520,36 @@ day month year hour basinID hillID ID rain snow tday tavg vpd Kdown_direct Kdown
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
-day month year basinID hillID ID rain snow tmax tmin vpd Kdown_direct Kdown_diffuse PAR_direct PAR_diffuse Ldown relH aspect z slope ehr whr tdew edew transmis wind deltaT clearskytransmis tcoeff1 cloudfrac
+day 
+month 
+year 
+basinID 
+hillID 
+ID | Zone ID|
+rain | Rainfall | mm
+snow | Snowfall | mm
+tmax | Maximum Daily Temperature | &deg;C
+tmin | Minimum Daily Temperature | &deg;C
+vpd | Vapor Pressure Deficit | Pa
+Kdown_direct | Direct Radiation | KJ/m2 
+Kdown_diffuse | Diffuse Radiation | KJ/m2
+PAR_direct | Direct Photosynthetically Active Radiation | KJ/m2
+PAR_diffuse | Diffuse Photosynthetically Active Radiation| KJ/m2
+Ldown | |
+relH | Relative Humidity |
+aspect | |
+z | |
+slope | | 
+ehr | East Horizon|
+whr | West Horizon|
+tdew  | |
+edew | |
+transmis | | 
+wind | |
+deltaT | |
+clearskytransmis | | 
+tcoeff1 | |
+cloudfrac | |
 
 
 [Back to top](#output-options) 
@@ -422,7 +558,21 @@ day month year basinID hillID ID rain snow tmax tmin vpd Kdown_direct Kdown_diff
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
-day month year basinID hillID ID rain snow tday tavg vpd Kdown_direct Kdown_diffuse PAR_direct PAR_diffuse
+day 
+month 
+year 
+basinID 
+hillID 
+ID | Zone ID|
+rain | Rainfall| mm
+snow | Snowfall | mm
+tday | Daytime Mean Air Temperature | &deg;C
+tavg | Average Daily Temperature | &deg;C
+vpd | Vapor Pressure Deficit |
+Kdown_direct | Direct Radiation | KJ/m2  
+Kdown_diffuse | Diffuse Radiation | KJ/m2 
+PAR_direct | Direct Photosynthetically Active Radiation | KJ/m2
+PAR_diffuse | Diffuse Photosynthetically Active Radiation | KJ/m2
 
 
 [Back to top](#output-options) 
@@ -431,7 +581,16 @@ day month year basinID hillID ID rain snow tday tavg vpd Kdown_direct Kdown_diff
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
-month year basinID hillID zoneID precip K_direct K_diffuse tmax tmin
+month 
+year 
+basinID 
+hillID 
+zoneID 
+precip | Precipitation | mm
+K_direct | Direct Radiation | KJ/m2
+K_diffuse | Diffuse Radiation | KJ/m2
+tmax | Average Maximum Daily Temperature | &deg;C
+tmin | Average Minimum Daily Temperature | &deg;C
 
 [Back to top](#output-options) 
 
@@ -447,29 +606,29 @@ Column|RHESSys Output Abbreviation|Description|Units
 5|hillID 
 6|zoneID 
 7|patchID 
-8|rain_thr 
-9|detention_store 
-10|sat_def_z 
-11|sat_def 
-12|rz_storage 
-13|potential_rz_store 
-14|rz_field_capacity 
-15|rz_wilting_point 
-16|unsat_stor 
-17|rz_drainage 
-18|unsat_drain 
-19|sublimation 
-20|return 
-21|evap 
-22|evap_surface 
-23|soil_evap 
-24|snow 
-25|snow_melt 
-26|trans_sat 
-27|trans_unsat 
-28|Qin 
-29|Qout 
-30|psn 
+8|rain_thr | | 
+9|detention_store | |
+10|sat_def_z | |
+11|sat_def | |
+12|rz_storage | |
+13|potential_rz_store | |
+14|rz_field_capacity | |
+15|rz_wilting_point | |
+16|unsat_stor | |
+17|rz_drainage | |
+18|unsat_drain | |
+19|sublimation | |
+20|return | |
+21|evap | |
+22|evap_surface | | 
+23|soil_evap | |
+24|snow | |
+25|snow_melt | | 
+26|trans_sat | | 
+27|trans_unsat  | |
+28|Qin | |
+29|Qout | |
+30|psn | | 
 31|root_zone.S 
 32|root.depth 
 33|litter.rain_stor 
