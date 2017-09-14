@@ -13,7 +13,7 @@ Note: keeping with the established convention of these notes:
 ___
 ### 1) Visualize a RHESSys variable taken directly from the RHESSys output file:
 
-If you just want to take an output variable straight from a RHESSys output file and visualize it spatially (i.e. patch level output), you can use an AWK script that formats the data as necessary to read into GRASS. Write the following AWK command line in a file, and save it with the file name extdaily.awk:
+If you just want to take a single output variable straight from a RHESSys output file as it is (i.e. LAI) and visualize it spatially (i.e. patch level output), you can use an AWK script that formats the data as necessary to read into GRASS. Write the following AWK command line in a file, and save it with the file name extdaily.awk:
 
     (($1 == day) && ($2 == mth) && ($3 == year)) {printf("\n%d:%d:%f",$7,$7,$col)}
  
