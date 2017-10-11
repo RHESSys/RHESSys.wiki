@@ -31,7 +31,9 @@ Necessary for basin output
 >To output a select unit (i.e. a single hillslope or a single patch), give the full 'address' to the unit with regard to the hierarchal containment structure: _basin, hillslope, zone, patch, canopy_stratum_.    
 >So - you would list the ID for each hierarchal unit in which your selected unit is contained, i.e.    
 >if you want output for a particular patch, you would need to first give the basinID, hillslopeID, and zoneID in which that patchID is located. If the patchID is 1234, and it resides in zoneID 123, which resides in hillslope 12, which resides in basinID 1, then the command line syntax would be:    
->-p 1 12 123 1234
+>-p 1 12 123 1234    
+
+Please read [Output design](https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#output-design) before choosing to output all of a spatial unit over a long period of time (i.e. before you choose to print output for all patches over 20 years, please read!
   
 **-h** (_optional: basinID,  hillslopeID)_        
 Necessary for hillslope output; the ID is used to specify an individual hillslope, no ID implies all hillslopes  
