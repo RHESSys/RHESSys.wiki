@@ -97,7 +97,7 @@ To write all parameter data to one file, include the following commands:
 
 [Back to top](#output-options) 
 # Output Design    
-There are typically many spatial units in a landscape representation. Printing out data for every variable for every spatial unit on a daily basis over the course of many years would create very large output files. For example: printing results for all patches for a watershed composed of 100,000 patch units for every day over 20 years would result in a massive amount of output data: the patch.daily output file contains 78 variables, so 78 variables would be output for each of one the 100,000 patches for each day over 20 years (7300 days) = each patch alone would have 569,400 instances of output over the course of 20 years. 
+There are typically many spatial units in a landscape representation. Printing out data for every variable for every spatial unit on a daily basis over the course of many years would create very large output files. For example: printing results for all patches for a watershed composed of 100,000 patch units for every day over 20 years would result in a massive amount of output data: the patch.daily output file contains 78 variables, so 78 variables would be output for each one of the 100,000 patches for each day over 20 years (7300 days) = each patch alone would have 569,400 instances of output over the course of 20 years. 
 
 Therefore, it may be best to: 
 * determine a particular time period for which you want to look at results - maybe just a single day or particular days, or  monthly rather than daily - when requesting output for a finer spatial level output (i.e. zone/patch/stratum), or 
