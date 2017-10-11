@@ -16,7 +16,8 @@ For Example
 
 **-w** _Name of the worldfile (and path to the file)_ **(REQUIRED)**     
 
-**-whdr** _Name of the worldfile header (and path to the file)_      
+**-whdr** _Name of the worldfile header_ _(and path to the file)_ (must use the .hdr extension on file name)     
+**(Only required if prefix name is different from worldfile name, i.e. world.example & world.example.hdr = -whdr does not have to be included; world.example & world.something.hdr = must include -whdr with the name of the worldfile header file)**    
    
 **-t** _Name of the tecfile (and path to the file)_ **(REQUIRED)**     
   
