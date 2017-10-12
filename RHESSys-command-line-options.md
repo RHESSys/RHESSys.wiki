@@ -1,6 +1,6 @@
 
 
-#### Example RHESSys command line structure:    
+## Example RHESSys command line structure:    
 (the example command line below is set up following the standard RHESSys directory structure, i.e. command line to be run in a terminal window from within the _scripts_ directory - so it is looking for input files in their associated directories - back one directory relative to where the command is being run from, i.e.    
 if running this command line from within the _scripts_ directory, RHESSys will look back one directory (..) then into the _worldfiles_ directory to find the file _world.name_)    
 
