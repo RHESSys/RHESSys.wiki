@@ -14,7 +14,7 @@ For Example
 ### File and temporal options
 |Command|Input|Info|
 |------|-----|----|
--w|Name of the worldfile _(and path to the file)_|REQUIRED     
+-w|Name of the [worldfile](https://github.com/RHESSys/RHESSys/wiki/Worldfile) _(and path to the file)_|REQUIRED     
 -whdr| Name of the worldfile header with the .hdr extension on file name _(and path to the file)_|Only required if prefix name is different from worldfile name, i.e. world.example & world.example.hdr = -whdr does not have to be included; world.example & world.something.hdr = must include -whdr with the name of the input worldfile header file    
 -t|Name of the tecfile (and path to the file)|REQUIRED     
 -r|Name of the flowtable (and path to the file)|Necessary for explicit routing (if "-r" is not used then TOPMODEL routing will be used by default
