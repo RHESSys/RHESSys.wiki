@@ -44,40 +44,18 @@ For Example
 ### Sensitivity parameter options
 |Option|Input|Info|
 |------|-----|----| 
--s|value value optional_value (ie. -s 1 100)|Sensitivity parameters _-s_ must be followed by two parameter values for _m_ and _K_ (and a third _optional_ value for soil depth can be included, but is rarely used) respectively. Values specify three multipliers which are used to scale specific variables initialized in the worldfile. The first _required_ value designates _m_ (senpar1), the decay of hydraulic conductivity with depth; the second _required_ value designates _K_ (senpar2), hydraulic conductivity at the surface; and the third _optional_ value designates _soil depth_ (senpar3) . In the current implementation of RHESSys - the m, K, and soil depth parameter values initialized for all patches in the worldfile are multiplied by 1) senpar1 2) senpar2 and 3) senpar3 respectively during a simulation.    
-
-**-sv** _value value_    
-Sensitivity parameters (-sv must be followed by two values for m and K, respectively). Multipliers to scale the vertical decay of hydraulic conductivity with depth (m), and hydraulic conductivity at the surface (K). The values for -sv are often set to the same values as those used with -s above
-
-**-svalt** _value value_    
-Sensitivity parameters (-svalt must be followed by two values for po and pa, respectively). Multipliers to scale the pore size index (po) parameter and psi air entry parameters (pa) set in a soil definition file
-
-**-gw** _value value_    
-**(Recommend that gw1 not be used unless needed) **    
-Sensitivity parameters (-gw must be followed by two values for gw1 and gw2, respectively) Specifies two multipliers which are used to scale specific variables. The first value is the multiplier of the sat_to_gw_coeff in the hillslope default file (representing the amount of water moving from the saturated store to the groundwater store). The second value is the multiplier of the gw_loss_coeff in the hillslope default file (representing the amount of water moving from the groundwater store to the stream).  
- 
-
-
-    
-**-snowdistb** _value_    
-If this command line flag is used RHESSys will run snow redistribution for each patch. To use this option the optional state variable  _snow_redist_scale_ must be added immediately after the state variable _snowpack.energy_deficit_ within the patch level in the worldfile. An optional tolerance parameter can be included with the command line to limit change in the water balance associated with snow redistribution. 
-   
-**-th** _value value_    
-The first value is the threshold value for saturation deficit (it allows output of the number of days patch saturation falls below the threshold (water stress days), which can be used an annual water stress index). The second value is the threshold value for streamflow (it allows output of the number of low flow days below some set threshold). The -th option is meant to be used with yearly output - which requires the print_yearly_on event in the tecfile.
-    
-**-tmp** _value_     
-Sensitivity analysis of soil N decay rate 
-   
-**-dor** _value_     
-Sets DON loss rate as a specified proportion of total mineralization, with DOC rate set using appropriate DON/DOC ratios (e.g. -dor 0.03 sets the DON loss rate as 3% of total mineralization)   
- 
-**-old**     
-Read a worldfile from the previous version of RHESSys and set any new world state variables to defaults (in this case Ksat_vertical to 1.0), note any world_state output will be a ver5.4 compatible worldfile 
-   
-**-vgsen** _value value value_     
-Multipliers which alter vegetation specific parameters. The first value multiples specific leaf areas. The second value multiplies the ratio of shaded to sunlit leaf area. The third value is a multiplier used only with the Dickenson algorithm of carbon allocation (set at the epc.allocation_flag variable in the vegetation definition file). It changes the allocation of net photosynthate sensitivity based on the current LAI. If not using the Dickenson strategy of carbon allocation (i.e. using Waring or default Constant strategies), set third value to 1.0. (i.e. -vgsen 1.0 2.0 1.0)    
-
-**-csv**    
-Produce comma delimited output (this overrides previous use of output_csv_... in the tec file 
-   
-**-asciigrid** (Read in gridded climate data. For information on these files, see Gridded Climate Data)
+-s|value value optional_value (ie. -s 1 100)|_-s_ must be followed by two parameter values for _m_ and _K_ (and a third _optional_ value for soil depth can be included, but is rarely used) respectively. Values specify three multipliers which are used to scale specific variables initialized in the worldfile. The first _required_ value designates _m_ (senpar1), the decay of hydraulic conductivity with depth; the second _required_ value designates _K_ (senpar2), hydraulic conductivity at the surface; and the third _optional_ value designates _soil depth_ (senpar3) . In the current implementation of RHESSys - the m, K, and soil depth parameter value initialized for each patch in the worldfile are multiplied by 1) senpar1 2) senpar2 and 3) senpar3 respectively during a simulation.    
+-sv|value value|_-sv_ must be followed by two values for _m_ and _K_, respectively. These are multipliers to scale the _vertical_ decay of hydraulic conductivity with depth (m), and _vertical_ hydraulic conductivity at the surface (K). The values for -sv are often set to the same values as those used with -s above.
+-svalt|value value|_-svalt_ must be followed by two values for _po_ and _pa_, respectively). Multipliers to scale the pore size index (po) parameter and psi air entry parameters (pa) that are set in the soil definition file.
+-gw|value value|(Recommend that gw1 not be used unless needed) _-gw_ must be followed by two values for _gw1_ and _gw2_, respectively. Specifies two multipliers which are used to scale specific variables. The first value is a multiplier on the _sat_to_gw_coeff_ parameter set in the soil definition file (representing the amount of water moving from the saturated store to the groundwater store). The second value is a multiplier on the _gw_loss_coeff_ parameter in the hillslope default file (representing the amount of water moving from the groundwater store to the stream).
+-vgsen|value value value|Multipliers which alter vegetation specific parameters. The first value multiples specific leaf areas. The second value multiplies the ratio of shaded to sunlit leaf area. The third value is a multiplier used only with the Dickenson algorithm of carbon allocation (set with the epc.allocation_flag variable in the vegetation definition file). It changes the allocation of net photosynthate sensitivity based on the current LAI. If not using the Dickenson strategy of carbon allocation (i.e. using Waring or default Constant strategies), set third value to 1.0. (i.e. -vgsen 1.0 2.0 1.0)  
+### Additional options
+|Option|Input|Info|
+|------|-----|----|
+-snowdistb|value|If this command line flag is used RHESSys will run snow redistribution for each patch. To use this option the optional state variable  _snow_redist_scale_ must be added immediately after the state variable _snowpack.energy_deficit_ within the patch level in the worldfile. An optional tolerance parameter can be included with the command line to limit change in the water balance associated with snow redistribution. 
+-th|value value|The first value is the threshold value for saturation deficit (it allows output of the number of days patch saturation falls below the threshold (water stress days), which can be used an annual water stress index). The second value is the threshold value for streamflow (it allows output of the number of low flow days below some set threshold). The -th option is meant to be used with yearly output - which requires the print_yearly_on event in the tecfile.
+-tmp|value|Sensitivity analysis of soil N decay rate 
+-dor|value|Sets DON loss rate as a specified proportion of total mineralization, with DOC rate set using appropriate DON/DOC ratios (e.g. -dor 0.03 sets the DON loss rate as 3% of total mineralization)   
+-old||Read a worldfile from a previous version of RHESSys and set any new world state variables to defaults (in this case Ksat_vertical to 1.0), note any world_state output will be a ver5.4 compatible worldfile 
+-csv||Produce comma delimited output (this overrides previous use of output_csv_... in the tec file 
+-asciigrid||Read in gridded climate data. For information on these files, see Gridded Climate Data)
