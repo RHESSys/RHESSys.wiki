@@ -4,9 +4,7 @@
 (the example command line below is set up following the standard RHESSys directory structure, i.e. command line to be run in a terminal window from within the _scripts_ directory - so it is looking for input files in their associated directories - back one directory relative to where the command is being run from, i.e.    
 if running this command line from within the _scripts_ directory, RHESSys will look back one directory (..) then into the _worldfiles_ directory to find the file _world.name_)    
 
->rhessys5.19  -t _../tecfiles/tec.name_  -w _../worldfiles/world.name_  -whdr _../worldfiles/world.name.hdr_    
->-r _../flowtables/flow.name_ -st _year month day hour_ -ed _year month day hour_  -pre _../out/prefix_name_    
->-s _# #_ -sv _# #_ -svalt _# #_ -gw _# #_ -b -g    
+>rhessys.version_number  -t _../tecfiles/tecfile_name_  -w _../worldfiles/worldfile_name_  -whdr _../worldfiles/worldfile _header_name.hdr_ -r _../flowtables/flowtable_name_ -st _year month day hour_ -ed _year month day hour_  -pre _../out/prefix_name_ -s _# #_ -sv _# #_ -svalt _# #_ -gw _# #_ -b -g    
   
 For Example    
     
