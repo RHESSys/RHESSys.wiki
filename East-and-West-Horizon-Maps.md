@@ -3,11 +3,11 @@ GrassToWorld (g2w) does not yet work with GRASS 7.0 - so please continue to use 
 
 To make the East and West horizon maps in GRASS:   
  
-For GRASS 6.4
+For GRASS 6.4    
 grass> r.horizon ‐d elevin=your_dem_map direction=0 horizon=east    
 grass> r.horizon ‐d elevin=your_dem_map direction=180 horizon=west    
 (these commands will produce 2 maps called east_0 and west_0)    
-For GRASS 7.0+
+For GRASS 7.0+  
 grass> r.horizon ‐d elevation=your_dem_map direction=0 output=east    
 grass> r.horizon ‐d elevation=your_dem_map direction=180 output=west    
 (these commands will produce 2 maps called east_000 and west_180)  
