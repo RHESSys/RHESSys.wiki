@@ -3,13 +3,18 @@ GrassToWorld (g2w) does not yet work with GRASS 7.0 - so please continue to use 
 
 To make the East and West horizon maps in GRASS:   
  
+For GRASS 6.4
 grass> r.horizon ‐d elevin=your_dem_map direction=0 horizon=east    
 grass> r.horizon ‐d elevin=your_dem_map direction=180 horizon=west    
 (these commands will produce 2 maps called east_0 and west_0)    
+For GRASS 7.0+
+grass> r.horizon ‐d elevation=your_dem_map direction=0 output=east    
+grass> r.horizon ‐d elevation=your_dem_map direction=180 output=west    
+(these commands will produce 2 maps called east_000 and west_180)  
 
 RHESSys will need the sine of each of these maps:    
-grass> r.mapcalc 'east_horizon = sin(east_0)'    
-grass> r.mapcalc 'west_horizon = sin(west_0)'    
+grass> r.mapcalc 'east_horizon = sin(east_0 or east_000)'    
+grass> r.mapcalc 'west_horizon = sin(west_0 or west_180)'    
 
 Then multiply each map by 100 so not dealing with floating point:    
 grass> r.mapcalc 'ehr.100 = east_horizon*100'    
