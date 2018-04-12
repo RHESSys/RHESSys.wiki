@@ -47,7 +47,13 @@ A short simulation can be used to output a new worldfile with the correct state 
 ### Transform a worldfile from an earlier version to the new version with an AWK script
 Apply the AWK script transform_world_names.awk to the ‘old’ worldfile to correct the state variable names for use with the new RHESSys 6 version, without affecting state variable values.     
 Execute as follows:    
->U> awk –f transform_world_names.awk < world.watershed > world.newname    
+
+```Shell
+Format:
+U> awk -f name_of_script.awk < worldfile_to_change > new_worldfile_written_out_with_changes
+Example:
+U> awk –f transform_world_names.awk < world.watershed > world.newname
+```    
                                                                                                        
 Note: For this AWK script to work, the ‘old’ state variable names listed in the AWK script must match the names in your ‘old’ worldfile – the worldfile you are trying to change (i.e. world.watershed in the example above). For example, this line in the transform_world_names.awk script:    
 
