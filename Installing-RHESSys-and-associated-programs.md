@@ -22,7 +22,7 @@ You can find the link to download the frameworks packages for Mac OS X at: https
 After installing the frameworks packages, install the GRASS 6.4 binary. You can find the link to download GRASS at:  https://grass.osgeo.org/download/software/mac-osx/    
 You can download GRASS for other platforms at: http://grass.fbk.eu/download/software.php (unknown if these downloads include the frameworks packages.) You may want to look here for additional assistance: http://grass.fbk.eu/grass64/source/REQUIREMENTS.html
 
-###_Locating GRASS GISBASE_
+### _Locating GRASS GISBASE_
 OS X    
 Some RHESSys programs will look for certain GRASS libraries and headers. You must set some environmental variables by pointing the GISBASE to where the libraries and headers are installed. On Mac OS X this should be /Applications/GRASS-6.4.app/Contents/MacOS (assuming you downloaded GRASS version 6.4; if you download a different version, then edit the command for the version you installed).    
 If you are running GRASS from the applications folder (default), your GISBASE will be /Applications/<GRASS application name>/Contents/MacOS. For example, if your GRASS application is named GRASS-6.4, you would type the command (Open a terminal window, and at the terminal window command prompt, type) :
