@@ -14,20 +14,29 @@
 * Redefine worldfile can contain only required state variables and the state variable(s) where change is desired - greatly reducing the size of redefine worldfiles    
 
 
-Instruction for migrating from earlier version (5.X and earlier) to new version 6.0 (“read by tag”) of RHESSys
-Versions of RHESSys prior to rhessys6.0 expected all worldfile state variables to be included and organized in a required order. RHESSys version 6 (rhessys6.0) can include all – but only requires -specific worldfile state variables be included and organized in a required order, while inclusion of all other state variables is optional and these will only be recognized by precise name (read by their exact tag) rather than the order in which they appear. 
-In versions prior to 6.0, the name of the worldfile state variable was irrelevant to the RHESSys program, and was only included so a user could identify what the value for a given line corresponded to. For example, RHESSys applied the value on the 11th line under the patch level to the variable root zone storage in the code, regardless of whether the state variable value was labeled as rz_storage, rootzone_store or some other version of the name, or even mislabeled as a totally different state variable. 
+## Instruction for migrating from earlier version (5.X and earlier) to new version 6.0 (“read by tag”) of RHESSys    
+
+Versions of RHESSys prior to rhessys6.0 expected all worldfile state variables to be included and organized in a required order. RHESSys version 6 (rhessys6.0) can include all – but only requires -specific worldfile state variables be included and organized in a required order, while inclusion of all other state variables is optional and these will only be recognized by precise name (read by their exact tag) rather than the order in which they appear.    
+ 
+In versions prior to 6.0, the name of the worldfile state variable was irrelevant to the RHESSys program, and was only included so a user could identify what the value for a given line corresponded to. For example, RHESSys applied the value on the 11th line under the patch level to the variable root zone storage in the code, regardless of whether the state variable value was labeled as rz_storage, rootzone_store or some other version of the name, or even mislabeled as a totally different state variable.
+ 
 In this new version, the worldfile is read in a mixed approach. The established hierarchical structure remains unchanged (_world, _basin, _hillslope, _zone, _patch, _canopy_strata), and particular state variables within each section must be included and occur in a mandatory order (these are the required variables). All other state variables within each section are discretionary, and will be recognized by exact name rather than the order in which they appear (optional variables). However, optional state variables that are included must still be associated with the appropriate level of the hierarchical structure (i.e. soil state variables must still be included under the _patch level and vegetation variables under the _canopy_strata level), although the order of ‘optional’ state variables within a section is not mandatory – BUT, when included, they must be placed within the level as they would normally appear (i.e. within the _patch level, if including the optional state variables litter.cover_fraction and litter.rain_stored – they must be placed after required state variable slope and before required state variable n_basestations, but it would not matter what order the optional state variables themselves occured in). (see table below for ‘normal’ placement)
+
 Eliminating a fixed order for all worldfile state variables and instead recognizing state variables by name - allows developers to add in new state variables as additional functionality is integrated with RHESSys code. Also, this effectively makes state variables recognized by exact name ‘optional’ – so if not included - RHESSys will use the default value in the code for the excluded/missing state variable. This can help to reduce the size of worldfiles, particularly redefine worldfiles, as well as initial worldfiles. 
+
 For those state variables recognized only by name, the name must now be accurate to match the expected name within the code. RHESSys will not recognize ‘optional’ state variables with inaccurate names, and excluded/missing or inaccurately named ‘optional’ state variables will automatically use the default value assigned in the code. For some of the required/ordered state variables, the name has been changed slightly to make it more descriptive and unique to the associated spatial level. 
+
 Note: there is one level name required name change: the _stratum hierarchal level is now called _canopy_strata.
+
 The template to create a worldfile can now consist of just the header, each of the spatial hierarchy levels, and those state variables required for each level (see table below). An ‘optional’ state variable must only be included if a value other than the default value is desired for that variable. However, new worldfiles resulting from an output_current_state TEC event will automatically print out/include all possible state variables, required and optional.
-See the attached table for state variables that are required or optional in a worldfile, the accurate names, and the default values for optional state variables. 
-RHESSys version 6.0 is not backward compatible with worldfiles created with RHESSys 5.X and earlier due to incompatible state variable names. Therefore, older worldfile state variable names must be ‘corrected’ for compatibility with the new version. This can be done either by: 
+
+See the table below for state variables that are required or optional in a worldfile, the accurate names, and the default values for optional state variables. 
+
+RHESSys version 6.0 is not backward compatible with worldfiles created with RHESSys 5.X and earlier due to incompatible state variable names. Therefore, older worldfile state variable names must be ‘corrected’ for compatibility with the new version. This can be done either by:     
 1) running a short simulation with rhessys5.20 and outputting a corrected worldfile, or 
 2) applying an AWK script to older worldfiles
 
-Transform a worldfile created from an earlier version to be compatible with rhessys6.0 by running a short simulation
+### Transform a worldfile created from an earlier version to be compatible with rhessys6.0 by running a short simulation    
 A short simulation can be used to output a new worldfile with the correct state variable names for use with RHESSys 6. Run a simulation with the rhessys5.20 version using the ‘old’ worldfile as input, and include an output_current_state event in the tecfile to output a new worldfile with the updated state variable names. This can be a short simulation so that the run will have very limited effects on the state variable values (just 2 days of processing). For example: 
 1)	day 1 is the start date of the simulation (i.e. –st 2009 10 1 1 on RHESSys command line), 
 2)	the TEC event occurs on day 2 (i.e. 2009 10 2 1 output_current_state in the tecfile),
@@ -35,11 +44,13 @@ A short simulation can be used to output a new worldfile with the correct state 
 4)	The new output worldfile will have the same name as the input worldfile, with a date extension appended to it. For example, if the input worldfile name were world.watershed, using the above short run example, the output worldfile name would be world.watershed.Y2009M10D2H1. 
 5)	Change the worldfile name to something meaningful (i.e. remove the date extension) and it should now be ready for use with the new RHESSys 6 version.
 
-Transform a worldfile from an earlier version to the new version with an AWK script
-Apply the AWK script transform_world_names.awk to the ‘old’ worldfile to correct the state variable names for use with the new RHESSys 6 version, without affecting state variable values. Execute as follows:
-U> awk –f transform_world_names.awk < world.watershed > world.newname
-                                                                                                (‘old’ worldfile)             (new worldfile)
-Note: For this AWK script to work, the ‘old’ state variable names listed in the AWK script must match the names in your ‘old’ worldfile – the worldfile you are trying to change (i.e. world.watershed in the example above). For example, this line in the transform_world_names.awk  script:
+### Transform a worldfile from an earlier version to the new version with an AWK script
+Apply the AWK script transform_world_names.awk to the ‘old’ worldfile to correct the state variable names for use with the new RHESSys 6 version, without affecting state variable values.     
+Execute as follows:    
+U> awk –f transform_world_names.awk < world.watershed > world.newname    
+                                                                                                       
+Note: For this AWK script to work, the ‘old’ state variable names listed in the AWK script must match the names in your ‘old’ worldfile – the worldfile you are trying to change (i.e. world.watershed in the example above). For example, this line in the transform_world_names.awk script:    
+
 ($2 == "east_horizon") {printf("%f      %s\n",$1,$2="e_horizon"); a=1;}
          (old name)                                  (new name)
 
