@@ -2,11 +2,11 @@
 1. RHESSys6.0 is not backward compatible with previous versions of the worldfile.    
 1. You must use one of the below methods to correct your existing/older worldfile to make it compatible with the rhessys6.0 version.    
 1. If you are creating a new worldfile - be sure to generate it with the new version of g2w in the 6.0 release.    
-(i.e. you will need to compile g2w/rat in the rhessys6.0 release, and use this new executable to generate a new worldfile).    
-(note that worldfiles created with the 6.0 release are backward compatible with previous version of rhessys - as long as ALL state variables are included).
+(i.e. you will need to compile g2w/rat from the rhessys6.0 release, and use the new g2w executable to generate a new worldfile).    
+(note that worldfiles created with the 6.0 release ARE backward compatible with previous version of RHESSys - as long as ALL state variables are included).
 
 ### What's new at a glance   
-* Name identifying the vegetation hierarchal level has been changed from  <b>_stratum</b>  to  <b>_canopy_strata</b>    
+* Name identifying the vegetation hierarchal level has been changed from  __stratum_  to  __canopy_strata_    
 * Many state variables are now optional for inclusion       
 * Only particular state variables are required to be present in a worldfile and in a particular order    
 * Optional state variables are recognized by an exact name rather than expected order    
@@ -57,131 +57,134 @@ U> awk –f transform_world_names.awk < world.watershed > world.newname
                                                                                                        
 Note: For this AWK script to work, the ‘old’ state variable names listed in the AWK script must match the names in your ‘old’ worldfile – the worldfile you are trying to change (i.e. world.watershed in the example above). For example, this line in the transform_world_names.awk script:    
 
->($2 == "east_horizon") {printf("%f      %s\n",$1,$2="e_horizon"); a=1;}
-                                         
+```Shell
+U>($2 == "east_horizon") {printf("%f      %s\n",$1,$2="e_horizon"); a=1;}
+```                                         
 
 tells the program to search the worldfile you are making a change to for the text in the first instance of the AWK script,  i.e. “east_horizon” - and alter it in the new worldfile that will be created to match the text in the second instance of the AWK script, i.e. “e_horizon”. Therefore, for this AWK script to work - the state variable in the worldfile you are changing must match the first instance, i.e. east_horizon – if it is something else, i.e. e_horz – then edit the AWK script accordingly.
  
-In most cases, the names in the AWK script will match the names of existing worldfiles – as they were taken from standard ‘old’ state variable names. In some cases a few state variable names have fluctuated from worldfile to worldfile, i.e. the ‘old’ name may be soil_default or it may be soil_default_ID, landuse_default or landuse_default_ID. This AWK script accounts for both of those possibilities. However, if you made any changes to the state variable names for some reason, you will need to change the name in the AWK file accordingly. 
-Template format for RHESSys 6
-Level	State Variable Name	Necessity	User Defined	Default Value	Units
-_world		Required	map		integer
-_basin		Required	map		integer
-	x	Optional		0	meters
-	y	Optional		0	meters
-	z	Required	map		meters
-	basin_parm_ID	Required	value/map		integer
-	latitude	Required	number		decimal degrees
-	n_basestations	Required	number		Integer
-_hillslope		Required	map		integer
-	x	Optional		0	meters
-	y	Optional		0	meters
-	z	Required	map		meters
-	hill_parm_ID	Required	value/map		integer
-	gw.storage	Optional		0	meters
-	gw.NO3	Optional		0	meters
-	n_basestations	Required	number		integer
-_zone		Required	map		integer
-	x	Optional		0	meters
-	y	Optional		0	meters
-	z	Required	map		meters
-	zone_parm_ID	Required	value/map		integer
-	area	Required	use ‘area’		meters2
-	slope	Required	map		degrees
-	aspect	Required	map map		degrees
-	precip_lapse_rate	Optional		1	meters/meters
-	e_horizon	Required	value/map		unitless
-	w_horizon	Required	value/map		unitless
-	n_basestations	Required	number		integer
-	zone_base_station_ID	Required	value/map		integer
-_patch		Required	map		integer
-	x	Optional		0	meters
-	y	Optional		0	meters
-	z	Required	map		meters
-	soil_parm_ID	Required	value/map		integer
-	landuse_parm_ID	Required	value/map		integer
-	area	Required	use ‘area’		meters2
-	slope	Required	map		degrees
-	lna	Optional		7	unitless
-	Ksat_vertical	Optional		1	unitless
-	mpar	Optional		0	unitless
-	rz_storage	Optional		0	meters
-	unsat_storage	Optional		0	meters
-	sat_deficit	Optional		1	meters
-	snowpack.water_equivalent_depth	Optional		0	meters
-	snowpack.water_depth	Optional		0	meters
-	snowpack.T	Optional		0	degrees
-	snowpack.surface_age	Optional		0	days
-	snowpack.energy_deficit	Optional		0	degrees
-	litter.cover_fraction	Optional		1	percent 0-1
-	litter.rain_stored	Optional		0	meters
-	litter_cs.litr1c	Optional		0.031	kg C m2
-	litter_ns.litr1n	Optional		0.00093	kg N m2
-	litter_cs.litr2c	Optional		0	kg C m2
-	litter_cs.litr3c	Optional		0	kg C m2
-	litter_cs.litr4c	Optional		0	kg C m2
-	soil_cs.soil1c	Optional		0	kg C m2
-	soil_ns.sminn	Optional		0	kg N m2
-	soil_ns.nitrate	Optional		0	kg N m2
-	soil_cs.soil2c	Optional		0	kg C m2
-	soil_cs.soil3c	Optional		0	kg C m2
-	soil_cs.soil4c	Optional		0	kg C m2
-	n_basestations	Required	number		integer
-_canopy_strata		Required	map		integer
-	veg_parm_ID	Required	value/map		integer
-	cover_fraction	Optional		1	% 0-1
-	gap_fraction	Optional		0	% 0-1
-	rootzone.depth	Required	value/map		meters
-	snow_stored	Optional		0	meters
-	rain_stored	Optional		0	meters
-	cs.cpool	Optional		0	kg C m2
-	cs.leafc	Optional		0	kg C m2
-	cs.dead_leafc	Optional		0	kg C m2
-	cs.leafc_store	Optional		0	kg C m2
-	cs.leafc_transfer	Optional		0	kg C m2
-	cs.live_stemc	Optional		0	kg C m2
-	cs.livestemc_store	Optional		0	kg C m2
-	cs.livestemc_transfer	Optional		0	kg C m2
-	cs.dead_stemc	Optional		0	kg C m2
-	cs.deadstemc_store	Optional		0	kg C m2
-	cs.deadstemc_transfer	Optional		0	kg C m2
-	cs.live_crootc	Optional		0	kg C m2
-	cs.livecrootc_store	Optional		0	kg C m2
-	cs.livecrootc_transfer	Optional		0	kg C m2
-	cs.dead_crootc	Optional		0	kg C m2
-	cs.deadcrootc_store	Optional		0	kg C m2
-	cs.deadcrootc_transfer	Optional		0	kg C m2
-	cs.frootc	Optional		0	kg C m2
-	cs.frootc_store	Optional		0	kg C m2
-	cs.frootc_transfer	Optional		0	kg C m2
-	cs.cwdc	Optional		0	kg C m2
-	epv.prev_leafcalloc	Optional		0	kg C m2
-	ns.npool	Optional		0	kg N m2
-	ns.leafn	Optional		0	kg N m2
-	ns.dead_leafn	Optional		0	kg N m2
-	ns.leafn_store	Optional		0	kg N m2
-	ns.leafn_transfer	Optional		0	kg N m2
-	ns.live_stemn	Optional		0	kg N m2
-	ns.livestemn_store	Optional		0	kg N m2
-	ns.livestemn_transfer	Optional		0	kg N m2
-	ns.dead_stemn	Optional		0	kg N m2
-	ns.deadstemn_store	Optional		0	kg N m2
-	ns.deadstemn_transfer	Optional		0	kg N m2
-	ns.live_crootn	Optional		0	kg N m2
-	ns.livecrootn_store	Optional		0	kg N m2
-	ns.livecrootn_transfer	Optional		0	kg N m2
-	ns.dead_crootn	Optional		0	kg N m2
-	ns.deadcrootn_store	Optional		0	kg N m2
-	ns.deadcrootn_transfer	Optional		0	kg N m2
-	ns.frootn	Optional		0	kg N m2
-	ns.frootn_store	Optional		0	kg N m2
-	ns.frootn_transfer	Optional		0	kg N m2
-	ns.cwdn	Optional		0	kg N m2
-	ns.retransn	Optional		0	kg N m2
-	epv.wstress_days	Optional		0	
-	epv.max_fparabs	Optional		0	
-	epv.min_vwc	Optional		0	
-	n_basestations	Required	number		integer
+In most cases, the names in the AWK script will match the names of existing worldfiles – as they were taken from standard ‘old’ state variable names. In some cases a few state variable names have fluctuated from worldfile to worldfile, i.e. the ‘old’ name may be soil_default or it may be soil_default_ID, landuse_default or landuse_default_ID. This AWK script accounts for both of those possibilities. However, if you made any changes to the state variable names for some reason, you will need to change the name in the AWK file accordingly.     
+
+### RHESSys 6.0 required and optional state variable names, default values, template body format (header must still be included at beginning of template) 
+|Level|State Variable Name|Necessity|User Defined|Default Value|Units|
+|-------|-----------------|---------|------------|-------------|-------|
+|_world |		  |Required |	map      |	       |integer|
+|_basin |		  |Required |	map      |	       |integer|    
+|       |	X	  |Optional |	         |    0      |meters|        
+|       |       y       |Optional |          |    0      |meters|
+|       |	z	  |Required |	map	 |             |meters |
+|	|basin_parm_ID	  |Required |	value/map|	       |integer|
+|	|latitude	  |Required |	number	 |	       |decimal degrees|
+|	|n_basestations	  |Required |	number	 |	       |Integer|
+|_hillslope|		  |Required |	map	 |	       |integer|
+|	|x|	Optional|		|0|	meters|
+|	|y|	Optional|		|0|	meters|
+|	|z|	Required|	map||		meters|
+|	|hill_parm_ID|	Required|	value/map||		integer|
+|	|gw.storage|    Optional|		|0|	meter|
+|	|gw.NO3|	Optional|		|0|	meters|
+|	|n_basestations|	Required|	number||integer|
+|_zone|		|Required|	map||		integer|
+|	|x|	Optional|		|0|	meters|
+|	|y|	Optional|		|0|	meters|
+|	|z|	Required|	map||		meters|
+|	|zone_parm_ID|	Required|	value/map||		integer|
+|	|area|	Required|	use ‘area’||		meters2|
+|	|slope|	Required|	map||		degrees|
+|	|aspect|	Required|	map map||		degrees|
+|	|precip_lapse_rate|	Optional|		|1|	meters/meters|
+|	|e_horizon|	Required|	value/map||		unitless|
+|	|w_horizon|	Required|	value/map||		unitless|
+|	|n_basestations|	Required|	number||		integer|
+|	|zone_base_station_ID|	Required|	value/map||		integer|
+|_patch	|	             |Required|	map||		integer|
+|	|x|	Optional|		|0|	meters|
+|	|y|	Optional|		|0|	meters|
+|	|z|	Required|	map||		meters|
+|	|soil_parm_ID|	Required|	value/map||		integer|
+|	|landuse_parm_ID|	Required|	value/map||		integer|
+|	|area|	Required|	use ‘area’||		meters2|
+|	|slope|	Required|	map||		degrees|
+|	|lna|	Optional|		|7|	unitless|
+|	|Ksat_vertical|	Optional|		|1|	unitless|
+|	|mpar|	Optional|		|0|	unitless|
+|	|rz_storage|	Optional|		|0|	meters|
+|	|unsat_storage|	Optional|		|0|	meters|
+|	|sat_deficit|	Optional|		|1|	meters|
+|	|snowpack.water_equivalent_depth|	Optional|		|0|	meters|
+|	|snowpack.water_depth|	Optional|		|0|	meters|
+|	|snowpack.T|	Optional|		|0|	degrees|
+|	|snowpack.surface_age|	Optional|		|0|	days|
+|	|snowpack.energy_deficit|	Optional|		|0|	degrees|
+|	|litter.cover_fraction|	Optional|		|1|	percent 0-1|
+|	|litter.rain_stored|	Optional|		|0|	meters|
+|	|litter_cs.litr1c|	Optional|		|0.031|	kg C m2|
+|	|litter_ns.litr1n|	Optional|		|0.00093|kg N m2|
+|	|litter_cs.litr2c|	Optional|		|0|	kg C m2|
+|	|litter_cs.litr3c|	Optional|		|0|	kg C m2|
+|	|litter_cs.litr4c|	Optional|		|0|	kg C m2|
+|	|soil_cs.soil1c|	Optional|		|0|	kg C m2|
+|	|soil_ns.sminn|	Optional|		|0|	kg N m2|
+|	|soil_ns.nitrate|	Optional|		|0|	kg N m2|
+|	|soil_cs.soil2c|	Optional|		|0|	kg C m2|
+|	|soil_cs.soil3c|	Optional|		|0|	kg C m2|
+|	|soil_cs.soil4c|	Optional|		|0|	kg C m2|
+|	|n_basestations|	Required|	number	||	integer|
+|_canopy_strata|		|Required|	map	||	integer|
+|	|veg_parm_ID|	Required|	value/map	||	integer|
+|	|cover_fraction|	Optional|		|1|	% 0-1|
+|	|gap_fraction|	Optional	|	|0|	% 0-1|
+|	|rootzone.depth|	Required|	value/map||	meters|
+|	|snow_stored|	Optional	|	|0|	meters|
+|	|rain_stored|	Optional	|	|0|	meters|
+|	|cs.cpool|	Optional	|	|0|	kg C m2|
+|	|cs.leafc|	Optional	|	|0|	kg C m2|
+|	|cs.dead_leafc|	Optional	|	|0|	kg C m2|
+|	|cs.leafc_store|	Optional|	|0|	kg C m2|
+|	|cs.leafc_transfer|	Optional|	|0|	kg C m2|
+|	|cs.live_stemc|	Optional	|	|0|	kg C m2|
+|	|cs.livestemc_store|	Optional|	|0|	kg C m2|
+|	|cs.livestemc_transfer|	Optional|	|0|	kg C m2|
+|	|cs.dead_stemc|	Optional	|	|0|	kg C m2|
+|	|cs.deadstemc_store|	Optional|	|0|	kg C m2|
+|	|cs.deadstemc_transfer|	Optional|	|0|	kg C m2|
+|	|cs.live_crootc|	Optional|	|0|	kg C m2|
+|	|cs.livecrootc_store|	Optional|	|0|	kg C m2|
+|	|cs.livecrootc_transfer|Optional|	|0|	kg C m2|
+|	|cs.dead_crootc|	Optional|	|0|	kg C m2|
+|	|cs.deadcrootc_store|	Optional|	|0|	kg C m2|
+|	|cs.deadcrootc_transfer|Optional|	|0|	kg C m2|
+|	|cs.frootc|	Optional|		|0|	kg C m2|
+|	|cs.frootc_store|	Optional|	|0|	kg C m2|
+|	|cs.frootc_transfer|	Optional|	|0|	kg C m2|
+|	|cs.cwdc|	Optional	|	|0|	kg C m2|
+|	|epv.prev_leafcalloc|	Optional|	|0|	kg C m2|
+|	|ns.npool|	Optional	|	|0|	kg N m2|
+|	|ns.leafn|	Optional	|	|0|	kg N m2|
+|	|ns.dead_leafn|	Optional	|	|0|	kg N m2|
+|	|ns.leafn_store|	Optional|	|0|	kg N m2|
+|	|ns.leafn_transfer|	Optional|	|0|	kg N m2|
+|	|ns.live_stemn|	Optional	|	|0|	kg N m2|
+|	|ns.livestemn_store|	Optional|	|0|	kg N m2|
+|	|ns.livestemn_transfer|	Optional|	|0|	kg N m2|
+|	|ns.dead_stemn|	Optional	|	|0|	kg N m2|
+|	|ns.deadstemn_store|	Optional|	|0|	kg N m2|
+|	|ns.deadstemn_transfer|	Optional|	|0|	kg N m2|
+|	|ns.live_crootn|	Optional|	|0|	kg N m2|
+|	|ns.livecrootn_store|	Optional|	|0|	kg N m2|
+|	|ns.livecrootn_transfer|Optional|	|0|	kg N m2|
+|	|ns.dead_crootn|	Optional|	|0|	kg N m2|
+|	|ns.deadcrootn_store|	Optional|	|0|	kg N m2|
+|	|ns.deadcrootn_transfer|Optional|	|0|	kg N m2|
+|	|ns.frootn|	Optional|		|0|	kg N m2|
+|	|ns.frootn_store|	Optional|	|0|	kg N m2|
+|	|ns.frootn_transfer|	Optional|	|0|	kg N m2|
+|	|ns.cwdn|	Optional	|	|0|	kg N m2|
+|	|ns.retransn|	Optional	|	|0|	kg N m2|
+|	|epv.wstress_days|	Optional|	|0|	
+|	|epv.max_fparabs|	Optional|	|0|	
+|	|epv.min_vwc|	Optional	|	|0|	
+|	|n_basestations|	Required|	number||integer|
 
 
 Redefine world events with new RHESSys version 6.0
