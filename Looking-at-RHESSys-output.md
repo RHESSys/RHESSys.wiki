@@ -1,5 +1,6 @@
 Include the following new functions in your R workspace: 
-1. mkdate (the other functions are dependent upon this function)
+1. [mkdate](/doc/utilities-and-tools#mkdate-r-function) (dependency)
+1. cal.wyd (dependency)
 1. readin_rhessys_output
 1. rhessys_diff    
 
