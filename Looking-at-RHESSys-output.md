@@ -1,3 +1,5 @@
+## These instructions apply to working with RHESSys output in the program R
+
 Include the following new functions in your R workspace: 
 1. [mkdate](utilities-and-tools#make-date-r-function) (dependency)
 1. [cal.wyd](utilities-and-tools#calculate-water-year-day-r-function) (dependency)
