@@ -1,3 +1,4 @@
+<a name="top"></a>    
 1. [mkdate](#make-date-r-function) : Make Date R Function    
 2. [cal.wyd](#calculate-water-year-day-r-function) : Calculate Water Year Day R Function    
 3. [readin_rhessys_output](#readin-rhessys-output-r-function) : Read In RHESSys Output R Function    
@@ -12,6 +13,7 @@ x$wyd = cal.wyd(x)
 x    
 }    
 
+[Back to the top](#top)
 ***
 ## Calculate Water Year Day R function    
 cal.wyd =    
@@ -24,7 +26,7 @@ function(x) {
         new = ifelse( (x$year %in% tmp2$year), ifelse(x$yd >= 274,x$yd-273, x$yd+91), ifelse(x$yd >=275, x$yd-274, x$yd+92))    
         new    
 }    
-
+[Back to the top](#top)
 ***
 ## Readin RHESSys Output R function    
 readin_rhessys_output = function(pre,b=1,c=0,z=0,p=0,h=0,g=1, wy=1)  {    
@@ -154,7 +156,7 @@ cd=cd, cdg=cdg, cd.wy=cd.wy, cdg.wy=cdg.wy, cd.wyd=cd.wyd, cdg.wyd=cdg.wyd)
 
 return(a)    
 }    
-
+[Back to the top](#top)
 ***
 ## RHESSys Difference R function    
 rhessys_diff = function(a, b) {    
@@ -212,7 +214,7 @@ aggregate.clean = function (x, use, func)
     tmp = tmp[, c((nvar + 1):(ncolx + nvar), seq(from = 1, to = nvar))]    
     tmp    
 }    
-
+[Back to the top](#top)
 ***
 
 ### BASIN DAILY WATER BALANCE R FUNCTION    
