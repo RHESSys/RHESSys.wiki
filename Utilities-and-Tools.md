@@ -1,4 +1,7 @@
-1. [mkdate R function](#make-date-r-function)
+1. [mkdate](#make-date-r-function) : Make Date R Function    
+2. [cal.wyd](#calculate-water-year-day-r-function) : Calculate Water Year Day R Function    
+3. [readin_rhessys_output](#readin-rhessys-output-r-function) : Read In RHESSys Output R Function    
+4. [rhessys_diff](#rhessys-difference-r-function) : Calculate Difference R Function
 
 ## Make Date R function    
 mkdate = function(x) {    
