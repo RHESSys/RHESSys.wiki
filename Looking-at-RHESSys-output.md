@@ -1,8 +1,8 @@
 Include the following new functions in your R workspace: 
 1. [mkdate](utilities-and-tools#mkdate-r-function) (dependency)
-1. cal.wyd (dependency)
-1. readin_rhessys_output
-1. rhessys_diff    
+1. [cal.wyd[(utilities-and-tools#cal.wyd-r-function) (dependency)
+1. [readin_rhessys_output](utilities-and-tools#readin-rhessys-output-r-function)
+1. [rhessys_diff](utilities-and-tools#rhessys-diff-r-function)    
 
 
 Some methods to get these functions into the R workspace:    
