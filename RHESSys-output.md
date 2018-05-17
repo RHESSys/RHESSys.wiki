@@ -1,6 +1,7 @@
 # Output Options    
 
-1. [Generating RHESSys Output](#generating-rhessys-output)    
+1. [Generating RHESSys Output](#generating-rhessys-output)
+2. [R tools to look at RHESSys output](looking-at-rhessys-output)    
 2. [Output File Maintenance](#output-file-maintenance)    
 3. [Output Design](#output-design)    
 4. [Output Variables](#output-variables)
