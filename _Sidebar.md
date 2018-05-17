@@ -38,7 +38,8 @@
   * [[Calibration|calibrating-and-running-rhessys#model-calibration]]
 
 ## **RHESSys Output Files**
-* [[Looking at RHESSys output|looking-at-rhessys-output]]
+* [[RHESSys output files|rhessys-output]]
+* [[Looking at RHESSys output|looking-at-rhessys-output]]    
 
 ## **Climate Data**
 * [[Climate Inputs]]
