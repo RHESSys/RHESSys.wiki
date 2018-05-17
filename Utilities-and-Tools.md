@@ -1,3 +1,5 @@
+1. [mkdate R function](#make-date-r-function)
+
 ## Make Date R function    
 mkdate = function(x) {    
 x$date = as.Date(paste(x$year, x$month, x$day, sep="-"))    
