@@ -26,6 +26,7 @@ function(x) {
         new = ifelse( (x$year %in% tmp2$year), ifelse(x$yd >= 274,x$yd-273, x$yd+91), ifelse(x$yd >=275, x$yd-274, x$yd+92))    
         new    
 }    
+
 [Back to the top](#top)
 ***
 ## Readin RHESSys Output R function    
@@ -156,6 +157,7 @@ cd=cd, cdg=cdg, cd.wy=cd.wy, cdg.wy=cdg.wy, cd.wyd=cd.wyd, cdg.wyd=cdg.wyd)
 
 return(a)    
 }    
+
 [Back to the top](#top)
 ***
 ## RHESSys Difference R function    
@@ -214,6 +216,7 @@ aggregate.clean = function (x, use, func)
     tmp = tmp[, c((nvar + 1):(ncolx + nvar), seq(from = 1, to = nvar))]    
     tmp    
 }    
+
 [Back to the top](#top)
 ***
 
