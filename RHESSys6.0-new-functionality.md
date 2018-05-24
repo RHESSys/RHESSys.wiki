@@ -210,29 +210,29 @@ Application of the redefine event remains unchanged – include a redefine TEC e
 
 Redefine template format for rhessys6.0 – Minimum required
 
-|Level|	State Variable Name|	User Defined if change desired|	If no change desired|	Units|
+|Level|	State Variable Name|	User Defined|	If no change desired|	Units|
 |-----|--------------------|----------------------------------|---------------------|--------|
 |_world|	|map|	-9999|	integer|
-_basin		map	-9999	integer
-	z	map	-9999	meters
-	basin_parm_ID	value/map	-9999	integer
-	latitude	number	-9999	decimal degrees
-	n_basestations	number	-9999	Integer
-_hillslope		map	-9999	integer
-	z	map	-9999	meters
-	hill_parm_ID	value/map	-9999	integer
-	n_basestations	number	-9999	integer
-_zone		map	-9999	integer
-	z	map	-9999	meters
-	zone_parm_ID	value/map	-9999	integer
-	area	use ‘area’	-9999	meters2
-	slope	map	-9999	degrees
-	aspect	map map	-9999	degrees
-	e_horizon	value/map	-9999	unitless
-	w_horizon	value/map	-9999	unitless
-	n_basestations	number	-9999	integer
-	zone_base_station_ID	value/map	-9999	integer
-_patch		map	-9999	integer
+|_basin		|map|-9999|	integer|
+|	|z	|map|	-9999|	meters|
+|	|basin_parm_ID|	value/map|	-9999|	integer|
+|	|latitude|	number|	-9999|	decimal degrees|
+|	|n_basestations|	number|	-9999|	Integer|
+|_hillslope|		|map|	-9999|	integer|
+|	|z|	map|	-9999|	meters|
+|	|hill_parm_ID|	value/map|	-9999|	integer|
+|	|n_basestations|	number|	-9999|	integer|
+|_zone		|map|	-9999|	integer|
+|	|z	|map|	-9999|	meters|
+|	|zone_parm_ID|	value/map|	-9999|	integer|
+|	|area|	use ‘area’|	-9999|	meters2|
+|	|slope|	map|	-9999|	degrees|
+|	|aspect|	map map|	-9999|	degrees|
+|	|e_horizon|	value/map|	-9999|	unitless|
+|	|w_horizon|	value/map|	-9999|	unitless|
+|	|n_basestations|	number|	-9999|	integer|
+|	|zone_base_station_ID|	value/map|	-9999|	integer|
+|_patch|		|map|	-9999|	integer|
 	z	map	-9999	meters
 	soil_parm_ID	value/map	-9999	integer
 	landuse_parm_ID	value/map	-9999	integer
