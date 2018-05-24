@@ -187,21 +187,32 @@ In most cases, the names in the AWK script will match the names of existing worl
 |	|n_basestations|	Required|	number||integer|
 
 
-Redefine world events with new RHESSys version 6.0
+### Redefine world events with new RHESSys version 6.0    
 With RHESSys version 6, the template used to redefine the composition of a worldfile (i.e. reduce C & N stores, change the vegetation type, include development, etc…) can now just include each of the hierarchal levels, the required state variables, and only those optional state variable(s) where you want a change to occur. 
+
 For example, if you simply want to change the vegetation cover fraction of each spatial unit in the watershed, you would only need to include level names, required state variables, and only the cover_fraction optional state variable with the new value - and all other optional state variables can be excluded (make sure to place optional state variables among required variables as they would normally occur: cover_fraction must be placed after required state variable veg_parm_ID and before required state variable rootzone.depth). (see example below)
+
 This will greatly reduce the size of the redefine worldfile created from the redefine template, as only the required state variables and the state variable being changed will be included for each unit across the landscape. In the case where you may have many redefine world events during a simulation (i.e. perhaps you are introducing additional development over time, or assimilating data from another source like remote sensing, which would require multiple redefine worldfiles), this will minimize the size of the multiple redefine worldfiles. This can be very important when working on large watersheds, where large worldfiles can consume hard drive space.
+
 If no change is being applied to the required state variables, give them a value of -9999 to keep the original value. List the new value (or map of values) for the optional state variables where a change is to occur.
+
 Example: If you wanted to reduce C&N vegetation stores, as in the case of fire/clearing, then you would include each of the _canopy_strata C&N state variables with a new value or map of values (place after required state variable rootzone.depth and before required state variable n_basestations). However, you would not need to include optional state variables from any of the other hierarchal levels, and the order of the optional state variables would not matter.
-The process of generating a redefine worldfile remains unchanged - run Grass To World (g2w) and include the No Header (-nh) option. The required naming format of the redefine worldfile remains the same – it must be the name of the worldfile you are redefining appended by the date the redefine is to occur, in standard RHESSys date format (Year Month Day Hour). 
+
+The process of generating a redefine worldfile remains unchanged - run Grass To World (g2w) and include the No Header (-nh) option. The required naming format of the redefine worldfile remains the same – it must be the name of the worldfile you are redefining appended by the date the redefine is to occur, in standard RHESSys date format (Year Month Day Hour).
+ 
 For example, if your worldfile is called world.watershed, and you want the redefine event to occur on 8/15/2009 - then to create the redefine worldfile from the redefine template, in GRASS run the command:
-G> g2w –nh –t template.redef –w world.watershed.Y2009M8D15H1
+
+    G> g2w –nh –t template.redef –w world.watershed.Y2009M8D15H1
+
 Application of the redefine event remains unchanged – include a redefine TEC event in the tecfile with the date matching the date appended to the redefine worldfile, i.e. in the tecfile include:
-2009 8 15 1 redefine_world
+
+    2009 8 15 1 redefine_world
 
 Redefine template format for rhessys6.0 – Minimum required
-Level	State Variable Name	User Defined if change desired	If no change desired	Units
-_world		map	-9999	integer
+
+|Level|	State Variable Name|	User Defined if change desired|	If no change desired|	Units|
+|-----|--------------------|----------------------------------|---------------------|--------|
+|_world|	|map|	-9999|	integer|
 _basin		map	-9999	integer
 	z	map	-9999	meters
 	basin_parm_ID	value/map	-9999	integer
