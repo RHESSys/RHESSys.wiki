@@ -1,5 +1,5 @@
 1. [Compatibility](#compatibility-issues)    
-2. [What's New](#what's-new-at-a-glance)    
+2. [What's New](#what-is-new-at-a-glance)    
 3. [What's Different - read all about it](#what's-different)    
 4. [How to transform a worldfile](#transform-worldfile)    
 5. [Template Format](#template-format)    
@@ -13,7 +13,7 @@
 (i.e. you will need to compile g2w/rat from the rhessys6.0 release, and use the new g2w executable to generate a new worldfile).    
 (note that worldfiles created with the 6.0 release ARE backward compatible with previous version of RHESSys - as long as ALL state variables are included).
 
-### What's new at a glance   
+### What is new at a glance   
 * Name identifying the vegetation hierarchal level has been changed from  __stratum_  to  __canopy_strata_    
 * Many state variables are now optional for inclusion       
 * Only particular state variables are required to be present in a worldfile and in a particular order    
