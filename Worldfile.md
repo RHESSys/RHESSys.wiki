@@ -60,8 +60,8 @@ If maps were output from GIS, be sure template map names exactly match output ma
   (lines in the run_RHESSysPreprocess.R script that do not start with #    
    Set Variables under #Load Package, #Filepaths, #Spatial Data (if using rasters exported from a GIS, only need to set the variables listed under Raster and not those listed under GRASS GIS), #Template, #Name, #Overwrite, #Streams    
 * Run each of the edited lines    
-* The command at the end of the script will run RHESSysPreprocess.R, and produce a worldfile and flowtable.    
-  To also output a worldfile header, include the header=TRUE option.    
+* Run the command at the end of the script to execute the run_world_gen.R & run.CreateFlownet.R functions, which will produce a worldfile and flowtable.    
+* To also output a worldfile header, include the header=TRUE option.    
 * NOTE: if you encounter an 'Error in RHESSysPreprocess' error - this may be due to an issue with the order of arguments when the function is called. In this event, run the command explicitly as follows:  
 
 `RHESSysPreprocess(name="directory & prefix to give to world/flowtable",type="raster",typepars="directory where spatial data is",template="directory & name of template",overwrite=FALSE,streams="name of streams map",header=TRUE)`    
@@ -84,6 +84,8 @@ This will create a worldfile (i.e. hja.world), header file (i.e. hja.hdr), flowt
 Additional information on each function can be found in the R documentation by using help(RHESSysPreprocess), help(world_gen) or help(CreateFlownet).
 
 
+***
+
 ## Grass2World    
 Create a worldfile with the grass2world (g2w) GRASS GIS interface program.    
 
@@ -100,6 +102,10 @@ You must either be within the same directory where the template resides, or you 
 >for example: g2w -t template.hja -w world.hja.30m
 
 (GRASS> indicates that you should be running the g2w command from within the GRASS terminal window; g2w calls the program (so you must have set up your system to automatically find the program, or you will need to give the full path to where the g2w executable resides); -t is the command line input option for the template followed by the template name (that you have edited to include all the correct map names that exist in your GRASS dataset); -w is the command line output option for the worldfile that will be created by g2w followed by the name you want it to have)
+
+
+***
+
 
 ### Format (template/worldfile)    
 A world file consists of two parts.    
@@ -135,6 +141,8 @@ A generic template file would be layed out like so:
 					    stratum variable function parameters    
 
 
+
+***
 
 ### State Variables for each level of the hierarchy    
 (use scroll bar at bottom of table to see Stratum variables)    
