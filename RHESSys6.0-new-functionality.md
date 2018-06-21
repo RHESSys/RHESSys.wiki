@@ -1,3 +1,11 @@
+1. [Compatibility](#compatibility-issues)    
+2. [What's New](#what's-new-at-a-glance)    
+3. [What's Different - read all about it](#what's-different)    
+4. [How to transform a worldfile](#transform-worldfile)    
+5. [Template Format](#template-format)    
+6. [Redefining a worldfile](#redefine)    
+7. [Redefine Template](#redefine-template)
+
 ### Compatibility issues    
 1. RHESSys6.0 is not backward compatible with previous versions of the worldfile.    
 1. You must use one of the below methods to correct your existing/older worldfile to make it compatible with the rhessys6.0 version.    
@@ -13,8 +21,8 @@
 * Optional state variables that are excluded from a worldfile will be assigned the default value set within the code        (however in the case of a redefine worldfile, values from the worldfile being redefined will be maintained - except where a change is applied)   
 * Redefine worldfile can contain only required state variables and the state variable(s) where change is desired - greatly reducing the size of redefine worldfiles    
 
-
-## Instruction for migrating from earlier version (5.X and earlier) to new version 6.0 (“read by tag”) of RHESSys    
+### What's Different    
+#### Instruction for migrating from earlier version (5.X and earlier) to new version 6.0 (“read by tag”) of RHESSys    
 
 Versions of RHESSys prior to rhessys6.0 expected all worldfile state variables to be included and organized in a required order. RHESSys version 6 (rhessys6.0) can include all – but only requires -specific worldfile state variables be included and organized in a required order, while inclusion of all other state variables is optional and these will only be recognized by precise name (read by their exact tag) rather than the order in which they appear.    
  
@@ -36,7 +44,8 @@ RHESSys version 6.0 is not backward compatible with worldfiles created with RHES
 1) running a short simulation with rhessys5.20 and outputting a corrected worldfile, or 
 2) applying an AWK script to older worldfiles
 
-### Transform a worldfile created from an earlier version to be compatible with rhessys6.0 by running a short simulation    
+### Transform Worldfile    
+#### Transform a worldfile created from an earlier version to be compatible with rhessys6.0 by running a short simulation    
 A short simulation can be used to output a new worldfile with the correct state variable names for use with RHESSys 6. Run a simulation with the rhessys5.20 version using the ‘old’ worldfile as input, and include an output_current_state event in the tecfile to output a new worldfile with the updated state variable names. This can be a short simulation so that the run will have very limited effects on the state variable values (just 2 days of processing). For example: 
 1)	day 1 is the start date of the simulation (i.e. –st 2009 10 1 1 on RHESSys command line), 
 2)	the TEC event occurs on day 2 (i.e. 2009 10 2 1 output_current_state in the tecfile),
@@ -189,7 +198,8 @@ RHESSys 6.0 required and optional state variable names, default values, template
 |	|n_basestations|	Required|	number||integer|
 
 
-### Redefine world events with new RHESSys version 6.0    
+### Redefine
+#### Redefine world events with new RHESSys version 6.0    
 With RHESSys version 6, the template used to redefine the composition of a worldfile (i.e. reduce C & N stores, change the vegetation type, include development, etc…) can now just include each of the hierarchal levels, the required state variables, and only those optional state variable(s) where you want a change to occur. 
 
 For example, if you simply want to change the vegetation cover fraction of each spatial unit in the watershed, you would only need to include level names, required state variables, and only the cover_fraction optional state variable with the new value - and all other optional state variables can be excluded (make sure to place optional state variables among required variables as they would normally occur: cover_fraction must be placed after required state variable veg_parm_ID and before required state variable rootzone.depth). (see example below)
@@ -210,7 +220,8 @@ Application of the redefine event remains unchanged – include a redefine TEC e
 
     2009 8 15 1 redefine_world
 
-Redefine template format for rhessys6.0 – Minimum required
+### Redefine Template
+#### Redefine template format for rhessys6.0 – Minimum required
 
 |Level|	State Variable Name|	User Defined|	If no change desired|	Units|
 |-----|--------------------|----------------------------------|---------------------|--------|
