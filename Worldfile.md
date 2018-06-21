@@ -2,7 +2,7 @@ The worldfile that is necessary as an input file to run RHESSys has traditionall
 
 1. [RHESSys Preprocessing in R - WorldGen/Flownet](#rhessys-preprocessing-in-r)    
 2. [GRASS GIS interface program - grass2world](#grass2world)    
-3. [Template Format](#https://github.com/RHESSys/RHESSys/wiki/RHESSys6.0-new-functionality#template-6.0-format)
+3. [Template Format](#https://github.com/RHESSys/RHESSys/wiki/RHESSys6.0-new-functionality#template-format)
 
 ## RHESSys Preprocessing in R    
 Create a worldfile and flowtable with the new RHESSys Preprocessing R program.        
