@@ -10,7 +10,7 @@ These instructions are meant to be used with [RStudio](https://github.com/RHESSy
 
 **_Compatibility_**    
 * Developed using R Version 3.4.0. May be incompatible with older R versions (some packages or updates that the WorldGen program requires may not be available in older versions.)    
-* Compatible with raster data - tested with GeoTIFF and ascii formats. (recommended)    
+* Compatible with raster data - tested with GeoTIFF and ascii formats. (This method recommended)    
 * Compatible with GRASS GIS - versions 6.4.x and 7.x. 
 
 **_Package Contents_**    
