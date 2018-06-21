@@ -1,11 +1,11 @@
-## WorldGen    
-Create a worldfile with the new WorldGen R program.        
-These instructions are meant to be used with [RStudio](https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs#3-r-statistical-program) (you must have R installed to run Rstudio).
+## RHESSys Preprocessing    
+Create a worldfile and flowtable with the new RHESSys Preprocessing R program.        
+These instructions are meant to be used with [RStudio](https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs#3-r-statistical-program) (you must first have R installed to run Rstudio).
 
 **_Compatibility_**    
-Developed using R Version 3.4.0. May be incompatible with older R versions (some packages or updates that this program requires may not be available in older versions.)    
-Compatible with GRASS GIS - versions 6.4.x and 7.x.    
-Also compatible with raster data - tested with GeoTIFF and ascii formats.
+* Developed using R Version 3.4.0. May be incompatible with older R versions (some packages or updates that the WorldGen program requires may not be available in older versions.)    
+* Compatible with raster data - tested with GeoTIFF and ascii formats.    
+* Compatible with GRASS GIS - versions 6.4.x and 7.x. 
 
 **_Package Contents_**    
 Package contains a few main components:    
@@ -21,17 +21,19 @@ Of note are:
 
 **_Installation_**    
 Installation/loading of this package can be done a few ways:    
-1) Install package (easiest)    
-* Open RHESSysPreprocessing.Rproj    
+1) Install package (easiest & recommended)    
+* Open RHESSysPreprocessing.Rproj - found in the RHESSys code download, within the directory RHESSysPreprocessing    
+  (i.e. navigate to the directory where RHESSys code was downloaded (i.e. rhessys_git if cloned, RHESSys-master or RHESSys-develop if zip file download) - within the directory of RHESSys code, look in the subdirectory RHESSysPreprocessing - open RHESSysPreprocessing.Rproj; i.e. under rhessys_git/RHESSysPreprocessing, click on RHESSysPreprocessing.Rproj top open in RStudio)   
 * Under the "Build" menu, select "Install and restart". This installs the package effectively like it's an R package downloaded from CRAN.    
 * Close the package (under "File" - "Close Project")    
-* If necessary, create a new project (Rstudio
-* Load the package via: library(RHESSysPreprocessing)    
+* If necessary, create a new project (Rstudio menu: File/New Project) or change directory to an existing project (Rstudio menu: Session/Set Working Directory/Choose Directory)
+* Load the RHESSys Preprocessing package with the R command:    
+  >library(RHESSysPreprocessing)    
 2) Source the functions    
-        - For each function needed, use source() to load it. This will present problems if dependent functions are not loaded.    
+* For each function needed, use source() to load it. This will present problems if dependent functions are not loaded.    
 3) Run from within the RHESSysPreprocessing project    
-        - Open RHESSysPreprocessing.Rproj    
-        - Under the "Build" menu, select "Load All"    
+* Open RHESSysPreprocessing.Rproj    
+* Under the "Build" menu, select "Load All"    
 
 -----Instructions-----
 Prerequisites: 
