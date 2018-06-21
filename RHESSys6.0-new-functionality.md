@@ -1,6 +1,6 @@
 1. [Compatibility](#compatibility-issues)    
 2. [What's New](#what-is-new-at-a-glance)    
-3. [What's Different - read all about it](#what's-different)    
+3. [What's Different - read all about it](#what-is-different)    
 4. [How to transform a worldfile](#transform-worldfile)    
 5. [Template Format](#template-format)    
 6. [Redefining a worldfile](#redefine)    
@@ -21,7 +21,7 @@
 * Optional state variables that are excluded from a worldfile will be assigned the default value set within the code        (however in the case of a redefine worldfile, values from the worldfile being redefined will be maintained - except where a change is applied)   
 * Redefine worldfile can contain only required state variables and the state variable(s) where change is desired - greatly reducing the size of redefine worldfiles    
 
-### What's Different    
+### What is Different    
 #### Instruction for migrating from earlier version (5.X and earlier) to new version 6.0 (“read by tag”) of RHESSys    
 
 Versions of RHESSys prior to rhessys6.0 expected all worldfile state variables to be included and organized in a required order. RHESSys version 6 (rhessys6.0) can include all – but only requires -specific worldfile state variables be included and organized in a required order, while inclusion of all other state variables is optional and these will only be recognized by precise name (read by their exact tag) rather than the order in which they appear.    
