@@ -4,7 +4,7 @@
 2. [What's New](#what-is-new-at-a-glance)    
 3. [What's Different - read all about it](#what-is-different)    
 4. [How to transform a worldfile](#transform-worldfile)    
-5. [Template Format](#template-format)    
+5. [Worldfile/Template Format](#template-format)    
 6. [Redefining a worldfile](#redefine)    
 7. [Redefine Template](#redefine-template)
 
@@ -76,7 +76,7 @@ tells the program to search the worldfile you are making a change to for the tex
  
 In most cases, the names in the AWK script will match the names of existing worldfiles – as they were taken from standard ‘old’ state variable names. In some cases a few state variable names have fluctuated from worldfile to worldfile, i.e. the ‘old’ name may be soil_default or it may be soil_default_ID, landuse_default or landuse_default_ID. This AWK script accounts for both of those possibilities. However, if you made any changes to the state variable names for some reason, you will need to change the name in the AWK file accordingly.     
 
-### Template format    
+### Worldfile/Template format    
 RHESSys 6.0 required and optional state variable names, default values, template body format (header must still be included at beginning of template). Use scroll bar beneath table to see last column.    
  
 |Level|State Variable Name|Necessity|User Defined|Default Value|Units|
