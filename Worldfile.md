@@ -1,3 +1,63 @@
+## WorldGen    
+Create a worldfile with the new WorldGen R program.        
+These instructions are meant to be used with RStudio (you must have R installed to run Rstudio).
+
+**_Compatibility_**    
+Developed using R Version 3.4.0. May be incompatible with older R versions (some packages or updates that this program requires may not be available in older versions.)    
+Compatible with GRASS GIS - versions 6.4.x and 7.x.    
+Also compatible with raster data - tested with GeoTIFF and ascii formats.
+
+**_Package Contents_**    
+Package contains a few main components:    
+* RHESSysPreprocess.R - An all-in-one function that runs both world_gen.R and CreateFlownet.R    
+* world_gen.R - Creates a worldfile for use in RHESSys (replaces g2w (Grass2World) GRASS GIS program)    
+* CreateFlownet.R - Creates a RHESSys flowtable (replaces cf (Create Flowpaths) GRASS GIS program)
+
+Additionally, the package contains a variety of functions that constitute the above functions.    
+Of note are:    
+* template_read.R - Reads a template file and produces a clean template in list form, indices of levels and variables, and maps.    
+* GIS_read.R - Reads the type of GIS input (raster or from GRASS mapset) and produces a LargeSpatialGridDataFrame containing all maps.    
+* build_meta.R - Builds a metadata file, automatically generates most fields.
+
+**_Installation_**    
+Installation/loading of this package can be done a few ways:    
+1) Install package (easiest)    
+* Open RHESSysPreprocessing.Rproj    
+* Under the "Build" menu, select "Install and restart". This installs the package effectively like it's an R package downloaded from CRAN.    
+* Close the package (under "File" - "Close Project")    
+* If necessary, create a new project (Rstudio
+* Load the package via: library(RHESSysPreprocessing)    
+2) Source the functions    
+        - For each function needed, use source() to load it. This will present problems if dependent functions are not loaded.    
+3) Run from within the RHESSysPreprocessing project    
+        - Open RHESSysPreprocessing.Rproj    
+        - Under the "Build" menu, select "Load All"    
+
+-----Instructions-----
+Prerequisites: 
+        - Input spatial data must be generated first. This includes level maps (world, basin, etc.) and maps of aspect, slope, horizon, etc.
+        - Template - template must point to the spatial data you want to use 
+        - Additional maps for flowtable - stream map, and potentially roofs, roads, and impervious area must be generated as well.
+1) Method 1: All-in-one
+        - Open the set-up/example run script "run_RHESSysPreprocess.R"
+        - Follow the instructions included in the script
+        - Script will the RHESSysPreprocess.R, and produce a worldfile and flowtable.
+2) Method 2: run separately
+        2a) Create worldfile
+                - Open the set-up/example script "run_world_gen.R"
+                - Follow the commented directions to run world_gen.R
+                - Script will produce a worldfile.  Additionally, a hidden folder ".extra_files" will be produced to store files needed for CreateFlownet.R
+        2b) Create flowtable
+                - Open the set-up/example script "run_CreateFlownet.R" 
+                - Follow the commented instructions to rune CreateFlownet.R
+                - Script will produce a flowtable
+
+Additional information on each function can be found in the R documentation by using help(RHESSysPreprocess), help(world_gen) or help(CreateFlownet).
+
+
+## Grass2World    
+Create a worldfile with the grass2world (g2w) GRASS GIS interface program.    
+
 Be warned that the grass2world parser program is not flexible when it comes to file layout, so be careful when creating your template files. The template file is parsed based on the order in which variables occur, and all fields must be specified.
 
 WARNING!
