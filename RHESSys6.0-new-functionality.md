@@ -213,7 +213,7 @@ Redefine template format for rhessys6.0 – Minimum required
 |Level|	State Variable Name|	User Defined|	If no change desired|	Units|
 |-----|--------------------|----------------------------------|---------------------|--------|
 |_world|	|map|	-9999|	integer|
-|_basin		|map|-9999|	integer|
+|_basin	|	|map|-9999|	integer|
 |	|z	|map|	-9999|	meters|
 |	|basin_parm_ID|	value/map|	-9999|	integer|
 |	|latitude|	number|	-9999|	decimal degrees|
