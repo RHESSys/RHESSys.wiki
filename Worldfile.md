@@ -4,7 +4,8 @@ The worldfile that is necessary as an input file to run RHESSys has traditionall
 
 1. [RHESSys Preprocessing in R - WorldGen/Flownet](#rhessys-preprocessing-in-r)    
 2. [GRASS GIS interface program - grass2world](#grass2world)    
-3. [Template Format](https://github.com/RHESSys/RHESSys/wiki/RHESSys6.0-new-functionality#template-format)    
+3. [Template Format](#template-format)
+3. [Worldfile Format - state variables/parameters](https://github.com/RHESSys/RHESSys/wiki/RHESSys6.0-new-functionality#template-format)    
 4. [Template/Worldfile functions](#functions-available-for-use-in-worldfile-creation)    
  
 ## RHESSys Preprocessing in R    
@@ -110,8 +111,8 @@ You must either be within the same directory where the template resides, or you 
 ***
 
 
-### Format (template/worldfile)    
-A world file consists of two parts.    
+### Template Format    
+A template consists of two parts.    
 First is a list of support files - these are a list definition files and meteorological station information (the header information).    
 Second, the largest section, sets initial values for various parameters (state variables) at various spatial levels.    
 A generic template file would be layed out like so:
