@@ -74,11 +74,12 @@ then the program is successfully being called by the commands included in the .b
 [Back to the top](#top)
 
 ## 3. R Statistical Program
-R is a free software environment for statistical computing and graphics. It compiles and runs on a wide variety of UNIX platforms, Windows and Mac OS X. You can download R at http://www.r-project.org/    
+R is a free software environment for statistical computing and graphics. It compiles and runs on a wide variety of UNIX platforms, Windows and Mac OS X. You can download R at    
+http://www.r-project.org/    
 Choose the preferred CRAN mirror, download and install.    
 You may also want to install Rstudio - an integrated development environment for R. You can download RStudio at https://www.rstudio.com/ 
 
-You will need to add a particular R package that handles dates and times. To add this package, start R, under the menu item Packages & Data - open package installer, click get list - select a CRAN mirror, search for _chron_, when it comes up in the list, highlight _chron_ and click **install selected**. To load the library into the current R workspace, at the R window prompt, type:    
+You will need to add the R package **_chron_** that handles dates and times. To add this package, start R (or RStudio), under the menu item Packages & Data - open package installer, click get list - select a CRAN mirror, search for _chron_, when it comes up in the list, highlight _chron_ and click **install selected**. To load the library into the current R workspace, at the R window prompt, type:    
 R> library(chron)    
 
 It is useful to create an initialization file that will automatically load any frequently used R packages each time you start a new R session (RHESSys R package coming soon!). Create a **.Rprofile** (that is dot Rprofile) text file in your user home directory (i.e. /users/your_user_name), and include the command to load a package:    
