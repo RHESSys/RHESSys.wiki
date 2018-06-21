@@ -35,13 +35,13 @@ Installation/loading of this package can be done a few ways:
 * Open RHESSysPreprocessing.Rproj    
 * Under the "Build" menu, select "Load All"    
 
-### Instructions for use    
+#### Instructions for use    
 Prerequisites:     
 * Input spatial data must be generated in a GIS prior to running the RHESSys Preprocessing program. This includes all the hierarchal level maps (world, basin, hillslope, zone, patch, canopy stratum) as well as maps of DEM, aspect, slope, east and west horizon, and any other maps used in the template.    
 The world_gen.R program requires raster data.    
-Recommend that all necessary maps are exported from GIS program as GeoTIFF's, ascii's, or other compatible format.    
-For example, from GRASS GIS: `r.out.ascii input=dem30m output=dem30m.asc `   
-* Template - template must point to the spatial data you want to use.    
+* Recommend that all necessary maps are exported from GIS program as GeoTIFF's, ascii's, or other compatible format.    
+For example, to export raster as an ascii file from GRASS GIS: `r.out.ascii input=dem30m output=dem30m.asc `   
+* Template - template must point to the spatial data you want to use, i.e. levels and state variables defined by applicable map names.    
 If maps were output from GIS, be sure template map names exactly match output map names, i.e. if output DEM map name is dem30m.asc, be sure to set template state variable z to the name dem30m.asc         
 * Additional map(s) for flowtable - stream map (required), and potentially roofs, roads, and impervious area (optional - only necessary if your project calls for these) must be generated as well.    
 
