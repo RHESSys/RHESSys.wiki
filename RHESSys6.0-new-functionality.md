@@ -1,3 +1,5 @@
+
+***
 1. [Compatibility](#compatibility-issues)    
 2. [What's New](#what-is-new-at-a-glance)    
 3. [What's Different - read all about it](#what-is-different)    
