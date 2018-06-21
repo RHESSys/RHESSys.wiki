@@ -52,7 +52,7 @@ For example, to export raster as an ascii file from GRASS GIS:
 If maps were output from GIS, be sure template map names exactly match output map names, i.e. if output DEM map name is dem30m.asc, be sure to set template state variable z to the name dem30m.asc         
 * Additional map(s) for flowtable - stream map (required), and potentially roofs, roads, and impervious area (optional - only necessary if your project calls for these) must be generated as well.    
 
-1) Method 1: All-in-one (creates both worldfile and flowtable, as well as a metadata file)    
+##### 1) Method 1: All-in-one (creates both worldfile and flowtable, as well as a metadata file)    
 * Open the set-up/example run script "run_RHESSysPreprocess.R"    
 (in the Rstudio tab pane 'Files/Plots/Packages/Help' located in the lower right corner by default, under the Files tab  navigate to the RHESSysPreprocessing directory, click on run_RHESSysPreprocess.R and the script will open in the Rstudio source editor pane located in the upper left corner by default)    
 * Follow the instructions included in the script    
@@ -71,7 +71,7 @@ for example:
 
 This will create a worldfile (i.e. hja.world), header file (i.e. hja.hdr), flowtable (i.e. hja.flow), and a meta data file that contains the input used to create these files with the RHESSysPreprocessing program.
 
-2) Method 2: run separately    
+##### 2) Method 2: run separately    
         2a) Create worldfile    
                 - Open the set-up/example script "run_world_gen.R"    
                 - Follow the commented directions to run world_gen.R    
@@ -81,7 +81,7 @@ This will create a worldfile (i.e. hja.world), header file (i.e. hja.hdr), flowt
                 - Follow the commented instructions to rune CreateFlownet.R    
                 - Script will produce a flowtable    
 
-Additional information on each function can be found in the R documentation by using help(RHESSysPreprocess), help(world_gen) or help(CreateFlownet).
+Additional information on each function can be found in the R documentation by using `help(RHESSysPreprocess)`, `help(world_gen)` or `help(CreateFlownet)`.
 
 
 ***
