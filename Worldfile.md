@@ -59,9 +59,10 @@ If maps were output from GIS, be sure template map names exactly match output ma
 * Edit the necessary lines to correspond to your project    
   (lines in the run_RHESSysPreprocess.R script that do not start with #    
    Set Variables under #Load Package, #Filepaths, #Spatial Data (if using rasters exported from a GIS, only need to set the variables listed under Raster and not those listed under GRASS GIS), #Template, #Name, #Overwrite, #Streams    
+* Run each of the edited lines    
 * The command at the end of the script will run RHESSysPreprocess.R, and produce a worldfile and flowtable.    
   To also output a worldfile header, include the header=TRUE option.    
-* NOTE: if you encounter an 'Error in RHESSysPreprocess' error - this may be due to an issue with the order of arguments when the function is called. In this event, run the command as follows:  
+* NOTE: if you encounter an 'Error in RHESSysPreprocess' error - this may be due to an issue with the order of arguments when the function is called. In this event, run the command explicitly as follows:  
 
 `RHESSysPreprocess(name="directory & prefix to give to world/flowtable",type="raster",typepars="directory where spatial data is",template="directory & name of template",overwrite=FALSE,streams="name of streams map",header=TRUE)`    
 
