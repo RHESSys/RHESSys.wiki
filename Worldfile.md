@@ -46,7 +46,8 @@ Prerequisites:
 * Input spatial data must be generated in a GIS prior to running the RHESSys Preprocessing program. This includes all the hierarchal level maps (world, basin, hillslope, zone, patch, canopy stratum) as well as maps of DEM, aspect, slope, east and west horizon, and any other maps used in the template.    
 The world_gen.R program requires raster data.    
 * Recommend that all necessary maps are exported from GIS program as GeoTIFF's, ascii's, or any raster format supported by R GDAL.    
-For example, to export raster as an ascii file from GRASS GIS: `r.out.ascii input=dem30m output=dem30m.asc `   
+For example, to export raster as an ascii file from GRASS GIS:    
+ `r.out.ascii input=dem30m output=dem30m.asc `   
 * Template - template must point to the spatial data you want to use, i.e. levels and state variables defined by applicable map names.    
 If maps were output from GIS, be sure template map names exactly match output map names, i.e. if output DEM map name is dem30m.asc, be sure to set template state variable z to the name dem30m.asc         
 * Additional map(s) for flowtable - stream map (required), and potentially roofs, roads, and impervious area (optional - only necessary if your project calls for these) must be generated as well.    
@@ -100,9 +101,9 @@ You must either be within the same directory where the template resides, or you 
 (GRASS> indicates that you should be running the g2w command from within the GRASS terminal window; g2w calls the program (so you must have set up your system to automatically find the program, or you will need to give the full path to where the g2w executable resides); -t is the command line input option for the template followed by the template name (that you have edited to include all the correct map names that exist in your GRASS dataset); -w is the command line output option for the worldfile that will be created by g2w followed by the name you want it to have)
 
 ### Format (template/worldfile)    
-A world file consists of three parts. First, there are two dates giving the start and end time of the simulation (the dates no longer exist in the worldfile as of version 5.18).    
-Second, is a list of support files, such as definition files and meteorological station information that grass2world must incorporate (the header information).    
-The last, and largest section, sets initial values for various parameters (state variables) at various spacial levels.    
+A world file consists of two parts.    
+First is a list of support files - these are a list definition files and meteorological station information (the header information).    
+Second, the largest section, sets initial values for various parameters (state variables) at various spatial levels.    
 A generic template file would be layed out like so:
 
 
@@ -120,7 +121,7 @@ A generic template file would be layed out like so:
     ..paths to vegeation defs
     number of met stations
     ..paths to met stations
-    _world map extent=1
+    _world map 1
 	    _basin map extent=1
 	    basin variable function parameters
 		    _hillslope map extent=1
@@ -129,7 +130,7 @@ A generic template file would be layed out like so:
 			    zone variable function parameters
 				    _patch map extent=1
 				    patch variable function parameters
-					    _stratum map extent={integer >0}
+					    _canopy_stratum map extent={integer >0}
 					    stratum variable function parameters    
 
 
