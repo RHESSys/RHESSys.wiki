@@ -53,7 +53,7 @@ A short simulation can be used to output a new worldfile with the correct state 
 4)	The new output worldfile will have the same name as the input worldfile, with a date extension appended to it. For example, if the input worldfile name were world.watershed, using the above short run example, the output worldfile name would be world.watershed.Y2009M10D2H1. 
 5)	Change the worldfile name to something meaningful (i.e. remove the date extension) and it should now be ready for use with the new RHESSys 6 version.
 
-### Transform a worldfile from an earlier version to the new version with an AWK script
+#### Transform a worldfile from an earlier version to the new version with an AWK script
 Apply the AWK script transform_world_names.awk to the ‘old’ worldfile to correct the state variable names for use with the new RHESSys 6 version, without affecting state variable values.     
 Execute as follows:    
 
