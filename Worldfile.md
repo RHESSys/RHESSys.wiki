@@ -1,6 +1,6 @@
 ## WorldGen    
 Create a worldfile with the new WorldGen R program.        
-These instructions are meant to be used with RStudio (you must have R installed to run Rstudio).
+These instructions are meant to be used with [RStudio](https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs#3-r-statistical-program) (you must have R installed to run Rstudio).
 
 **_Compatibility_**    
 Developed using R Version 3.4.0. May be incompatible with older R versions (some packages or updates that this program requires may not be available in older versions.)    
