@@ -233,7 +233,7 @@ Redefine template format for rhessys6.0 – Minimum required
 |	|n_basestations|	number|	-9999|	integer|
 |	|zone_base_station_ID|	value/map|	-9999|	integer|
 |_patch|		|map|	-9999|	integer|
-	z	map	-9999	meters
+|	|z|	map|	-9999|	meters|
 	soil_parm_ID	value/map	-9999	integer
 	landuse_parm_ID	value/map	-9999	integer
 	area	use ‘area’	-9999	meters2
