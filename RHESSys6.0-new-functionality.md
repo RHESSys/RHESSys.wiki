@@ -244,40 +244,42 @@ Redefine template format for rhessys6.0 – Minimum required
 ||	rootzone.depth|	value/map|	-9999|	meters|
 ||	n_basestations|	number|	-9999|	integer|
 
-Example Redefine Template Structure: redefine of state variable cover_fraction
-State Variable	Required	Variables with no change	Variables to change
-_world	Map Name		
-_basin	Map Name		
-z		-9999	
-basin_parm_ID		-9999	
-latitude		-9999	
-n_basestations		-9999	
-_hillslope	Map Name		
-z		-9999	
-hill_parm_ID		-9999	
-n_basestations		-9999	
-_zone	Map Name		
-z		-9999	
-zone_parm_ID		-9999	
-area		-9999	
-slope		-9999	
-aspect		-9999	
-e_horizon		-9999	
-w_horizon		-9999	
-n_basestations		-9999	
-zone_base_station_ID		-9999	
-_patch	Map Name		
-z		-9999	
-soil_parm_ID		-9999	
-landuse_parm_ID		-9999	
-area		-9999	
-slope		-9999	
-n_basestations		-9999	
-_canopy_strata			
-veg_parm_ID		-9999	
-cover_fraction			0.5
-rootzone.depth		-9999	
-n_basestations		-9999	
+#### Example Redefine Template Structure: redefine of state variable cover_fraction    
+
+|Level|Required State Variable|Variables with no change|Variables to change|    
+|-----|-----------------------|------------------------|-------------------|
+|_world|	Map Name|||		
+|_basin|	Map Name|||		
+||z|		-9999||	
+||basin_parm_ID|		-9999||	
+||latitude|		-9999	||
+||n_basestations|		-9999||	
+|_hillslope|	Map Name|||		
+||z|		-9999||	
+||hill_parm_ID|		-9999||	
+||n_basestations|		-9999||	
+|_zone|	Map Name|||		
+||z|		-9999||	
+||zone_parm_ID|		-9999||	
+||area|		-9999||	
+||slope|		-9999||	
+||aspect|		-9999||	
+||e_horizon|		-9999||	
+||w_horizon|		-9999||	
+||n_basestations|		-9999||	
+||zone_base_station_ID|		-9999||	
+|_patch|	Map Name|||		
+||z|		-9999||	
+||soil_parm_ID|		-9999||	
+||landuse_parm_ID|		-9999||	
+||area|		-9999||	
+||slope|		-9999||	
+||n_basestations|		-9999||	
+|_canopy_strata|map name|||			
+||veg_parm_ID|		-9999||	
+||cover_fraction|			|0.5|
+||rootzone.depth|		-9999||	
+||n_basestations|		-9999||	
  
 
 
