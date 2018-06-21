@@ -234,15 +234,15 @@ Redefine template format for rhessys6.0 – Minimum required
 |	|zone_base_station_ID|	value/map|	-9999|	integer|
 |_patch|		|map|	-9999|	integer|
 |	|z|	map|	-9999|	meters|
-	soil_parm_ID	value/map	-9999	integer
-	landuse_parm_ID	value/map	-9999	integer
-	area	use ‘area’	-9999	meters2
-	slope	map	-9999	degrees
-	n_basestations	number	-9999	integer
-_canopy_strata		map	-9999	integer
-	veg_parm_ID	value/map	-9999	integer
-	rootzone.depth	value/map	-9999	meters
-	n_basestations	number	-9999	integer
+|	|soil_parm_ID|	value/map|	-9999|	integer|
+|	|landuse_parm_ID|	value/map|	-9999|	integer|
+|	|area|	use ‘area’|	-9999|	meters2|
+|	|slope|	map|	-9999|	degrees|
+||	n_basestations|	number|	-9999|	integer|
+|_canopy_strata|		|map|	-9999|	integer|
+||	veg_parm_ID|	value/map|	-9999|	integer|
+||	rootzone.depth|	value/map|	-9999|	meters|
+||	n_basestations|	number|	-9999|	integer|
 
 Example Redefine Template Structure: redefine of state variable cover_fraction
 State Variable	Required	Variables with no change	Variables to change
