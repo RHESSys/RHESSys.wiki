@@ -66,6 +66,7 @@ If maps were output from GIS, be sure template map names exactly match output ma
 * Edit the necessary lines to correspond to your project    
   (lines in the run_RHESSysPreprocess.R script that do not start with #    
    Set Variables under #Load Package, #Filepaths, #Spatial Data (if using rasters exported from a GIS, only need to set the variables listed under Raster and not those listed under GRASS GIS), #Template, #Name, #Overwrite, #Streams    
+(note: as stated above, raster names used in the template must exactly match the actual raster names, including any extensions: i.e. if you exported a raster from your GIS as dem.asc, must use the name dem.asc in the template)    
 * Run each of the edited lines    
 * Run the command at the end of the script to execute the run_world_gen.R & run.CreateFlownet.R functions, which will produce a worldfile and flowtable.    
 * To also output a worldfile header, include the header=TRUE option.    
