@@ -25,6 +25,8 @@
 
 ## **RHESSys Input Files**
 * [[Worldfile|worldfile]]
+  * [[Generate in R|worldfile#rhessys-preprocessing-in-r]]
+  * [[Generate with GRASS interface program|worldfile#grass2world]]
 * [[Flowtable|flowtable]]
 * [[TEC file|temporal-event-control-file-(TEC-file)]]
 * [[Parameter Definition Files|parameter-definition-files]]
