@@ -31,7 +31,8 @@ Of note are:
 
 **_Installation_**    
 Installation/loading of this package can be done a few ways:    
-1) Install package (easiest & recommended)    
+    
+Method 1: Install package (easiest & recommended)    
 * Open **RHESSysPreprocessing.Rproj** - found in the RHESSys code download, within the directory RHESSysPreprocessing    
   (i.e. in a finder winder, navigate to the directory where RHESSys code was downloaded (i.e. rhessys_git if cloned, RHESSys-master or RHESSys-develop if zip file download) - within the directory of RHESSys code, look in the subdirectory RHESSysPreprocessing - open **RHESSysPreprocessing.Rproj**; i.e. under rhessys_git/RHESSysPreprocessing, click on RHESSysPreprocessing.Rproj, which will open it in RStudio)   
 * Under the "Build" menu, select "Install and restart". This installs the package effectively like it's an R package downloaded from CRAN.    
@@ -39,9 +40,11 @@ Installation/loading of this package can be done a few ways:
 * If necessary, create a new project (Rstudio menu: File/New Project) or change directory to an existing project (Rstudio menu: Session/Set Working Directory/Choose Directory)
 * Load the RHESSys Preprocessing package with the R command:    
   `library(RHESSysPreprocessing) `   
-2) Source the functions    
-* For each function needed, use source() to load it. This will present problems if dependent functions are not loaded.    
-3) Run from within the RHESSysPreprocessing project    
+
+Method 2: Source the functions    
+* For each function needed, use source() to load it. This will present problems if dependent functions are not loaded.  
+  
+Method 3: Run from within the RHESSysPreprocessing project    
 * Open RHESSysPreprocessing.Rproj    
 * Under the "Build" menu, select "Load All"    
 
