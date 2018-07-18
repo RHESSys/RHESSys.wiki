@@ -17,8 +17,8 @@ grass> r.mapcalc 'east_horizon = sin(east_0 or east_000)'
 grass> r.mapcalc 'west_horizon = sin(west_0 or west_180)'    
 
 Then multiply each map by 100 so not dealing with floating point:    
-grass> r.mapcalc 'ehr.100 = east_horizon*100'    
-grass> r.mapcalc 'whr.100 = west_horizon*100'    
+grass> r.mapcalc 'ehr.100 = east_horizon\*100'    
+grass> r.mapcalc 'whr.100 = west_horizon\*100'    
 
 Then use those maps to define your east/west horizon state variables in the
 template before you make the worldfile.    
