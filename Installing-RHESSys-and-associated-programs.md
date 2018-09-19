@@ -17,7 +17,7 @@ In order to install certain RHESSys programs (g2w and CF), GRASS libraries and h
 
 ## 1. Installing GRASS GIS
 Frameworks of various Unix image format and GIS libraries are the base requirements for GRASS on Mac OS X. GRASS requires that the frameworks packages be installed prior to installation of GRASS.    
-(At this time, g2w works with GRASS 6.4. Please use GRASS 6.4 until updates are made for compatibility with GRASS 7.0)    
+    
 You can find the link to download the frameworks packages for Mac OS X at: https://grass.osgeo.org/download/software/mac-osx/    
 After installing the frameworks packages, install the GRASS 6.4 binary. You can find the link to download GRASS at:  https://grass.osgeo.org/download/software/mac-osx/    
 You can download GRASS for other platforms at: http://grass.fbk.eu/download/software.php (unknown if these downloads include the frameworks packages.) You may want to look here for additional assistance: http://grass.fbk.eu/grass64/source/REQUIREMENTS.html
