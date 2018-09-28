@@ -35,15 +35,15 @@ If you are working on a platform other than Mac OS X, then point the GISBASE to 
 [Back to the top](#top)
 
 ## 2. Local Installation of RHESSys
-These are instructions for installing RHESSys programs **locally** on a machine. (If you wish to install globally (i.e. executables to reside in /usr/local/bin directory), you will need to do so as root.)    
+These are instructions for installing RHESSys programs **locally** on a machine (recommended). (If you wish to install globally - not recommended [i.e. executables to reside in /usr/local/bin directory], you will need to do so as root.)    
 For local installation, I recommend creating a directory where you will store the executable files (i.e. you may want to make a RHESSys directory on the hard drive). For example, create a RHESSys directory on the hard drive and create a subdirectory within this RHESSys directory called _bin_. You may also want to put the file(s) downloaded from Github within this RHESSys directory as well.   
 
 * Download the RHESSys code from the GitHub website, either by downloading the zip file or cloning the code.  
 The directory will contain the following directories: rhessys (latest version of RHESSys), g2w (the files for Grass2World), cf (Create Flowpaths) and util (which contains files for special GRASS interface programs, and FIRE spread model programs).    
 
 * In a terminal window, navigate to the directory where you downloaded the code from GitHub.    
-Go into each of the subdirectories to compile the programs individually.        
-(Only use the makefile at the main directory level if you are doing a global installation (as root).    
+Go into each of the subdirectories (i.e. go into the rhessys subdirectory) to compile the programs individually (use the **makefile** within the rhessys subdirectory to compile the RHESSys executable).        
+(Only use the makefile at the main directory level if you are doing a global installation as root - not recommended).    
 Go into each subdirectory (i.e. rhessys, g2w, cf) and type _make_ at the terminal window command prompt (command to change directories = cd):    
 
 $> cd rhessys    
