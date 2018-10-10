@@ -1,6 +1,12 @@
+1. [Anatomy of the RHESSys command line](#example-rhessys-command-line-structure)    
+2. [Command line options](#command-line-options-and-format)
+    * [File and temporal options](#file-and-temporal-options)
+    * [Spatial level output options](#spatial-level-output-options)
+    * [Sensitivity parameter options](#sensitiviy-parameter-options)
+    * [Additional options](#additional-options)
 
-
-## Example RHESSys command line structure:    
+## Anatomy of the RHESSys command line
+Example RHESSys command line structure & content:    
 (the example command line below is set up following the standard RHESSys directory structure, i.e. command line to be run in a terminal window from within the _scripts_ directory - so it is looking for input files in their associated directories - back one directory relative to where the command is being run from, i.e.    
 if running this command line from within the _scripts_ directory, RHESSys will look back one directory (..) then into the _worldfiles_ directory to find the file _world.name_)    
 
@@ -48,9 +54,9 @@ For Example
 -gw|value value|(Recommend that gw1 not be used unless needed) _-gw_ must be followed by two values for _gw1_ and _gw2_, respectively. Specifies two multipliers which are used to scale specific variables. The first value is a multiplier on the _sat_to_gw_coeff_ parameter set in the soil definition file (representing the amount of water moving from the saturated store to the groundwater store). The second value is a multiplier on the _gw_loss_coeff_ parameter in the hillslope default file (representing the amount of water moving from the groundwater store to the stream).
 -vgsen|value value value|Multipliers which alter vegetation specific parameters. The first value multiples specific leaf areas. The second value multiplies the ratio of shaded to sunlit leaf area. The third value is a multiplier used only with the Dickenson algorithm of carbon allocation (set with the epc.allocation_flag variable in the vegetation definition file). It changes the allocation of net photosynthate sensitivity based on the current LAI. If not using the Dickenson strategy of carbon allocation (i.e. using Waring or default Constant strategies), set third value to 1.0. (i.e. -vgsen 1.0 2.0 1.0)  
 ### Additional options
-|Option|Input|Info|
-|------|-----|----|
--snowdistb|value|If this command line flag is used RHESSys will run snow redistribution for each patch. To use this option the optional state variable  _snow_redist_scale_ must be added immediately after the state variable _snowpack.energy_deficit_ within the patch level in the worldfile. An optional tolerance parameter can be included with the command line to limit change in the water balance associated with snow redistribution. 
+|Option  |Input|Info|
+|------------------------|-----|----|
+|  -snowdistb  |     value    |If this command line flag is used RHESSys will run snow redistribution for each patch. To use this option the optional state variable  _snow_redist_scale_ must be added immediately after the state variable _snowpack.energy_deficit_ within the patch level in the worldfile. An optional tolerance parameter can be included with the command line to limit change in the water balance associated with snow redistribution. 
 -th|value value|The first value is the threshold value for saturation deficit (it allows output of the number of days patch saturation falls below the threshold (water stress days), which can be used an annual water stress index). The second value is the threshold value for streamflow (it allows output of the number of low flow days below some set threshold). The -th option is meant to be used with yearly output - which requires the print_yearly_on event in the tecfile.
 -tmp|value|Sensitivity analysis of soil N decay rate 
 -dor|value|Sets DON loss rate as a specified proportion of total mineralization, with DOC rate set using appropriate DON/DOC ratios (e.g. -dor 0.03 sets the DON loss rate as 3% of total mineralization)   
