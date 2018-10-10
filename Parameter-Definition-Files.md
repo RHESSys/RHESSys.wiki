@@ -79,6 +79,7 @@ atm_C02| Atmospheric CO2 concentration |  |  |
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)
 
 ## Soil Definition File Parameters    
+[Parameterizing areas of rock or water](#parameterizing-areas-of-rock-or-water)    
 
 Variable Name| Description|Units|Default Value    
 ----------------|----------------------------------|---------------|-------------|    
@@ -150,6 +151,7 @@ grazing_Closs      |
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)
 
 ## Canopy Strata Definition File Parameters    
+[Parameterizing areas of rock or water](#parameterizing-areas-of-rock-or-water)     
 
 Variable Name| Description|Units|Default Value    
 ----------------|----------------------------------|---------------|-----------|
