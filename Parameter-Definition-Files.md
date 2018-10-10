@@ -151,7 +151,7 @@ grazing_Closs      |
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)
 
 ## Canopy Strata Definition File Parameters    
-[Parameterizing areas of rock or water](#parameterizing-areas-of-rock-or-water)     
+[[Parameterizing areas of rock or water]]    
 
 Variable Name| Description|Units|Default Value    
 ----------------|----------------------------------|---------------|-----------|
