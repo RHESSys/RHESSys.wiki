@@ -2,7 +2,7 @@
 2. [Command line options](#command-line-options-and-format)
     * [File and temporal options](#file-and-temporal-options)
     * [Spatial level output options](#spatial-level-output-options)
-    * [Sensitivity parameter options](#sensitiviy-parameter-options)
+    * [Sensitivity parameter options](#sensitivity-parameter-options)
     * [Additional options](#additional-options)
 
 ## Anatomy of the RHESSys command line
