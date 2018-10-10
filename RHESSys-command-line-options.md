@@ -14,7 +14,7 @@ if running this command line from within the _scripts_ directory, RHESSys will l
   
 For Example    
     
-    rhessys5.19  -t ../tecfiles/tec.spinup  -w ../worldfiles/world.hja.30m  -whdr ../worldfiles/world.hja.hdr  -r ../flowtables/flow.hja.30m  -st 1960 10 1 1  -ed 2015 10 1 1  -pre ../out/hja.30m  -s 1.2 204  -sv 1.2 204  -svalt .84 1.8  -gw .14 .62  -b  -g      
+>rhessys6.0  -t ../tecfiles/tec.spinup  -w ../worldfiles/world.hja.30m  -whdr ../worldfiles/world.hja.hdr  -r ../flowtables/flow.hja.30m  -st 1960 10 1 1  -ed 2015 10 1 1  -pre ../out/hja.30m  -s 1.2 204  -sv 1.2 204  -svalt .84 1.8  -gw .14 .62  -b  -g      
 
 ## Command line options and format:
 ### File and temporal options
