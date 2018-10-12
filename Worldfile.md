@@ -36,6 +36,7 @@ Method 1: Install package (easiest & recommended)
 * Open **RHESSysPreprocessing.Rproj** - found in the RHESSys code download, within the directory RHESSysPreprocessing    
   (i.e. in a finder winder, navigate to the directory where RHESSys code was downloaded (i.e. rhessys_git if cloned, RHESSys-master or RHESSys-develop if zip file download) - within the directory of RHESSys code, look in the subdirectory RHESSysPreprocessing - open **RHESSysPreprocessing.Rproj**; i.e. under rhessys_git/RHESSysPreprocessing, click on RHESSysPreprocessing.Rproj, which will open it in RStudio)   
 * Under the "Build" menu, select "Install and restart". This installs the package effectively like it's an R package downloaded from CRAN.    
+(Note: if the package fails to install, you may need to install additional packages that the RHESSysPreprocessing package is dependent on. Install and load those packages first, then install the RHESSysPreprocessing package)    
 * Close the package (under "File" - "Close Project")    
 * If necessary, create a new project (Rstudio menu: File/New Project) or change directory to an existing project (Rstudio menu: Session/Set Working Directory/Choose Directory)
 * Load the RHESSys Preprocessing package with the R command:    
