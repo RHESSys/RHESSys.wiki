@@ -155,6 +155,158 @@ You must install NetCDF libraries to use this functionality. Follow these steps:
 This will create a RHESSys executable with NetCDF cababilities. You may want to change the executable name to something like rhessys5.19.netcdf to distinguish it from the regular RHESSys executable.
  
 ### Steps to generate x and y maps for using netcdf climate files:    
+
+# Revised netCDF workflow
+#NETCDF
+#FireEarth/Johnson Creek/setup#
+#GRASS
+
+Mingliang Liu April 6, 2016
+Modified by E. Hanan and J. Choate 8/19/2018
+
+In this example, main GRASS location is called GRASSjc
+Run this script on your targeted directory where you need save the text files (auxdata).
+
+### Unique ID map
+I created a new location as "GRASSjc.netcdf" and set the projection as Latitude-Longitude
+
+	* Create a new location, then choose "read projection and datum terms from a georeferenced data file", then selected the tiff (that I converted from a .nc file)
+
+### Remove any existing mask
+```
+r.mask -r  
+```
+
+### Bring basin map into new location
+	* r.proj input=basin.jc30m location=GRASSjc mapset=PERMANENT -g
+			* After running above command, GRASS will return extent information (e.g. n=44:59:59.643812N s=43:59:58.690354N w=116:01:02.90711W e=114:57:53.86318W)
+
+### Copy the extent information to the command below (from GRASS window)
+```
+g.region n=44:59:59.643812N s=43:59:58.690354N w=116:01:02.90711W e=114:57:53.86318W rows=11265 cols=8162 -p
+```
+
+### Set the resolution to match the original resolution from the original mapset 
+	* (i.e., GRASSjc) (here it is 10 meter to 0.3 second); this is a coversion (to go from meters to seconds)
+	* Need to figure out what line above means ... in the info printed to the screen, we rounded down to 0.3 (NS resolution), then run:
+```
+g.region res=00:00:0.3 -a -p
+```
+
+### Reproject the basin mask to ll projection
+```
+r.proj input=basin.jc30m location=GRASSjc mapset=PERMANENT output=basin.jc method=nearest --verbose --overwrite
+```
+
+### Produce the weather station raster map 
+	* (now the netcdf climate has 1/24 degree resolution, i.e. 2.5 minutes [this can be found using the command ncdump -vlat or ncdump -vlon and then calculate the difference between 2 continuous numbers (e.g. the difference between latitudes for 2 cells, found at the bottom of what's printed to the 	screen) to get resolution, and convert the difference to degrees minute-seconds])
+	* The central location may be different from the real centroid of the original netCDF grid cell which is fine, because it will search the nearest grid cell in the netCDF data file. However, it's better to set the extent in DMS for aligning purposes. 
+	* The coordinates are rounded up from the region boundary, and resolution is from the netcdf file (determined as described above) 
+	* Another way to figure out the above conversion is to find a "lat long to DMS" converter online and enter the lat lon for the first grid cell, convert to DMS, record the results, then convert the 2nd grid cell to DMS, then determine the difference between the 2 cells (in DMS; in this case it's 2:30)
+
+```
+g.region n=45:00:00N s=44:30:00N w=115:45:00W e=115:15:00W res=00:02:30
+```
+
+### generate x & y location for each weather grid cell. 
+	* xloc is the x-location (longitude at here), yloc is y-location (latitude). 
+	* xmap is the column sequence from left (1) to right (number of columns)
+	* ymap if from top (1) to bottom (number of rows).
+```
+r.mapcalc 'xloc=x()'
+r.mapcalc 'yloc=y()'
+r.mapcalc 'xmap=col()'
+r.mapcalc 'ymap=row()'
+```
+
+	* use the following command to get column number
+```
+r.info xmap
+```
+
+	* Weâve created uniq ID for each netCDF grid cell. Here column number is 12. So the id ranges from 1 to total cell numbers from upper-left to lower-right.
+```
+r.mapcalc "xyid=(ymap-1)*12+xmap"
+```
+
+### Set screen height 
+	* In this example, 2 m is based on the weather station, which can be found using the command nc dump -h nameofnetcdffile [any temperature file]. It gives information about height in m)
+```
+r.mapcalc "screen_height=2.0"
+```
+
+### Get the elevation & LAI from the projected database to this Lat-Lon projection
+```
+r.proj input=dem30m_crop location=GRASSjc mapset=PERMANENT -g  
+```
+	* this is just for getting the information, will print to screen the numbers needed for the next command 
+```
+g.region n=44:57:46.018675N s=44:32:04.893094N w=115:39:09.594579W e=115:21:33.762274W rows=1599 cols=745
+```
+			 
+### Set the resolution to match other resolution (here is 10 meter to 0.3 second)
+```
+g.region res=00:00:0.3 -a -p
+```
+
+### Reproject the dem to ll projection
+`r.proj input=dem30m_crop location=GRASSjc mapset=PERMANENT output=dem30m.orig method=nearest --verbose --overwrite`
+
+### Align the dem to netCDF grid, but keep its own high resolution
+```
+g.region rast=xyid res=00:00:0.3
+r.mapcalc "dem0_3sec=dem30m.orig"
+```
+
+### Now process LAI with same procedure above. 
+1. If you donât have an LAI map, generate a pseudo layer.
+`r.mapcalc "lai0_3sec=3.0"  repeat lines 40-48 if using a real LAI map`
+3. Align the watershed boundary
+`r.mapcalc "basin0_3sec=basin.jc"`
+
+### Calculate the average elevation, LAI, and screen height for each netCDF grid cell
+```
+g.region rast=xyid res=00:02:30
+r.resamp.stats input=basin.jc output=test method=sum --overwrite
+r.mapcalc "basinmask=if(test >= 1, 1)"
+g.remove test
+r.mask input=basinmask maskcats=1
+r.mapcalc "xyid_msk=xyid"
+r.resamp.stats input=dem0_3sec output=dem2m30s method=average --overwrite
+r.resamp.stats input=lai0_3sec output=lai2m30s method=average --overwrite
+r.resamp.stats input=screen_height output=screenheight2m30s method=average --overwrite
+```
+
+### output ascii
+```
+r.out.arc input=xyid_msk output=cellid_msk.asc
+r.out.arc input=dem2m30s output=dem_msk.asc
+r.out.arc input=lai2m30s output=lai_msk.asc
+r.out.arc input=screenheight2m30s output=screen_msk.asc
+r.out.arc input=xloc output=xloc.asc
+r.out.arc input=yloc output=yloc.asc
+```
+
+### create base station file
+	* Run create_bas_netcdf to create the base station file
+
+### Reproject this netCDF grid cell id, i.e. xyid_msk and use it as the zone ID map to generate the worldfile; this defines what patches use each grid cellâs weather data. 
+	* Project the zone ID into main GRASS directory:
+```
+g.gisenv set=LOCATION_NAME=GRASSjc
+r.mask -r
+r.proj input=xyid_msk location=GRASSjc.netcdf mapset=PERMANENT -g
+g.region n=4984440.05963197 s=4928169.01500992 w=599372.3383153 e=637926.80172469 rows=12 cols=12 -p
+g.region res=10 -a -p
+r.proj input=xyid_msk location=GRASSjc.netcdf mapset=PERMANENT output=temp method=nearest --verbose --overwrite
+g.region rast=basin.jcreek res=10
+r.mapcalc "netcdf_msk=temp"
+g.remove temp
+```
+
+* Finally, use this netcdf_msk as base station map to create worldfile. Before doing this, all raster data should be aligned (same extent and resolution).
+
+  
 Run gdal steps to convert from netcdf to TIF for one variable.    
 Create new GRASS location using TIF file as region/projection.    
 Use g.region to set resolution to match your patch map (e.g., 30m).    
