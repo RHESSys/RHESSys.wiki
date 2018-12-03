@@ -12,7 +12,7 @@ Some methods to get these functions into the R workspace:
 1. Run the [array.R](https://drive.google.com/file/d/1oKzFOF2h88d5T47t8cE1OtE1gniexKWa/view?usp=sharing) script text file from within your R workspace to run all the commands within it and create the new functions, i.e.:    
 	In Rstudio, open the array.R script and use the source button to run the contents of the active document    
         In R, at the command line type: source(“array.R”)    
-2. Paste all the commands in the array.R text file into your .Rprofile text file (located in your user directory), so the functions load/are included automatically every time you start R    
+2. Mac users - Paste all the commands in the array.R text file into your .Rprofile text file (located in your user directory), so the functions load/are included automatically every time you start R    
 3. Copy each of the functions (either from the array.R text file or from the links above) and paste them into your R workspace    
 
 ### About
