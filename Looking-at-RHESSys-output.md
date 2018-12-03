@@ -1,7 +1,7 @@
 ## These instructions apply to working with RHESSys output in the program R
 
 Include the following new functions in your R workspace: 
-1. [mkdate](utilities-and-tools#make-date-r-function) (dependency)
+1. [mkdate](utilities-and-tools#make-date-r-function) (dependency; must have the chron R package loaded to use)
 1. [cal.wyd](utilities-and-tools#calculate-water-year-day-r-function) (dependency)
 1. [readin_rhessys_output](utilities-and-tools#readin-rhessys-output-r-function)
 1. [rhessys_diff](utilities-and-tools#rhessys-difference-r-function)    
@@ -36,7 +36,7 @@ For a list of variables that are included within the different (raw) RHESSys out
 
 ### Using the function readin_rhessys_output: 
    
-    R> new_object =  readin_rhessys_output(“prefix_name_of_output”)
+    R> new_array =  readin_rhessys_output(“prefix_name_of_output”)
 
 Examples – if the prefix name of your RHESSys output is ‘hja.base’ (i.e. your output is hja.base_basin.daily) to create a new R array called _base_:
 
@@ -75,9 +75,14 @@ This three-dimensional array has a predetermined naming convention for the objec
 
 ### Three dimensional array format:
 
-    Array_name$object_name$variable_name
+    Array_name$object_name$variable_name    
+    
+    Following the previous example:
+    Array_name = base    
+    Object_name = bd, bdg, bd.wy, etc...
+    Variable_name = lai, streamflow, npp, etc... (RHESSys variable names in raw RHESSys output)
 
-The variables (i.e. lai, streamflow) are within each individual object (i.e. basin.daily output or bd; grow_basin.daily output or bdg) that are within the array (i.e. base) that you created in R when you used readin_rhessys_output.
+The _variables_ (i.e. **lai**, **streamflow**) are within each individual _object_ (i.e. basin.daily output or **bd**; grow_basin.daily output or **bdg**) that are within the _array_ (i.e. **base**) that you created in R when the function _readin_rhessys_output_ was run.
 
 Examples:    
     base$bd$lai = leaf area index results from basin daily output    
