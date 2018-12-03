@@ -32,7 +32,7 @@ If you want to include another level of spatial output, you would set that level
 
 The **readin_rhessys_output** function only requires the prefix of your output files as input. It automatically looks for the RHESSys defined extensions (i.e. basin.daily, grow_basin.daily, etc…)    
 
-For a list of variables that are included within the different RHESSys output files, see [RHESSys output options](https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#output-options)
+For a list of variables that are included within the different (raw) RHESSys output files, see [RHESSys output options](https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#output-options)
 
 ### Using the function readin_rhessys_output: 
    
