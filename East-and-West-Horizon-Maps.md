@@ -1,4 +1,4 @@
-For use with GRASS 6.4 - will not work correctly with GRASS 7.0.    
+For use with GRASS 6.4 - r.horizon has been changed in GRASS 7.0 (if you work out the correct inputs to use with r.horizon in GRASS7.0, please advise for other users).    
     
 
 To make the East and West horizon maps in GRASS:   
