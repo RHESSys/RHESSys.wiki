@@ -1,6 +1,11 @@
+We have created R functions for use with RHESSys output. An R package containing function to use with RHESSys can be accessed here 
+https://github.com/RHESSys/RHESSysIOinR    
+There are some functions listed below that were specifically created for dealing with RHESSys output.    
+Alternative to installing the RHESSysIOinR package, copy and paste these functions into your R workspace.
+
 <a name="top"></a>    
-1. [mkdate](#make-date-r-function) : Make Date R Function    
-2. [cal.wyd](#calculate-water-year-day-r-function) : Calculate Water Year Day R Function    
+1. [mkdate](#make-date-r-function) : Make Date R Function (required to run readin_rhessys_output)    
+2. [cal.wyd](#calculate-water-year-day-r-function) : Calculate Water Year Day R Function (required to run readin_rhessys_output)    
 3. [readin_rhessys_output](#readin-rhessys-output-r-function) : Read In RHESSys Output R Function    
 4. [rhessys_diff](#rhessys-difference-r-function) : Calculate Difference R Function
 
