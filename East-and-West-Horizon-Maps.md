@@ -1,5 +1,5 @@
 For use with GRASS 6.4 - will not work correctly with GRASS 7.0.    
-GrassToWorld (g2w) does not yet work with GRASS 7.0 - so please continue to use GRASS6.4.    
+    
 
 To make the East and West horizon maps in GRASS:   
  
