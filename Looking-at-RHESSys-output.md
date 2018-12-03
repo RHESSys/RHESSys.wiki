@@ -7,13 +7,17 @@ Include the following new functions in your R workspace:
 1. [rhessys_diff](utilities-and-tools#rhessys-difference-r-function)    
 
 
-Some methods to get these functions into the R workspace:    
-1. Execute the [array.R](https://drive.google.com/file/d/1oKzFOF2h88d5T47t8cE1OtE1gniexKWa/view?usp=sharing) script text file from within your R workspace to run all the commands within it and create the new functions, i.e.:    
-	R> source(“array.Rscpt”)    
-2. Paste all the commands in the array.Rscpt text file into your .Rprofile text file (located in your user directory), so the functions load/are included automatically every time you start R    
-3. Copy all the commands in the text file array.Rscpt and paste them into your R workspace    
+Some methods to get these functions into the R workspace:
+1. [Install the RHESSysIOinR package](https://github.com/RHESSys/RHESSysIOinR)    
+1. Run the [array.R](https://drive.google.com/file/d/1oKzFOF2h88d5T47t8cE1OtE1gniexKWa/view?usp=sharing) script text file from within your R workspace to run all the commands within it and create the new functions, i.e.:    
+	In Rstudio, open the array.R script and use the source button to run the contents of the active document    
+        In R, at the command line type: source(“array.R”)    
+2. Paste all the commands in the array.R text file into your .Rprofile text file (located in your user directory), so the functions load/are included automatically every time you start R    
+3. Copy each of the functions (either from the array.R text file or from the links above) and paste them into your R workspace    
 
-Output for all levels of the spatial hierarchy can be read into the same three-dimensional array, i.e. the array can contain _basin_, _hill_, _zone_, _patch_, _stratum_, and _growth_ output. By default, the function **readin_rhessys_output** will only read in _basin.daily_ and _grow_basin.daily_ files. The function recognizes 1 as ON and 0 as OFF. By default, basin and basin growth are set to 1, or ON, and all other levels set to 0, or OFF.   
+### About
+This function only works with **daily** output.    
+Output for all levels of the spatial hierarchy can be read into the same three-dimensional array, i.e. the array can contain _basin_, _hill_, _zone_, _patch_, _stratum_, and _growth_ output. By default, the function **readin_rhessys_output** reads in _basin.daily_ and _grow_basin.daily_ files. The function recognizes 1 as ON and 0 as OFF. By default, basin and basin growth are set to 1, or ON, and all other levels set to 0, or OFF. If you do not have basin growth output, you must then set growth to 0 (off).   
 e.g. by default:
 
 * Basin: b=1 (on by default)    
@@ -25,7 +29,9 @@ e.g. by default:
 
 If you want to include another level of spatial output, you would set that level to 1 as well (e.g. to also read in canopy strata output, set c=1). If you don’t have growth output, you would set growth to 0 (i.e. g=0).
 
-The **readin_rhessys_output** function only requires the prefix of your output files as input. It automatically looks for the RHESSys defined extensions (i.e. basin.daily, grow_basin.daily, etc…)
+The **readin_rhessys_output** function only requires the prefix of your output files as input. It automatically looks for the RHESSys defined extensions (i.e. basin.daily, grow_basin.daily, etc…)    
+
+For a list of variables that are included within the different RHESSys output files, see [RHESSys output options](https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#output-options)
 
 ### Using the function readin_rhessys_output: 
    
