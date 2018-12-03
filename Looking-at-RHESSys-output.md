@@ -8,7 +8,7 @@ Include the following new functions in your R workspace:
 
 
 Some methods to get these functions into the R workspace:    
-1. Execute the array.Rscpt text file from within your R workspace to run all the commands within it and create the new functions, i.e.:    
+1. Execute the [array.R](https://drive.google.com/file/d/1oKzFOF2h88d5T47t8cE1OtE1gniexKWa/view?usp=sharing) script text file from within your R workspace to run all the commands within it and create the new functions, i.e.:    
 	R> source(“array.Rscpt”)    
 2. Paste all the commands in the array.Rscpt text file into your .Rprofile text file (located in your user directory), so the functions load/are included automatically every time you start R    
 3. Copy all the commands in the text file array.Rscpt and paste them into your R workspace    
