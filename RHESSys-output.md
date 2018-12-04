@@ -32,16 +32,16 @@
 * [Stratum Yearly Growth Output](#stratum-yearly-growth-output)    
 
 # Generating RHESSys output     
-TOGETHER, the TEC file events **+** RHESSys command line options determine the type of results that are written to the output files (temporally and spatially). 
+TOGETHER, the[TEC file](https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29) events **+** [RHESSys command line options](https://github.com/RHESSys/RHESSys/wiki/RHESSys-command-line-options) determine the type of results that are written to the output files (temporally and spatially). 
 
-TEC file events – determine the timing of output, TEMPORAL data aggregation   
-RHESSys command line options – determine the SPATIAL scale of output
+* TEC file events – determine the _timing_ of output, **TEMPORAL** data aggregation   
+* RHESSys command line options – determine the **SPATIAL** _scale_ of output
 
 Combinations of temporal print events and spatial run options produce different output variables (i.e. basin daily growth output variables are very different from monthly patch output variables).    
 
 RHESSys has more than 100 state variables that can be looked at. Different RHESSys command line options in combination with different printing TEC events (tecfile) produce output files with specific variables aggregated to specific spatial/temporal scales.  Be sure to consider what type of output you are interested in, as each combination of tecfile and command line options will output different variables. 
 
-Output files for each of the four TEMPORAL levels will **always** be built and written to the output directory (however, if no event for a temporal level is included in the tecfile, then no results will be written to the output file for that level - it will essentially be a 'dummy' file (i.e. if only daily is requested, then hourly/monthly/yearly will be empty).    
+Output files for each of the four TEMPORAL levels will **always** be built and written to the output directory (however, if no event for a temporal level is included in the tecfile, then no results will be written to the output file for that level - it will essentially be a 'dummy' file (i.e. if only daily is requested, then hourly/monthly/yearly will be generated but will be empty).    
 
 Temporal output file extensions: 
        
@@ -80,21 +80,35 @@ Prefix_grow_basin.yearly|empty
 # Output File Maintenance    
 Maintenance is suggested on a regular basis to eliminate empty files (the output directory can get very crowded!)
 
-Suggestion for organizing output automatically
-In the RHESSys command line script file, include commands to automatically delete files that no data will be written to (ie. if only daily output is being written to the out directory, include the following commands:
+Suggestion for organizing output automatically     
+In the RHESSys command line script file, include commands to automatically delete files that no data will be written to (ie. if only daily output is being written to the out directory, include the following commands after the RHESSys command line:
 
     rm ../out/*hourly    
     rm ../out/*monthly    
     rm ../out/*yearly  
 
-Output files are also constructed for each parameter definition file used as input. So - if you have one basin.def file, one hillslope.def file, one zone.def file, two landuse.def files, three different soil.def files and seven different vegetation.def files as input - then fifteen different output parameter files will be constructed. Each of these will output the parameter values that were used in the simulation, which is wonderful for documentation/records - but can over populate the output directory.    
+Output files are also constructed for each parameter definition file used as input. So - if you have:          
+&nbsp;&nbsp; 1 basin.def file     
+\+ 1 hillslope.def file    
+\+ 1 zone.def file    
+\+ 2 landuse.def files    
+\+ 3 different soil.def files      
+\+ 7 different vegetation.def files as input, then -    
+\= 15 different output parameter files will be constructed.    
+Each of these will output the parameter values that were used in the simulation, which is wonderful for documentation/records - but can over populate the output directory.    
 
 One way to manage these files is to include commands in the RHESSys command line script file that automatically write all of this data to just one file rather than fifteen separate files.    
-To write all parameter data to one file, include the following commands:    
+To write all parameter data to one text file, include the following commands:    
 
     pr -F ../out/output_prefix*params > ../out/output_prefix.ParsUsed    
     rm ../out/output_prefix*params        
     (where output_prefix is the prefix name you assigned to the output with the -pre command line option)
+
+The individual parameters can easily be retrieved from the text file if necessary.
+
+Alternatively, include commands to automatically move all .params files to a sub-directory within the out directory (first create the sub-directory within the out directory, i.e. Params):    
+
+    mv ../out/output_prefix*params > ../out/Params
 
 [Back to top](#output-options) 
 # Output Design    
