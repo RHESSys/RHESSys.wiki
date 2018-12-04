@@ -1,5 +1,12 @@
+Currently - with the **MASTER** version of RHESSys 6.0, existing worldfiles and flowtables can be used - HOWEVER - the worldfile must be transformed for compatibility as described below for [Read by tag](#worldfile-read-by-tag---required-for-use-with-rhessys60) functionality.
 
-***
+NOTE: existing flowtables are not compatible with the **DEVELOP** version of RHESSys 6.0 - a new flowtable must be generated with CreateFlownet.R ([RHESSysPreprocessing package](https://github.com/RHESSys/RHESSys/wiki/Worldfile#rhessys-preprocessing-in-r))
+
+## RHESSysPreprocessing package     
+Generate the worldfile and flowtable in Rstudio with the [RHESSysPreprocessing package](https://github.com/RHESSys/RHESSys/wiki/Worldfile#rhessys-preprocessing-in-r) (no need to use the GRASS/RHESSys interface programs g2w and cf).    
+This allows users to use the GIS program of their choice and eliminates the requirement to install and learn GRASS GIS.
+
+## Worldfile Read by tag - required for use with rhessys6.0
 1. [Compatibility](#compatibility-issues)    
 2. [What's New](#what-is-new-at-a-glance)    
 3. [What's Different - read all about it](#what-is-different)    
