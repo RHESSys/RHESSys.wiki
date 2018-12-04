@@ -32,7 +32,7 @@
 * [Stratum Yearly Growth Output](#stratum-yearly-growth-output)    
 
 # Generating RHESSys output     
-TOGETHER, the[TEC file](https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29) events **+** [RHESSys command line options](https://github.com/RHESSys/RHESSys/wiki/RHESSys-command-line-options) determine the type of results that are written to the output files (temporally and spatially). 
+TOGETHER, the[TEC file](https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29) events **+** [RHESSys command line options](https://github.com/RHESSys/RHESSys/wiki/RHESSys-command-line-options#spatial-level-output-options) determine the type of results that are written to the output files (temporally and spatially). 
 
 * TEC file events – determine the _timing_ of output, **TEMPORAL** data aggregation   
 * RHESSys command line options – determine the **SPATIAL** _scale_ of output
