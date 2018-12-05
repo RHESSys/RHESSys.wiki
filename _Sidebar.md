@@ -21,7 +21,8 @@
   * [[Developer Design Form|developer-design-form]]
 * [[Data Sources]]
 
-## **Spatial Inputs**
+## **Spatial Preprocessing**
+* [[Generating Spatial Inputs|generating-spatial-inputs]]
 * [[Horizon maps|east-and-west-horizon-maps]]
 
 ## **RHESSys Input Files**
