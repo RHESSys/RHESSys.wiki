@@ -45,7 +45,7 @@ For those state variables recognized only by name, the name must now be accurate
 
 Note: there is one level name required name change: the _stratum hierarchal level is now called _canopy_strata.
 
-The template to create a worldfile can now consist of just the header, each of the spatial hierarchy levels, and those state variables required for each level (see table below). An ‘optional’ state variable must only be included if a value other than the default value is desired for that variable. However, new worldfiles resulting from an output_current_state TEC event will automatically print out/include all possible state variables, required and optional.
+The template to create a worldfile can now consist of just the header, each of the spatial hierarchy levels, and those state variables required for each level (see table below). An ‘optional’ state variable must only be included if a value other than the default value is desired for that variable. However, new worldfiles resulting from an output_current_state [TEC](https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29) event will automatically print out/include all possible state variables, required and optional.
 
 See the table below for state variables that are required or optional in a worldfile, the accurate names, and the default values for optional state variables. 
 
@@ -55,7 +55,7 @@ RHESSys version 6.0 is not backward compatible with worldfiles created with RHES
 
 ### Transform Worldfile    
 #### Transform a worldfile created from an earlier version to be compatible with rhessys6.0 by running a short simulation    
-A short simulation can be used to output a new worldfile with the correct state variable names for use with RHESSys 6. Run a simulation with the rhessys5.20 version using the ‘old’ worldfile as input, and include an output_current_state event in the tecfile to output a new worldfile with the updated state variable names. This can be a short simulation so that the run will have very limited effects on the state variable values (just 2 days of processing). For example: 
+A short simulation can be used to output a new worldfile with the correct state variable names for use with RHESSys 6. Run a simulation with the rhessys5.20 version using the ‘old’ worldfile as input, and include an output_current_state event in the [TECfile](https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29) to output a new worldfile with the updated state variable names. This can be a short simulation so that the run will have very limited effects on the state variable values (just 2 days of processing). For example: 
 1)	day 1 is the start date of the simulation (i.e. –st 2009 10 1 1 on RHESSys command line), 
 2)	the TEC event occurs on day 2 (i.e. 2009 10 2 1 output_current_state in the tecfile),
 3)	day 3 is the end date of the simulation (i.e. –ed 2009 10 3 1 on RHESSys command line
@@ -226,7 +226,7 @@ For example, if your worldfile is called world.watershed, and you want the redef
 
     G> g2w –nh –t template.redef –w world.watershed.Y2009M8D15H1
 
-Application of the redefine event remains unchanged – include a redefine TEC event in the tecfile with the date matching the date appended to the redefine worldfile, i.e. in the tecfile include:
+Application of the redefine event remains unchanged – include a redefine TEC event in the [TECfile](https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29) with the date matching the date appended to the redefine worldfile, i.e. in the tecfile include:
 
     2009 8 15 1 redefine_world
 
