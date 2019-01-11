@@ -1,7 +1,7 @@
 1. [Homogeneous redefine with AWK script](#instructions-for-applying-homogeneous-changes-to-an-existing-worldfile-with-awk)    
 2. [Heterogeneous redefine with a Redefine Worldfile](#instructions-for-applying-spatially-heterogeneous-changes-to-an-existing-worldfile-using-a-redefine-worldfile)    
 3. [LAIread program](#instructions-for-altering-stratum-vegetation-state-variable-values-in-an-existing-worldfile-using-the-lai-read-program)    
-4. [Redefine vegetation by a percent (i.e. thinning, insect mortality)](implementing-forest-thinning-\-insect-mortality)
+4. [Partial Redefine of biomass (i.e. thinning, insect mortality)](https://github.com/RHESSys/RHESSys/wiki/Implementing-forest-thinning-%5C--insect-mortality)
 
 RHESSys allows the user to redefine the state of the world. This may be useful if, for instance, the user wants to change characteristics of the world, or add new development or other land use scenario in the middle of their RHESSys simulation. When creating a redefine template file for redefining the world, the user can specify which state variables they want to change and which state variables they want to maintain from the current state of the world. When using grass2world (_g2w_) to generate an input file for a world redefinition, the same basic organization of the template file is used. However, the header must be omitted and values of all state variables for all levels that are to be maintained must be changed to -9999. grass2world must be run with the -nh option to signify that input of header information from template file should be ignored.
 
