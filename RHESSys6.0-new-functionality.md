@@ -18,7 +18,7 @@ This allows users to use the GIS program of their choice and eliminates the requ
 ### Compatibility issues    
 1. RHESSys6.0 is not backward compatible with previous versions of the worldfile.    
 1. You must use one of the below methods to correct your existing/older worldfile to make it compatible with the rhessys6.0 version.    
-1. If you are creating a new worldfile - be sure to generate it with the new version of g2w in the 6.0 release.    
+1. If you are creating a new worldfile - you are encouraged to generate it with the new RHESSysPreprocessing R package; or be sure to generate it with the new version of g2w in the 6.0 release    
 (i.e. you will need to compile g2w/rat from the rhessys6.0 release, and use the new g2w executable to generate a new worldfile).    
 (note that worldfiles created with the 6.0 release ARE backward compatible with previous version of RHESSys - as long as ALL state variables are included).
 
