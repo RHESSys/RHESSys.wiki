@@ -6,8 +6,8 @@
 RHESSys allows the user to redefine the state of the world. This may be useful if, for instance, the user wants to change characteristics of the world, or add new development or other land use scenario in the middle of their RHESSys simulation. When creating a redefine template file for redefining the world, the user can specify which state variables they want to change and which state variables they want to maintain from the current state of the world. When using grass2world (_g2w_) to generate an input file for a world redefinition, the same basic organization of the template file is used. However, the header must be omitted and values of all state variables for all levels that are to be maintained must be changed to -9999. grass2world must be run with the -nh option to signify that input of header information from template file should be ignored.
 
 ## Instructions for applying _homogeneous_ changes to an existing worldfile with AWK        
-
-To make a homogeneous change to worldfile state variables (i.e. reducing all vegetation carbon and nitrogen stores evenly across the landscape to simulate complete clear cutting or fire, or simply changing the default ID of a state variable for purposes of changing something like the soil type), you can use the AWK program to make changes to worldfile state variables. So in this case, running g2w to create a redefine template is not necessary.    
+(This method will apply the same change to all instances of the state variable being altered)    
+To make a homogeneous change to worldfile state variables (i.e. reducing all vegetation carbon and nitrogen stores evenly across the landscape to simulate complete clear cutting or complete fire, or simply changing the default ID of a state variable for purposes of changing something like the soil type), you can use the AWK program to make changes to worldfile state variables. So in this case, running g2w to create a redefine template is not necessary.    
 Write a text file containing an Awk command script to make the wanted changes to the worldfile state variables of interest. I’ve included an example here to change the soil type:
 
 {a = 0;}
@@ -40,6 +40,7 @@ Note – have a look at the value of the state variable in both the old & new wo
 
 
 ## Instructions for applying spatially _heterogeneous_ changes to an existing worldfile using a ‘Redefine Worldfile’        
+(Use this method when change is desired in only partial areas of the watershed)    
 To make spatially heterogeneous changes to worldfile state variables (i.e. land use changes in just selected areas of the watershed, or a vegetation species change in certain areas), you can use a redefine worldfile.    
 Create the redefine worldfile with a modified template. This template does not include a header, but does include each level of the spatial hierarchy and it’s associated state variables (example redefine template attached, template.redef).    
 Each level of the spatial hierarchy in the redefine template must still be defined by the same associated map used to create the existing worldfile, i.e. _world, _basin, _hill, _zone, _patch, _stratum. Specify which state variables are to change and which state variables are to maintain the present values of from the existing worldfile.    
