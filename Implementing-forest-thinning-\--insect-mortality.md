@@ -1,5 +1,5 @@
 ## Redefines the worldfile to incorporate Forest Thinning and Insect Mortality   
-There are a few options that can be used as tec events to force biomass pool changes that mimic forest thinning or insect mortality. Use the commands below in your tec file at a specified date similar to the way you implement a redefine, so you will need a corresponding redefine world file at the same specified date.
+There are a few options that can be used as tec events to force biomass pool changes that mimic forest thinning or insect mortality. Use the commands below in your [TECfile](https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29) at a specified date similar to the way you implement a redefine, so you will need a corresponding redefine world file at the same specified date.
    
 **redefine_world_multiplier**
 
