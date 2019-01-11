@@ -71,7 +71,7 @@ Use the redefinition worldfile in a very short simulation in order to incorporat
 1. Make sure both the worldfile you want to change and the redefinition worldfile have the same name, but the redefinition worldfile will also include a date extension on it, i.e.: world.example    
 world.example.Y2000M10D2H1    
 (format for the date extension is Year, Month, Day, Hour)    
-2. The tecfile should include a redefine_world event that occurs on the date that matches the date extension on the redefinition worldfile, as well as an output_current_state event that will generate a new worldfile that includes the newly incorporated info.    
+2. The [TECfile](https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29) should include a redefine_world event that occurs on the date that matches the date extension on the redefinition worldfile, as well as an output_current_state event that will generate a new worldfile that includes the newly incorporated info.    
 Example file - tec.redef:    
 2000 10 2 1 redefine_world    
 2000 10 3 1 output_current_state    
