@@ -43,10 +43,10 @@ Note – have a look at the value of the state variable in both the old & new wo
 (Use this method when change is desired in only partial areas of the watershed)    
 To make spatially heterogeneous changes to worldfile state variables (i.e. land use changes in just selected areas of the watershed, or a vegetation species change in certain areas), you can use a redefine worldfile.    
 Create the redefine worldfile with a modified template. This template does not include a header, but does include each level of the spatial hierarchy and it’s associated state variables (also see [new functionality](https://github.com/RHESSys/RHESSys/wiki/RHESSys6.0-new-functionality#redefine) regarding optional state variables in a redefine).    
-Each level of the spatial hierarchy in the redefine template must still be defined by the same associated map used to create the existing worldfile, i.e. _world, _basin, _hill, _zone, _patch, _canopy_strata (or _stratum in older versions). Specify which state variables are to change and which state variables are to maintain the present values of from the existing worldfile.    
+Each level of the spatial hierarchy in the redefine template must still be defined by the same associated map used to create the existing worldfile, i.e. _world, _basin, _hill, _zone, _patch, _canopy_strata (or _stratum in older versions). Specify which state variables are to change and which state variables are to maintain the present values from the existing worldfile.    
 All state variables for which you want to maintain present worldfile values must be defined with the value -9999 ([new functionality](https://github.com/RHESSys/RHESSys/wiki/RHESSys6.0-new-functionality#redefine) - **_optional_** state variables not being changed no longer need to be included and defined by -9999 as of rhessys6.0 version). The -9999 values tell RHESSys to keep the values from the existing worldfile (for example, you want to maintain the stable C/N values attained in the ‘spin-up’ process). For state variables where you want to make a change, define the state variable with the new information (i.e. a new spatially heterogeneous map).    
 
-Here is one example. To introduce developed (i.e. urban) areas in parts of the watershed, make a land use map in GRASS that includes both the developed and the undeveloped (i.e. forested) areas. Assign the developed areas a developed land use ID (the landuse_default_ID in the associated developed land use definition file), and assign a value of -9999 to all undeveloped areas. The -9999 will tell RHESSys to maintain the existing ID in those areas. Create a second map that will indicate imperviousness (or permeability). For example, you may want to leave all undeveloped (forested) areas completely permeable, but want to reduce permeability in the new developed (urban) areas by 75%. Assign all the developed areas a value of 0.25 (indicating that these areas are only 25% permeable), and assign all undeveloped areas -9999 to maintain the existing permeability of those areas.    
+Here is one example. To introduce developed (i.e. urban) areas in parts of the watershed, make a land use map in GRASS (or GIS of choice) that includes both the developed and the undeveloped (i.e. forested) areas. Assign the developed areas a developed land use ID (the landuse_default_ID in the associated developed land use definition file), and assign a value of -9999 to all undeveloped areas. The -9999 will tell RHESSys to maintain the existing ID in those areas. Create a second map that will indicate imperviousness (or permeability). For example, you may want to leave all undeveloped (forested) areas completely permeable, but want to reduce permeability in the new developed (urban) areas by 75%. Assign all the developed areas a value of 0.25 (indicating that these areas are only 25% permeable), and assign all undeveloped areas -9999 to maintain the existing permeability of those areas.    
 
 In the redefine template under the _patch level, use the new land use map to define the state variable landuse_default, and the new impervious map to define the state variable Ksat_vertical. Example partial redefine template format for the patch level as follows:
 
@@ -55,11 +55,11 @@ x value -9999
 y value -9999    
 z value -9999    
 soil_default_ID value -9999    
-**landuse_default mode land_use_map**    
+landuse_default **mode _land_use_map_**    
 a_area value -9999    
 slope value -9999    
 wetness_index value -9999    
-**Ksat_vertical mode impervious_map**    
+Ksat_vertical **mode _impervious_map_**    
 m value -9999
 
 Then run g2w (Grass to World) to create a redefine worldfile. As the redefine template does not include the header, you must give g2w the ‘no header’ option:
