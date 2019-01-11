@@ -60,7 +60,11 @@ print_daily_csv_growth_on|	Begin daily growth printing in comma delimited format
 print_daily_csv_growth_off|	End daily growth printing in comma delimited for regular output only
 roads_on	|Begin road construction
 roads_off	|End road construction
-redefine_world	|Redefinition of the world
+redefine_world	|[Redefinition of worldfile state variables](https://github.com/RHESSys/RHESSys/wiki/Redefining-the-worldfile)
+redefine_world_multiplier|[Redefine strata variables by a percentage](https://github.com/RHESSys/RHESSys/wiki/Implementing-forest-thinning-%5C--insect-mortality)
+redefine_world_thin_remain|[Redefine strata for forest thinning](https://github.com/RHESSys/RHESSys/wiki/Implementing-forest-thinning-%5C--insect-mortality)
+redefine_world_thin_harvest|[Redefine strata for forest thinning](https://github.com/RHESSys/RHESSys/wiki/Implementing-forest-thinning-%5C--insect-mortality)
+redefine_world_thin_snags|[Redefine strata for thinning/mortality](https://github.com/RHESSys/RHESSys/wiki/Implementing-forest-thinning-%5C--insect-mortality)
 redefine_strata	|Redefinition of strata (e.g. needed logging event)
 output_current_state|	Outputs current state in worldfile format
 
