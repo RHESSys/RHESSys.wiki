@@ -1,9 +1,15 @@
-Older Flowtables generated with the GRASS/RHESSys interface program CreateFlowpaths (i.e. cf10.0b3) can continue to be used with the MASTER version of RHESSys6.0, however, these older Flowtables are not compatible with the DEVELOP version of RHESSys6.0, or with RHESSys7.0.     
-In order to use RHESSys6.0 Develop or RHESSys7.0, you must first regenerate your flowtable with the RHESSysPreprocessing R package.    
-A flowtable generated with the MASTER version of the RHESSysPreprocessing R package will need to be converted for use with RHESSys6.0 Develop version or RHESSys7.0. This can be done with the convert_flowtable.R function found in the DEVELOP version of the RHESSysPreprocessing package.    
+### New Functionality
+* Older Flowtables generated with the GRASS/RHESSys interface program CreateFlowpaths (i.e. cf10.0b3) can continue to be used with the MASTER version of RHESSys6.0, however, these older Flowtables are not compatible with the DEVELOP version of RHESSys6.0, or with RHESSys7.0.     
+* In order to use RHESSys6.0 Develop or RHESSys7.0, you must first regenerate your flowtable with the RHESSysPreprocessing R package.    
+* A flowtable generated with the MASTER version of the RHESSysPreprocessing R package will need to be converted for use with RHESSys6.0 Develop version or RHESSys7.0. This can be done with the convert_flowtable.R function found in the DEVELOP version of the RHESSysPreprocessing package.    
+
+***
 
 
-CREATE_FLOWPATHS is used to describe the connectivity between patches. CREATE_FLOWPATHS generates a table, called a flow table, that can be used as input into RHESSys. A flow table is a required input when the -r or explicit routing option has been selected. CREATE_FLOWPATHS generates the flow table from a set of images that describe the landscape partitioning, topology and soil characteristics of a basin. The partitioning images must correspond with the partitioning images used to generate the worldfile used as input into RHESSys (i.e. images used by GRASS2WORLD or RAIMEnt). At present, CREATE_FLOWPATHS assumes the world consists only of a single basin. From the partitioning images (rasters), CREATE_FLOWPATHS determines the set of irregularly shaped patches and a list of neighbours for each patch. It also assigns an effective gradient and transmissivity for each patch. This information is then used in RHESSys to model subsurface throughflow and overland flow routing. A brief overview of the routing model is given here.
+A **Flowtable** is used to describe the connectivity between patches and hillslopes.    
+CreateFlownet.R or CREATE_FLOWPATHS (GRASS/RHESSys interface program) generate a table, called a _flowtable_, that can be used as input into RHESSys. A flowtable is a required input when the -r or explicit routing option has been selected.  
+  
+CREATE_FLOWPATHS generates the flow table from a set of images that describe the landscape partitioning, topology and soil characteristics of a basin. The partitioning images must correspond with the partitioning images used to generate the worldfile used as input into RHESSys (i.e. images used by GRASS2WORLD or RAIMEnt). At present, CREATE_FLOWPATHS assumes the world consists only of a single basin. From the partitioning images (rasters), CREATE_FLOWPATHS determines the set of irregularly shaped patches and a list of neighbours for each patch. It also assigns an effective gradient and transmissivity for each patch. This information is then used in RHESSys to model subsurface throughflow and overland flow routing. A brief overview of the routing model is given here.
 
 Defines linkages between spatial units    
 Denotes upslope and downslope neighbours for each patch    
