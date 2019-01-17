@@ -294,7 +294,7 @@ This will create a new map called base.station in your mapset, which has an ID o
 
 [Back to the top](#top)
 
-### Create patch map:    
+### Create patch map    
 Four methods for creating patch maps are given here (Topographical, Grid, Multiple Resolution, Aspatial). You can come up with your own strategy to create a patch map, these are examples designed to expose you to some of the approaches and commands that can be used to create the patch spatial unit. 
 Please keep naming convention in mind – all patch maps should start with the prefix p, appended by a name that identifies something about it, i.e. resolution at 30m, or based on a 30m grid, etc…    
 The GRASS manual or online help can tell you more about any of the GRASS commands.     
