@@ -18,10 +18,10 @@ To clear the monitor, type the GRASS command:
 **grass> d.erase**    
 
 ### Defining a watershed boundary    
-Rather than working with the full extent of the DEM (which probably contains areas outside of the watershed you are interested in) you can define the boundaries of a landscape that drain to a specific point (or outlet). You will use the GRASS watershed basin creation program (r.water.outlet) to define the boundaries for a sub-watershed within the HJ Andrews basin. First however, r.water.outlet requires a drainage direction map that must be created with the GRASS program r.watershed.    
+Rather than working with the full extent of the DEM (which probably contains areas outside of the watershed you are interested in) you can define the boundaries of a landscape that drain to a specific point (or outlet). You will use the GRASS watershed basin creation program (**r.water.outlet**) to define the boundaries for a sub-watershed within the HJ Andrews basin. First however, r.water.outlet requires a drainage direction map that must be created with the GRASS program r.watershed.    
 To create the drainage direction map, type the GRASS command:    
 **grass> r.watershed elevation=hjadem drainage=hja_drain**    
-This traces the flow through the elevation model and creates a new raster map called drain in your personal mapset.    
+This traces the flow through the elevation model and creates a new raster map called drain in the mapset you are working in.    
 GRASS recognizes geographic coordinates as the Easting and Northing of each point across the landscape. To define the watershed boundaries associated with a particular outlet, you will need to identify the Easting (E) and Northing (N) of a point on the stream network. For this exercise, you can experiment with picking any point you choose on the stream network, regardless if it is a gaged stream or not. The purpose of this exercise is simply to acquaint you with how to create a sub-watershed.    
 Generally, you will want to work with a watershed for which you have some measured information, such as streamflow, soil moisture, or LAI, so you have observed data to compare model results to. This is most often observed streamflow data, which is widely and readily available from many gaged streams. Therefore, you attempt to delineate the modeled watershed to match the real watershed draining to that gage. To identify the outlet point for a gaged stream, it is helpful to overlay a map of stream gages on the stream network if available. To do this, you will need to import the stream and gage maps provided with the tutorial data set into GRASS. At the beginning of this tutorial, you should have copied the ascii files hjagages.asc and hjastreams.asc into your grassdata directory.    
 
@@ -49,7 +49,7 @@ To redisplay the map at the full extent of the hjadem region, you could use:
 Or to clear your monitor, use:    
 **grass> d.erase**    
 
-_Create a watershed_    
+### Create a watershed    
 Once you have the location of an outlet (the E and N coordinates), you can generate the sub-basin from the drainage direction map created with r.watershed and the E and N coordinates you isolated with r.what.rast.    
 **G> r.water.outlet drainage=drain basin=new_basin_name easting=xxx northing=xxx**    
 This will generate a watershed basin map (new_basin_name) from the drainage direction map (drain) and put it in your personal mapset. This map will have a value of 1 everywhere inside the boundary, and a value of 0 everywhere that falls outside of new_basin_name (ie. the rest of the DEM).
