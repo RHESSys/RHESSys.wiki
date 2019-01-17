@@ -3,7 +3,8 @@ However, as this lab has a long tradition of utilizing GRASS GIS, due to:
 * the previous GRASS/RHESSys interface programs that were the only way to generate the worldfile and flowtable    
 * the accessibility of GRASS to all users as a free and open source software suite    
 
-[Examples for generating maps in GRASS](preparing-input-data-sets)    
+[Steps for creating necessary RHESSys maps in GRASS GIS](grass-tutorial-for-creating-necessary-RHESSys-maps)    
+(even if you do not plan to use GRASS as the program to generate your spatial inputs, this info may give you some guidance)
      
 The [RHESSysPreprocessing](https://github.com/RHESSys/RHESSys/wiki/Worldfile#rhessys-preprocessing-in-r) in R program requires **rasters** to generate the worldfile and flowtable files that are necessary to run RHESSys. Any map being used must be exported from the GIS as a **raster** in a format supported by the R GDAL program - such as GeoTIFF's or ascii's.
 
