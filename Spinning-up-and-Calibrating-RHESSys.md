@@ -1,5 +1,7 @@
 [About](#introduction)    
 [Spin up the Model](#model-spin-up)    
+[Calibration](#model-calibration)
+[Basic Run](#basic-run)
 
 
 [Initializing vegetation with target driven spinup](https://github.com/RHESSys/RHESSys/wiki/Initializing-vegetation-with-target-driven-spinup)
@@ -16,10 +18,10 @@ The four independent parameters that are typically calibrated in RHESSys are the
 One way to initialize the model is to 'spin it up'. This is a preliminary RHESSys simulation you will run to establish values for the state variables in the worldfile. The 'spin-up' period in RHESSys is the time of adjustment it takes for the model to reach a state of equilibrium in vegetation and soil carbon (C) and nitrogen (N) stores. The period of time required for the model to reach equilibrium will vary depending on the characteristics of the landscape you are spinning up (i.e. type of climate, vegetation and soil). A spin-up period of several hundred years is often necessary, due to the slow development of soil organic matter pools, which may have turnover times on the order of decades. Vegetation is an important spatial and temporal dynamic component in the vegetation-soil-water relationship. Therefore, when spinning-up a worldfile, the model should be run as a dynamic system to allow vegetation to adapt, evolve and respond to the seasonal and interannual cycles of climate, water redistribution in the system, and soil organic matter pools. RHESSys has the ability to output the current value of all state variables at any particular point of a simulation, thus, generating a new worldfile. For example, at the end of a 100-year spin-up simulation, a new worldfile can be output, reflecting estimates of C and N values (as well as all other state variables) attained after 100 years of processing. The resultant worldfile produced by the spin-up process can then be used as the input worldfile (starting point) for subsequent RHESSys simulations. By using the 'output_current_state' option in the TEC file a new worldfile can be output at the end of the spin-up period.    
 
 ### Spin-up strategies    
+   
+To obtain a reasonable hydrologic parameter set (m, K, gw1, gw2) to employ in the spin-up period, it may be advantageous to test a range of possible parameter sets (see calibration procedure) with the vegetation in static mode (see special module Hydrologic modeling with prescribed vegetation), where the vegetation does not change and soil decomposition does not occur. Running the model in static mode allows you to focus on the hydrologic component of the system without the dynamic influence that vegetation has on the system. As this parameter set would only reasonably model the hydrologic component of the system, it is therefore a temporary parameter set to be employed only in the spin-up period. The spin-up itself must be run in dynamic mode to simulate carbon and nitrogen cycling processes more fully. Initial calibration in static mode is simply designed to give you a reasonable starting point for the hydrologic parameters used in the spin-up simulation. In the event you do not have vegetation estimates (LAI) to initialize and run the model in static mode, the following standard set of hydrologic parameters can be used for the spin-up period: m=1, K=10, gw1=0, gw2=0.    
 
 [Initializing vegetation with target driven spin up](https://github.com/RHESSys/RHESSys/wiki/Initializing-vegetation-with-target-driven-spinup)
-   
-To obtain a reasonable hydrologic parameter set (m, K, gw1, gw2) to employ in the spin-up period, it may be advantageous to test a range of possible parameter sets (see calibration procedure) with the vegetation in static mode (see special module Hydrologic modeling with prescribed vegetation), where the vegetation does not change and soil decomposition does not occur. Running the model in static mode allows you to focus on the hydrologic component of the system without the dynamic influence that vegetation has on the system. As this parameter set would only reasonably model the hydrologic component of the system, it is therefore a temporary parameter set to be employed only in the spin-up period. The spin-up itself must be run in dynamic mode to simulate carbon and nitrogen cycling processes more fully. Initial calibration in static mode is simply designed to give you a reasonable starting point for the hydrologic parameters used in the spin-up simulation. In the event you do not have vegetation estimates (LAI) to initialize and run the model in static mode, the following standard set of hydrologic parameters can be used for the spin-up period: m=1, K=10, gw1=0, gw2=0.
 
 _Cold start_ - Soil, litter, and vegetation worldfile state variables are initialized in the template at very low or zero values and the model is run until a statistical equilibrium is achieved.   
  
@@ -150,7 +152,7 @@ Repeat this process with eff.w8sum to see how the parameter range was restricted
 Quit out of R:    
 R> q()    
 
-###Basic Run    
+## Basic Run    
 In order to get a feel for how changing the hydrologic parameter values affects modeled streamflow prediction, run RHESSys to produce output (for the same time period used in calibration) and plot modeled and observed streamflow (follow the RHESSy User Interface instructions to create basin_daily output). Choose a parameter set (or two) from the calibration result data file (the eff file) that appears to have low correspondence to observed streamflow (output from some ‘high’ performing parameters has already been provided for you).
 
 To run RHESSys and generate output, start the RHESSys User Interface from within the scripts directory:    
@@ -179,7 +181,7 @@ R> lines(dates.wy7980, obs.wy79_80dw8$obs, type="l", col="blue")
 
 You may want to plot streamflow from the three output files provided, and analyze the hydrographs to determine which parameter set produces streamflow that most closely matches observed streamflow. This is how you would choose the parameter set you would use for your final simulation and to generate the temporal and spatial output you are interested in for your research project.    
 
-####Generating patch output    
+#### Generating patch output    
 You already have daily basin output for your chosen parameter set from a previous simulation. Another run is needed to generate output that can be visualized spatially. For this run you will generate patch output.
 There are typically many patches in a landscape representation. Printing out data for every variable for every patch on a daily basis over the course of a year would create very large files. Therefore, it is best to determine a particular time period you want to look at results for, either 1 day or 1 month. For example, if you want to look at the spatial distribution of spring and summer soil moisture, you may want to print patch output just for the months of April and August. Average soil moisture deficit is one of the output variables in the patch_monthly output file.
 
