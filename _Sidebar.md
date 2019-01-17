@@ -42,7 +42,8 @@
   * [[RHESSys Command Line Options|rhessys-command-line-options]]
   * [[Basic Run|calibrating-and-running-rhessys#basic-run]]
   * [[Spin-up|calibrating-and-running-rhessys#model-spin-up]]
-  * [[Calibration|calibrating-and-running-rhessys#model-calibration]]
+  * [[Calibration|calibrating-and-running-rhessys#model-calibration]]    
+  * [[Redefining the Worldfile|redefining-the-worldfile]]
 
 ## **RHESSys Output Files**
 * [[RHESSys output files|rhessys-output]]
