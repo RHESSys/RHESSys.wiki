@@ -22,7 +22,7 @@
 * [[Data Sources]]
 
 ## **Spatial Preprocessing**
-* [[Generating Spatial Inputs|spatial-input-requirements]]
+* [[Spatial Input Requirements|spatial-input-requirements]]
 * [[Instructions for generating spatial inputs in GRASS GIS|preparing-input-data-sets]]
 * [[Horizon maps|east-and-west-horizon-maps]]
 
