@@ -28,7 +28,9 @@ Some methods to get these functions into the R workspace:
 
 ### About
 This function only works with **daily** output.    
-Output for all levels of the spatial hierarchy can be read into the same three-dimensional array, i.e. the array can contain _basin_, _hill_, _zone_, _patch_, _stratum_, and _growth_ output. By default, the function **readin_rhessys_output** reads in _basin.daily_ and _grow_basin.daily_ files. The function recognizes 1 as ON and 0 as OFF. By default, basin and basin growth are set to 1, or ON, and all other levels set to 0, or OFF. If you do not have basin growth output, you must then set growth to 0 (off).   
+Output for all levels of the spatial hierarchy can be read into the same three-dimensional array, i.e. the array can contain _basin_, _hill_, _zone_, _patch_, _stratum_, and _growth_ output in the same R object. In addition to all the daily output variables included in RHESSys output files, the readin_rhessys_output function also automatically computes some of the variables users often need, and it also assigns a date variable to each object in the array, and aggregates the daily data by water year (wy) and water year day (wyd).        
+
+By default, the function **readin_rhessys_output** reads in _basin.daily_ and _grow_basin.daily_ RHESSys output files. The function recognizes 1 as ON and 0 as OFF, and by default, _basin_ and _basin growth_ RHESSys output are set to 1, or ON, and all other levels set to 0, or OFF. If you do not have _basin growth_ output, you must then set growth to 0 (off).   
 e.g. by default:
 
 * Basin: b=1 (on by default)    
