@@ -1,7 +1,7 @@
 <a name="top"></a>
 
 * [How to set up a GRASS data set](#set-up-the-grass-data-set)    
-* Create input maps for RHESSys spatial requirements    
+Create input maps for RHESSys spatial requirements    
 * [Import DEM](#import-the-dem)    
 * [Setting the region](#set-the-region)    
 * [Import Point Data](#import-ascii-vector-map-files-point-data)    
