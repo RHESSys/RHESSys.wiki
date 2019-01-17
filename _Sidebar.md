@@ -31,6 +31,7 @@
 * [[Worldfile|worldfile]]
   * [[Generate in R|worldfile#rhessys-preprocessing-in-r]]
   * [[Generate with GRASS interface program|worldfile#grass2world]]
+  * [[Redefining the Worldfile|redefining-the-worldfile]]
 * [[Flowtable|flowtable]]
 * [[TEC file|temporal-event-control-file-(TEC-file)]]
 * [[Parameter Definition Files|parameter-definition-files]]
