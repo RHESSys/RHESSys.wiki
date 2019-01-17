@@ -139,7 +139,8 @@ As in the above example importing the DEM:
 If using the Python interface and the Render button is checked in the lower right corner, the new map should automatically be displayed – if not then click the 2nd button ‘render map’ in the Map Display.    
 If using the Wish interface, click on the Map Display window – and click the 2nd button ‘Redraw all layers’.    
 
-#### Import ascii vector map files (point data): a text file called gages.txt is provided that includes location coordinates and names for each gage    
+#### Import ascii vector map files (point data):    
+a text file called gages.txt is provided that includes location coordinates and names for each gage    
 **A. Menu** – File/Import Vector Data/ASCII points GRASS ASCII vector:    
 Required tab: ASCII file to be imported=gages.txt    
 Required tab (at bottom): Name for output vector map=gages    
@@ -234,6 +235,7 @@ b.t# (subbasin map), h.t# (hillslope map), str.t# (stream network map).
 Note on naming convention: b.t# stands for (sub)basin map created at a threshold of #, likewise for h.t# (hillslope map at a certain threshold), and str.t# (stream network map at threshold X).    
 
 View the new maps (rasters) in your mapset with:    
+
         G> g.list rast    
 
 Display any of these raster maps using the ‘Add raster map layer’ (d.rast) button in the Layer Manager (as above with the DEM).      
