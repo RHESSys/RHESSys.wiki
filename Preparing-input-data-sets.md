@@ -1,4 +1,4 @@
-_Set the geographic region_    
+### Set the geographic region 
 A region refers to a geographic area with some defined boundaries, based on a specific map coordinate system and map projection. In GRASS, each region also has associated with it the specific east-west and north-south resolutions of its smallest units (rectangular units called "cells").
 The region's boundaries are given as the northernmost, southernmost, easternmost, and westernmost points that define its extent. The north and south boundaries are commonly called northings, while the east and west boundaries are called eastings.
 You need to set the geographic region for your personal mapset. For now, this will be the same as the DEM. Set the region with:    
@@ -17,7 +17,7 @@ To display the raster map layer, type the GRASS command:
 To clear the monitor, type the GRASS command:    
 **grass> d.erase**    
 
-_Defining a watershed boundary_    
+### Defining a watershed boundary    
 Rather than working with the full extent of the DEM (which probably contains areas outside of the watershed you are interested in) you can define the boundaries of a landscape that drain to a specific point (or outlet). You will use the GRASS watershed basin creation program (r.water.outlet) to define the boundaries for a sub-watershed within the HJ Andrews basin. First however, r.water.outlet requires a drainage direction map that must be created with the GRASS program r.watershed.    
 To create the drainage direction map, type the GRASS command:    
 **grass> r.watershed elevation=hjadem drainage=hja_drain**    
@@ -25,11 +25,11 @@ This traces the flow through the elevation model and creates a new raster map ca
 GRASS recognizes geographic coordinates as the Easting and Northing of each point across the landscape. To define the watershed boundaries associated with a particular outlet, you will need to identify the Easting (E) and Northing (N) of a point on the stream network. For this exercise, you can experiment with picking any point you choose on the stream network, regardless if it is a gaged stream or not. The purpose of this exercise is simply to acquaint you with how to create a sub-watershed.    
 Generally, you will want to work with a watershed for which you have some measured information, such as streamflow, soil moisture, or LAI, so you have observed data to compare model results to. This is most often observed streamflow data, which is widely and readily available from many gaged streams. Therefore, you attempt to delineate the modeled watershed to match the real watershed draining to that gage. To identify the outlet point for a gaged stream, it is helpful to overlay a map of stream gages on the stream network if available. To do this, you will need to import the stream and gage maps provided with the tutorial data set into GRASS. At the beginning of this tutorial, you should have copied the ascii files hjagages.asc and hjastreams.asc into your grassdata directory.    
 
-_Importing files into grass_    
-To import ascii raster files into GRASS, direct input to the ascii map, give the resultant map an output name, and set null values to 0 (read working in GRASS and UNIX below):    
+### Importing files into grass    
+To import _ascii_ raster files into GRASS, direct input to the ascii map, give the resultant map an output name, and set null values to 0 (read working in GRASS and UNIX below):    
 **grass> r.in.ascii input=/full_path_name/hjagages.asc output=hjagages nv=0**
 **grass> r.in.ascii input=/full_path_name/hjastreams.asc output=hjastreams nv=0**    
-(GRASS supports many formats. For information on importing different formats, i.e. ARC-ASCII-GRID with r.in.arc, ESRI/E00 with m.in.e00, see the GRASS data import help webpage).
+(GRASS supports many [formats](https://www.gdal.org/formats_list.html). For information on importing different formats, i.e. ARC-ASCII-GRID with r.in.arc, ESRI/E00 with m.in.e00, use [r.in.gdal](https://grass.osgeo.org/grass64/manuals/r.in.gdal.html) for many formats - see the GRASS data import help webpage).
 
 Display the maps, overlaying the gages on the streams, with:    
 **grass> d.rast map=hjastreams**    
