@@ -24,6 +24,7 @@
 ## **Spatial Preprocessing**
 * [[Spatial Input Requirements|spatial-input-requirements]]
 * [[Instructions for generating spatial inputs in GRASS GIS|grass-tutorial-for-creating-necessary-RHESSys-maps]]
+* [[Landscape Tesselation Strategies|grass-tutorial-for-creating-necessary-RHESSys-maps#create-patch-map]]
 * [[Horizon maps|east-and-west-horizon-maps]]
 
 ## **RHESSys Input Files**
