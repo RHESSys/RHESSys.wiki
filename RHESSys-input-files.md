@@ -58,7 +58,7 @@ spatial_level| map_name |extent
 
 Spatial level indicates the level of the spatial heirarchy, and map_name identifies the GRASS raster map which defines the spatial partition. Extent specifies the number of vertical layers defined at that particular level of the spatial hierarchy. The extent parameter allows for non-spatial partitioning at a given level in the spatial hierarchy. The current version of RHESSys only allows non-spatial partitioning to occur at the stratum level. Thus, for all levels other than canopy stratum, extent should be equal to 1.  
   
-######2. Initialization of state variables    
+###### 2. Initialization of state variables    
 Generally, there are two ways to initialize state variables: assign a constant value, or use a map to assign values. This allows soil or vegetation to either be of one homogenous coverage or vary throughout the landscape, in which case you would reference a map containing multiple ID's. The default ID's used to identify soil and vegetation types in a map correspond to the ID's in the default files. The format for variables in the template is as follows:    
 
 Variable_name| Function| Constant_Value/Map    
