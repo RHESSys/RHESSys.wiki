@@ -1,6 +1,17 @@
-
-
-
+* [How to set up a GRASS data set](#set-up-the-grass-data-set)    
+* Create input maps for RHESSys spatial requirements    
+* [Import DEM](#import-the-dem)    
+* [Setting the region](#set-the-region)    
+* [Import Point Data](#import-ascii-vector-map-files-point-data)    
+* [Slope and Aspect](#generate-slope-and-aspect-maps)    
+* [East and West Horizons](#generate-east-and-west-horizon-maps)    
+* [Subbasin, Hillslope, Steams, Drainage direction, & Accumulation](#generate-subbasin-hillslope-drainage-direction-and-stream-maps)    
+* [Patches](#create-patch-map)    
+  * [Topographical](#topographical)    
+  * [Grid](#grid)    
+  * [Multiple Resolution](#multiple-resolution)    
+  * [Aspatial](#aspatial)    
+* [Watershed Basin](#define-a-watershed-boundary)
 
 
 ### Set up the GRASS data set
