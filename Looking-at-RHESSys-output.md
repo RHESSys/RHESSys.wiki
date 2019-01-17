@@ -7,7 +7,8 @@
 
 [RHESSys diff R function](#r-function-rhessys-diff)    
 
-### Requirements and installation
+### Requirements and installation    
+* R chron package    
 Include the following new functions in your R workspace 
 * [mkdate](utilities-and-tools#make-date-r-function) (dependency; must have the chron R package loaded to use)
 * [cal.wyd](utilities-and-tools#calculate-water-year-day-r-function) (dependency)
