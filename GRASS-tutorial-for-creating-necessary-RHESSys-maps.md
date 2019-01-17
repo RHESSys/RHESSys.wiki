@@ -32,7 +32,8 @@ This should start an interface and open new windows:
 •	There will be two windows with the Python GRASS GUI:    
 1.	GRASS GIS Layer Manager    
 2.	Map Display    
-(Python GUI: can be opened with GRASS command g.gui if windows don’t open automatically – see online help for available g.gui types if necessary, i.e. G> g.gui gui=wxpython)    
+(Python GUI: can be opened with GRASS command g.gui if windows don’t open automatically – see online help for available g.gui types if necessary, i.e.     
+G> g.gui gui=wxpython)    
 
 •	There will be three windows with the Wish GIS manager interface:    
 1.	GIS Manager    
