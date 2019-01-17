@@ -2,6 +2,10 @@
 ## Read in RHESSys Output R function    
 [About the readin_rhessys_output function](#about)    
 [How to use the readin_rhessys_output R function](#using-the-function-readin-rhessys-output)    
+[Three dimensional array format](#three-dimensional-array-format)    
+
+[RHESSys diff R function[(#r-function-rhessys-diff)
+
 Include the following new functions in your R workspace: 
 * [mkdate](utilities-and-tools#make-date-r-function) (dependency; must have the chron R package loaded to use)
 * [cal.wyd](utilities-and-tools#calculate-water-year-day-r-function) (dependency)
@@ -77,7 +81,7 @@ This three-dimensional array has a predetermined naming convention for the objec
 1. If there is a third letter "g", this indicates growth output for the associated spatial level
 1. The function also automatically aggregates daily data by water year (wy) and water year day (wyd) and creates new objects in the array appended by an abbreviation for the level of aggregation (i.e. bd.wy = basin daily aggregated by wateryear).
 
-### Three dimensional array format:
+### Three dimensional array format
 
     Array_name$object_name$variable_name    
     
@@ -125,7 +129,7 @@ For example:
 
 ***
 
-### R function rhessys_diff    
+### R function rhessys diff    
 The function **rhessys_diff** calculates the difference between objects within arrays.    
 If you have two arrays, i.e. a baseline scenario and one where the temperature was increased by 2 degrees (i.e. base and T2):
 
