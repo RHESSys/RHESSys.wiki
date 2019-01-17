@@ -23,7 +23,7 @@
 
 ## **Spatial Preprocessing**
 * [[Spatial Input Requirements|spatial-input-requirements]]
-* [[Instructions for generating spatial inputs in GRASS GIS|preparing-input-data-sets]]
+* [[Instructions for generating spatial inputs in GRASS GIS|grass-tutorial-for-creating-necessary-RHESSys-maps]]
 * [[Horizon maps|east-and-west-horizon-maps]]
 
 ## **RHESSys Input Files**
