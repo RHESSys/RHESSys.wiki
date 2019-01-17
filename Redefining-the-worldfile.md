@@ -1,3 +1,4 @@
+<a name="top"></a>
 1. [Homogeneous redefine with AWK script](#instructions-for-applying-homogeneous-changes-to-an-existing-worldfile-with-awk)    
 2. [Heterogeneous redefine with a Redefine Worldfile](#instructions-for-applying-spatially-heterogeneous-changes-to-an-existing-worldfile-using-a-redefine-worldfile)    
 3. [LAIread program](#instructions-for-altering-stratum-vegetation-state-variable-values-in-an-existing-worldfile-using-the-lai-read-program)    
@@ -37,7 +38,7 @@ U> awk –f changeCN.awk < world.name > world.name.changeCN
 
 Note – have a look at the value of the state variable in both the old & new worldfiles to make sure your desired change occurred.
 
-
+[Back to the top](#top)
 
 ## Instructions for applying spatially _heterogeneous_ changes to an existing worldfile using a ‘Redefine Worldfile’        
 (Use this method when change is desired in only partial areas of the watershed)    
@@ -83,6 +84,8 @@ As a result, you will get a new worldfile that includes a date extension that ma
 Note: make sure to edit this new worldfile so that it includes all the definition file names in the header for any new data you have introduced. For example, in the above example for including developed areas, make sure you include the new land use definition file in the header along with the undeveloped land use definition file, i.e.
 
 ../defs/lu_undev.def ../defs/lu_developed.def
+
+[Back to the top](#top)
 
 ## Instructions for altering stratum (vegetation) state variable values in an existing worldfile using the _LAI read program_    
 (usually used to initialize stratum state variables based on an LAI image). 
@@ -163,3 +166,5 @@ Just make sure the date extension on your redefine worldfile, the dates for the 
 As a result, you will get a new worldfile including a date extension that matches the output_current_state event date in the TEC file (the third day of simulation), i.e.: world.example.Y2000M10D**3**H1.state - this is the worldfile that you use to start subsequent spin up’s or simulations. (And don't be confused that now you have two worldfiles with date extension, note the Day is different; one was used as the input (Day=2), one is your ouptut worldfile (Day=3). Just change the name of this new worldfile so you don't have the cumbersome date extension and .state included in the name (i.e. change to world.example.redef).    
 
 (Note: this process will assign the stratum state variable in each patch/stratum across the landscape the same associated value (i.e. cs_leafc, etc... will be assigned the same value for the cs_leafc variable in every patch/stratum); therefore, recommend running at least a few years of ‘spin up’ with this new redefined worldfile to allow the vegetation to adjust spatially in response to its’ environment).
+
+[Back to the top](#top)
