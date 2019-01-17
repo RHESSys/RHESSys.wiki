@@ -61,7 +61,8 @@ Only one method (A, B, C) is necessary to complete each task below – but try e
     
 ### Create input maps for RHESSys spatial requirements    
 
-#### Import the DEM (provided as an ascii raster file):    
+#### Import the DEM    
+(provided as an ascii raster file):    
 (Choose one of the methods below – A, B, or C)    
 **A. Menu** – click File/Import Raster Data/Ascii grid import, (this will bring up the r.in.ascii window)    
 Required Tab: Name for output raster map=hjadem30m    
