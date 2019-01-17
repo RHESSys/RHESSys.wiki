@@ -1,19 +1,17 @@
 <a name="top"></a>
-
-* [How to set up a GRASS data set](#set-up-the-grass-data-set)    
-Create input maps for RHESSys spatial requirements    
-* [Import DEM](#import-the-dem)    
-* [Setting the region](#set-the-region)    
-* [Import Point Data](#import-ascii-vector-map-files-point-data)    
-* [Slope and Aspect](#generate-slope-and-aspect-maps)    
-* [East and West Horizons](#generate-east-and-west-horizon-maps)    
-* [Subbasin, Hillslope, Steams, Drainage direction, & Accumulation](#generate-subbasin-hillslope-drainage-direction-and-stream-maps)    
-* [Patches](#create-patch-map)    
-   * [Topographical](#patches#topographical)    
-   * [Grid](#grid)    
-   * [Multiple Resolution](#multiple-resolution)    
-   * [Aspatial](#aspatial)    
-* [Watershed Basin](#define-a-watershed-boundary)
+1. [How to set up a GRASS data set](#set-up-the-grass-data-set)      
+1. [Import DEM](#import-the-dem)    
+1. [Setting the region](#set-the-region)    
+1. [Import Point Data](#import-ascii-vector-map-files-point-data)    
+1. [Slope and Aspect](#generate-slope-and-aspect-maps)    
+1. [East and West Horizons](#generate-east-and-west-horizon-maps)    
+1. [Subbasin, Hillslope, Steams, Drainage direction, & Accumulation](#generate-subbasin-hillslope-drainage-direction-and-stream-maps)    
+1. [Patches](#create-patch-map)    
+    1. [Topographical](#patches#topographical)    
+    1. [Grid](#grid)    
+    1. [Multiple Resolution](#multiple-resolution)    
+    1. [Aspatial](#aspatial)    
+1. [Watershed Basin](#define-a-watershed-boundary)
 
 
 ### Set up the GRASS data set
