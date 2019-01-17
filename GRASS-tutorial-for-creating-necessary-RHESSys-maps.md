@@ -1,3 +1,8 @@
+
+
+
+
+
 ### Set up the GRASS data set
 
 1. Start GRASS 6.X (i.e. 6.2 – 6.4; NOT GRASS 7.0, incompatible at this time) 
