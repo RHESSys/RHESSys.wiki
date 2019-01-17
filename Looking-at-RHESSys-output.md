@@ -11,7 +11,7 @@
 * R chron package    
 
 Include the following new functions in your R workspace 
-* [mkdate](utilities-and-tools#make-date-r-function) (dependency; must have the chron R package loaded to use)
+* [mkdate](utilities-and-tools#make-date-r-function) (dependency) (and must have the chron R package loaded to use)
 * [cal.wyd](utilities-and-tools#calculate-water-year-day-r-function) (dependency)
 * [readin_rhessys_output](utilities-and-tools#readin-rhessys-output-r-function)
 * [rhessys_diff](utilities-and-tools#rhessys-difference-r-function)    
