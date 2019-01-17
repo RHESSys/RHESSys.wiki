@@ -9,7 +9,7 @@
 * [East and West Horizons](#generate-east-and-west-horizon-maps)    
 * [Subbasin, Hillslope, Steams, Drainage direction, & Accumulation](#generate-subbasin-hillslope-drainage-direction-and-stream-maps)    
 * [Patches](#create-patch-map)    
-  * [Topographical](#1-topographical)    
+  * [Topographical](#topographical)    
   * [Grid](#grid)    
   * [Multiple Resolution](#multiple-resolution)    
   * [Aspatial](#aspatial)    
