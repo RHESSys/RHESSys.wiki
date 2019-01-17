@@ -17,7 +17,7 @@ One way to initialize the model is to 'spin it up'. This is a preliminary RHESSy
 
 ### Spin-up strategies    
 
-[https://github.com/RHESSys/RHESSys/wiki/Initializing-vegetation-with-target-driven-spinup](Initializing vegetation with target driven spin up)
+[Initializing vegetation with target driven spin up](https://github.com/RHESSys/RHESSys/wiki/Initializing-vegetation-with-target-driven-spinup)
    
 To obtain a reasonable hydrologic parameter set (m, K, gw1, gw2) to employ in the spin-up period, it may be advantageous to test a range of possible parameter sets (see calibration procedure) with the vegetation in static mode (see special module Hydrologic modeling with prescribed vegetation), where the vegetation does not change and soil decomposition does not occur. Running the model in static mode allows you to focus on the hydrologic component of the system without the dynamic influence that vegetation has on the system. As this parameter set would only reasonably model the hydrologic component of the system, it is therefore a temporary parameter set to be employed only in the spin-up period. The spin-up itself must be run in dynamic mode to simulate carbon and nitrogen cycling processes more fully. Initial calibration in static mode is simply designed to give you a reasonable starting point for the hydrologic parameters used in the spin-up simulation. In the event you do not have vegetation estimates (LAI) to initialize and run the model in static mode, the following standard set of hydrologic parameters can be used for the spin-up period: m=1, K=10, gw1=0, gw2=0.
 
