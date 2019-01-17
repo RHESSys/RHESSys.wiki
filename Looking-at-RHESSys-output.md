@@ -1,6 +1,6 @@
 ## These instructions apply to working with RHESSys output in the program R
 ## Read in RHESSys Output R function    
-[Installing](#some-methods-to-get-these-functions-into-the-R-workspace)    
+[Installing](#some-methods-to-get-these-functions-into-the-r-workspace)    
 [About the readin_rhessys_output function](#about)    
 [How to use the readin_rhessys_output R function](#using-the-function-readin-rhessys-output)    
 [Three dimensional array format](#three-dimensional-array-format)    
