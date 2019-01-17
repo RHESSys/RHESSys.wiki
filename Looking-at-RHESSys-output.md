@@ -5,7 +5,8 @@
 [How to use the readin_rhessys_output R function](#using-the-function-readin-rhessys-output)    
 [Three dimensional array format](#three-dimensional-array-format)    
 
-[RHESSys diff R function](#r-function-rhessys-diff)
+[RHESSys diff R function](#r-function-rhessys-diff)    
+
 ###Requirements and installation
 Include the following new functions in your R workspace 
 * [mkdate](utilities-and-tools#make-date-r-function) (dependency; must have the chron R package loaded to use)
