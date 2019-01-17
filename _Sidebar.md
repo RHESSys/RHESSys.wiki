@@ -28,6 +28,7 @@
 * [[Horizon maps|east-and-west-horizon-maps]]
 
 ## **RHESSys Input Files**
+* [[Template|Template]]    
 * [[Worldfile|worldfile]]
   * [[Generate in R|worldfile#rhessys-preprocessing-in-r]]
   * [[Generate with GRASS interface program|worldfile#grass2world]]
