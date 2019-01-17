@@ -1,4 +1,4 @@
-####Definition files    
+#### Definition files    
 The definition (aka default) files describe characteristics of the variables associated with each object (level) of the spatial hierarchy. The definition parameters are assigned values that stay constant through time and describe the performance of the parameters associated with an object. For example, the _patch_ object would have definition files associated with it that describe the characteristics of the soil type identified in each _patch_. Such parameter files are associated with each level of the spatial hierarchy. A library of commonly used parameter files assigned to specific soil, vegetation, and land use types have been developed based on extensive literature research. These can be obtained from the RHESSys Parameter Database (https://github.com/RHESSys/ParamDB)
 
 
@@ -37,7 +37,7 @@ This file could include:
 This structure applies to all def files (basin, hill, zone, soil, land use, veg)
 
 
-####Worldfiles    
+#### Worldfiles    
 The **worldfile** defines the landscape representation within RHESSys. It is based on the hierarchical structure that describes each spatial level containing progressively finer units. The worldfile is generated with a GRASS interface program that references the input maps and a text document defining initial state variables (starting point for each variable). Within the worldfile, each spatial level is associated with the following items:    
 * Identifier: each instance within a level is assigned an ID based on the map used to partition that level.        
 * State Variables: values for stores and fluxes organized at each spatial level are initialized at the start of the simulation, typically changing as the simulation runs (ie. saturation deficit within the patch level)        
@@ -47,7 +47,7 @@ Because the worldfile for a complex landscape may contain hundreds of lines, a p
 
 g2w must be run from inside the GRASS GIS system. The program will look for the template file you designate on the command line in the calling directory, along with the associated maps in the GRASS database.
 
-#####Template    
+##### Template    
 There are 3 things that need to be initialized in the template:  
   
 ###### 1. Definition of the spatial layers    
@@ -80,11 +80,11 @@ soil_default_ID| mode| variable_soils
 (variable_name)| (function)| (map name)    
 The map variable_soils is a map of soils that vary across the landscape. The function mode takes the modal values from the map used. There are different ways to use maps (mode, averages, with an equation – see website for more information). Note that for map ID's with variables that should not be averaged, mode must be used.
 
-######3. Assigning default ID's and base-stations    
+###### 3. Assigning default ID's and base-stations    
 The beginning (header) of the template file lists the default and climate station files that will be used to describe the parameters associated with the world objects. Each level of the spatial hierarchy (basin, hillslope, zone, patch, and stratum) has default files associated with it. A climate base station that links to the climate data files must also be listed. The template format lists the number of default files that correspond to a given variable (i.e. number of soil or vegetation types), as well as the number of climate base stations, followed by the location and name of the default file or base station file.    
 Climate inputs are linked to particular zones by the climate station ID affiliated with that zone. A single climate station (or base station) will typically serve multiple zones within the landscape.    
 
-#####Editing the Template    
+##### Editing the Template    
  
 If necessary, edit the header by including the correct paths to and the file names of the default and climate base station files to use.       
 Note the format of the lines: ../defs/basin.def This is the format that will be listed at the top of the worldfile header, after g2w uses the template information to create the expanded worldfile and the header file. UNIX format is used to direct RHESSys back one directory relative to where it is being run from (which will be the scripts directory), into the defs directory, and to read patch.def.    
@@ -114,7 +114,7 @@ For this exercise, you will only use single values for soil and vegetation acros
 Be sure to save your changes before quitting.    
 You can save the template with any extension name you choose. This should be something to identify it, such as template.w8.    
 
-#####Creating the worldfile    
+##### Creating the worldfile    
 You are now ready to run Grass2World, which must be run from within GRASS. Start GRASS and make sure you have the correct LOCATION, MAPSET and DATABASE set.    
 Make sure you have the appropriate mask set for the watershed you are creating the worldfile for:    
 grass> g.copy rast=basin_map_name,MASK    
@@ -124,7 +124,7 @@ grass> g2w -w new_worldfile_name -t template_name
 This will create a worldfile in your working directory (the directory you are currently in) with the output name you indicated on the gw2 command line. By convention, all worldfiles should begin with the prefix world to identify the file as a worldfile. You can use any name you want after the prefix world, however, it should be a name representative of its location, structure, etc... For this exercise I suggest calling it world.tutorial.
 Move the worldfile into your worldfiles directory.
 
-####Flowtables    
+#### Flowtables    
 The flowtable is only necessary if routing is going to be incorporated into the model. The flowtable describes connectivity between patches within a hillslope. A GRASS interface program (cf9) generates the flowtable from the set of images that describe the landscape partitioning, which must correspond with the images used to generate the spatial object hierarchy in the worldfile. cf9 determines how each patch routes water and nutrients, and assigns an effective gradient and transmissivity for each patch, which is used to model subsurface throughflow and overland flow routing.    
 cf10.0b3 uses GRASS raster images to create the flowtable.
 
@@ -135,7 +135,7 @@ where the brackets are filled with the name of the appropriate raster map. cf10.
 Move the flowtable to your flowtables directory.    
 Open the flowtable to look at the structure. The very first line, which is one number, lists the number of patches in the landscape representation. The flow table format lists the patch, zone, and hillslope ID's, followed by X, Y, and Z centroid information, accumulated area, land type, a parameter that integrates the effect of slope boundary width and soil transmissivity, and the number of adjacent patches. Underneath each individual patch are the patch, zone, and hill ID's for the adjacent patches which that patch flow into and a number that indicates the proportion of flow that will be routed to that patch.
 
-####Tecfiles    
+#### Tecfiles    
 RHESSys is structured as an event driven simulation, where most of the process modeling occurs between events. The TEC, or Temporal Event Control file, tells RHESSys when certain events occur. An event may be a redefinition of the strata (ie. removal of vegetation due to fire), or redefinition of the world (ie. in the event of development), or when to start generating output. For this basic exercise, the only temporal event will be a printing event. These events are used to specify printing at an hourly, daily, monthly, or yearly timestep. The tecfile does not specify the level of processing or spatial aggregation (ie. average basin conditions, or the condition of a single hillslope, patch, or stratum) for the output. These options are addressed when you run a simulation and will be explained in module 3. Rather, the tecfile tells RHESSys when something (ie. printing out results) should occur, and how often (ie. daily or monthly) it should occur.    
 
 RHESSys has more than 100 state variables that can be looked at. Different command line options in combination with different printing TEC events (tecfile) produce output files with specific variables aggregated to specific spatial/temporal scales. Be sure to consider what type of output you are interested in, as each combination of tecfile and command line options outputs different variables (a list of output file headings and their units is listed at Temporal Event Control files).    
