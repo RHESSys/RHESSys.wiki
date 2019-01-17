@@ -65,6 +65,8 @@ NOTE: when using the GUI entry windows for commands, there may be multiple tabs 
 Also, depending on which interface you are using (or version of GRASS) some of the tabs in the GUI windows may be named differently, or the entry fields may be located on a different tab. So you may have to look through tabs to find the fields/options you need.    
 For most GRASS commands, the GUI interface window includes a tab for the manual, which can tell you more about the command. Or at the terminal command prompt, type man before the name of a command to see the user manual on that command, i.e. G> man r.in.ascii (end the manual and return to the command prompt by simply typing the character q.    
 
+[Back to the top](#top)
+
 ##### In the following exercises, instructions are given to execute a GRASS command in three ways:    
 **A.) Menu** - use the GUI to search for and open command entry windows  (useful when you don’t know the name of the command)    
 (NOTE: to see the GRASS menu bar on MAC OS X, activate the GIS Manager window (click on it) and the Menu will appear at the top of the MAC computer screen – you will not see the menu bar when you are working in the terminal window, i.e. the terminal window is the chosen active window.    
@@ -76,6 +78,8 @@ The Menu option to locate the command, the necessary tabs, and the entry fields 
 **C.) Command line** - type a command and all of the required and optional entries directly on the terminal command line (useful when you are familiar with the command name and all the necessary entries associated with it)    
 
 Only one method (A, B, C) is necessary to complete each task below – but try each of the different methods as you are working through the different tasks to familiarize yourself with the options.    
+
+[Back to the top](#top)
     
 ### Create input maps for RHESSys spatial requirements    
 
@@ -110,6 +114,8 @@ Check the box for rast, click run, and see the available raster’s in the PERMA
         G> g.list rast    
 Output will be printed to terminal screen - raster files available in mapset <PERMANENT>:     
 hjadem30m    
+
+[Back to the top](#top)
 		
 ### Set the Region:    
 **A. Menu** – Settings/Set Region: (opens the g.region window)    
@@ -144,6 +150,8 @@ Activate the Map Display window by clicking on it; click the first button ‘Dis
 	Click on the terminal window to reactivate it for use, type the command:    
 	G> d.rast hjadem30m    
 
+[Back to the top](#top)
+
 #### Import additional ascii raster map files (these are for illustrative purposes only and are not real data):    
 As in the above example importing the DEM: 
    
@@ -157,6 +165,8 @@ As in the above example importing the DEM:
 (Activate Layer Manager window – click ‘add raster map layer’ button;    
 If using the Python interface and the Render button is checked in the lower right corner, the new map should automatically be displayed – if not then click the 2nd button ‘render map’ in the Map Display.    
 If using the Wish interface, click on the Map Display window – and click the 2nd button ‘Redraw all layers’.    
+
+[Back to the top](#top)
 
 #### Import ascii vector map files (point data):    
 a text file called gages.txt is provided that includes location coordinates and names for each gage    
@@ -192,6 +202,8 @@ Required tab: Name of input vector map=gages
 Check the box for Display selected attribute based on ‘attrcol’    
 Labels tab: Name of column to be displayed=name or str_1    
 
+[Back to the top](#top)
+
 ### Generate slope and aspect maps:    
 **A. Menu** – Raster/Terrain Analysis/Slope and Aspect (opens r.slope.aspect window)    
 Required tab: Name of elevation raster map=hjadem30m    
@@ -202,6 +214,8 @@ Fill in as above
 **C. Command Line:**    
 
         G> r.slope.aspect el=hjadem30m slope=slope aspect=aspect    
+
+[Back to the top](#top)
 
 ### Generate east and west horizon maps (several steps):    
 The **r.horizon** command can be found on the Menu under Raster/Terrain Analysis/Horizon Angle.    
@@ -234,6 +248,8 @@ For example, to include spatial variation for the east and west horizons, you wi
         west_horizon    eqn 0.01 0.0 whr.100    
 
 (Note: the reason we multiply the maps by 100 then use an equation that divides the maps back by 100 is due to some issues with internal processing of floating point maps during the G2W process.)     
+
+[Back to the top](#top)
 
 ### Generate subbasin, hillslope, drainage direction, and stream maps:    
 When creating these maps, you will set a ‘threshold’, which specifies the minimum size of an exterior watershed basin in cells and controls the level of detail in the hillslope and stream segment maps.    
@@ -275,6 +291,8 @@ Just a simple division of the watershed based on the midpoint in elevation betwe
         G> r.mapcalc ‘base.stations = (hjadem30m < 879)*101 + (hjadem30m >= 879)*102’    
 
 This will create a new map called base.station in your mapset, which has an ID of 101 assigned to all areas below an elevation of 879, and an ID of 102 assigned to all areas at or above an elevation of 879. These ID’s will correspond to the ID’s used in the climate base station files to tell RHESSys which climate files to apply to which areas.    
+
+[Back to the top](#top)
 
 ### Create patch map:    
 Four methods for creating patch maps are given here (Topographical, Grid, Multiple Resolution, Aspatial). You can come up with your own strategy to create a patch map, these are examples designed to expose you to some of the approaches and commands that can be used to create the patch spatial unit. 
@@ -346,6 +364,8 @@ New patch map p.lna.h1000
 
 View the differences between these strategies.  Open additional monitors (GIS manager window:  start new display button) and display a patch map in each of the monitors.      
 
+[Back to the top](#top)
+
 Create ‘road’ map:    
 This model does not have any roads, however, we still need a representative road map that has no roads. So - simply create a ‘zero’ map - a map of the area with just 0 values (need zero's - not null's): 
    
@@ -386,6 +406,7 @@ For example:
 
 To clear all maps in the display, use the ‘erase display’ button in the Map Display window, or remove maps from the layer tree in the Layer Manager.    
 
+[Back to the top](#top)
 
 ### Define a watershed boundary:    
 To define the watershed boundary associated with a particular outlet, you will need to identify the Easting (E) and Northing (N) of a point on the stream network.    
