@@ -262,7 +262,7 @@ Four methods for creating patch maps are given here. You can come up with your o
 Please keep naming convention in mind – all patch maps should start with the prefix p, appended by a name that identifies something about it, i.e. resolution at 30m, or based on a 30m grid, etc…    
 The GRASS manual or online help can tell you more about any of the GRASS commands.     
 
-**1. Topographical: **   
+**1. Topographical:**   
 (You will need to know the max ID value for the hillslope map and the DEM; find this information with:    
 
         G> r.info h.t1000	G> r.info hjadem30m    
@@ -274,7 +274,7 @@ You want each of these maps to have a unique range of values – no overlap betw
 
 Then you end up with a new patch map named p.30m.cl    
 
-**2. Grid **    
+**2. Grid**    
 
 	G> r.random.cells output=grid30m distance=0    
 	G> r.mapcalc ‘p.g30.h1000 = (grid30m  * 127) + h.t1000’    
@@ -283,7 +283,8 @@ Then you end up with a new patch map named p.30m.cl
 New patch map p.g30.h1000.cl    
 
 **3. Multiple resolution** (requires making additional interim maps)    
-	Example: riparian area set to 30m patches, upland area set to 90m patches    
+	Example: riparian area set to 30m patches, upland area set to 90m patches 
+   
 •	Aggregate the DEM up to 90 meters and save as a new map:    
 
         G> g.region rast=hjadem30m res=90    
@@ -303,11 +304,13 @@ Get information on the map with G> r.info lna.fill
         G> r.mapcalc ‘lna.int = round(lna.fill)’   (round the map to make it integer)     
  
 See how the range now differs with G> r.info lna.int    
+
 •	Create the riparian map:    
 
         G> r.mapcalc ‘riparian = lna.int > 7.5’   
    
 Display the riparian map – you may want to try different threshold numbers to see how it changes the designation of the riparian area.    
+
 •	Create the multi-res patch map:   
  
         G> r.mapcalc ‘p.rip30.up90 = (riparian == 1)*(hjadem30m*127) + (riparian < 1)* (hjadem90m*633) + h.t1000’    
@@ -316,7 +319,7 @@ Display the riparian map – you may want to try different threshold numbers to 
 Display the new patch map.    
 New patch map p.rip30.up90.cl    
 
-4. Aspatial:    
+**4. Aspatial:**    
 
 	G> r.mapcalc ‘p.lna.h1000 = (lna.int*127) + h.t1000’    
   
