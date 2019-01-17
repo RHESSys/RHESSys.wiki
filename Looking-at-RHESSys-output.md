@@ -1,10 +1,14 @@
 ## These instructions apply to working with RHESSys output in the program R
-
+## Read in RHESSys Output R function    
+[About the readin_rhessys_output function](about)    
+[How to use the readin_rhessys_output R function](using-the-function-readin-rhessys-output)    
 Include the following new functions in your R workspace: 
-1. [mkdate](utilities-and-tools#make-date-r-function) (dependency; must have the chron R package loaded to use)
-1. [cal.wyd](utilities-and-tools#calculate-water-year-day-r-function) (dependency)
-1. [readin_rhessys_output](utilities-and-tools#readin-rhessys-output-r-function)
-1. [rhessys_diff](utilities-and-tools#rhessys-difference-r-function)    
+* [mkdate](utilities-and-tools#make-date-r-function) (dependency; must have the chron R package loaded to use)
+* [cal.wyd](utilities-and-tools#calculate-water-year-day-r-function) (dependency)
+* [readin_rhessys_output](utilities-and-tools#readin-rhessys-output-r-function)
+* [rhessys_diff](utilities-and-tools#rhessys-difference-r-function)    
+
+
 
 
 Some methods to get these functions into the R workspace:
