@@ -191,7 +191,7 @@ Required tab: eleven=hjadem30m
 Input_options tab: direction=0 or 180    
 Output_options tab: horizon=east or west    
 
-**Command line: **   
+**Command line:**   
 
         G> r.horizon -d elevin=hjadem30m direction=0 horizon=east    
         G> r.horizon -d elevin=hjadem30m direction=180 horizon=west  
