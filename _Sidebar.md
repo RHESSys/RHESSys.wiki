@@ -39,11 +39,11 @@
 * [[Climate Files|climate-inputs]]
 
 ## **Using RHESSys**
-  * [[Introduction|calibrating-and-running-rhessys#introduction]]
+  * [[Introduction|spinning-up-and-calibrating-rhessys#introduction]]
   * [[RHESSys Command Line Options|rhessys-command-line-options]]
-  * [[Basic Run|calibrating-and-running-rhessys#basic-run]]
-  * [[Spin-up|calibrating-and-running-rhessys#model-spin-up]]
-  * [[Calibration|calibrating-and-running-rhessys#model-calibration]]    
+  * [[Basic Run|spinning-up-and-calibrating-rhessys#basic-run]]
+  * [[Spin-up|spinning-up-and-calibrating-rhessys#model-spin-up]]
+  * [[Calibration|spinning-up-and-calibrating-rhessys#model-calibration]]    
   * [[Redefining the Worldfile|redefining-the-worldfile]]
 
 ## **RHESSys Output Files**
