@@ -38,7 +38,7 @@ The **readin_rhessys_output** function only requires the prefix of your output f
 
 For a list of variables that are included within the different (raw) RHESSys output files, see [RHESSys output options](https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#output-options)
 
-### Using the function readin_rhessys_output: 
+### Using the function readin rhessys output 
    
     R> new_array =  readin_rhessys_output(“prefix_name_of_output”)
 
