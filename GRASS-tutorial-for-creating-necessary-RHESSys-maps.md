@@ -258,7 +258,7 @@ Just a simple division of the watershed based on the midpoint in elevation betwe
 This will create a new map called base.station in your mapset, which has an ID of 101 assigned to all areas below an elevation of 879, and an ID of 102 assigned to all areas at or above an elevation of 879. These ID’s will correspond to the ID’s used in the climate base station files to tell RHESSys which climate files to apply to which areas.    
 
 ### Create patch map:    
-Four methods for creating patch maps are given here. You can come up with your own strategy to create a patch map, these are examples designed to expose you to some of the approaches and commands that can be used to create the patch spatial unit. 
+Four methods for creating patch maps are given here (Topographical, Grid, Multiple Resolution, Aspatial). You can come up with your own strategy to create a patch map, these are examples designed to expose you to some of the approaches and commands that can be used to create the patch spatial unit. 
 Please keep naming convention in mind – all patch maps should start with the prefix p, appended by a name that identifies something about it, i.e. resolution at 30m, or based on a 30m grid, etc…    
 The GRASS manual or online help can tell you more about any of the GRASS commands.     
 
