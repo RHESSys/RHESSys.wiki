@@ -59,7 +59,7 @@ The Menu option to locate the command, the necessary tabs, and the entry fields 
 
 Only one method (A, B, C) is necessary to complete each task below – but try each of the different methods as you are working through the different tasks to familiarize yourself with the options.    
     
-### Create input maps for RHESSys spatial reference    
+### Create input maps for RHESSys spatial requirements    
 
 #### Import the DEM (provided as an ascii raster file):    
 (Choose one of the methods below – A, B, or C)    
