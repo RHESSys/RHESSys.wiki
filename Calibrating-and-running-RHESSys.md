@@ -14,7 +14,8 @@ One way to initialize the model is to 'spin it up'. This is a preliminary RHESSy
 _Spin-up strategies_    
 To obtain a reasonable hydrologic parameter set (m, K, gw1, gw2) to employ in the spin-up period, it may be advantageous to test a range of possible parameter sets (see calibration procedure) with the vegetation in static mode (see special module Hydrologic modeling with prescribed vegetation), where the vegetation does not change and soil decomposition does not occur. Running the model in static mode allows you to focus on the hydrologic component of the system without the dynamic influence that vegetation has on the system. As this parameter set would only reasonably model the hydrologic component of the system, it is therefore a temporary parameter set to be employed only in the spin-up period. The spin-up itself must be run in dynamic mode to simulate carbon and nitrogen cycling processes more fully. Initial calibration in static mode is simply designed to give you a reasonable starting point for the hydrologic parameters used in the spin-up simulation. In the event you do not have vegetation estimates (LAI) to initialize and run the model in static mode, the following standard set of hydrologic parameters can be used for the spin-up period: m=1, K=10, gw1=0, gw2=0.
 
-_Cold start_ - Soil, litter, and vegetation worldfile state variables are initialized in the template at very low or zero values and the model is run until a statistical equilibrium is achieved.    
+_Cold start_ - Soil, litter, and vegetation worldfile state variables are initialized in the template at very low or zero values and the model is run until a statistical equilibrium is achieved.   
+ 
 _Warm start_ - Reduces model spin up time. Soil, litter, and vegetation worldfile state variables are initialized in the template from literature values or estimates from a previous simulation in a similar biogeographic region.
 Depending on the spatial heterogeneity of your patch structure, or the size of your landscape, a spin-up period of several hundred years can take a substantial amount of processing time. Therefore, it might be easier to do a model spin-up using a single hillslope or patch dataset isolated from your watershed. Once this spin-up is complete, use the resulting worldfile state variable values to initialize vegetation, litter, and soil state variables in the template, and then generate a new worldfile for the full landscape.    
 
@@ -34,7 +35,9 @@ unix> vi tec.spinup (insert the following text (i) and write it to the new file 
 1978 12 31 24 output_current_state    
 
 _To run the script manually:_    
-U> nice nohup ./script_file_name &    
+
+    U> nice nohup ./script_file_name &    
+
 (nice = Invokes a command with an altered scheduling priority. This option should be used when running simulations on multi-processor machines that are shared by multiple users.    
 nohup = Runs a command even if the session is disconnected or the user logs out.    
 ./ = Reads the file in the directory you are in and runs commands from the script_file_name The & runs the job in the background and returns the prompt straight away, allowing you do run other programs while waiting for that one to finish.)    
@@ -59,8 +62,8 @@ You may also want to look at streamflow, LAI, and soil moisture (computed by sub
 
 First you must read an ascii output file into R as a table, then plot each of the columns of interest using the following commands:    
 
-R> SuGrow75 = read.table("w8su75_grow_basin.daily", header=TRUE)
-R> SuGrow225 = read.table("w8su225_grow_basin.daily", header=TRUE)    
+    R> SuGrow75 = read.table("w8su75_grow_basin.daily", header=TRUE)
+    R> SuGrow225 = read.table("w8su225_grow_basin.daily", header=TRUE)    
 
 This will create two R tables called SuGrow75 and SuGrow225 that contain all of the output varialbles from the RHESSys files. You could look at a table simply by typing the table name at the R prompt, however, these files contain data for each day over multiple years for 19 different fields, so they are very long. Instead of looking at a long list of daily values, it may be more useful to simply see what type of output is contained in a file by listing the variable headings.    
 To see the variable heading names for an output file, use the command R> names(SuGrow75)    
@@ -68,8 +71,8 @@ R only displays data for a certain width across the monitor, so the variable hea
 
 Now plot a timeseries graph for one of the variables (plantc, plantn, soilc, soiln) from each of the tables to see how its trend has changed: 
 
-R> plot(SuGrow75$soiln)    
-R> plot(SuGrow225$soiln)
+    R> plot(SuGrow75$soiln)    
+    R> plot(SuGrow225$soiln)
 
 A new window should have opened and displayed a timeseries graph of soil nitrogen after 75 years, then after 225 years. You would use the same method to plot the other variables and examine the trends.    
 The model may be considered stable when the plant and soil C and N variables are not trending up or down, not including small seasonal and annual fluctuations. The range of fluctuation should be relatively small, perhaps a magnitude on the order of 5% (take note of the y scale on the graph). If you have measurements or estimates for each of these variables, you should check model results against those values.    
@@ -79,7 +82,7 @@ plot(SuGrow75$soiln,ylim=c(min(SuGrow75$soiln), max(SuGrow225$soiln)),col="red")
 To quit an R session:    
 R> q()
 
-###Model Calibration    
+## Model Calibration    
 Model calibration consists of modifying values of model input parameters in an attempt to match field conditions within some acceptable criteria. Observed streamflow data is available and easily obtained for many watersheds. Determining reasonable values for the calibrated parameters (m, K, gw1 and gw2 in this calibration) in RHESSys is done by measuring the correspondence of modeled streamflow to observed streamflow for goodness of fit. There may be many hydrologic parameter sets that acceptably reproduce observed ecosystem behavior. Equifinality refers to an observation that different initial conditions (combinations of parameter values) may generate similar, or equivalent, output from a model. The interactions between the components of such a complex system cannot be considered independently, and so different parameter combinations may arrive at the same end result. Testing a large number of parameter sets across a wide range of possible parameter space helps to reduce uncertainty. Methods (such as GLUE) exist to assess the behaviour of acceptable parameter sets, however, these will not be discussed here.
 
 There are different methods of generating and sampling from the possible parameter space and calculating uncertainty. RHESSys generally employs the Monte Carlo method - a statistical sampling technique used to generate random parameter values from probability distributions, and the Nash-Sutcliffe efficiency metric - which measures the correspondence of modeled streamflow to observed streamflow for goodness of fit.
