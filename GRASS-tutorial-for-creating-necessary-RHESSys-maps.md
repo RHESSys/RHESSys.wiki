@@ -198,7 +198,7 @@ Output_options tab: horizon=east or west
   
 (these commands will produce 2 maps called east_0 and west_0 in your mapset)    
 
-RHESSys will need the sine of each of these maps:    
+RHESSys will need the _sine_ of each of these maps:    
 
         G> r.mapcalc  'east_horizon = sin(east_0)'    
         G> r.mapcalc  'west_horizon = sin(west_0)'    
