@@ -1,3 +1,7 @@
+[About](#introduction)    
+[Spin up the Model](#model-spin-up)    
+
+
 [Initializing vegetation with target driven spinup](https://github.com/RHESSys/RHESSys/wiki/Initializing-vegetation-with-target-driven-spinup)
 
 ### Introduction
@@ -8,10 +12,13 @@ In an ideal process based model, all parameters would represent directly measura
 
 The four independent parameters that are typically calibrated in RHESSys are the decay of hydraulic conductivity with depth (m), saturated soil hydraulic conductivity at the surface – Ksat0 (K), and two groundwater parameters which control the proportion of infiltrated water that bypasses soil (via macropores and fractures) to a deeper groundwater table (gw1), and the rate of lateral flow from a hillslope scale groundwater table (modeled as a linear reservoir) to the stream channel (gw2). This module will take you through the process of calibration to establish a set of parameters to use in a basic RHESSys simulation. However, prior to calibrating or running model simulations for predictive purposes, values for the state variables in the worldfile must be initialized.
 
-### Model spin-up    
+## Model spin-up    
 One way to initialize the model is to 'spin it up'. This is a preliminary RHESSys simulation you will run to establish values for the state variables in the worldfile. The 'spin-up' period in RHESSys is the time of adjustment it takes for the model to reach a state of equilibrium in vegetation and soil carbon (C) and nitrogen (N) stores. The period of time required for the model to reach equilibrium will vary depending on the characteristics of the landscape you are spinning up (i.e. type of climate, vegetation and soil). A spin-up period of several hundred years is often necessary, due to the slow development of soil organic matter pools, which may have turnover times on the order of decades. Vegetation is an important spatial and temporal dynamic component in the vegetation-soil-water relationship. Therefore, when spinning-up a worldfile, the model should be run as a dynamic system to allow vegetation to adapt, evolve and respond to the seasonal and interannual cycles of climate, water redistribution in the system, and soil organic matter pools. RHESSys has the ability to output the current value of all state variables at any particular point of a simulation, thus, generating a new worldfile. For example, at the end of a 100-year spin-up simulation, a new worldfile can be output, reflecting estimates of C and N values (as well as all other state variables) attained after 100 years of processing. The resultant worldfile produced by the spin-up process can then be used as the input worldfile (starting point) for subsequent RHESSys simulations. By using the 'output_current_state' option in the TEC file a new worldfile can be output at the end of the spin-up period.    
 
-_Spin-up strategies_    
+### Spin-up strategies    
+
+[https://github.com/RHESSys/RHESSys/wiki/Initializing-vegetation-with-target-driven-spinup](Initializing vegetation with target driven spin up)
+   
 To obtain a reasonable hydrologic parameter set (m, K, gw1, gw2) to employ in the spin-up period, it may be advantageous to test a range of possible parameter sets (see calibration procedure) with the vegetation in static mode (see special module Hydrologic modeling with prescribed vegetation), where the vegetation does not change and soil decomposition does not occur. Running the model in static mode allows you to focus on the hydrologic component of the system without the dynamic influence that vegetation has on the system. As this parameter set would only reasonably model the hydrologic component of the system, it is therefore a temporary parameter set to be employed only in the spin-up period. The spin-up itself must be run in dynamic mode to simulate carbon and nitrogen cycling processes more fully. Initial calibration in static mode is simply designed to give you a reasonable starting point for the hydrologic parameters used in the spin-up simulation. In the event you do not have vegetation estimates (LAI) to initialize and run the model in static mode, the following standard set of hydrologic parameters can be used for the spin-up period: m=1, K=10, gw1=0, gw2=0.
 
 _Cold start_ - Soil, litter, and vegetation worldfile state variables are initialized in the template at very low or zero values and the model is run until a statistical equilibrium is achieved.   
