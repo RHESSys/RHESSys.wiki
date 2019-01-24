@@ -78,22 +78,31 @@ z| aver| hjadem30m|     average of the DEM at that level
 
 •	Within the zone and patch levels, edit the slope state variable to correspond to the slope map: 
     
-	slope	aver slope     (uses the average Slope)    
+Variable Name|Function|Constant Value or Map Name|Notes
+-------------|--------|--------------------------|------ 
+slope|	aver| slope|     (uses the average Slope)    
 
 •	Within the zone level edit the aspect variable to correspond to the aspect map: 
     
-	aspect	spavg  aspect  slope  (takes the spherical average - so for this state variable both maps are used)    
+Variable Name|Function|Constant Value or Map Name|Notes
+-------------|--------|--------------------------|------ 
+aspect|	spavg|  aspect  slope|  (takes the spherical average - so for this state variable both maps are used)    
 
-•	Within the zone level, edit the base_station_ID state variable to use the base.stations map:  
+•	Within the zone level, edit the base_station_ID state variable to use the base station ID or a base.stations map:  
   
-	base_station_ID	mode	base.stations    
+Variable Name|Function|Constant Value or Map Name|Notes
+-------------|--------|--------------------------|------ 
+base_station_ID|	mode|	base.stations | use a map if multiple base stations are used
+base_station_ID| value | 101 | if only one climate station - just use the ID of the base station   
 
-•	For this exercise, you will only use single values for soil and vegetation across the landscape (i.e. homogeneous soil type).  Within the patch level, make sure the soil type is set to sandyloam (3) and the veg type is set to Douglas fir (7):	    
+•	In this example - single values are used for soil and vegetation across the landscape (i.e. homogeneous soil & veg, only one type of soil, one type of veg):	    
 
-	soil_parm_ID		dvalue 3.0    
-	veg_parm_ID		dvalue 7.0    
+Variable Name|Function|Constant Value or Map Name|Notes
+-------------|--------|--------------------------|------ 
+soil_parm_ID|		dvalue| 3.0| default_ID 3 in sandyloam soil def file   
+veg_parm_ID|		dvalue| 7.0| default_ID 7 in Douglas fir veg def file  
 
-•	Edit the header to include the appropriate def (soil_sandyloam.def, veg_douglasfir.def) and clim files (cs2met_base, vanmet_base).
+•	Edit the **header** to include the appropriate def (soil_sandyloam.def, veg_douglasfir.def) and clim files (cs2met_base, vanmet_base).
     
 Save the template with the prefix template and with any extension name you choose. This should be something to identify it, such as template.hja.    
 
