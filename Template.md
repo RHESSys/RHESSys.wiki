@@ -1,5 +1,5 @@
 ## Template    
-Three things need to be initialized in the template (see Annotated_Template.pdf):    
+Three things need to be initialized in the template (see [Annotated_Template.pdf](https://github.com/RHESSys/RHESSys/files/2790415/Annotated_Template.pdf)):    
 
 ### 1. Definition of the spatial layers (in blue text in annotated template)        
 Spatial definition of each spatial world object (ie. basin, hillslope, zone, patch, and stratum) is identified by the lines that begin with an underscore (ie. _basin).  Each level in the spatial hierarchy is defined using a raster map (which you created in GRASS). A specific format must be used to define the various partitions as follows:    
