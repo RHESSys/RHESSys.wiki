@@ -1,4 +1,4 @@
-Template
+## Template    
 Three things need to be initialized in the template (see Annotated_Template.pdf):
 
 1. Definition of the spatial layers (in blue text in annotated template)    
