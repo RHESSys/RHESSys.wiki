@@ -82,7 +82,7 @@ z| aver| hjadem30m|     average of the DEM at that level
 
 •	Within the zone level edit the aspect variable to correspond to the aspect map: 
     
-	aspect	spavg  aspect  slope  (takes the spherical average)    
+	aspect	spavg  aspect  slope  (takes the spherical average - so for this state variable both maps are used)    
 
 •	Within the zone level, edit the base_station_ID state variable to use the base.stations map:  
   
