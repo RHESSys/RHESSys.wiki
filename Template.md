@@ -92,4 +92,6 @@ z| aver| hjadem30m|     average of the DEM at that level
 
 •	Edit the header to include the appropriate def (soil_sandyloam.def, veg_douglasfir.def) and clim files (cs2met_base, vanmet_base).
     
-Save the template with the prefix template and with any extension name you choose. This should be something to identify it, such as template.hja.
+Save the template with the prefix template and with any extension name you choose. This should be something to identify it, such as template.hja.    
+
+[Annotated_Template.pdf](https://github.com/RHESSys/RHESSys/files/2790415/Annotated_Template.pdf)
