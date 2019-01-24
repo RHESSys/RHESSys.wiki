@@ -2,14 +2,14 @@
 Three things need to be initialized in the template (download the [Annotated_Template](https://github.com/RHESSys/RHESSys/files/2790415/Annotated_Template.pdf) or see at the end of this page):    
 
 ### 1. Definition of the spatial layers (in blue text in annotated template)        
-Spatial definition of each spatial world object (ie. basin, hillslope, zone, patch, and stratum) is identified by the lines that begin with an underscore (ie. _basin).  Each level in the spatial hierarchy is defined using a raster map (which you created in GRASS). A specific format must be used to define the various partitions as follows:    
+Spatial definition of each _spatial world object_ (ie. basin, hillslope, zone, patch, and stratum) is identified by the lines that begin with an underscore (ie. **_basin**).  Each level in the spatial hierarchy is defined using a raster map. A specific format must be used to define the various partitions as follows:    
 
 		spatial_level   map_name   extent    
 
-Spatial level indicates the level of the spatial heirarchy, and map_name identifies the GRASS raster map that defines the spatial partition. Extent specifies the number of vertical layers defined at that particular level of the spatial hierarchy. The extent parameter allows for non-spatial partitioning at a given level in the spatial hierarchy. The current version of RHESSys only allows for non-spatial partitioning to occur at the stratum level (if including an understory/overstory). Thus, for all levels other than canopy stratum, extent should always be equal to 1, and set to 1 for stratum as well if not including an understory.    
+_Spatial level_ indicates the level of the spatial heirarchy, and _map_name_ identifies the raster map that defines the spatial partition. _Extent_ specifies the number of vertical layers defined at that particular level of the spatial hierarchy. The extent parameter allows for non-spatial partitioning at a given level in the spatial hierarchy. The current version of RHESSys only allows for non-spatial partitioning to occur at the stratum level (if including an understory/overstory). Thus, for all levels other than _canopy stratum_, extent should always be equal to 1, and set to 1 for stratum as well if not including an understory.    
 
 ### 2. Initialization of state variables (in orange text in annotated template)    
-Generally, there are two ways to initialize state variables: assign a constant value, or use a map to assign values. This allows landscape characteristics (i.e. soil/veg) to either be of one homogenous coverage type, or multiple types throughout the landscape - in which case you would reference a map containing multiple parameter ID's. The parm_ID used in the template corresponds to the default_ID in the associated definition file. The format for state variables in the template is as follows:   
+Generally, there are two ways to initialize state variables: 1) assign a constant value, or 2) use a map to assign values. This allows landscape characteristics (i.e. soil/veg) to either be of one homogenous coverage type, or multiple types throughout the landscape - in which case you would reference a map containing multiple parameter ID's. The **parm_ID** used in the template corresponds to the **default_ID** in the associated _definition file_. The format for state variables in the template is as follows:   
  
 	    Variable_name   Function   Constant_Value/Map_Name      
 
@@ -20,7 +20,7 @@ Variable Name|Function|Constant Value or Map Name
 soil_parm_ID |   value|     3.0 
   
  
-Assigning a ‘constant’ value of 3 (the default_ID for the soil type sandyloam) to the state variable soil_parm_ID within the _patch object level would indicate a consistent soil type (sandyloam) across the landscape.    
+Assigning a ‘constant’ value of 3 (the default_ID for the soil type sandyloam) to the state variable **soil_parm_ID** within the **_patch** object level would indicate a consistent soil type (sandyloam) across the landscape.    
 
 _**B. Use a map to assign values - example:**_    
 
@@ -29,7 +29,7 @@ Variable Name|Function|Constant Value or Map Name
 soil_parm_ID |   mode|    soils 
    
 
-The map soils is a map of multiple soil types across the landscape – where each soil type has a unique parameter ID. The function mode takes the modal values from the map used. There are different ways to use maps (mode, average, or with an equation). Note that for map ID's with variables that should not be averaged, mode must be used.    
+The map _soils_ is a map of multiple soil types across the landscape – where each soil type has a unique default_ID. The function _mode_ takes the modal values from the map used. There are different ways to use maps (mode, average, or with an equation). Note that for map ID's with variables that should not be averaged, mode must be used.    
 
 ### 3. Assigning default_ID's and base_stations (in green text in annotated template)    
 The beginning (worldfile header) of the template file lists the climate base station and definition files that will be used to describe the parameters associated with the world objects. Each level of the spatial hierarchy (basin, hillslope, zone, patch, and stratum) has definition files associated with it. A climate base_station that links the zone level to the input climate data files must also be listed. The template header format lists the number of definition and climate files that correspond to a given object (i.e. number of soil or vegetation types, number of base stations), followed by the location and names of the applicable definition files and base station file.      
