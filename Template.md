@@ -57,7 +57,7 @@ in a raster map - forest areas may be assigned a value of 1.0 (100% permeable), 
 
 Variable Name|Function|Constant Value or Map Name|Notes
 -------------|--------|--------------------------|------ 
-Ksat_vertical|	aver|	 permeable|    _homogeneous_ cover initialized by **map**    
+Ksat_vertical|	aver|	 permeable|    _homogeneous_ cover initialized by **map** where the map has 2 values: 1.0 & 0.1    
 Ksat_vertical|	value| 1.0	|_heterogeneous_ cover initialized by **value**	
     
 Edit the template     
