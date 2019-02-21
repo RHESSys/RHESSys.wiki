@@ -168,7 +168,7 @@ specific_rain_capacity|	Intercepted rain storage capacity per LAI|	metres / LAI
 specific_snow_capacity|	Intercepted snow storage capacity per LAI|	metres / LAI
 wind_attenuation_coef|	Wind speed attenuation through canopy (exponential decay)|	1/metres
 ustar_overu|	If u*/u ratio is available for aerodynamic conductance computation the use; otherwise set to -999.9|	(metres/s) / (metres/s)
-mrc.q10|	Q10 for maintenance respiration|	dimensionless
+mrc.q10|	Q10 for maintenance respiration (The proportional change in respiration per 10C rise in temperature)|	dimensionless
 mrc.per_N|	Maintainance respiration per unit nitrogen|	Kg C / kg N / day
 epc.gr_perc|	Percent of new carbon allocation that is lost to growth respiration|	range (0 - 1)
 lai_stomatal_fraction|	Stomatal fraction|	range (0 - 1)
