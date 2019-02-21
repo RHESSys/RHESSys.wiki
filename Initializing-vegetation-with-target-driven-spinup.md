@@ -48,7 +48,7 @@ Example:
 3. Near the end of the command line (before -g -b, etc.) a the following:
 -vegspinup ../path_to_target_file_location
 
-4. Separate worldfile that includes a spinup_default_ID (with the appropriate ID number) at the stratum level (under each line that defines the veg_parm_ID).
+4. Separate worldfile that includes a spinup_object_ID (with the appropriate ID number) at the stratum level (under each line that defines the veg_parm_ID).
 
 5. Separate worldfile header that includes your spin-up def file (and appropriate path)
 
