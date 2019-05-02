@@ -1,7 +1,7 @@
 ### New Functionality
 * Older Flowtables generated with the GRASS/RHESSys interface program CreateFlowpaths (i.e. cf10.0b3) can continue to be used with the MASTER version of RHESSys6.0, however, these older Flowtables are not compatible with the DEVELOP version of RHESSys6.0, or with RHESSys7.0.     
-* In order to use RHESSys6.0 Develop or RHESSys7.0, you must first regenerate your flowtable with the RHESSysPreprocessing R package.    
-* A flowtable generated with the MASTER version of the RHESSysPreprocessing R package will need to be converted for use with RHESSys6.0 Develop version or RHESSys7.0. This can be done with the convert_flowtable.R function found in the DEVELOP version of the RHESSysPreprocessing package.    
+* In order to use develop version RHESSys7.0, you must first regenerate your flowtable with the RHESSysPreprocessing R package.    
+* A flowtable generated with the MASTER version of the RHESSysPreprocessing R package will need to be converted for use with RHESSys7.0 Develop version. This can be done with the convert_flowtable.R function found in the DEVELOP version of the RHESSysPreprocessing package.    
 
 ***
 
