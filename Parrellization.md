@@ -1,0 +1,27 @@
+In regard to the hillslope parallelized version of RHESSys, we use _hillslope_ below in reference to the **_hillslope** level of the spatial hierarchy.    
+
+>In the past, standard practice was to use a GIS generated _hillslope_ map (which is just the two side of each sub-basin) to define the **_hillslope** level in the template/worldfile. However, with recent _flowtable_ developments, standard practice will be to use a _sub-basin_ map to define the **_hillslope** level of the spatial hierarchy - in order to solve issues in creating the drainage network within the flowable - and ultimately lead to better hydrologic estimates - and you won't as easily run in to pit filling issues.    
+>(For example: our standard practice in GRASS GIS has been to create both a sub-basin map and hillslope map with r.watershed, i.e.    
+>r.watershed elevation=dem_map threshold=100 basin=b.t100 half_basin=h.t100    
+>where b.t100 is the sub-basin map and h.t100 is the hillslope map)  
+
+To run the hillslope parallelized version of RHESSys (as of the Dec, 2018 Develop branch), you must have a hillslope parallelized flowtable.    
+This can be done either by re-generating the flowtable from original inputs (preferred), or converting an existing flowtable.     
+Currently (as of 1/14/19) the Develop branch should automatically produce a hilslope parallelized flowtable.    
+
+Generate from original inputs:    
+* Setup RHESSysPreprocess.R or CreateFlownet.R as normal (see above instructions and included example R scripts)    
+* Set arguemnt "parallel" to TRUE    
+* Set "make_stream" argument if desired (default is 4, can be set to any integer, or TRUE)    
+	Note: The "make_stream" argument defines the distance from an existing stream that the outlet of a hillslope can be set to be a stream.    
+
+Since all hilslopes must have stream outlets, if a hillslope outlet exists outside of the distance threshold set by "make_stream", an error will occur and indicate the problem hillslope/outlet patch of that hillslope. This typically occurs as an artifact of how watershed analysis is done, and how hillslopes are created, which sometimes results in fragmented or very small/skinny hillslopes.    
+		- If you don't care about fragmented hillslopes, set "make_stream" to TRUE, and all hillslope outlets will become stream patches, and will route to the stream correctly.    
+
+Convert from existing:    
+	- Use the convert_flowtable.R function and set your existing flowtable as the input.    
+	- See above notes on the "make_stream" argument, which functions the same in this case.    
+
+Additional information on each function can be found in the R documentation by using help(RHESSysPreprocess), help(world_gen), help(CreateFlownet) etc.    
+
+If you encounter bugs, let me know wburke@bren.ucsb.edu
