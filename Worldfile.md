@@ -4,7 +4,7 @@ The worldfile that is necessary as an input file to run RHESSys has traditionall
 
 1. [RHESSys Preprocessing in R - WorldGen/Flownet](#rhessys-preprocessing-in-r)    
     [Installing the R preprocessing package](#installation)  
-2. Convert an old Flowtable to use with Develop RHESSys7.0    
+2. [Convert an old Flowtable to use with Develop RHESSys7.0](#these-functions-convert-the-flowtable)    
 3. [GRASS GIS interface program - grass2world](#grass2world)    
 4. [Template Format](#template-format)
 5. [Worldfile Content - state variables/parameters](https://github.com/RHESSys/RHESSys/wiki/RHESSys6.0-new-functionality#worldfile-contents)    
@@ -27,11 +27,15 @@ Package contains a few main components:
 
 Additionally, the package contains a variety of functions that constitute the above functions.    
 Of note are:    
-* convert_flowtable.R - Converts an old flowtable (generated with Master version of RHESSysPreprocessing R package or GRASS/RHESSys interface program Create Flowtable (i.e. any cf version - cf10.0b3) to a hillslope parallelized flowtable. This is both a format change as well as checking for and rerouting flow that crosses hillslopes.    
-* read_in_flow.RHESSys - Reads in a flow table and creates an R list format of the flowtable that is more useful for manipulation/analysis.    
+
 * template_read.R - Reads a template file and produces a clean template in list form, indices of levels and variables, and maps.    
 * GIS_read.R - Reads the type of GIS input (raster or from GRASS mapset) and produces a LargeSpatialGridDataFrame containing all maps.    
 * build_meta.R - Builds a metadata file, automatically generates most fields.
+###### These functions convert the flowtable    
+* convert_flowtable.R - Converts an old flowtable (generated with Master version of RHESSysPreprocessing R package or GRASS/RHESSys interface program Create Flowtable (i.e. any cf version - cf10.0b3) to a hillslope parallelized flowtable. This is both a format change as well as checking for and rerouting flow that crosses hillslopes.    
+* read_in_flow.RHESSys - Reads in a flow table and creates an R list format of the flowtable that is more useful for manipulation/analysis.    
+
+
 
 ### _**Installation**_  
 Installation/loading of this package can be done a few ways:    
