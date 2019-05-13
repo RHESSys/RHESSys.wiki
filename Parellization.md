@@ -6,7 +6,7 @@ In regard to the hillslope parallelized version of RHESSys, we use _hillslope_ b
 >where b.t100 is the sub-basin map and h.t100 is the hillslope map)  
 
 To run the hillslope parallelized version of RHESSys (as of the Dec, 2018 Develop branch), you must have a hillslope parallelized flowtable.    
-This can be done either by re-generating the flowtable from original inputs (preferred), or converting an existing flowtable with [create_flownet.R](https://github.com/RHESSys/RHESSys/wiki/Worldfile#these-functions-convert-the-flowtable).     
+This can be done either by re-generating the flowtable from original inputs (preferred), or converting an existing flowtable with [convert_flowtable.R](https://github.com/RHESSys/RHESSys/wiki/Worldfile#these-functions-convert-the-flowtable).     
 Currently (as of 1/14/19) the Develop branch should automatically produce a hilslope parallelized flowtable.    
 
 Generate from original inputs:    
