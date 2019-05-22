@@ -11,7 +11,7 @@ Currently (as of 1/14/19) the Develop branch should automatically produce a hils
 
 Generate from original inputs:    
 * Setup RHESSysPreprocess.R or CreateFlownet.R as normal (see above instructions and included example R scripts)    
-* Set arguemnt "parallel" to TRUE    
+* Set argument "parallel" to TRUE    
 * Set "make_stream" argument if desired (default is 4, can be set to any integer, or TRUE)    
 	Note: The "make_stream" argument defines the distance from an existing stream that the outlet of a hillslope can be set to be a stream.    
 
