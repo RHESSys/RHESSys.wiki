@@ -7,7 +7,8 @@ Alternative to installing the RHESSysIOinR package, copy and paste these functio
 1. [mkdate](#make-date-r-function) : Make Date R Function (required to run readin_rhessys_output)    
 2. [cal.wyd](#calculate-water-year-day-r-function) : Calculate Water Year Day R Function (required to run readin_rhessys_output)    
 3. [readin_rhessys_output](#readin-rhessys-output-r-function) : Read In RHESSys Output R Function    
-4. [rhessys_diff](#rhessys-difference-r-function) : Calculate Difference R Function
+4. [rhessys_diff](#rhessys-difference-r-function) : Calculate Difference R Function    
+5. [watbal](#basin-daily-water-balance-r-function) : Calculate the Basin Daily Water Balance
 
 ## Make Date R function    
 mkdate = function(x) {    
