@@ -74,7 +74,7 @@ lapse_rate_tmax| Maximum temperature lapse rate with elevation (defaults to laps
 lapse_rate_tmin| Minimum temperature lapse rate with elevation (defaults to lapse rate)|	º C/meter
 psen.pthresh|  |  |  |
 ravg_days|  |  |  |
-atm_C02| Atmospheric CO2 concentration |  |  |
+atm_C02| Atmospheric CO2 concentration |  | 322 |
      
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)
 
