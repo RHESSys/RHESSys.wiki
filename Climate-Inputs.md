@@ -23,7 +23,7 @@ Climate inputs are linked to particular zones by the climate station ID affiliat
 22.9| z_coordinate    
 2.0| effective_lai    
 22.9| screen_height    
-../clim\X_prime_annual| annual_climate_prefix    
+../clim/X_prime_annual| annual_climate_prefix    
 0 |number_non_critical_annual_sequences    
 ../clim/X_prime_monthly| monthly_climate_prefix    
 0 |number_non_critical_monthly_sequences    
@@ -33,7 +33,9 @@ ndep_NO3 |extension of optional input|
 ndep_NH4   |extension of optional input| 
 0  |number_non_critical_hourly_sequences  
 clim\rbw_prime_hourly| hourly_climate_prefix    
-0| number_non_critical_hourly_sequences    
+0| number_non_critical_hourly_sequences   
+This would correspond to a set of daily climate inputs with the prefix EXAMPLE, and include:    
+EXAMPLE.rain, EXAMPLE.tmax, EXAMPLE.tmin, EXAMPLE.ndep_NO3, EXAMPLE.ndep_NH4  
 
 ## Climate Input
 
