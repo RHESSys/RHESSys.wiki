@@ -34,6 +34,7 @@ ndep_NH4   |extension of optional input|
 0  |number_non_critical_hourly_sequences  
 clim\rbw_prime_hourly| hourly_climate_prefix    
 0| number_non_critical_hourly_sequences   
+
 This would correspond to a set of daily climate inputs with the prefix EXAMPLE, and include:    
 EXAMPLE.rain, EXAMPLE.tmax, EXAMPLE.tmin, EXAMPLE.ndep_NO3, EXAMPLE.ndep_NH4  
 
