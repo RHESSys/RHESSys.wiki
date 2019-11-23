@@ -2,7 +2,8 @@
 
 ## Implementing different types of climate data
 
-1. [Standard Climate Input](#met-station-based-climate-data)    
+1. [Standard Climate Input](#met-station-based-climate-data) 
+[Example Standard Base Station File](#example-base-station-file)   
 2. [Gridded Climate Input](#ascii-gridded-climate-data)
 3. [NetCDF](#netcdf)
 
