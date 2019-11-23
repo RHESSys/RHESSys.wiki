@@ -23,11 +23,11 @@ Climate inputs are linked to particular zones by the climate station ID affiliat
 22.9| z_coordinate    
 2.0| effective_lai    
 22.9| screen_height    
-clim\rbw_prime_annual| annual_climate_prefix    
+../clim\X_prime_annual| annual_climate_prefix    
 0 |number_non_critical_annual_sequences    
-clim\rbw_prime_monthly| monthly_climate_prefix    
+../clim/X_prime_monthly| monthly_climate_prefix    
 0 |number_non_critical_monthly_sequences    
-clim\rbw |daily_climate_prefix    
+../clim/EXAMPLE |daily_climate_prefix    
 2   |number of optional inputs| 
 ndep_NO3 |extension of optional input|   
 ndep_NH4   |extension of optional input| 
