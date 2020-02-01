@@ -63,7 +63,7 @@ wetness_index value -9999
 Ksat_vertical **mode _impervious_map_**    
 m value -9999
 
-In the RHESSysPreprocessing R package, use the ([world_redefine](https://github.com/RHESSys/RHESSysPreprocessing/blob/master/R/world_redefine.R)) function
+In the RHESSysPreprocessing R package, use the [world_redefine](https://github.com/RHESSys/RHESSysPreprocessing/blob/master/R/world_redefine.R) function
 Then run g2w (Grass to World) to create a redefine worldfile. As the redefine template does not include the header, you must give g2w the ‘no header’ option:
 
 G> g2w -nh -t template.redefine -w world.example.Y2000M10D2H1
