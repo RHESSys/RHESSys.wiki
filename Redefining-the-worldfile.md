@@ -41,8 +41,8 @@ Note – have a look at the value of the state variable in both the old & new wo
 [Back to the top](#top)
 
 ## Instructions for applying spatially _heterogeneous_ changes to an existing worldfile using a ‘Redefine Worldfile’        
-(Use this method when change is desired in only partial areas of the watershed)    
-To make spatially heterogeneous changes to worldfile state variables (i.e. land use changes in just selected areas of the watershed, or a vegetation species change in certain areas), you can use a redefine worldfile.    
+(Use this method when change is desired in only partial areas of the watershed - or introducing variation of some sort)    
+To make spatially heterogeneous changes to worldfile state variables (i.e. land use changes in just selected areas of the watershed, or a vegetation species change in certain areas, or introducing multiple climate base station inputs), you can use a redefine worldfile.    
 Create the redefine worldfile with a modified template. This template does not include a header, but does include each level of the spatial hierarchy and it’s associated state variables (also see [new functionality](https://github.com/RHESSys/RHESSys/wiki/RHESSys6.0-new-functionality#redefine) regarding optional state variables in a redefine).    
 Each level of the spatial hierarchy in the redefine template must still be defined by the same associated map used to create the existing worldfile, i.e. _world, _basin, _hill, _zone, _patch, _canopy_strata (or _stratum in older versions). Specify which state variables are to change and which state variables are to maintain the present values from the existing worldfile.    
 All state variables for which you want to maintain present worldfile values must be defined with the value -9999 ([new functionality](https://github.com/RHESSys/RHESSys/wiki/RHESSys6.0-new-functionality#redefine) - **_optional_** state variables not being changed no longer need to be included and defined by -9999 as of rhessys6.0 version). The -9999 values tell RHESSys to keep the values from the existing worldfile (for example, you want to maintain the stable C/N values attained in the ‘spin-up’ process). For state variables where you want to make a change, define the state variable with the new information (i.e. a new spatially heterogeneous map).    
@@ -63,12 +63,14 @@ wetness_index value -9999
 Ksat_vertical **mode _impervious_map_**    
 m value -9999
 
-In the RHESSysPreprocessing R package, use the [world_redefine](https://github.com/RHESSys/RHESSysPreprocessing/blob/master/R/world_redefine.R) function
-Then run g2w (Grass to World) to create a redefine worldfile. As the redefine template does not include the header, you must give g2w the ‘no header’ option:
+Generate the redefine worldfile in the RHESSysPreprocessing R package, using the [world_redefine](https://github.com/RHESSys/RHESSysPreprocessing/blob/master/R/world_redefine.R) function    
 
-G> g2w -nh -t template.redefine -w world.example.Y2000M10D2H1
+    To create a redefine worldfile with the old GRASS method (no longer supported as of rhessys6.0) -     
+    Run g2w (Grass to World) to create a redefine worldfile. As the redefine template does not include 
+    the header, you must give g2w the ‘no header’ option:    
+    G> g2w -nh -t template.redefine -w world.example.Y2000M10D2H1
 
-This will give you a new redefine worldfile by the name you specified with the –w option on the command line. This is a redefinition worldfile and will not have a header. If you open it up, you should see the value of -9999 for all state variables except those you defined with new information. The redefinition worldfile must have the same name as the existing worldfile that you will be changing, followed by the date extension designating the day the redefine will occur.    
+This will give you a new redefine worldfile written to the directory you specified and given the name you specified with the world_redefine function **worldfile** option (or if using g2w, the –w option on the command line). This is a redefinition worldfile and will not have a header. If you open it up, you should see the value of -9999 for all state variables except those you defined with new information. The redefinition worldfile must have the same name as the existing worldfile that you will be changing, followed by the date extension designating the day the redefine will occur.    
 Use the redefinition worldfile in a very short simulation in order to incorporate the new information into the existing worldfile you want to change.    
 1. Make sure both the worldfile you want to change and the redefinition worldfile have the same name, but the redefinition worldfile will also include a date extension on it, i.e.: world.example    
 world.example.Y2000M10D2H1    
@@ -77,12 +79,12 @@ world.example.Y2000M10D2H1
 Example file - tec.redef:    
 2000 10 2 1 redefine_world    
 2000 10 3 1 output_current_state    
-3. Run RHESSys to redefine the ‘world’ using the worldfile you want to change (i.e. world.example) and the tecfile with the redefinition command (tec.redef) in the RHESSys command line. Regarding the command line start and end dates of the simulation, recommend simply starting/running the simulation for the first day, redefining the world on the second day, then output the new worldfile on the third day, and end the simulation on the fourth day. That way all processes that update only once in a 24-hour period are able to complete, i.e. (on the command line):    
+3. Run RHESSys to redefine the ‘world’ using the worldfile you want to change (i.e. world.example) and the tecfile with the redefinition command (tec.redef) on the RHESSys command line. Regarding the command line start and end dates of the simulation, recommend simply starting/running the simulation for the first day, redefining the world on the second day, then output the new worldfile on the third day, and end the simulation on the fourth day. That way all processes that update only once in a 24-hour period are able to complete, i.e. (on the command line):    
 -st 2000 10 1 1 -ed 2000 10 4 1    
 Just make sure the date extension on your redefine worldfile, the redefine_world and output_current_state event dates in the tecfile, and your RHESSys command line start and end dates correspond. For example, start the RHESSys simulation one day (on the command line), invoke the redefine_world TEC event (in the TEC file) the second day (which will match the date extension on the redefine worldfile), invoke the output_current_state TEC event(in the TEC file) on the third day, end the simulation at the fourth day (command line).
 
 As a result, you will get a new worldfile that includes a date extension that matches the output_current_state event date in the TEC file (the third day of simulation), i.e.: world.example.Y2000M10D3H1 - this is the worldfile that you use to start subsequent spin up’s or simulations. Just change the name of this new worldfile so you don't have the cumbersome date extension included in the name (i.e. world.lairead).    
-Note: make sure to edit this new worldfile so that it includes all the definition file names in the header for any new data you have introduced. For example, in the above example for including developed areas, make sure you include the new land use definition file in the header along with the undeveloped land use definition file, i.e.
+Note: make sure to edit the worldfile header so that it includes all the definition file names for any new data you have introduced. For example, in the above example for including developed areas, make sure you include the new land use definition file in the header along with the undeveloped land use definition file, i.e.
 
 ../defs/lu_undev.def ../defs/lu_developed.def
 
