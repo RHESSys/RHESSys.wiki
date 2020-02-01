@@ -87,7 +87,7 @@ tells the program to search the worldfile you are making a change to for the tex
 In most cases, the names in the AWK script will match the names of existing worldfiles – as they were taken from standard ‘old’ state variable names. In some cases a few state variable names have fluctuated from worldfile to worldfile, i.e. the ‘old’ name may be soil_default or it may be soil_default_ID, landuse_default or landuse_default_ID. This AWK script accounts for both of those possibilities. However, if you made any changes to the state variable names for some reason, you will need to change the name in the AWK file accordingly.     
 
 ### Worldfile contents    
-RHESSys 6.0 required and optional state variable names, default values, template body format (header must still be included at beginning of template). Use scroll bar beneath table to see last column.    
+RHESSys 6.0 and above required and optional state variable names, default values, template body format (header must still be included at beginning of template). Use scroll bar beneath table to see last column.    
  
 |Level|State Variable Name|Necessity|User Defined|Default Value|Units|
 |-------|-----------------|---------|------------|-------------|-------|
@@ -212,7 +212,7 @@ RHESSys 6.0 required and optional state variable names, default values, template
 
 ### Redefine
 #### Redefine world events with new RHESSys version 6.0    
-With RHESSys version 6, the template used to redefine the composition of a worldfile (i.e. reduce C & N stores, change the vegetation type, include development, etc…) can now just include each of the hierarchal levels, the required state variables, and only those optional state variable(s) where you want a change to occur. 
+With RHESSys version 6.0 and above, the template used to redefine the composition of a worldfile (i.e. reduce C & N stores, change the vegetation type, include development, etc…) can now just include each of the required hierarchal levels (_world, _basin, _hillslope, _zone, _patch, _canopy_strata), the required state variables, and only those optional state variable(s) where you want a change to occur. 
 
 For example, if you simply want to change the vegetation cover fraction of each spatial unit in the watershed, you would only need to include level names, required state variables, and only the cover_fraction optional state variable with the new value - and all other optional state variables can be excluded (make sure to place optional state variables among required variables as they would normally occur: cover_fraction must be placed after required state variable veg_parm_ID and before required state variable rootzone.depth). (see example below)
 
