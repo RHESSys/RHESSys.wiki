@@ -245,7 +245,7 @@ Then run the world_redefine function.
 ```For example, if your worldfile is called world.watershed, and you want the redefine event to occur on 8/15/2009 - then to create the redefine worldfile from the redefine template, in GRASS run the command:    G> g2w –nh –t template.redef –w world.watershed.Y2009M8D15H1```    
 
 
-Application of the redefine event remains unchanged – include a redefine TEC event in the [TECfile](https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29) with the date matching the date appended to the redefine worldfile, i.e. in the tecfile include:
+[Application](https://github.com/RHESSys/RHESSys/wiki/Redefining-the-worldfile#instructions-for-applying-spatially-heterogeneous-changes-to-an-existing-worldfile-using-a-redefine-worldfile) of the redefine event remains unchanged – include a redefine TEC event in the [TECfile](https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29) with the date matching the date appended to the redefine worldfile, i.e. in the tecfile include:
 
     2009 8 15 1 redefine_world
 
