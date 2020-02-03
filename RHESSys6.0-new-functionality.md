@@ -222,7 +222,24 @@ If no change is being applied to the required state variables, give them a value
 
 Example: If you wanted to reduce C&N vegetation stores, as in the case of fire/clearing, then you would include each of the _canopy_strata C&N state variables with a new value or map of values (place after required state variable rootzone.depth and before required state variable n_basestations). However, you would not need to include optional state variables from any of the other hierarchal levels, and the order of the optional state variables would not matter.
 
-Generate the redefine worldfile with the RHESSysPreprocessing package world_redefine function.    
+Generate the redefine worldfile with the RHESSysPreprocessing R package [world_redefine](https://github.com/RHESSys/RHESSysPreprocessing/blob/master/R/world_redefine.R) function.    
+
+You will need to give the world_redefine function the following inputs:    
+**template** = File used to generate redefine worldfile for RHESSys    
+**name** = Name and path of redefine worldfile to be created - redefine worldfiles must be have the same name as the existing worldfile to be redefined, appended by the date of the redefine (in RHESSys date format Year Month Day Hour), i.e. if your worldfile to be redefined is named example.world and the date of redefinition is Aug. 15 2009, then the redefinition worldfile name must be example.world.Y2009M8D15H1        
+**type** = Input file type to be used, default is raster. Type "Raster" will use rasters in GeoTiff or equivalent format (see Raster package), and file names must match those indicated in the template (i.e. if your raster is named coverfract.tif, then you must use the name coverfract.tif in the template - the name in the template must contain the .tif extension).    
+ASCII is supported, but 0's cannot be used as values for data.    
+**typepars** = If using **type** 'raster', **typepars** should be a string indicating the path to a folder containing the raster files that are referenced by the template.    
+**overwrite** = Overwrite an existing redefine worldfile if it exists. FALSE is default and prompts a menu if worldfile already exists.    
+
+Example input to world_redefine function:    
+template = "worldfiles/templates/template.redef"    
+name = "worldfiles/example.world.Y2009M8D15H1"    
+type = "raster"    
+typepars = "spatial" (i.e. spatial is the directory where the raster is)    
+overwrite = TRUE or FALSE    
+
+Then run the world_redefine function.    
 
 ```(Old method, no longer supported as of rhessys6.0 - The process of generating a redefine worldfile remains unchanged - run Grass To World (g2w) and include the No Header (-nh) option. The required naming format of the redefine worldfile remains the same – it must be the name of the worldfile you are redefining appended by the date the redefine is to occur, in standard RHESSys date format (Year Month Day Hour).)```
 ```For example, if your worldfile is called world.watershed, and you want the redefine event to occur on 8/15/2009 - then to create the redefine worldfile from the redefine template, in GRASS run the command:    G> g2w –nh –t template.redef –w world.watershed.Y2009M8D15H1```    
@@ -233,7 +250,7 @@ Application of the redefine event remains unchanged – include a redefine TEC e
     2009 8 15 1 redefine_world
 
 ### Redefine Template
-#### Redefine template format for rhessys6.0 – Minimum required
+#### Redefine template format for rhessys6.0 and above – Minimum required
 
 |Level|	State Variable Name|	User Defined|	If no change desired|	Units|
 |-----|--------------------|----------------------------------|---------------------|--------|
