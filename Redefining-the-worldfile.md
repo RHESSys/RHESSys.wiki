@@ -71,6 +71,8 @@ Generate the redefine worldfile in the RHESSysPreprocessing R package, using the
     G> g2w -nh -t template.redefine -w world.example.Y2000M10D2H1
 
 This will give you a new redefine worldfile written to the directory you specified and given the name you specified with the world_redefine function **worldfile** option (or if using g2w, the –w option on the command line). This is a redefinition worldfile and will not have a header. If you open it up, you should see the value of -9999 for all state variables except those you defined with new information. The redefinition worldfile must have the same name as the existing worldfile that you will be changing, followed by the date extension designating the day the redefine will occur.    
+
+### Apply the redefinition worldfile 
 Use the redefinition worldfile in a very short simulation in order to incorporate the new information into the existing worldfile you want to change.    
 1. Make sure both the worldfile you want to change and the redefinition worldfile have the same name, but the redefinition worldfile will also include a date extension on it, i.e.: world.example    
 world.example.Y2000M10D2H1    
