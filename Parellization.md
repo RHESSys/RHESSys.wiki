@@ -1,3 +1,42 @@
+
+To compile with openmp, run:
+
+make openmp=TRUE
+
+This should work if you are compiling with GCC. Some Apple machines use a version of clang that doesn’t support openmp. If that is the case, you will get an error when trying to compile. 
+
+Solution:
+
+1.	Need to install additional compiler (I used homebrew):
+	brew install clang-omp
+
+2.	Also make sure xcode command line tools are installed. 
+	xcode-select –install
+
+Here you can possibly skip to last step, but if it still doesn’t work, do following steps 
+
+3.	Find header file omp.h (if used homebrew to install, then should be something in cellar/…)
+	find / -name omp.h 2>devnull
+
+4.	sym link that library to usrlocalinclude  (this step might not be necessary):
+	ln –s pathtofileomp.h /usrlocalincludeomp.h
+
+Add usrlocalinclude to bash profile (EXPORT …) or fish profile (SETX …)
+
+5.	When compiling with openmp tell it to use new compiler
+	make openmp=TRUE CC=clang-omp
+
+
+***
+
+
+
+
+
+
+
+
+
 In regard to the hillslope parallelized version of RHESSys, we use _hillslope_ below in reference to the **_hillslope** level of the spatial hierarchy.    
 
 >In the past, standard practice was to use a GIS generated _hillslope_ map (which is just the two side of each sub-basin) to define the **_hillslope** level in the template/worldfile. However, with recent _flowtable_ developments, standard practice will be to use a _sub-basin_ map to define the **_hillslope** level of the spatial hierarchy - in order to solve issues in creating the drainage network within the flowable - and ultimately lead to better hydrologic estimates - and you won't as easily run in to pit filling issues.    
