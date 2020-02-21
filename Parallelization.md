@@ -1,3 +1,4 @@
+This is intended to run a large watershed in parallel in order to speed up the simulation process - not to be confused with distributing multiple RHESSys runs across different cores.    
 
 To compile with openmp, run:
 
