@@ -1,4 +1,6 @@
 This is intended to run a large watershed in parallel in order to speed up the simulation process - not to be confused with distributing multiple RHESSys runs across different cores.    
+only one node, with multiple threads - more threads is better, i.e. up to the number of hillslopes (subbasins) you have.    
+
 
 To compile with openmp, run:
 
