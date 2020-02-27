@@ -226,34 +226,13 @@ aggregate.clean = function (x, use, func)
 [Back to the top](#top)
 ***
 
-### BASIN DAILY WATER BALANCE R FUNCTION    
-PASTE THE COMMANDS BELOW IN R TO CREATE THE WATER BALANCE FUNCTION    
-watbal = function(rb) {    
-rb$watbal.tmp=with(rb,precip-streamflow-trans-evap)    
-rb$sd=with(rb,sat_def-rz_storage-unsat_stor)    
-tmp=diff(rb$sd)    
-tmp=c(0,tmp)    
-rb$sddiff=tmp    
-tmp=diff(rb$snowpack)    
-tmp=c(0,tmp)    
-rb$snodiff=tmp    
-tmp=diff(rb$detention_store)    
-tmp=c(0,tmp)    
-rb$detdiff=tmp    
-tmp=diff(rb$litter_store)    
-tmp=c(0,tmp)    
-rb$litdiff=tmp    
-tmp=diff(rb$canopy_store)    
-tmp=c(0,tmp)    
-rb$candiff=tmp    
-tmp=diff(rb$gw.storage)    
-tmp=c(0,tmp)    
-rb$gwdiff=tmp    
-rb$watbal=with(rb,watbal.tmp+sddiff-snodiff-detdiff-litdiff-candiff-gwdiff)    
-rb    
-}    
+### WATER BALANCE R FUNCTIONS    
+Water Balance functions for basin level output, patch level output, and multi-scale patch level output can be found in the [RHESSysIOinR package](https://github.com/RHESSys/RHESSysIOinR)    
+[watbal_basin.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/watbal_basin.R)    
+[watbal_patch.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/watbal_patch.R)    
+[watbal_patch_multi.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/watbal_patch_mult.R)
 
-
+**Basin Daily Water Balance R Function**    
 To use this function in an R data set:        
 If your basin daily output is called (for example) "bd" type "bd=watbal(bd)".        
 This will add a number of fields to your basin daily output file, the last of which will be called "watbal". This is your water balance error. You should see a minor numerical error here even if your water balances (on the order of 10^-6). If your watbal values are negative then water inputs are less than water outputs, and vice versa.
@@ -275,11 +254,8 @@ This will add a number of fields to your patch output file, the last of which wi
 This creates a new output table, called "out" in this example, that contains date fields and a single column for each patch with the water balance error for that patch (called "P345","P578","P900", etc. where the field label number matches the patch ID). You might see a minor numerical error here even if your water balances (on the order of 10^-6). If your watbal values are negative then water inputs are less than water outputs and vice versa.        
 Note that this may take a long time to run if you have many patches; better to run on a single patch or a single hillslope than a full basin.
 
-#### PASTE THE FOLLOWING COMMANDS INTO R FOR THE PATCH WATER BAL FUNCTION    
-Water Balance functions for basin level output, patch level output, and multi-scale patch level output can be found in the [RHESSysIOinR package](https://github.com/RHESSys/RHESSysIOinR)    
-[watbal_basin.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/watbal_basin.R)    
-[watbal_patch.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/watbal_patch.R)    
-[watbal_patch_multi.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/watbal_patch_mult.R)    
+
+    
 
 #### PASTE THE FOLLOWING COMMANDS INTO R FOR THE MULTIPATCH RUN FUNCTION    
 pwatbalmult = function(rp,rc) {    
