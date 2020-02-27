@@ -276,27 +276,10 @@ This creates a new output table, called "out" in this example, that contains dat
 Note that this may take a long time to run if you have many patches; better to run on a single patch or a single hillslope than a full basin.
 
 #### PASTE THE FOLLOWING COMMANDS INTO R FOR THE PATCH WATER BAL FUNCTION    
-pwatbal = function(qp,qc) {    
-qp$watbal.tmp=with(qp,rain+Qin-Qout-trans_sat-trans_unsat-evap-evap_surface-soil_evap)    
-qp$sd=with(qp,sat_def-rz_storage-unsat_stor)    
-tmp=diff(qp$sd)    
-tmp=c(0,tmp)    
-qp$sddiff=tmp    
-tmp=diff(qp$snow)    
-tmp=c(0,tmp)    
-qp$snodiff=tmp    
-tmp=diff(qp$detention_store)    
-tmp=c(0,tmp)    
-qp$detdiff=tmp    
-tmp=diff(qp$litter.rain_stor)    
-tmp=c(0,tmp)    
-qp$litdiff=tmp    
-tmp=diff(qc$rain_stored+qc$snow_stored)    
-tmp=c(0,tmp)    
-qp$candiff=tmp    
-qp$watbal=with(qp,watbal.tmp+sddiff-snodiff-detdiff-litdiff)    
-qp    
-}    
+Water Balance functions for basin level output, patch level output, and multi-scale patch level output can be found in the [RHESSysIOinR package](https://github.com/RHESSys/RHESSysIOinR)    
+[watbal_basin.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/watbal_basin.R)    
+[watbal_patch.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/watbal_patch.R)    
+[watbal_patch_multi.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/watbal_patch_mult.R)    
 
 #### PASTE THE FOLLOWING COMMANDS INTO R FOR THE MULTIPATCH RUN FUNCTION    
 pwatbalmult = function(rp,rc) {    
