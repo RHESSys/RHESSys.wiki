@@ -227,7 +227,7 @@ aggregate.clean = function (x, use, func)
 ***
 
 ### WATER BALANCE R FUNCTIONS    
-Water Balance functions for basin level output, patch level output, and multi-scale patch level output can be found in the [RHESSysIOinR package](https://github.com/RHESSys/RHESSysIOinR) - functions are included in download of the package.        
+Water Balance functions for basin level output, patch level output, and multi-scale patch level output can be found in the [RHESSysIOinR package](https://github.com/RHESSys/RHESSysIOinR) - the following functions are included with a download of the R package.        
 [watbal_basin.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/watbal_basin.R)    
 [watbal_patch.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/watbal_patch.R)    
 [watbal_patch_multi.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/watbal_patch_mult.R)
@@ -237,7 +237,7 @@ To use this function in an R data set:
 If your basin daily output is called (for example) "bd" type "bd=watbal(bd)".        
 This will add a number of fields to your basin daily output file, the last of which will be called "watbal". This is your water balance error. You should see a minor numerical error here even if your water balances (on the order of 10^-6). If your watbal values are negative then water inputs are less than water outputs, and vice versa.
 
-#### PATCH DAILY WATER BALANCE FUNCTIONS    
+#### Patch Daily Water Balance Functions    
 TO RUN:        
 (1) In order to run this routine, you need to have brought into R a RHESSys patch daily output file (pd)    
 (2) You must have loaded the RHESSysIOinR package into your R workspace            
