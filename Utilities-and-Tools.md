@@ -1,7 +1,7 @@
 We have created R functions for use with RHESSys output. An R package containing function to use with RHESSys can be accessed here 
 https://github.com/RHESSys/RHESSysIOinR    
 There are some functions listed below that were specifically created for dealing with RHESSys output.    
-Alternative to installing the RHESSysIOinR package, copy and paste these functions into your R workspace.
+Recommended that users download and add the RHESSysIOinR package to their R workspace, however - alternative to installing the RHESSysIOinR package, the function commands can be copied and pasted into the R workspace.
 
 <a name="top"></a>    
 1. [mkdate](#make-date-r-function) : Make Date R Function (required to run readin_rhessys_output)    
