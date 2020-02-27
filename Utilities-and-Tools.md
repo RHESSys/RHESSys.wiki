@@ -227,7 +227,7 @@ aggregate.clean = function (x, use, func)
 ***
 
 ### WATER BALANCE R FUNCTIONS    
-Water Balance functions for basin level output, patch level output, and multi-scale patch level output can be found in the [RHESSysIOinR package](https://github.com/RHESSys/RHESSysIOinR) - the following functions are included with a download of the R package.        
+Water Balance functions for basin level output, patch level output, and multi-scale patch level output can be found in the [RHESSysIOinR package](https://github.com/RHESSys/RHESSysIOinR) - the following functions are included with a download of the R package. Please see information and instructions for each function in the R help documentation included with the package, or at the top of the page after clicking on a function below:            
 [watbal_basin.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/watbal_basin.R)    
 [watbal_patch.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/watbal_patch.R)    
 [watbal_patch_multi.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/watbal_patch_mult.R)
