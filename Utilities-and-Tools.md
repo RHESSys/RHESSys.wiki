@@ -227,7 +227,7 @@ aggregate.clean = function (x, use, func)
 ***
 
 ### WATER BALANCE R FUNCTIONS    
-Water Balance functions for basin level output, patch level output, and multi-scale patch level output can be found in the [RHESSysIOinR package](https://github.com/RHESSys/RHESSysIOinR)    
+Water Balance functions for basin level output, patch level output, and multi-scale patch level output can be found in the [RHESSysIOinR package](https://github.com/RHESSys/RHESSysIOinR) - functions are included in download of the package.        
 [watbal_basin.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/watbal_basin.R)    
 [watbal_patch.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/watbal_patch.R)    
 [watbal_patch_multi.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/watbal_patch_mult.R)
@@ -238,13 +238,10 @@ If your basin daily output is called (for example) "bd" type "bd=watbal(bd)".
 This will add a number of fields to your basin daily output file, the last of which will be called "watbal". This is your water balance error. You should see a minor numerical error here even if your water balances (on the order of 10^-6). If your watbal values are negative then water inputs are less than water outputs, and vice versa.
 
 #### PATCH DAILY WATER BALANCE FUNCTIONS    
-NOTES:        
-(1) Before you run the water balance script below, you must have added a "rain" column to your patch daily output data that contains the patch-specific precipitation. Be careful to add the right precip values if your worldfile uses multiple base stations, isohyets, or a precip lapse rate.        
-(2) These scripts will not work if you have multiple stratums.        
 TO RUN:        
-(1) In order to run this routine, you need to have brought into R a patch daily output file (pd) and have added a rain field and also have brought in a canopy (stratum) daily output file (sd).        
-(2) Copy and paste into R the water balance and multipatch run functions below (i.e., all the R commands below)        
-(3) If you only have a single patch and a single canopy, you can run the watbal function as-is. For example, if your patch output is called "pd" and your canopy stratum output is called "sd" then type:
+(1) In order to run this routine, you need to have brought into R a RHESSys patch daily output file (pd)    
+(2) You must have loaded the RHESSysIOinR package into your R workspace            
+(3) If you only have a single patch and a single canopy, you can run the _watbal_patch_ function as-is. For example, if your patch output is called "pd" and your canopy stratum output is called "sd" then type:
         
     rp=pwatbal(pd,sd)            
 This will add a number of fields to your patch output file, the last of which will be called "watbal". This is your water balance error. You should see a minor numerical error here even if your water balances (on the order of 10^-6). If your watbal values are negative then water inputs are less than water outputs, and vice versa.        
