@@ -230,7 +230,11 @@ aggregate.clean = function (x, use, func)
 Water Balance functions for basin level output, patch level output, and multi-scale patch level output can be found in the [RHESSysIOinR package](https://github.com/RHESSys/RHESSysIOinR) - the following functions are included with a download of the R package. Please see information and instructions for each function in the R help documentation included with the package, or at the top of the page after clicking on a function below:            
 [watbal_basin.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/watbal_basin.R)    
 [watbal_patch.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/watbal_patch.R)    
-[watbal_patch_multi.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/watbal_patch_mult.R)
+[watbal_patch_multi.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/watbal_patch_mult.R)    
+
+NOTE: For the water balance functions to work properly, there can not be any gammas with a value of zero in the flowtable, and there can not be any patches with an area of zero (very small values for gamma or area are fine - just no zero values).    
+NOTE: If RHESSys results were produced from a simulation run in grow mode (i.e. -g was included on the RHESSys command line), in some instances the water may not balance - this may be due to vegetation mortality in some patches where the vegetation does not recover. If you find that the water is not balancing, it may be due to vegetation dying and not recovering in some patches - which may alert you to problems in you model to investigate.    
+ 
 
 **Basin Daily Water Balance R Function**    
 To use this function in an R data set:        
