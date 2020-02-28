@@ -272,6 +272,8 @@ n=n+1
 wbp    
 }    
 
+***
+
 #### RESAMPLE EXISTING RHESSys METEOROLOGICAL DATA    
 read RHESSys climate data (you can use the read_rhessys_met script) into an R data file, for this example we call this new R object "clim"    
 you will also need to run the R script mkdate on the R object "clim" so all of the needed columns are included in the R object    
