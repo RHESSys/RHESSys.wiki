@@ -263,5 +263,6 @@ epc.psi_curve
 epc.psi_threshold
 epc.psi_slp
 epc.psi_intercpt
+epc.zero_turnover_sprouts | suppress turnover of sprouting vegetation for the initial period of growth, number of years turnover suppressed based on value used for epc.leaf_turnover (i.e. if leaf turnover set to 0.25, then turnover of resprouting vegetation will be suppressed for the first 4 years, i.e. 1/.25)|0 = off, 1 = on|1
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)
