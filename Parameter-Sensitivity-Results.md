@@ -1,0 +1,1 @@
+Garcia, E.S., Tague, C.L., Choate, J.S. (2016) Uncertainty in carbon allocation strategy and ecophysiological parameterization influences on carbon and streamflow estimates for two western US forested watersheds, Ecological Modeling 342: 19-33. doi: 10.1016/j.ecolmodel.2016.09.021
