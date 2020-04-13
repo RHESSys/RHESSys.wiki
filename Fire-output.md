@@ -32,3 +32,26 @@ canopy_target[0].fe.canopy_subtarget_prop_mort_consumed
 canopy_subtarget_c| carbon pool in subtarget| kg/m2| no change
 understory_c_consumed| flux| understory carbon consumed| kg/m2| sum(annual)    
 
+## Fire Yearly Growth Output 
+   
+RHESSys Output Abbreviation|Description|Units     
+|--------------|----------------|-------------|
+year| |    
+basinID| |    
+hillID| |    
+zoneID| |    
+patchID| |    
+stratumID| |    
+proj_lai| |    
+leafc| |    
+leafn| |    
+frootc| |    
+frootn| |    
+stemc| |    
+stemn| |    
+cwdc| |    
+cwdn| |    
+psn| |    
+cpool| |    
+mortfract| |
+
