@@ -7,7 +7,7 @@ This with generate 2 output files for annual results:
 * Grow_fire.yearly    
 
 ## Fire Yearly Output    
-
+(to see the right side of the table, use slider bar under table)    
 RHESSys Output Abbreviation| Description| Units| Accumulate to yearly| Notes    
 |------------|------|---|------|----------------------------|    
 m_cwdc_to_atmos| flux| kg/m2| sum(annual)
