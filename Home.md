@@ -1,5 +1,5 @@
 ## Welcome to the RHESSys wiki!    
-See contents on the right - if you don't see what you are looking for, expand the PAGES option above the table of contents for additional pages    
+See contents on the right - if you don't see what you are looking for, expand the PAGES option above the table of contents for additional subjects    
 
 
 ![](https://cloud.githubusercontent.com/assets/3721146/8095008/a37189b4-0f7f-11e5-9945-8fbe9af5524f.jpg)
