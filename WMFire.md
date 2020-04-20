@@ -67,9 +67,8 @@ understory_mort||
 consumption||    
 overstory_mort_k1||    
 overstory_mort_k2||    
+epc.resprout_leaf_carbon||    
 
-
-epc.resprout_leaf_carbon 
 
 
 
