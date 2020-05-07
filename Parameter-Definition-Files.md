@@ -268,43 +268,44 @@ epc.zero_turnover_sprouts | suppress turnover of sprouting vegetation for the in
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)    
 
-## Fire Definition File Parameters  
+## Fire Definition File Parameters    
+(Use default value for all parameters not in italics)      
 
 Variable Name| Description|Units|Default Value    
 ----------------|----------------------------------|---------------|-------        
-ID|||    
+ID|||1    
 veg_fuel_weighting|0 for now until future code update||0    
-ndays_average|||    
-load_k1|||    
-load_k2|||    
-slope_k1|||    
-slope_k2|||    
-moisture_k1|||    
-moisture_k2|||    
-winddir_k1|||    
-winddir_k2|||    
-moisture_ign_k1|||    
-moisture_ign_k2|||    
-windmax|||    
-ignition_col|-1 if random, or give the index for the ignition column if fixed ignition||    
-ignition_row|-1 if random, or give the index for the ignition row if fixed ignition||    
-ignition_tmin|||    
-fire_write|Internal WMFire output for debugging; should be 0 unless testing; 0=no detailed fire output, 1=fire size in pixels, 2=three grids burn/grid iteration, 3=all grids that rhessys fed in, for most detailed fire output--this is additional WMFire output, not RHESSys||0    
+ndays_average|||30    
+load_k1|||3.9    
+load_k2|||0.07    
+slope_k1|||0.91    
+slope_k2|||1.0    
+moisture_k1|||3.8    
+moisture_k2|||0.27    
+winddir_k1|||0.87    
+winddir_k2|||0.48    
+moisture_ign_k1|||3.8    
+moisture_ign_k2|||0.27    
+windmax|||1    
+_ignition_col_|-1 if random, or give the index for the ignition column if fixed ignition||    
+_ignition_row_|-1 if random, or give the index for the ignition row if fixed ignition||    
+ignition_tmin|||10    
+_fire_write_|Internal WMFire output for debugging; should be 0 unless testing; 0=no detailed fire output, 1=fire size in pixels, 2=three grids burn/grid iteration, 3=all grids that rhessys fed in, for most detailed fire output--this is additional WMFire output, not RHESSys||0    
 fire_in_buffer|If set to 1 can go out of boundary; if set to 0 stays in boundary, restricted||0    
-n_rows|number of rows in the raster grid||    
-n_cols|number of columns in the raster grid||    
+_n_rows_|number of rows in the raster grid||    
+_n_cols_|number of columns in the raster grid||    
 spread_calc_type|this is for testing, leave default||9    
-mean_log_wind|mean of the log of windspeeds|m/s|    
-sd_log_wind|standard deviation of the log of windspeeds||    
-mean1_rvm|this and the next four rows involve estimating empirical bimodal circular distributions for wind direction||    
-mean2_rvm|||    
-kappa1_rvm|||    
-kappa2_rvm|||    
-p_rvm|||    
-ign_def_mod|||    
-mean_ign|mean number of ignitions tested per month; should be scaled to use siz; will affect return intervals||    
-ran_seed|0 for true random seed, > 0 integer for fixed random seed--meaning deterministic and repeatable outputs; other than 0 means fixed - get the same sequence of fires occurring in same patches; use 0 for all||0    
-calc_fire_effects|**0=not coupled with fire effects, 1=calculate fire effects (should be standard)**. If set to 0 - fires spread, but do not change RHESSys variables||1    
+_mean_log_wind_|mean of the log of windspeeds|m/s|    
+_sd_log_wind_|standard deviation of the log of windspeeds||    
+_mean1_rvm_|this and the next four rows involve estimating empirical bimodal circular distributions for wind direction||    
+_mean2_rvm_|||    
+_kappa1_rvm_|||    
+_kappa2_rvm_|||    
+_p_rvm_|||    
+ign_def_mod|||1    
+_mean_ign_|mean number of ignitions tested per month; should be scaled to use siz; will affect return intervals||    
+_ran_seed_|0 for true random seed, > 0 integer for fixed random seed--meaning deterministic and repeatable outputs; other than 0 means fixed - get the same sequence of fires occurring in same patches; use 0 for all||0    
+_calc_fire_effects_|**0=not coupled with fire effects, 1=calculate fire effects (should be standard)**. If set to 0 - fires spread, but do not change RHESSys variables||1    
 include_wui|0 in general-not currently functional, in development for special cases as a flag to read in another grid that defines WUI|| 0   
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)   
