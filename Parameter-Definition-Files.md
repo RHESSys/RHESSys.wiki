@@ -273,7 +273,7 @@ epc.zero_turnover_sprouts | suppress turnover of sprouting vegetation for the in
 Variable Name| Description|Units|Default Value    
 ----------------|----------------------------------|---------------|-------        
 ID|||    
-veg_fuel_weighting|||    
+veg_fuel_weighting|0 for now until future code update||0    
 ndays_average|||    
 load_k1|||    
 load_k2|||    
@@ -286,14 +286,14 @@ winddir_k2|||
 moisture_ign_k1|||    
 moisture_ign_k2|||    
 windmax|||    
-ignition_col|||    
-ignition_row|||    
+ignition_col|-1 if random, or give the index for the ignition column if fixed ignition||    
+ignition_row|-1 if random, or give the index for the ignition row if fixed ignition||    
 ignition_tmin|||    
-fire_write|||    
-fire_in_buffer|||    
-n_rows|||    
-n_cols|||    
-spread_calc_type|||    
+fire_write|Internal WMFire output for debugging; should be 0 unless testing; 0=no detailed fire output, 1=fire size in pixels, 2=three grids burn/grid iteration, 3=all grids that rhessys fed in, for most detailed fire output--this is additional WMFire output, not RHESSys||0    
+fire_in_buffer|If set to 1 can go out of boundary; if set to 0 stays in boundary, restricted||0    
+n_rows|number of rows in the raster grid||    
+n_cols|number of columns in the raster grid||    
+spread_calc_type|this is for testing, leave default||9    
 mean_log_wind|mean of the log of windspeeds|m/s|    
 sd_log_wind|standard deviation of the log of windspeeds||    
 mean1_rvm|this and the next four rows involve estimating empirical bimodal circular distributions for wind direction||    
@@ -302,9 +302,9 @@ kappa1_rvm|||
 kappa2_rvm|||    
 p_rvm|||    
 ign_def_mod|||    
-mean_ign|mean number of ignitions tested per month||    
-ran_seed|0 for true random seed, > 0 integer for fixed random seed--meaning deterministic and repeatable outputs||    
-calc_fire_effects|0=no fire effects, 1=calculate fire effects. If set to 0 - fires spread, but do not change RHESSys variables||    
-include_wui|||    
+mean_ign|mean number of ignitions tested per month; should be scaled to use siz; will affect return intervals||    
+ran_seed|0 for true random seed, > 0 integer for fixed random seed--meaning deterministic and repeatable outputs; other than 0 means fixed - get the same sequence of fires occurring in same patches; use 0 for all||0    
+calc_fire_effects|**0=not coupled with fire effects, 1=calculate fire effects (should be standard)**. If set to 0 - fires spread, but do not change RHESSys variables||1    
+include_wui|0 in general-not currently functional, in development for special cases as a flag to read in another grid that defines WUI|| 0   
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)   
