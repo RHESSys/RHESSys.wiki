@@ -1,4 +1,4 @@
-[RHESSys with Fire Spread and Fire Effects](https://github.com/RHESSys/RHESSys/wiki/RHESSys-with-Fire-Spread-and-Fire-Effects)    
+[About RHESSys/Fire Spread/Fire Effects](https://github.com/RHESSys/RHESSys/wiki/RHESSys-with-Fire-Spread-and-Fire-Effects)    
 
 
 ### Compiling RHESSys-WMFire    
