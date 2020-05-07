@@ -22,9 +22,11 @@
     matches    
     1.0 ID (in the fire.def file)    
 
-This can be done in R(studio) or with the add_fireparm_var.awk script included with the RHESSys code files download under [util/awk_scripts](https://github.com/RHESSys/RHESSys/tree/develop/util). (If you have a large worldfile, it may take considerable time to read it into R(studio), so may be faster to use the awk script.)    
-To apply the awk script and add the fire_parm_ID to a worldfile:    
-> awk -f add_fireparm_var.awk < worldfile_to_add_to > worldfile_with_fireparm_added    
+    This can be done in R(studio) or with the add_fireparm_var.awk script included with the RHESSys code files 
+    download under [util/awk_scripts](https://github.com/RHESSys/RHESSys/tree/develop/util). (If you have a large 
+    worldfile, it may take considerable time to read it into R(studio), so may be faster to use the awk script.)    
+    To apply the awk script and add the fire_parm_ID to a worldfile:    
+    > awk -f add_fireparm_var.awk < worldfile_to_add_to > worldfile_with_fireparm_added    
  
 7. In the worldfile header file, include the path to the fire.def file, before the path to the climate base station.  
   
@@ -85,7 +87,8 @@ This with generate 2 output files for annual results:
 See output variables [here](https://github.com/RHESSys/RHESSys/wiki/Fire-output/_edit)    
 
 10. There are several new associated fire effect parameters in the vegetation and patch definition files.    
-Vegetation definition file:
+
+**Vegetation definition file:**
 
 Parameter|Description|Unit|Default value
 |--------|-----------|----|----|
@@ -95,7 +98,7 @@ overstory_mort_k1|||
 overstory_mort_k2|||    
 epc.resprout_leaf_carbon|||    
 
-Patch Definition File:
+**Patch Definition File:**
 
 Parameter|Description|Unit|Default value
 |--------|-----------|----|----|    
