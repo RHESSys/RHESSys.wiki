@@ -16,22 +16,39 @@
 3. Delete the header information from the exported map ascii files.    
 4. Edit the [fire.def](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files#fire-definition-file-parameters) file parameters **n_rows** and **n_cols** to include the correct information for rows/columns that you noted from the header information of the patch/DEM map ascii files.    
 5. In the [fire.def](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files#fire-definition-file-parameters) file, edit the wind parameter values. [Tools to calculate wind values](https://github.com/RHESSys/RHESSys/tree/develop/util/FIRE) have been included in the util/FIRE subdirectory included with the RHESSys code download.    
-6. Add the state variable fire_parm_ID into the worldfile - it must be included in the patch level, immeadiatly after the landuse_parm_ID state variable. Assign the fire_parm_ID value to match the ID assigned in the fire.def file.    
+6. Add the state variable **fire_parm_ID** into each patch of the worldfile - it must be included within the patch level, immeadiatly after the **landuse_parm_ID** state variable. The **fire_parm_ID** state variable value must match the **ID** assigned in the **fire.def** file, i.e.:    
     
     1.0 fire_parm_ID (in the worldfile)   
     matches    
     1.0 ID (in the fire.def file)    
 
+This can be done in R(studio) or with the add_fireparm_var.awk script included with the RHESSys code files download under [util/awk_scripts](https://github.com/RHESSys/RHESSys/tree/develop/util). (If you have a large worldfile, it may take considerable time to read it into R(studio), so may be faster to use the awk script.)    
+To apply the awk script and add the fire_parm_ID to a worldfile:    
+> awk -f add_fireparm_var.awk < worldfile_to_add_to > worldfile_with_fireparm_added    
+ 
 7. In the worldfile header file, include the path to the fire.def file, before the path to the climate base station.  
   
-     1    
-     ../defs/veg_conifer.def    
-     1    
-     ../defs/fire.def    
-     1    
-     ../clim/base_station    
+Worldfile Header Entry|Description    
+|----|-----------|    
+1 | number of basin definition files    
+../defs/basin.def | path to and name of basin definition file    
+1 | number of hilllsope (subbasin) definition files    
+../defs/hillslope.def | path to and name of hillslope definition file     
+1 | number of zone definition files    
+../defs/zone.def | path to and name of zone definition file     
+1 | number of patch (soil) definition files    
+../defs/soil_sandyloam.def | path to and name of soil definition file(s)    
+1 | number of landuse definition files    
+../defs/landuse.def | path to and name of landuse definition file      
+2 | number of vegetation definition files    
+../defs/veg_conifer.def | path to and name of vegetation definition file 
+../defs/veg_shrub.def | path to and name of vegetation definition file    
+**1** | number of fire definition files    
+**../defs/fire.def** | path to and name of fire definition file    
+1 | number of climate base station files    
+../clim/climate_base | path to and name of climate base station    
 
-8. On RHESSys command line, include the command line option -firespread followed by the cell resolution for patch and DEM maps. This does NOT have to match the patch unit resolution itself (i.e. you may have 90 meter patch units, or a mix of patch sizes - but the spatial resolution of the map is still 30).    
+8. On RHESSys command line, include the command line option **-firespread** followed by the spatial resolution of the patch and DEM maps (i.e. generally the resolution of the DEM the model is set up with: 10m, 30m, etc...). This is NOT the size of the patch unit itself (i.e. you may have 90 meter patch units, or a mix of patch sizes - but the spatial resolution of the map is still 30).    
 
     -firespread 30 ../spatial/patch.txt ../spatial/dem.txt    
 
@@ -50,13 +67,13 @@ This with generate 2 output files for annual results:
 See output variables [here](https://github.com/RHESSys/RHESSys/wiki/Fire-output/_edit)    
 10. There are several new associated fire effect parameters in the vegetation definition files.    
 
-Parameter|Description|Unit
-|--------|-----------|----|
-understory_mort||    
-consumption||    
-overstory_mort_k1||    
-overstory_mort_k2||    
-epc.resprout_leaf_carbon||    
+Parameter|Description|Unit|Default value
+|--------|-----------|----|----|
+understory_mort|||    
+consumption|||    
+overstory_mort_k1|||    
+overstory_mort_k2|||    
+epc.resprout_leaf_carbon|||    
 
 
 
