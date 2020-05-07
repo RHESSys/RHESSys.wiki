@@ -265,4 +265,44 @@ epc.psi_slp
 epc.psi_intercpt
 epc.zero_turnover_sprouts | suppress turnover of sprouting vegetation for the initial period of growth, number of years turnover suppressed based on value used for epc.leaf_turnover (i.e. if leaf turnover set to 0.25, then turnover of resprouting vegetation will be suppressed for the first 4 years, i.e. 1/.25); Plants with age less than 1/leaf_turnover will not have any turn over; account for change in rz_storage as roots grow|0 = off, 1 = on|1
 
-[Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)
+[Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)    
+
+## Fire Definition File Parameters  
+
+Variable Name| Description|Units|Default Value    
+----------------|----------------------------------|---------------|-------        
+ID|||    
+veg_fuel_weighting|||    
+ndays_average|||    
+load_k1|||    
+load_k2|||    
+slope_k1|||    
+slope_k2|||    
+moisture_k1|||    
+moisture_k2|||    
+winddir_k1|||    
+winddir_k2|||    
+moisture_ign_k1|||    
+moisture_ign_k2|||    
+windmax|||    
+ignition_col|||    
+ignition_row|||    
+ignition_tmin|||    
+fire_write|||    
+fire_in_buffer|||    
+n_rows|||    
+n_cols|||    
+spread_calc_type|||    
+mean_log_wind|||    
+sd_log_wind|||    
+mean1_rvm|||    
+mean2_rvm|||    
+kappa1_rvm|||    
+kappa2_rvm|||    
+p_rvm|||    
+ign_def_mod|||    
+mean_ign|||    
+ran_seed|||    
+calc_fire_effects|||    
+include_wui|||    
+
