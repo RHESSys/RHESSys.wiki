@@ -84,7 +84,8 @@ This with generate 2 output files for annual results:
 
 See output variables [here](https://github.com/RHESSys/RHESSys/wiki/Fire-output/_edit)    
 
-10. There are several new associated fire effect parameters in the vegetation definition files.    
+10. There are several new associated fire effect parameters in the vegetation and patch definition files.    
+Vegetation definition file:
 
 Parameter|Description|Unit|Default value
 |--------|-----------|----|----|
@@ -93,6 +94,14 @@ consumption|||
 overstory_mort_k1|||    
 overstory_mort_k2|||    
 epc.resprout_leaf_carbon|||    
+
+Patch Definition File:
+
+Parameter|Description|Unit|Default value
+|--------|-----------|----|----|    
+overstory_height_threshold|||    
+understory_height_threshold|||    
+
 
 
 
