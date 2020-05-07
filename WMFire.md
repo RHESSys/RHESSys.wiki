@@ -5,31 +5,17 @@
 1. If it does not already exist - add a directory named _**lib**_ to your RHESSys code files. It should be added at the same level as _**rhessys**_ and _**util**_.    
 (i.e. if you [cloned the RHESSys code files](https://github.com/RHESSys/RHESSys/wiki/How-to-get-RHESSys#clone-via-github-client) to create the rhessys_git directory on your local computer - then the RHESSys code files are within the rhessys_git directory. Navigate to the rhessys_git directory and create the new subdirectory _**lib**_ within rhessys_git.)    
 2. See instructions for generating the WMFire library (libwmfire.dylib or libwmfire.so) [here](https://github.com/RHESSys/RHESSys/blob/develop/util/FIRE/readme_boost_install_directions.txt)
-3. Once **libwmfire.dylib** is created, copy it to the **lib** directory described above.    
+3. Once **libwmfire.dylib** is generated, copy it to the **lib** directory described above.    
 4. Also, in order to run RHESSys-WMFire, copy libwmfire.dylib to the directory where you call the rhessys command line (if following our standard directory structure, copy it to the scripts directory. The libwmfire.dylib library must reside in the directory where you call the RHESSys command line when running with fire spread).        
 5. When you compile RHESSys-WMfire with the _make wmfire='T'_ command, the resulting RHESSys executable will be given the same name as if it was compiled without WMFire (i.e. rhessys7.1.1). You may want to rename the rhessys executable compiled with WMFire to distinguish it from versions compiled without fire, i.e. rhessys7.1.1fire.    
 
 ### Running RHESSys-WMFire    
 
-1. Export the patch and DEM maps as ascii files. Null values must be exported as -9999. (i.e. if exporting from GRASS gis: r.out.ascii input=dem output=dem.asc dp=0 null=-9999)    
+1. Export the patch and DEM maps used in the worldfile you will be running with WMFire as ascii files. Null values must be exported as -9999. (i.e. if exporting from GRASS gis: r.out.ascii input=dem output=dem.asc dp=0 null=-9999)    
 2. Note the number of rows and columns in the header information of the patch and DEM map ascii files you exported (you will need this information for the fire definition file).    
 3. Delete the header information from the exported map ascii files.    
-4. Edit the fire.def file parameters **n_rows** and **n_cols** to include the correct information for rows/columns that you noted from the header information of the patch/DEM map ascii files.    
-5. In fire.def file, edit the following wind parameters:    
-
-Parameter|Description|Unit
----------|-----------|----
-mean_log_wind |mean of the log of windspeeds| m/s
-sd_log_wind |standard deviation of the log of windspeeds|
-mean1_rvm |this and the next four rows involve estimating empirical bimodal circular distributions for wind direction|
-mean2_rvm||
-kappa1_rvm||
-kappa2_rvm||
-p_rvm||
-mean_ign |mean number of ignitions tested per month|
-ran_seed |0 for true random seed, > 0 integer for fixed random seed--meaning deterministic and repeatable outputs|
-calc_fire_effects |0=no fire effects, 1=calculate fire effects. If set to 0 - fires spread, but do not change RHESSys variables|
-  
+4. Edit the [fire.def](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files#fire-definition-file-parameters) file parameters **n_rows** and **n_cols** to include the correct information for rows/columns that you noted from the header information of the patch/DEM map ascii files.    
+5. In the [fire.def](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files#fire-definition-file-parameters) file, edit the wind parameter values. Tools to calculate wind values have been included in the util/FIRE subdirectory included with the RHESSys code download.    
 6. Add the state variable fire_parm_ID into the worldfile - it must be included in the patch level, immeadiatly after the landuse_parm_ID state variable. Assign the fire_parm_ID value to match the ID assigned in the fire.def file.    
     
     1.0 fire_parm_ID (in the worldfile)   
