@@ -5,7 +5,8 @@ Definition files (also sometimes referred to as default files) can be thought of
 3. [Zone Definition File Parameters](#zone-definition-file-parameters) 
 4. [Soil Definition File Parameters](#soil-definition-file-parameters)
 5. [Landuse Definition File Parameters](#landuse-definition-file-parameters)
-6. [Canopy Strata Definition File Parameters](#canopy-strata-definition-file-parameters)
+6. [Canopy Strata Definition File Parameters](#canopy-strata-definition-file-parameters)    
+7. [Fire Definition File Parameters](#fire-definition-file-parameters)
 
 
 As of RHESSys version 5.16, all parameter values included in a definition file will be read in and set by the precise parameter name labeling the value (as defined within RHESSys code), rather than by an expected order. In versions of the code prior to 5.16, RHESSys expects all definition file parameter values to be listed in the definition files, and they must be in a specific order, i.e. in soil def files, the value listed on the first line would correspond to the parameter _patch_default_ID_, the value listed on the second line would correspond to the parameter _theta_psi_curve_, etc…, regardless of the accuracy of the parameter name that labels that value. 
@@ -293,16 +294,17 @@ fire_in_buffer|||
 n_rows|||    
 n_cols|||    
 spread_calc_type|||    
-mean_log_wind|||    
-sd_log_wind|||    
-mean1_rvm|||    
+mean_log_wind|mean of the log of windspeeds|m/s|    
+sd_log_wind|standard deviation of the log of windspeeds||    
+mean1_rvm|this and the next four rows involve estimating empirical bimodal circular distributions for wind direction||    
 mean2_rvm|||    
 kappa1_rvm|||    
 kappa2_rvm|||    
 p_rvm|||    
 ign_def_mod|||    
-mean_ign|||    
-ran_seed|||    
-calc_fire_effects|||    
+mean_ign|mean number of ignitions tested per month||    
+ran_seed|0 for true random seed, > 0 integer for fixed random seed--meaning deterministic and repeatable outputs||    
+calc_fire_effects|0=no fire effects, 1=calculate fire effects. If set to 0 - fires spread, but do not change RHESSys variables||    
 include_wui|||    
 
+[Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)   
