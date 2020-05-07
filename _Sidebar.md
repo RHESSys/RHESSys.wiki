@@ -58,7 +58,7 @@
 
 
 ## **Non Standard Functionality**
-* [WMFire: Running RHESSys with Fire Spread & Fire Effects](https://github.com/RHESSys/RHESSys/wiki/WMFire)
+* [WMFire: Running RHESSys with Fire Spread & Fire Effects](https://github.com/RHESSys/RHESSys/wiki/WMFire:-Running-RHESSys-with-Fire-Spread-&-Fire-Effects)
 * [[Adding (aspatial) variance to soil moisture or saturation deficit]]
 * [[Surface Flowtable Routing]]
 * [[In Stream Routing]]
