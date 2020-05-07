@@ -4,7 +4,7 @@
 ### Compiling RHESSys-WMFire    
 1. If it does not already exist - add a directory named _**lib**_ to your RHESSys code files. It should be added at the same level as _**rhessys**_ and _**util**_.    
 (i.e. if you [cloned the RHESSys code files](https://github.com/RHESSys/RHESSys/wiki/How-to-get-RHESSys#clone-via-github-client) and generated the rhessys_git directory - then the RHESSys code files are within the rhessys_git directory. Navigate to rhessys_git and create the new subdirectory _**lib**_ within rhessys_git.)    
-2. See instructions for creating the WMFire library (libwmfire.dylib or libwmfire.so) [here](https://github.com/RHESSys/RHESSys/blob/develop/util/FIRE/readme_boost_install_directions.txt)
+2. See instructions for generating the WMFire library (libwmfire.dylib or libwmfire.so) [here](https://github.com/RHESSys/RHESSys/blob/develop/util/FIRE/readme_boost_install_directions.txt)
 3. Once **libwmfire.dylib** is created, copy it to the **lib** directory described above.    
 4. Also copy libwmfire.dylib to the directory where you call the rhessys command line (if following our standard directory structure, copy it to the scripts directory).        
 5. When you compile RHESSys-WMfire with the _make wmfire='T'_ command, the resulting executable will be given the same name as if it was compiled without wmfire. You make want to rename the rhessys executable compiled with wmfire to distinguish it from versions compiled without fire, i.e. rhessys7.1fire.    
