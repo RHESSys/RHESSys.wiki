@@ -307,7 +307,7 @@ _ran_seed_|0 for true random seed, > 0 integer for fixed random seed--meaning de
 _calc_fire_effects_|**0=not coupled with fire effects, 1=calculate fire effects (should be standard)**. If set to 0 - fires spread, but do not change RHESSys variables||1    
 include_wui|0 in general-not currently functional, in development for special cases as a flag to read in another grid that defines WUI|| 0   
 fire_size_name|will append the fire output file (FireSizes.txt) with the integer specified in fire_size_name (this is for running parallel replicates)||1   
-wind_shift|||0   
+wind_shift|described in the EstimateWindDistrExample.R script||0   
 
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)   
