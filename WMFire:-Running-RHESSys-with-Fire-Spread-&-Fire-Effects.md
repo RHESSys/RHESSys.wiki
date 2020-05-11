@@ -73,7 +73,7 @@ before
 -whdr ../worldfiles/example.hdr -r ../flowtables/example.flow    
 -st 1990 10 1 1 -ed 2000 10 1 1 -pre ../out/example    
 -s 3.1 291.8 -sv 3.1 291.8 -svalt 1.3 0.79 -gw 0.18 0.29    
--b -g **-firespread 30 ../gis.spatial/pchdem30b1000.asc ../gis.spatial/dem30m.asc**    
+-b -g **-firespread 30 ../spatial/patch_map.asc ../spatial/dem_map.asc**    
 
 9. At this time, fire output is only available at an annual temporal level.    
 To generate Fire Effects model output:
