@@ -273,8 +273,7 @@ epc.zero_turnover_sprouts | suppress turnover of sprouting vegetation for the in
 
 Variable Name| Description|Units|Default Value    
 ----------------|----------------------------------|---------------|-------        
-ID|||1    
-veg_fuel_weighting|0 for now until future code update||0    
+fire_parm_ID|||1    
 ndays_average|||30    
 load_k1|||3.9    
 load_k2|||0.07    
