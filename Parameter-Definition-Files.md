@@ -289,11 +289,12 @@ windmax|||1
 _ignition_col_|-1 if random, or give the index for the ignition column if fixed ignition||    
 _ignition_row_|-1 if random, or give the index for the ignition row if fixed ignition||    
 ignition_tmin|||10    
+_fire_verbose_|||0
 _fire_write_|Internal WMFire output for debugging; should be 0 unless testing; 0=no detailed fire output, 1=fire size in pixels, 2=three grids burn/grid iteration, 3=all grids that rhessys fed in, for most detailed fire output--this is additional WMFire output, not RHESSys||0    
 fire_in_buffer|If set to 1 can go out of boundary; if set to 0 stays in boundary, restricted||0    
 _n_rows_|number of rows in the raster grid||    
 _n_cols_|number of columns in the raster grid||    
-spread_calc_type|this is for testing, leave default||9    
+spread_calc_type|this is for testing, leave default||1    
 _mean_log_wind_|mean of the log of windspeeds|m/s|    
 _sd_log_wind_|standard deviation of the log of windspeeds||    
 _mean1_rvm_|this and the next four rows involve estimating empirical bimodal circular distributions for wind direction||    
@@ -302,6 +303,8 @@ _kappa1_rvm_|||
 _kappa2_rvm_|||    
 _p_rvm_|||    
 ign_def_mod|||1    
+veg_k1|||0.8
+veg_k2|||10
 _mean_ign_|mean number of ignitions tested per month; should be scaled to use siz; will affect return intervals||    
 _ran_seed_|0 for true random seed, > 0 integer for fixed random seed--meaning deterministic and repeatable outputs; other than 0 means fixed - get the same sequence of fires occurring in same patches; use 0 for all||0    
 _calc_fire_effects_|**0=not coupled with fire effects, 1=calculate fire effects (should be standard)**. If set to 0 - fires spread, but do not change RHESSys variables||1    
