@@ -1,6 +1,6 @@
-Spatial Preprocessing    
-Worldfile    
-Flowtable    
-Climate    
-Definition Files        
-Temporal Event Control File    
+[Spatial Preprocessing](https://github.com/RHESSys/RHESSys/wiki/Spatial-Input-Requirements)    
+[Worldfile](https://github.com/RHESSys/RHESSys/wiki/Worldfile)        
+[Flowtable](https://github.com/RHESSys/RHESSys/wiki/Flowtable)        
+[Climate](https://github.com/RHESSys/RHESSys/wiki/Climate-Inputs)    
+[Definition Files](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)        
+[Temporal Event Control File](https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29)    
