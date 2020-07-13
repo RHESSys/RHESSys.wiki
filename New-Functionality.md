@@ -1,2 +1,9 @@
-Carbon Starvation/Mortality    
-Horizons    
+* **Carbon Starvation/Mortality**: Carbon starvation mortality is now always on by default ([Committed April 13, 2020](https://github.com/RHESSys/RHESSys/commit/b827dc5fa484f0cf6368404a6fd4c63286d89394#diff-53b3af065f117984e5b6ad3a68a11a7b)). Previously, carbon starvation mortality was only turned on with the command line option -vmort. Now, to run the model without carbon starvation morality (so it behaves as it did with the old code) add the command line option **-vmort_off**.    
+Changes: vegetation definition file    
+**epc.cpool_mort_fract** (_new parameter added_ - the threshold cpool/total biomass below which mortality occurs) default value set to 0.001 (so not triggering carbon starvation mortality until cpool/total_biomass < that that value). A higher value may result in more dieback early that that would reduce overall crashing.    
+**epc.storage_transfer_prop** (amount of net photosynthesis that has to be sent to cpool to maintain it) default value set to 0.7 (it was 1.0) - must now allocate to cpool by default.   
+When trees die will now be sensitive to these parameters.   
+    * **Notes**: This value may need to be lower - start by trying a really low epc.storage_transfer_prop - say 0.4 and make sure that works - this will probably result in a pretty slow growing tree - raising it a bit may reduce early overall crashing. If running with an overstory & understory canopy, you may need to keep reducing the value for epc.storage_transfer_prop until you get a relatively stable overstory - except during drought years where you would expect some dieback.   
+    * This change to carbon starvation mortality will likely require some re-spinning up - or in a spun up worldfile change cpool so that it has some carbon in it  (say 10% of total biomass) - if you don't do that your trees may die as soon as the model starts - if the original spun up worldfile didn't allocate enough carbon to cpool.   
+   
+* **Horizons**: check added in [construct_zone](https://github.com/RHESSys/RHESSys/commit/43b79fe2d5086df88dc82430f52722899755bc44#diff-53b3af065f117984e5b6ad3a68a11a7b) code - so that if horizon input values are negative they are interpreted internally by RHESSys as zero    
