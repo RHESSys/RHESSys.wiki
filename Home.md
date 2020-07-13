@@ -3,7 +3,7 @@ See contents on the right - if you don't see what you are looking for, expand th
 
 1. [What's New](https://github.com/RHESSys/RHESSys/wiki/New-Functionality)    
 2. [Download/Update/Contribute to RHESSys code](https://github.com/RHESSys/RHESSys/wiki/How-to-get-RHESSys)    
-3. [Preprocessing/Input Files](https://github.com/RHESSys/RHESSys/wiki/Preprocessing-Input-Files)    
+3. [Preprocessing and Input Files](https://github.com/RHESSys/RHESSys/wiki/Preprocessing-Input-Files)    
 4. [RHESSys Application](https://github.com/RHESSys/RHESSys/wiki/RHESSys-application)    
 5. [RHESSys Output - post processing](https://github.com/RHESSys/RHESSys/wiki/RHESSys-output)    
 
