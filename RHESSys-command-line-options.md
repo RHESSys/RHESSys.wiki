@@ -67,4 +67,4 @@ For Example
 -old||Read a worldfile from a previous version of RHESSys and set any new world state variables to defaults (in this case Ksat_vertical to 1.0), note any world_state output will be a ver5.4 compatible worldfile 
 -csv||Produce comma delimited output (this overrides previous use of output_csv_... in the tec file 
 -asciigrid||Read in gridded climate data. For information on these files, see Gridded Climate Data)
--vmort|value|Modifies mortality, should be followed by the percent of non structural carbohydrate below which mortality will occur
+-vmort_off||Turns carbon starvation mortality off
