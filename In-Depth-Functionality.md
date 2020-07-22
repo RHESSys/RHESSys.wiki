@@ -1,7 +1,5 @@
-WMFire: Running RHESSys with Fire Spread & Fire Effects    
-Adding (aspatial) variance to soil moisture or saturation deficit    
-Surface Flowtable Routing    
-In Stream Routing    
-Implementing Reservoir Operations    
-Implementing forest thinning / insect mortality    
-Surface Flowtable Routing    
+1. Fire    
+2. Configuration & Execution    
+3. Hydrology    
+4. Vegetation & Spin Up    
+5. Climate & Other Inputs    
