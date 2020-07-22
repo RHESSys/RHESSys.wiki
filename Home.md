@@ -2,10 +2,8 @@
 See contents on the right - if you don't see what you are looking for, expand the PAGES option above the table of contents for additional subjects    
 
 1. [What's New](https://github.com/RHESSys/RHESSys/wiki/New-Functionality)    
-2. [Download/Update/Contribute to RHESSys code](https://github.com/RHESSys/RHESSys/wiki/Download-Update-Contribute-to-RHESSys-code)    
-3. [Preprocessing and Input Files](https://github.com/RHESSys/RHESSys/wiki/Preprocessing-and-Input-Files)    
-4. [RHESSys Application](https://github.com/RHESSys/RHESSys/wiki/RHESSys-application)    
-5. [RHESSys Output - post processing](https://github.com/RHESSys/RHESSys/wiki/RHESSys-output)    
+2. [RHESSys Basics](https://github.com/RHESSys/RHESSys/wiki/RHESSys-Basics)
+3. [In Depth Functionality](https://github.com/RHESSys/RHESSys/wiki/In-Depth-Functionality)  
 
 
 
