@@ -23,8 +23,8 @@
 <details>
 <summary>In depth Functionality</summary>    
 <ul>    
-<li><a href="https://github.com/RHESSys/RHESSys/wiki/WMFire:-Running-RHESSys-with-Fire-Spread-&-Fire-Effects"> Fire</a><li>    
-<li><a href="https://github.com/RHESSys/RHESSys/wiki/Climate-Inputs"> Climate & other inputs</a><li>    
+<li><a href="https://github.com/RHESSys/RHESSys/wiki/WMFire:-Running-RHESSys-with-Fire-Spread-&-Fire-Effects"> Fire</a></li>    
+<li><a href="https://github.com/RHESSys/RHESSys/wiki/Climate-Inputs"> Climate & other inputs</a></li>    
 </details>
 
 
