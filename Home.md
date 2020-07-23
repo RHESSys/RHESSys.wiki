@@ -9,7 +9,7 @@
 <details>    
 <summary>What's New</summary>   
 <ul>
-<li><a href="https://github.com/RHESSys/RHESSys/wiki/New-Functionality"> Code/Process Changes</a></li>
+<li><a href="https://github.com/RHESSys/RHESSys/wiki/Code-Changes"> Code/Process Changes</a></li>
 <li><a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys6.0-new-functionality"> New Functionality</a></li>
 </details>
 
