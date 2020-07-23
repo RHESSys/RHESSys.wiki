@@ -11,7 +11,7 @@ See contents on the right - if you don't see what you are looking for, expand th
 <i>RHESSys Basics</i>
 <a </a>
 </summary>
-<p><a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-Basics"> Download Code</a></p>
+<p><a href="https://github.com/RHESSys/RHESSys/wiki/How-to-get-RHESSys"> Download Code</a></p>
 </details>
 
 ![](https://cloud.githubusercontent.com/assets/3721146/8095008/a37189b4-0f7f-11e5-9945-8fbe9af5524f.jpg)
