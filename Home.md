@@ -1,5 +1,5 @@
 ## Welcome to the RHESSys wiki!    
-See contents on the right - if you don't see what you are looking for, expand the PAGES option above the table of contents for additional subjects    
+ 
 
 1. [What's New](https://github.com/RHESSys/RHESSys/wiki/New-Functionality)    
 2. [RHESSys Basics](https://github.com/RHESSys/RHESSys/wiki/RHESSys-Basics)
