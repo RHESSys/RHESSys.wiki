@@ -12,6 +12,7 @@ See contents on the right - if you don't see what you are looking for, expand th
 <a </a>
 </summary>
 <p><a href="https://github.com/RHESSys/RHESSys/wiki/How-to-get-RHESSys"> Download Code</a>    
+
 <a href="https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs#2-local-installation-of-rhessys"> Install RHESSys and associated programs</a></p>    
 </details>.    
 
