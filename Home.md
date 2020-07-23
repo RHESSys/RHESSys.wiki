@@ -11,8 +11,11 @@ See contents on the right - if you don't see what you are looking for, expand th
 <i>RHESSys Basics</i>
 <a </a>
 </summary>
-<p><a href="https://github.com/RHESSys/RHESSys/wiki/How-to-get-RHESSys"> Download Code</a></p>
-</details>
+<p><a href="https://github.com/RHESSys/RHESSys/wiki/How-to-get-RHESSys"> Download Code</a></p>    
+<p><a href="https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs#2-local-installation-of-rhessys"> Install RHESSys and associated programs</a></p>    
+</details>.    
+
+
 
 ![](https://cloud.githubusercontent.com/assets/3721146/8095008/a37189b4-0f7f-11e5-9945-8fbe9af5524f.jpg)
 
