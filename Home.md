@@ -6,6 +6,16 @@ See contents on the right - if you don't see what you are looking for, expand th
 3. [In Depth Functionality](https://github.com/RHESSys/RHESSys/wiki/In-Depth-Functionality)  
 
 
+<details>
+<summary>
+<i>Like this? </i>
+<a href="http://www.ironspider.ca/format_text/fontstyles.htm">
+Useful Source</a>
+</summary>
+<p>It's because the details block is html5. If you want to modify it your best bet is using html5. </p>
+</details>
+
+
 
 ![](https://cloud.githubusercontent.com/assets/3721146/8095008/a37189b4-0f7f-11e5-9945-8fbe9af5524f.jpg)
 
