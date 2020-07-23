@@ -1,7 +1,7 @@
 <a name="top"></a>
 
 * [RHESSys Install on Mac OS X](#local-installation-of-rhessys)               
-* [R/Rstudio](r-statistical-program)
+* [R/Rstudio](#r-statistical-program)
 * [RHESSys Install on Linux](#linux)    
 
 Old Methods
