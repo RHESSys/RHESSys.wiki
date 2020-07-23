@@ -234,7 +234,7 @@ CC|	C Compiler to use|	gcc
 Old Methods:    
 In order to install certain RHESSys programs (g2w and CF), GRASS libraries and header files must first be installed, therefore, you must first install GRASS.    
 
-## 1. Installing GRASS GIS
+## Installing GRASS GIS
 Frameworks of various Unix image format and GIS libraries are the base requirements for GRASS on Mac OS X. GRASS requires that the frameworks packages be installed prior to installation of GRASS.    
     
 You can find the link to download the frameworks packages for Mac OS X at: https://grass.osgeo.org/download/software/mac-osx/    
