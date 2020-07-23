@@ -13,13 +13,19 @@
 <li><a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys6.0-new-functionality"> New Functionality</a></li>
 </details>
 
-
 <details>
 <summary>RHESSys Basics</summary>    
 <ul>
 <li><a href="https://github.com/RHESSys/RHESSys/wiki/How-to-get-RHESSys"> Download Code</a></li>
 <li><a href="https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs#2-local-installation-of-rhessys"> Install RHESSys and associated programs</a></li>    
 </details>    
+
+<details>
+<summary>In depth Functionality</summary>
+<ul>
+<li><a href="https://github.com/RHESSys/RHESSys/wiki/WMFire:-Running-RHESSys-with-Fire-Spread-&-Fire-Effects"> Fire</a><li>
+<li><a href="https://github.com/RHESSys/RHESSys/wiki/Climate-Inputs"> Climate & other inputs</a><li>
+</details>
 
 
 
