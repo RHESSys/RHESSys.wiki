@@ -6,14 +6,20 @@ See contents on the right - if you don't see what you are looking for, expand th
 3. [In Depth Functionality](https://github.com/RHESSys/RHESSys/wiki/In-Depth-Functionality)  
 
 
+<details>    
+<summary>What's New</summary>   
+<ul>
+<li><a href="https://github.com/RHESSys/RHESSys/wiki/New-Functionality"> Code/Process Changes</a></li>
+<li><a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys6.0-new-functionality"> New Functionality</a></li>
+</details>
+
+
 <details>
-<summary>
-<i>RHESSys Basics</i>
-<a </a>
-</summary>
-    <p><a href="https://github.com/RHESSys/RHESSys/wiki/How-to-get-RHESSys"> Download Code</a>
-    <p><a href="https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs#2-local-installation-of-rhessys"> Install RHESSys and associated programs</a>    
-</details>.    
+<summary>RHESSys Basics</summary>    
+<ul>
+<li><a href="https://github.com/RHESSys/RHESSys/wiki/How-to-get-RHESSys"> Download Code</a></li>
+<li><a href="https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs#2-local-installation-of-rhessys"> Install RHESSys and associated programs</a></li>    
+</details>    
 
 
 
