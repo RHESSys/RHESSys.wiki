@@ -14,7 +14,8 @@ At this time we do not provide support for PC users. PC users - recommend instal
 
 [Back to the top](#top)
 
-##Local Installation of RHESSys
+##Local Installation of RHESSys    
+
 These are instructions for installing RHESSys programs **locally** on a machine (recommended). (If you wish to install globally - not recommended [i.e. executables to reside in /usr/local/bin directory], you will need to do so as root.)    
 For local installation, I recommend creating a directory where you will store the executable files (i.e. you may want to make a RHESSys directory on the hard drive). For example, create a RHESSys directory on the hard drive and create a subdirectory within this RHESSys directory called _bin_. You may also want to put the file(s) downloaded from Github within this RHESSys directory as well.   
 
