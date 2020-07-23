@@ -8,12 +8,12 @@ See contents on the right - if you don't see what you are looking for, expand th
 
 <details>
 <summary>
-<i>RHESSys Basics</i>
-<p><a href="https://github.com/RHESSys/RHESSys/wiki/New-Functionality">
-Download Code</a></p>
+<i>Like this? </i>
+<a href="http://www.ironspider.ca/format_text/fontstyles.htm">
+Useful Source</a>
+</summary>
+<p>Download Code</p>
 </details>
-
-
 
 ![](https://cloud.githubusercontent.com/assets/3721146/8095008/a37189b4-0f7f-11e5-9945-8fbe9af5524f.jpg)
 
