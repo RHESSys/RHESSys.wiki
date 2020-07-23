@@ -8,8 +8,8 @@ See contents on the right - if you don't see what you are looking for, expand th
 
 <details>
 <summary>
-<i>Like this? </i>
-<a href="http://www.ironspider.ca/format_text/fontstyles.htm">
+<i>What's new</i>
+<a href="https://github.com/RHESSys/RHESSys/wiki/New-Functionality">
 Useful Source</a>
 </summary>
 <p>It's because the details block is html5. If you want to modify it your best bet is using html5. </p>
