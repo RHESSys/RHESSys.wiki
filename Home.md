@@ -8,9 +8,8 @@ See contents on the right - if you don't see what you are looking for, expand th
 
 <details>
 <summary>
-<i>Like this? </i>
-<a href="http://www.ironspider.ca/format_text/fontstyles.htm">
-Useful Source</a>
+<i>RHESSys Basics</i>
+<a </a>
 </summary>
 <p>Download Code</p>
 </details>
