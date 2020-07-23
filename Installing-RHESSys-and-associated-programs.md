@@ -1,7 +1,7 @@
 <a name="top"></a>
 
 * [RHESSys Install on Mac OS X](#local-installation-of-rhessys)               
-* [R](#3-r-statistical-program)
+* [R](r-statistical-program)
 * [Installation - Linux](#linux)    
 
 Old Methods
@@ -17,39 +17,53 @@ At this time we do not provide support for PC users. PC users - recommend instal
 ## Local Installation of RHESSys    
 
 These are instructions for installing RHESSys programs **locally** on a machine (recommended). (If you wish to install globally - not recommended [i.e. executables to reside in /usr/local/bin directory], you will need to do so as root.)    
-For local installation, I recommend creating a directory where you will store the executable files (i.e. you may want to make a RHESSys directory on the hard drive). For example, create a RHESSys directory on the hard drive and create a subdirectory within this RHESSys directory called _bin_. You may also want to put the file(s) downloaded from Github within this RHESSys directory as well.   
+For local installation, I recommend creating a directory where you will store the executable files (i.e. you may want to make a RHESSys directory on the hard drive). For example, create a RHESSys directory on the hard drive and create a subdirectory within this RHESSys directory called _bin_. You may also want to put the file(s) downloaded from Github within this RHESSys directory as well. For example:   
+
+    /RHESSys    
+    /RHESSys/bin    
+    /RHESSys/rhessys_git (directory rhessys_git created when code is downloaded)   
+
 
 * Download the RHESSys code from the GitHub website, either by downloading the zip file or cloning the code.  
-The directory will contain the following directories: rhessys (latest version of RHESSys), g2w (the files for Grass2World), cf (Create Flowpaths) and util (which contains files for special GRASS interface programs, and FIRE spread model programs).    
+The directory will contain the following directories:    
+**_Master Branch_**    
+rhessys (latest version of stable code)     
+util (contains files for the FIRE spread model, special GRASS interface programs, and additional operational tools)    
+g2w (files for Grass2World - the old method of generating a worldfile)    
+cf (files for Create Flowpaths - the old method of generating a flowtable)    
+**_Develop Branch_**    
+rhessys (latest version of code in development).    
+FIRE (files for FIRE spread model).    
+util (special GRASS interface programs, and additional operational tools)
+    
 
-* In a terminal window, navigate to the directory where you downloaded the code from GitHub.    
-Go into each of the subdirectories (i.e. go into the rhessys subdirectory) to compile the programs individually (use the **makefile** within the rhessys subdirectory to compile the RHESSys executable).        
-(Only use the makefile at the main directory level if you are doing a global installation as root - not recommended).    
-Go into each subdirectory (i.e. rhessys, g2w, cf) and type _make_ at the terminal window command prompt (command to change directories = cd):    
-
+* In a terminal window, navigate to the directory where you downloaded the code from GitHub (i.e. rhessys_git).    
+Within the subdirectory _rhessys_, use the **makefile** to compile the RHESSys executable.           
+$> cd rhessys_git    
 $> cd rhessys    
 $> make    
 This will create an executable called rhessysX.XX     
 
-* For organizational purposes, I suggest that you create a new directory to store the executables. I suggest creating a new directory called _bin_ within the RHESSys directory, i.e. /RHESSys/bin. Move the executables from each of the subdirectories into this new ‘bin’ directory (rhessys5.18, g2w, rat, cf10.0b3). However you choose to organize the files, **make sure that the executables g2w and rat are in the same directory**, side by side.    
+* For organizational purposes, we suggest that you create a new directory to store any executables. We suggest creating a new directory called _bin_ within a main RHESSys directory, i.e. /RHESSys/bin. Move any compiled executables into this new ‘bin’ directory.     
+(Required for older method - this would include the rhessysX.XX, g2w, rat, and cf10.0b3 executables. For users still operating with these older methods, however you choose to organize the files, **make sure that the executables g2w and rat are in the same directory**, side by side.)    
 
-* As this is a ‘local’ install, each user needs to set some environmental variables that are read and executed when the bash shell (terminal window) is invoked.    
-Create or edit an existing text file called **.bash_profile** so that it includes instructions on where the system can find these new executables (rhessys5.18, g2w/rat, cf10.0b3) when you call/try to run them.    
-* Create a **.bash_profile** (that is actually dot bash_profile) text file in your user home directory (i.e. /users/your_user_name).    
-* In this file, include a pointer to the directory containing the executables by including the **full path** to the directory. For example, if you have organized per my suggestion and put the executables (rhessys5.18, g2w/rat, cf10.0b3) in a directory such as /RHESSys/bin, then include the following lines in the **.bash_profile**:    
+* With this type of ‘local’ install, each user may want to set some environmental variables that are read and executed when the bash shell (terminal window) is invoked.    
+To do this - create or edit an existing text file within the users home directory called **.bash_profile** so that it includes instructions on where the system can find the rhessys executable when it is called/when rhessys is attempted to be run. (If you choose not to set this up - then you will need to include the full path to the rhessys executable location on the rhessys command line).       
+* Create a **.bash_profile** (that is actually _dot bash_profile_) text file in your user home directory (i.e. /users/your_user_name/.bash_profile).    
+* In this file, include a pointer to the directory containing the rhessys executable by including the **full path** to the directory. For example, if you have organized per these suggestions and put the executable in a directory such as /RHESSys/bin, then include the following lines in the **.bash_profile**:    
 
 export PATH=.:$RHESSYSENV/bin:$PATH:**/RHESSys/bin**    
 export RHESSYS_BIN=**/RHESSys/bin**    
 
 once you have created/edited the .bash_profile text file, execute it with the source command:        
 $> source .bash_profile    
-(To test it -  at the terminal window command prompt, type the RHESSys executable name (i.e. rhessys5.18.r2). If you get the following error:        
+(To test it -  at the terminal window command prompt, type the RHESSys executable name (i.e. rhessysX.XX). If you get the following error:        
 FATAL ERROR: Cannot open world file    
 then the program is successfully being called by the commands included in the .bash_profile text file, but it will error as no input information (worldfile) has been provided.)
 
 [Back to the top](#top)
 
-## 3. R Statistical Program
+## R Statistical Program
 R is a free software environment for statistical computing and graphics. It compiles and runs on a wide variety of UNIX platforms, Windows and Mac OS X. You can download R at    
 http://www.r-project.org/    
 Choose the preferred CRAN mirror, download and install.    
@@ -57,11 +71,6 @@ You will also want to install Rstudio - an integrated development environment fo
 
 You will need to add the R package **_chron_** that handles dates and times. To add this package, start R (or RStudio), under the menu item Packages & Data - open package installer, click get list - select a CRAN mirror, search for _chron_, when it comes up in the list, highlight _chron_ and click **install selected**. To load the library into the current R workspace, at the R window prompt, type:    
 R> library(chron)    
-
-It is useful to create an initialization file that will automatically load any frequently used R packages each time you start a new R session (RHESSys R package coming soon!). Create a **.Rprofile** (that is dot Rprofile) text file in your user home directory (i.e. /users/your_user_name), and include the command to load a package:    
-load(chron)    
-
-Each time you start R, it will then automatically load the _chron_ package. Later, once the RHESSys package is ready, you can include the command to automatically load it as well.
 
 [Back to the top](#top)
 
@@ -247,3 +256,9 @@ Go into each of the following subdirectories and type make at the terminal windo
 g2w/grass2world (creates the executable g2w)    
 g2w/AverageTables_Unix (creates the executable rat)    
 cf (creates the executable cfXX.XXX, i.e. cf10.0b3)  
+
+## R/Rstudio Notes    
+It is useful to create an initialization file that will automatically load any frequently used R packages each time you start a new R session (RHESSys R package coming soon!). Create a **.Rprofile** (that is dot Rprofile) text file in your user home directory (i.e. /users/your_user_name), and include the command to load a package:    
+load(chron)    
+
+Each time you start R, it will then automatically load the _chron_ package. Later, once the RHESSys package is ready, you can include the command to automatically load it as well.
