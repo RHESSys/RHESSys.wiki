@@ -1,11 +1,11 @@
 <a name="top"></a>
 
 * [RHESSys Install on Mac OS X](#local-installation-of-rhessys)               
-* [R](r-statistical-program)
-* [Installation - Linux](#linux)    
+* [R/Rstudio](r-statistical-program)
+* [RHESSys Install on Linux](#linux)    
 
 Old Methods
-* [GRASS](#1-installing-grass-gis)
+* [GRASS](#installing-grass-gis)
 
 Below are instructions for installing RHESSys and R/Rstudio on Mac OS X.    
 (There may be differences on Linux or between different versions of Linux. Hopefully the procedures will be the same/similar, or users of other platforms can find the necessary installation information to aid them.    
