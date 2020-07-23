@@ -1,7 +1,7 @@
 ## Welcome to the RHESSys wiki!    
  
 
-1. [What's New](https://github.com/RHESSys/RHESSys/wiki/Code-Changes)    
+1. [What's New](https://github.com/RHESSys/RHESSys/wiki/What's-New)    
 2. [RHESSys Basics](https://github.com/RHESSys/RHESSys/wiki/RHESSys-Basics)
 3. [In Depth Functionality](https://github.com/RHESSys/RHESSys/wiki/In-Depth-Functionality)  
 
