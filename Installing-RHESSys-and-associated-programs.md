@@ -29,12 +29,7 @@ Go into each subdirectory (i.e. rhessys, g2w, cf) and type _make_ at the termina
 
 $> cd rhessys    
 $> make    
-This will create an executable called rhessysX.XX   
-
-Go into each of the following subdirectories and type make at the terminal window command prompt:    
-g2w/grass2world (creates the executable g2w)    
-g2w/AverageTables_Unix (creates the executable rat)    
-cf (creates the executable cfXX.XXX, i.e. cf10.0b3)    
+This will create an executable called rhessysX.XX     
 
 * For organizational purposes, I suggest that you create a new directory to store the executables. I suggest creating a new directory called _bin_ within the RHESSys directory, i.e. /RHESSys/bin. Move the executables from each of the subdirectories into this new ‘bin’ directory (rhessys5.18, g2w, rat, cf10.0b3). However you choose to organize the files, **make sure that the executables g2w and rat are in the same directory**, side by side.    
 
@@ -245,4 +240,10 @@ If you are running GRASS from the applications folder (default), your GISBASE wi
 $> export GISBASE=/Applications/GRASS-6.4.app/Contents/MacOS
 
 (Recommend including the above command in your .bash_profile file in your users directory)    
-If you are working on a platform other than Mac OS X, then point the GISBASE to wherever the GRASS libraries and headers are located.
+If you are working on a platform other than Mac OS X, then point the GISBASE to wherever the GRASS libraries and headers are located.    
+
+To install the RHESSys/GRASS interface programs:    
+Go into each of the following subdirectories and type make at the terminal window command prompt:    
+g2w/grass2world (creates the executable g2w)    
+g2w/AverageTables_Unix (creates the executable rat)    
+cf (creates the executable cfXX.XXX, i.e. cf10.0b3)  
