@@ -8,29 +8,10 @@
 
 # Mac OS X
 
-Below are instructions for installing the GRASS 6.4 binary, RHESSys, and R on Mac OS X.    
+Below are instructions for installing RHESSys and R/Rstudio on Mac OS X.    
 (There may be differences on Linux or between different versions of Linux. Hopefully the procedures will be the same/similar, or users of other platforms can find the necessary installation information to aid them.    
-At this time we do not provide support for PC users, as not all RHESSys/GRASS interface programs are PC compatible.    
-PC users - recommend installing a virtual machine with a Linux operating system on it, i.e. Virtual Box with Ubuntu operating system).    
+At this time we do not provide support for PC users. PC users - recommend installing a virtual machine with a Linux operating system on it, i.e. Virtual Box with Ubuntu operating system).    
     
-In order to install certain RHESSys programs (g2w and CF), GRASS libraries and header files must first be installed, therefore, you must first install GRASS.    
-
-## 1. Installing GRASS GIS
-Frameworks of various Unix image format and GIS libraries are the base requirements for GRASS on Mac OS X. GRASS requires that the frameworks packages be installed prior to installation of GRASS.    
-    
-You can find the link to download the frameworks packages for Mac OS X at: https://grass.osgeo.org/download/software/mac-osx/    
-After installing the frameworks packages, install the GRASS 6.4 binary. You can find the link to download GRASS at:  https://grass.osgeo.org/download/software/mac-osx/    
-You can download GRASS for other platforms at: http://grass.fbk.eu/download/software.php (unknown if these downloads include the frameworks packages.) You may want to look here for additional assistance: http://grass.fbk.eu/grass64/source/REQUIREMENTS.html
-
-### _Locating GRASS GISBASE_
-OS X    
-Some RHESSys programs will look for certain GRASS libraries and headers. You must set some environmental variables by pointing the GISBASE to where the libraries and headers are installed. On Mac OS X this should be /Applications/GRASS-6.4.app/Contents/MacOS (assuming you downloaded GRASS version 6.4; if you download a different version, then edit the command for the version you installed).    
-If you are running GRASS from the applications folder (default), your GISBASE will be /Applications/<GRASS application name>/Contents/MacOS. For example, if your GRASS application is named GRASS-6.4, you would type the command (Open a terminal window, and at the terminal window command prompt, type) :
-
-$> export GISBASE=/Applications/GRASS-6.4.app/Contents/MacOS
-
-(Recommend including the above command in your .bash_profile file in your users directory)    
-If you are working on a platform other than Mac OS X, then point the GISBASE to wherever the GRASS libraries and headers are located.
 
 [Back to the top](#top)
 
@@ -244,3 +225,24 @@ PGM|	 Name of the grass2world executable|	 g2w
 GISBASE|	Base GRASS install|	none, this variable must be set
 CC|	C Compiler to use|	gcc    
 [Back to the top](#top)
+
+
+Old Methods:    
+In order to install certain RHESSys programs (g2w and CF), GRASS libraries and header files must first be installed, therefore, you must first install GRASS.    
+
+## 1. Installing GRASS GIS
+Frameworks of various Unix image format and GIS libraries are the base requirements for GRASS on Mac OS X. GRASS requires that the frameworks packages be installed prior to installation of GRASS.    
+    
+You can find the link to download the frameworks packages for Mac OS X at: https://grass.osgeo.org/download/software/mac-osx/    
+After installing the frameworks packages, install the GRASS 6.4 binary. You can find the link to download GRASS at:  https://grass.osgeo.org/download/software/mac-osx/    
+You can download GRASS for other platforms at: http://grass.fbk.eu/download/software.php (unknown if these downloads include the frameworks packages.) You may want to look here for additional assistance: http://grass.fbk.eu/grass64/source/REQUIREMENTS.html
+
+### _Locating GRASS GISBASE_
+OS X    
+Some RHESSys programs will look for certain GRASS libraries and headers. You must set some environmental variables by pointing the GISBASE to where the libraries and headers are installed. On Mac OS X this should be /Applications/GRASS-6.4.app/Contents/MacOS (assuming you downloaded GRASS version 6.4; if you download a different version, then edit the command for the version you installed).    
+If you are running GRASS from the applications folder (default), your GISBASE will be /Applications/<GRASS application name>/Contents/MacOS. For example, if your GRASS application is named GRASS-6.4, you would type the command (Open a terminal window, and at the terminal window command prompt, type) :
+
+$> export GISBASE=/Applications/GRASS-6.4.app/Contents/MacOS
+
+(Recommend including the above command in your .bash_profile file in your users directory)    
+If you are working on a platform other than Mac OS X, then point the GISBASE to wherever the GRASS libraries and headers are located.
