@@ -22,8 +22,20 @@
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29"> Temporal Event Control (TEC) file</a>    
 </details>    
    
+<details>
+<summary>RHESSys Application</summary>
 
-[RHESSys Application](https://github.com/RHESSys/RHESSys/wiki/RHESSys-application)    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-command-line-options"> Command line options</a>    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-command-line-options"> Basic run</a>    
++ <a href="https://github.com/RHESSys/RHESSysIOinR"> RHESSysIOinR (run RHESSys in R & process output)</a>    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Spinning-up-and-Calibrating-RHESSys#model-spin-up"> Model Spin-up</a>    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Spinning-up-and-Calibrating-RHESSys#model-calibration"> Calibration</a>    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Redefining-the-worldfile"> Redefining the worldfile</a>    
+</details>    
+
+ 
+
+   
 
 [RHESSys Output - post processing](https://github.com/RHESSys/RHESSys/wiki/RHESSys-output)   
 
