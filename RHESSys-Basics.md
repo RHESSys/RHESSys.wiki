@@ -45,8 +45,13 @@
     + <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-output/_edit#spatialtemporal-output-options"> Output options</a>    
 </details>
  
+<details>
+<summary>For Code Developers</summary>   
+</details>    
 
-For Code Developers    
+<details>
+<summary>Data & Project Archiving</summary>
 
-[Data & Project Archiving](https://github.com/RHESSys/RHESSys/wiki/Archiving-Project-Data-and-Information)    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Archiving-Project-Data-and-Information"> Archive RHESSys project files</a>   
+ 
     
