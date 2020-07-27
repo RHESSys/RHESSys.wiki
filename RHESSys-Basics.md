@@ -43,7 +43,7 @@
 + <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#output-file-maintenance"> Output File Maintenance</a>    
 + <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#output-design"> Output Design</a>    
 + <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#output-variables"> Output Variables</a>    
-    + <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-output/_edit#spatialtemporal-output-options"> Output options</a>    
+    + <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#spatialtemporal-output-options"> Output options</a>    
 </details>
  
 <details>
