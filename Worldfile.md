@@ -11,7 +11,7 @@ The worldfile that is necessary as an input file to run RHESSys has traditionall
 6. [Template/Worldfile functions](#functions-available-for-use-in-worldfile-creation)    
  
 ## RHESSys Preprocessing in R    
-Create a worldfile and flowtable with the new [RHESSys Preprocessing R](https://github.com/RHESSys/RHESSysIOinR) program.        
+Create a worldfile and flowtable with the new [RHESSys Preprocessing R](https://github.com/RHESSys/RHESSysPreprocessing) program.        
 These instructions are meant to be used with [RStudio](https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs#3-r-statistical-program) (you must first have R installed to run Rstudio).
 
 **_Compatibility_**    
@@ -41,7 +41,7 @@ Of note are:
 Installation/loading of this package can be done a few ways:    
     
 Method 1: Install package (easiest & recommended)    
-* Open **RHESSysPreprocessing.Rproj** - obtain program from the [RHESSysPreprocessing repository](https://github.com/RHESSys/RHESSysIOinR).   
+* Open **RHESSysPreprocessing.Rproj** - obtain program from the [RHESSysPreprocessing repository](https://github.com/RHESSys/RHESSysPreprocessing).   
   click on RHESSysPreprocessing.Rproj, which will open it in RStudio)   
 **NOTE**: if you cloned the code, whichever branch you currently have checked out will be the branch you install. Check which branch you are on with 'git branch'. When you then open **RHESSysPredprocessing.Rproj**, it will be the version from the branch you currently have checked out, i.e. master or develop.   
 _Caution_: there may be incompatibility issues between a flowtable created from the master version of RHESSysPreprocessing and the develop version of RHESSys code, i.e. if you create the flowtable from the RHESSysPreprocessing master version, it may not be compatible with running simulations with the develop version of RHESSys.     
