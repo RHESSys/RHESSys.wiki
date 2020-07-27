@@ -11,7 +11,7 @@ The worldfile that is necessary as an input file to run RHESSys has traditionall
 6. [Template/Worldfile functions](#functions-available-for-use-in-worldfile-creation)    
  
 ## RHESSys Preprocessing in R    
-Create a worldfile and flowtable with the new RHESSys Preprocessing R program.        
+Create a worldfile and flowtable with the new [RHESSys Preprocessing R](https://github.com/RHESSys/RHESSysIOinR) program.        
 These instructions are meant to be used with [RStudio](https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs#3-r-statistical-program) (you must first have R installed to run Rstudio).
 
 **_Compatibility_**    
