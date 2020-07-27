@@ -33,11 +33,18 @@
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Redefining-the-worldfile"> Redefining the worldfile</a>    
 </details>    
 
+<details>
+<summary>RHESSys Output - post processing</summary>
+
++ <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#generating-rhessys-output"> Generating output</a>    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/looking-at-rhessys-output"> Looking at output</a>    
+    + <a href="https://github.com/RHESSys/RHESSysIOinR"> RHESSysIOinR package</a>    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#output-file-maintenance"> Output File Maintenance</a>    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#output-design"> Output Design</a>    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#output-variables"> Output Variables</a>    
+    + <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-output/_edit#spatialtemporal-output-options"> Output options</a>    
+</details>
  
-
-   
-
-[RHESSys Output - post processing](https://github.com/RHESSys/RHESSys/wiki/RHESSys-output)   
 
 For Code Developers    
 
