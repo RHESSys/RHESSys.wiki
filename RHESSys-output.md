@@ -4,7 +4,9 @@
 2. [R tools to look at RHESSys output](looking-at-rhessys-output)    
 2. [Output File Maintenance](#output-file-maintenance)    
 3. [Output Design](#output-design)    
-4. [Output Variables](#output-variables)
+4. [Output Variables](#output-variables)    
+
+#### Spatial/Temporal Output Options        
 * [Basin Hourly Output](#basin-hourly-output)    
 * [Basin Hourly Growth Output](#basin-hourly-growth-output)    
 * [Basin Daily Output](#basin-daily-output)    
