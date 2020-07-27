@@ -9,9 +9,19 @@
     + <a href="https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs#linux"> Linux</a>    
     + <a href="https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs#r-statistical-program"> R/Rstudio</a>    
 + <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-Git-Repository"> RHESSys Git Repository</a>    
-</details>
+</details>    
 
-[Preprocessing and Input Files](https://github.com/RHESSys/RHESSys/wiki/Preprocessing-and-Input-Files)    
+<details>
+<summary>Preprocessing and input files</summary>
+
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Spatial-Input-Requirements"> Spatial Input Requirements</a>    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Worldfile"> Worldfile</a>    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Flowtable"> Flowtable</a>    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Climate-Inputs"> Climate</a>    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files"> Definition (Default) Files</a>    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29"> Temporal Event Control (TEC) file</a>    
+</details>    
+   
 
 [RHESSys Application](https://github.com/RHESSys/RHESSys/wiki/RHESSys-application)    
 
