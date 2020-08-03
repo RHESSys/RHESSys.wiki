@@ -8,3 +8,10 @@
 + <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-Git-Repository#6-think-local-act-remote-pushing-your-changes-to-github"> Contribute changes to RHESSys code on GitHub</a>
 + <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-Git-Repository#7-youve-got-a-pull-on-me-updating-your-repository-to-reflect-changes-to-the-remote-github-repository"> Update your local repository</a>
 </details>
+
+<details>
+<summary>New Development</summary>
+
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Guidance-for-RHESSys-Contributers"> Guidance for RHESSys Contributers</a>
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Developer-Design-Form"> Developer Design Form</a>
+</details>
