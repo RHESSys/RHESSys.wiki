@@ -155,6 +155,7 @@ This pushes the changes made to your local develop branch into the branch named 
 ## 7. You've got a pull on me: Updating your repository to reflect changes to the remote GitHub repository
 
 Stay current - update RHESSys code changes on your local machine to reflect changes made to the code on the RHESSys GitHub repository.     
+Make sure you are currently on the local branch you want to update on your machine (you can check which branch you are currently on with _git branch_. If needed, change what branch you are on with _git checkout_). Then use _git pull_ to download recent changes made to that branch.
 
 If you are collaborating with one or more other developers on a particular feature branch, from time to time it is necessary to update your local repository with changes from the remote repository hosted on GitHub; do this with the "pull" command:
 	
