@@ -10,7 +10,7 @@
 </details>
 
 <details>
-<summary>New Development</summary>
+<summary>Contributing to RHESSys Code</summary>
 
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Guidance-for-RHESSys-Contributers"> Guidance for RHESSys Contributers</a>
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Developer-Design-Form"> Developer Design Form</a>
