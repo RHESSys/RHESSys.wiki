@@ -4,11 +4,13 @@
 + <a href="https://github.com/RHESSys/RHESSys/wiki/How-to-get-RHESSys"> Download Code</a>    
     + <a href="https://github.com/RHESSys/RHESSys/wiki/How-to-get-RHESSys#zip-file"> Zip File</a>    
     + <a href="https://github.com/RHESSys/RHESSys/wiki/How-to-get-RHESSys#clone-via-github-client"> Clone via GitHub client</a>    
+    + <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-Git-Repository#2-check-it-out-changing-to-the-develop-branch"> Navigating between active branches/versions</a>
+    + <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-Git-Repository#7-youve-got-a-pull-on-me-updating-your-repository-to-reflect-changes-to-the-remote-github-repository"> Updating your local code</a>
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs#2-local-installation-of-rhessys"> Installing RHESSys & associated programs</a>    
     + <a href="https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs#local-installation-of-rhessys"> Mac OS X</a>    
     + <a href="https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs#linux"> Linux</a>    
     + <a href="https://github.com/RHESSys/RHESSys/wiki/Installing-RHESSys-and-associated-programs#r-statistical-program"> R/Rstudio</a>    
-+ <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-Git-Repository"> RHESSys Git Repository</a>    
+   
 </details>    
 
 <details>
