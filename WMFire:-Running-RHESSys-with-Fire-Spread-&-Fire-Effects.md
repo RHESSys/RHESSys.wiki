@@ -9,6 +9,15 @@
 4. Also, in order to run RHESSys-WMFire, copy libwmfire.dylib to the directory where you call the rhessys command line (if following our standard directory structure, copy it to the scripts directory. The libwmfire.dylib library must reside in the directory where you call the RHESSys command line when running with fire spread).        
 5. When you compile RHESSys-WMfire with the _make wmfire='T'_ command, the resulting RHESSys executable will be given the same name as if it was compiled without WMFire (i.e. rhessys7.1.1). You may want to rename the rhessys executable compiled with WMFire to distinguish it from versions compiled without fire, i.e. rhessys7.1.1fire.    
 
+```diff
+- NOTE: On Linux - if you try to compile and get an error that random.hpp cannot be found,    
+- then add this as a new line under the <warnings-as-errors>off line in the jamfile.jam file:
+
+- <include>/glade/u/apps/ch/opt/boost/1.74.0/include
+
+- After the <include> is a global path to the boost libraries on the local machine and should be edited for your machine.    
+```
+
 ### Running RHESSys-WMFire    
 
 1. Export the patch and DEM maps used in the worldfile you will be running with WMFire as **ascii** files. Null values MUST be exported as -9999. (i.e. if exporting from GRASS gis: r.out.ascii input=dem output=dem.asc dp=0 null=-9999)    
