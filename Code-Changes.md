@@ -1,9 +1,16 @@
-* Changes made to Nitrogen cycling.    
-* New parameter added to soil def file: nitrif_parm_smax.    
+* Changes made to Nitrogen cycling   
+New parameter added to soil def file: nitrif_parm_smax    
+parameter added for peak root_zone.S for nitrification - this was hard coded - now soil default nitrif_parm_smax set to previous value, and put retransn into npool 
 
+* **Changes effecting vegetation growth**:    
+a) Changes made to the _combined_ allocation strategy to not deplete leaf allocation when stressed    
+b) made root depth density dependent on stem density (as with height)    
+c) changed annual allocation to use storage based on the need to maintain leaf growth NOT leaf biomass    
+d) drought stress mortality removes stem density     
+**Default values changed for**:    
+epc.root_distrib_parm - to account for the use of stem_density in the equation - value is now 18 which is higher to adjust for stem density and return to approximate value from Arora and Boer paper    
 
-
-* **Carbon Starvation/Mortality**: Carbon starvation mortality is now always on by default ([Committed April 13, 2020](https://github.com/RHESSys/RHESSys/commit/b827dc5fa484f0cf6368404a6fd4c63286d89394#diff-53b3af065f117984e5b6ad3a68a11a7b)). Previously, carbon starvation mortality was only turned on with the command line option -vmort. Now, to run the model without carbon starvation morality (so it behaves as it did with the old code) add the command line option **-vmort_off**.    
+* **Vegetation Carbon Starvation/Mortality**: Carbon starvation mortality is now always on by default ([Committed April 13, 2020](https://github.com/RHESSys/RHESSys/commit/b827dc5fa484f0cf6368404a6fd4c63286d89394#diff-53b3af065f117984e5b6ad3a68a11a7b)). Previously, carbon starvation mortality was only turned on with the command line option -vmort. Now, to run the model without carbon starvation morality (so it behaves as it did with the old code) add the command line option **-vmort_off**.    
 Changes: vegetation definition file    
 **epc.cpool_mort_fract** (_new parameter added_ - the threshold cpool/total biomass below which mortality occurs) default value set to 0.001 (so not triggering carbon starvation mortality until cpool/total_biomass < that that value). A higher value may result in more dieback early that that would reduce overall crashing.    
 **epc.storage_transfer_prop** (amount of net photosynthesis that has to be sent to cpool to maintain it) default value set to 0.7 (it was 1.0) - must now allocate to cpool by default.   
