@@ -39,8 +39,13 @@ Of note are:
 
 ### _**Installation**_  
 Installation/loading of this package can be done a few ways:    
+
+**Method 1**: You can install RHESSysPreprocessing directly from R    
+
+install.packages("devtools")    
+devtools::install_github("RHESSys/RHESSysPreprocessing")    
     
-Method 1: Install package (easiest & recommended)    
+**Method 2**: Install package     
 * Open **RHESSysPreprocessing.Rproj** - obtain program from the [RHESSysPreprocessing repository](https://github.com/RHESSys/RHESSysPreprocessing).   
   click on RHESSysPreprocessing.Rproj, which will open it in RStudio)   
 **NOTE**: if you cloned the code, whichever branch you currently have checked out will be the branch you install. Check which branch you are on with 'git branch'. When you then open **RHESSysPredprocessing.Rproj**, it will be the version from the branch you currently have checked out, i.e. master or develop.   
@@ -52,7 +57,7 @@ _Caution_: there may be incompatibility issues between a flowtable created from 
 * Load the RHESSys Preprocessing package with the R command:    
   `library(RHESSysPreprocessing) `   
 
-Method 2: Source the functions    
+Method 3: Source the functions    
 * For each function needed, use source() to load it. This will present problems if dependent functions are not loaded.  
   
 Method 3: Run from within the RHESSysPreprocessing project    
