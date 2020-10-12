@@ -1,3 +1,8 @@
+* Changes made to Nitrogen cycling.    
+* New parameter added to soil def file: nitrif_parm_smax.    
+
+
+
 * **Carbon Starvation/Mortality**: Carbon starvation mortality is now always on by default ([Committed April 13, 2020](https://github.com/RHESSys/RHESSys/commit/b827dc5fa484f0cf6368404a6fd4c63286d89394#diff-53b3af065f117984e5b6ad3a68a11a7b)). Previously, carbon starvation mortality was only turned on with the command line option -vmort. Now, to run the model without carbon starvation morality (so it behaves as it did with the old code) add the command line option **-vmort_off**.    
 Changes: vegetation definition file    
 **epc.cpool_mort_fract** (_new parameter added_ - the threshold cpool/total biomass below which mortality occurs) default value set to 0.001 (so not triggering carbon starvation mortality until cpool/total_biomass < that that value). A higher value may result in more dieback early that that would reduce overall crashing.    
