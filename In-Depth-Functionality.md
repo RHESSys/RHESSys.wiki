@@ -12,7 +12,15 @@
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Working-on-different-platforms">Working on different platforms</a>
 </details>
 
-Hydrology    
+<details>
+<summary>Hydrology</summary>   
+ 
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Adding-(aspatial)-variance-to-soil-moisture-or-saturation-deficit">Add aspatial variance to soil moisture or saturation deficit</a>     
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Implementing-Reservoir-Operations">Modeling with a reservoir or dam</a>    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/In-Stream-Routing">In stream routing</a>    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Surface-Flowtable-Routing">Surface Flowtable Routing</a>    
+</details>
+
 
 Vegetation & Spin Up    
 
