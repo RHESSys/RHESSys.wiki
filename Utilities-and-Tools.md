@@ -239,7 +239,13 @@ NOTE: If RHESSys results were produced from a simulation run in grow mode (i.e. 
 **Basin Daily Water Balance R Function**    
 To use this function in an R data set:        
 If your basin daily output is called (for example) "bd" type "bd=watbal(bd)".        
-This will add a number of fields to your basin daily output file, the last of which will be called "watbal". This is your water balance error. You should see a minor numerical error here even if your water balances (on the order of 10^-6). If your watbal values are negative then water inputs are less than water outputs, and vice versa.
+This will add a number of fields to your basin daily output file, the last of which will be called "watbal". This is your water balance error. You should see a minor numerical error here even if your water balances (on the order of 10^-6). If your watbal values are negative then water inputs are less than water outputs, and vice versa.     
+If you read RHESSys output into Rstudio with the readin_rhessys_output function, i.e.    
+array_name = readin_rhessys_output("RHESSys_output_prefix_name")    
+then basin daily output will be an object (bd) within the array created by the readin_rhessys_output function.    
+Apply the water balance function to the array as follows:    
+array_name$bd = watbal_basin(array_name$bd)     
+
 
 #### Patch Daily Water Balance Functions    
 TO RUN:        
