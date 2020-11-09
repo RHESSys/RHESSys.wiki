@@ -1,0 +1,88 @@
+By William Burke & Naomi Tague
+
+How It Works
+Multiscale routing allows for interactions between, notably the routing of water and shading between, model units – patches, and their associated vegetation types, that are typically at scales too small (<30m) to characterize (spatially) explicitly. Hypothetically, this allows for the transfer of water between neighboring thinned and unthinned trees, or from a sidewalk to a lawn – none of which would typically be represented/accounted for when modeling at a 30m grid cell.
+Example: patch family, containing patches A, B, and C
+“Real” (hypothetical) arrangement	         Internal model conceptualization	         
+        
+ 
+Instructions For Use
+See “MultiscaleRoutingSetup.docx” in the main RHESSys repository at /util/Multiscale
+
+Characterization in RHESSys
+RHESSys uses patches as the smallest spatial unit. Multiscale routing leverages the existing spatial units in RHESSys by placing multiple patches in the exact same location.  These co-located patches together are a patch family, and the routing of multiscale routing, termed “local routing” occurs between these patches, in addition to the normal topographic hillslope routing present in RHESSys which functions as normal. 
+
+Multiscale Routing Logic in RHESSys
+Multiscale routing can hypothetically simulate any number of water transferring processes that occur at scales smaller than RHESSys models.  The first demonstration though will simulate the access/lack of access that trees and other vegetation has due to their roots. New uses of multiscale routing will require rethinking the logic behind how water is routed within a patch family.
+
+Multiscale Routing in RHESSys – Root Access
+The terms, equations, and graphics here describe how we simulate the transferring of water between neighboring vegetation due to root access (or lack thereof). 
+
+Terms
+For patch X (A, B, C, etc.) = _p
+Storage = stor
+Change in storage = Δ
+Root zone = RZ
+Unsaturated zone = UN
+Saturated zone store = SA
+Field capacity = FC
+Sharing coefficient (losing) = sh_l
+Sharing coefficient (gaining) = sh_g
+Max stomatal closure = max_sc
+Wilting point = WP
+Conductivity = k
+Proportion of RZ+UN depth that’s root zone = z_pct_pRZ 
+Proportion of RZ+UN depth that’s unsaturated zone = z_pct_pUN
+Overall (RZ & UN) change in water for patch p: Δ_p = patch family mean(RZ stor + UN stor) - (RZ stor p + UN stor p)
+
+General outline: Water moves between patches, with each patch moving towards the patch family average, mediated by the sharing coefficient.
+
+	Gaining Water (Δ_p > 0)	Losing Water (Δ_p < 0)
+Root Zone	Δ_pRZ =
+min(Δ_p * sh_g_p * z_pct_pRZ, FCRZ)	Δ_pRZ =
+min(Δ_p * sh_l_p, WPRZ)
+Unsaturated Zone	Δ_pUN =
+Δ_p * sh_g_p * z_pct_pUN + 
+max(Δ_pRZ – FCRZ, 0)	Δ_pUN =
+max(Δ_p * sh_l_p – Δ _pRZ, 0)
+Saturated Zone	Δ_pSA = (patch family mean(SA_storage) – SA_storage_p) * k
+
+
+ 
+
+Internal Loop Mechanics (RZ & UNSAT)
+1)	Mean wetness (depth water) is found by summing root zone + unsat zone * patch area, and dividing by the number of patches (not including patches with both sharing coefficients = 0)
+2)	For patches < mean wetness, find the delta (difference from mean) for each patch, accounting for losing sharing coefficient, and also sum both the actual and potential loss volumes (sum of deltas including and not including sharing coef)
+E.g. delta_loss = (rz_stor + unsat_stor) * patch_area * loss_sharing_coef
+3)	For patches > mean wetness, find delta for each patch, accounting for both the gaining sharing coefficient, and the amount of water made available when losing (via sum_actual_losses/sum_potential_losses)
+4)	For patches < mean, adjust amount lost, for cases where less than the allocated loss was taken by gaining patches (eg if gaining coeff is >1)
+
+Multiscale Routing in RHESSys – Shading
+Shading can occur when the vegetation of other patches within a patch family creates a higher angle to the horizon than the horizon angle map input to RHESSys. Equations below show derivation of angle. Adjustment of kdown (direct and difuse) occurs:
+1)	IF (patch family angle - base horizon angle) > 1hr of base horizon angle based on current day length (e.g. if day is 12 hrs and horizon covers 180 degrees, 1hr is 15 degrees)
+2)	Adjust 
+
+  
+
+Multiscale Routing in RHESSys – Thinning and Fire
+Thinning works
+-	Area can’t change
+-	Dealing with percent cover
+o	New shaded parameters
+o	VPD variable with shade?
+-	Understory removal happens everywhere
+-	Selection thinning on specific aspatial patches
+
+Fire Spread
+-	Slope and wind are the same across patch family
+-	Litter load and 1-AET/PET calculated at patch level, turned into probabilities, spatially averaged across patch family
+-	Probably put in code on maureens end
+
+Fire Effects
+-	Done per patch
+
+Multiscale Routing in RHESSys – Future Components
+Nitrogen:
+RZ & UNSAT: someone do this
+SAT: route using same logic as explicit routing
+Update_drainage_land 187-264
