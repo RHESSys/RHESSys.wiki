@@ -705,7 +705,56 @@ RHESSys Output Abbreviation|Description|Units
 |--------------|----------------|-------------|
 day|
 month|
-year| basinID hillID zoneID patchID lai plantc plantn net_psn plant_resp soil_resp litr1c litr2c litr3c litr4c litr1n litr2n litr3n litr4n lit.rain_cap soil1c soil2c soil3c soil4c soil1n soil2n soil3n soil4n soilDON soilDOC denitrif netleach DON_loss DOC_loss soilNO3 soilNH4 streamNO3 streamNH4 streamDON streamDOC surfaceNO3 surfaceNH4 surfaceDOC surfaceDON height nuptake root_depth nfix grazingC area
+year| 
+basinID|
+hillID|
+zoneID|
+patchID|
+lai|
+plantc|
+plantn| 
+net_psn|
+plant_resp|
+soil_resp|
+litr1c|
+litr2c|
+litr3c|
+litr4c|
+litr1n|
+litr2n|
+litr3n|
+litr4n|
+lit.rain_cap|
+soil1c|
+soil2c|
+soil3c|
+soil4c|
+soil1n|
+soil2n|
+soil3n|
+soil4n|
+soilDON|
+soilDOC|
+denitrif|
+netleach|
+DON_loss|
+DOC_loss|
+soilNO3|
+soilNH4| 
+streamNO3|
+streamNH4|
+streamDON|
+streamDOC|
+surfaceNO3|
+surfaceNH4|
+surfaceDOC|
+surfaceDON|
+height|
+nuptake|
+root_depth|
+nfix|
+grazingC|
+area|
 
 [Back to top](#output-options) 
 
