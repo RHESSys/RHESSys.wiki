@@ -762,7 +762,28 @@ area|
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
-month year basinID hillID zoneID patchID leach denitrif soil_moist_deficit et psn DOC DON lai nitrif mineralized uptake theta snow area nitrate sminn
+month|
+year|
+basinID|
+hillID|
+zoneID|
+patchID|
+leach| 
+denitrif|
+soil_moist_deficit|
+et|
+psn|
+DOC|
+DON|
+lai|
+nitrif|
+mineralized|
+uptake|
+theta|
+snow|
+area|
+nitrate|
+sminn|
 
 
 [Back to top](#output-options) 
