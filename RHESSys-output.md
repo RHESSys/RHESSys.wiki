@@ -862,7 +862,43 @@ root_depth|
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
-day month year basinID hillID zoneID patchID stratumID lai evap APAR_direct APAR_diffuse sublim trans ga gsurf gs psi leaf_day_mr psn_to_cpool rain_stored snow_stored rootzone.S m_APAR m_tavg m_LWP m_CO2 m_tmin m_vpd dC13 Kstar_dir Kstar_dif Lstar surf_heat height covfrac vegID
+day|
+month|
+year|
+basinID|
+hillID|
+zoneID|
+patchID|
+stratumID|
+lai|
+evap|
+APAR_direct|
+APAR_diffuse|
+sublim|
+trans|
+ga|
+gsurf|
+gs|
+psi|
+leaf_day_mr|
+psn_to_cpool|
+rain_stored|
+snow_stored|
+rootzone.S|
+m_APAR|
+m_tavg|
+m_LWP|
+m_CO2|
+m_tmin|
+m_vpd|
+dC13|
+Kstar_dir|
+Kstar_dif|
+Lstar|
+surf_heat|
+height|
+covfrac|
+vegID|
 
 
 [Back to top](#output-options) 
@@ -872,7 +908,49 @@ day month year basinID hillID zoneID patchID stratumID lai evap APAR_direct APAR
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
-day month year basinID hillID zoneID patchID stratumID proj_lai leafc leafn cpool npool dead_leafc frootc frootn live_stemc live_stemn leafc_store leafn_store dead_stemc dead_stemn live_crootc live_crootn dead_crootc dead_crootn cwdc mresp gresp psn_to_cpool age root_depth gwseasonday lfseasonday gsi nlimit fleaf froot fwood Nuptake smin2pl retrans2pl mort_fract
+day|
+month|
+year|
+basinID|
+hillID|
+zoneID|
+patchID|
+stratumID|
+proj_lai|
+leafc|
+leafn|
+cpool|
+npool|
+dead_leafc|
+frootc|
+frootn|
+live_stemc|
+live_stemn|
+leafc_store|
+leafn_store|
+dead_stemc|
+dead_stemn|
+live_crootc|
+live_crootn|
+dead_crootc|
+dead_crootn|
+cwdc|
+mresp|
+gresp|
+psn_to_cpool|
+age|
+root_depth|
+gwseasonday|
+lfseasonday|
+gsi|
+nlimit|
+fleaf|
+froot|
+fwood|
+Nuptake|
+smin2pl|
+retrans2pl|
+mort_fract|
 
 
 [Back to top](#output-options) 
@@ -881,7 +959,16 @@ day month year basinID hillID zoneID patchID stratumID proj_lai leafc leafn cpoo
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
-month year basinID hillID zoneID patchID stratumID lai psn lwp
+month|
+year|
+basinID|
+hillID|
+zoneID|
+patchID|
+stratumID|
+lai|
+psn|
+lwp|
 
 [Back to top](#output-options) 
 
@@ -889,7 +976,15 @@ month year basinID hillID zoneID patchID stratumID lai psn lwp
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
-year basinID hillID zoneID patchID stratumID psn lwp root_depth
+year|
+basinID|
+hillID|
+zoneID|
+patchID|
+stratumID|
+psn|
+lwp|
+root_depth|
 
 [Back to top](#output-options) 
 
@@ -897,6 +992,23 @@ year basinID hillID zoneID patchID stratumID psn lwp root_depth
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
-year basinID hillID zoneID patchID stratumID proj_lai leafc leafn frootc frootn stemc stemn cwdc cwdn psn cpool mortfract
+year|
+basinID|
+hillID|
+zoneID|
+patchID|
+stratumID|
+proj_lai|
+leafc|
+leafn|
+frootc|
+frootn|
+stemc|
+stemn|
+cwdc|
+cwdn|
+psn|
+cpool|
+mortfract|
 
 [Back to top](#output-options) 
