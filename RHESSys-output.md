@@ -841,7 +841,18 @@ pot_recharge.wyd|
    
 RHESSys Output Abbreviation|Description|Units     
 |--------------|----------------|-------------|
-year basinID hillID zoneID patchID litter_c soil_c litter_n soil_n nitrate sminn root_depth
+year|
+basinID|
+hillID|
+zoneID|
+patchID|
+litter_c| 
+soil_c|
+litter_n|
+soil_n|
+nitrate|
+sminn|
+root_depth|
 
 
 [Back to top](#output-options) 
