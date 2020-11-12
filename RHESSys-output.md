@@ -624,20 +624,20 @@ Column|RHESSys Output Abbreviation|Description|Units
 5|hillID 
 6|zoneID 
 7|patchID 
-8|rain_thr | | 
-9|detention_store | |
-10|sat_def_z | |
-11|sat_def | |
-12|rz_storage | |
-13|potential_rz_store | |
+8|rain_thr | rain throughfall | mm 
+9|detention_store | Detention Store | mm
+10|sat_def_z | Saturation deficit w/ depth | mm of depth
+11|sat_def | Saturation deficit - volume | mm of water
+12|rz_storage | Rooting Zone Storage | mm of water
+13|potential_rz_store | Potential Rooting Storage | mm of water
 14|rz_field_capacity | |
 15|rz_wilting_point | |
-16|unsat_stor | |
-17|rz_drainage | |
-18|unsat_drain | |
+16|unsat_stor | Unsaturated Storage | mm
+17|rz_drainage | Rooting Zone Drainage | mm
+18|unsat_drain | Unsaturated Drainage | mm
 19|sublimation | |
-20|return | |
-21|evap | |
+20|return | Return Flow | mm
+21|evap | Evaporation | mm
 22|evap_surface | | 
 23|soil_evap | |
 24|snow | |
@@ -646,13 +646,13 @@ Column|RHESSys Output Abbreviation|Description|Units
 27|trans_unsat  | |
 28|Qin | |
 29|Qout | |
-30|psn | | 
+30|psn | Net Photosynthesis | KgC/m2 
 31|root_zone.S 
 32|root.depth 
 33|litter.rain_stor 
 34|litter.S 
 35|area 
-36|pet 
+36|pet | Potential Evapotranspiration | mm
 37|lai 
 38|baseflow 
 39|streamflow 
