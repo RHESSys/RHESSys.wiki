@@ -57,8 +57,8 @@ The second line lists a patch - the patch ID (14637), zone Id (14637), hill ID (
 The next three lines are give info for the 3 adjacent patches: the patch/zone/hill ID's, and the percent of water flowing into each of the three patches from patch 14637 (ie. patch 14383 receives ~ 19%, patch 14384 receives ~ 15%, and patch 14638 receives ~ 66%.    
 
 Land type:
-0 = land
-1 = stream
+0 = land    
+1 = stream    
 2 = road    
 
 
