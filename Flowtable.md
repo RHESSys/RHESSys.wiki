@@ -56,7 +56,7 @@ The first line is the number of total patches (8517 in the above example).
 The second line lists a patch - the patch ID (14637), zone Id (14637), hill ID (1026), centroids X (478.2), Y (944.8), Z (634.5), Accumulated area (4.0), Area (4), Land type (0.0), Total Gamma (0.830224), and number of adjacent patches (3).    
 The next three lines are give info for the 3 adjacent patches: the patch/zone/hill ID's, and the percent of water flowing into each of the three patches from patch 14637 (ie. patch 14383 receives ~ 19%, patch 14384 receives ~ 15%, and patch 14638 receives ~ 66%.    
 
-Land type:
+Land type:     
 0 = land    
 1 = stream    
 2 = road    
