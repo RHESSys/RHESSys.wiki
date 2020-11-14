@@ -710,17 +710,17 @@ basinID|
 hillID|
 zoneID|
 patchID|
-lai|
-plantc|
-plantn| 
-net_psn|
-plant_resp|
-soil_resp|
-litr1c|
+lai| Leaf Area Index | m2/m2
+plantc| Plant Carbon | kgC/m2
+plantn| Plant Nitrogen | kgN/m2
+net_psn| Net Photosynthesis | kgC/m2
+plant_resp| Plant Maintenance Respiration | mC/m2
+soil_resp| Soil Respiration | gC/m2/day
+litr1c| Litter Carbon 1 | kgC/m2
 litr2c|
 litr3c|
 litr4c|
-litr1n|
+litr1n| Litter Nitrogen 1 | kgN/m2
 litr2n|
 litr3n|
 litr4n|
@@ -735,7 +735,7 @@ soil3n|
 soil4n|
 soilDON|
 soilDOC|
-denitrif|
+denitrif| Denitrification | gN/m2
 netleach|
 DON_loss|
 DOC_loss|
@@ -750,10 +750,10 @@ surfaceNH4|
 surfaceDOC|
 surfaceDON|
 height|
-nuptake|
-root_depth|
-nfix|
-grazingC|
+nuptake| Nitrogen Uptake
+root_depth| Root Depth | m
+nfix| Nitrogen Fixation
+grazingC| Carbon lost by grazing
 area|
 
 [Back to top](#output-options) 
