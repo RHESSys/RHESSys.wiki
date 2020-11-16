@@ -659,19 +659,19 @@ Column|RHESSys Output Abbreviation|Description|Units
 40|pcp 
 41|recharge 
 42|Kdowndirpch | downward direct shortwave at litter/soil surface 
-43|Kdowndiffpch 
-44|Kupdirpch 
-45|Kupdifpch 
-46|Luppch 
-47|Kdowndirsubcan 
-48|Kdowndifsubcan 
-49|Ldownsubcan 
-50|Kstarcan 
-51|Kstardirsno 
-52|Kstardiffsno 
-53|Lstarcanopy 
-54|Lstarsnow 
-55|Lstarsoil 
+43|Kdowndiffpch | downward diffuse shortwave at litter/soil surface 
+44|Kupdirpch | reflected (upward) direct shortwave at litter/soil surface
+45|Kupdifpch | reflected (upward) diffuse shortwave at litter/soil surface
+46|Luppch | reflected (upward) longwave at litter/soil surface
+47|Kdowndirsubcan | downward direct shortwave at sub-canopy
+48|Kdowndifsubcan | downward diffuse shortwave at sub-canopy
+49|Ldownsubcan | downward longwave at sub-canopy
+50|Kstarcan | absorbed shortwave by canopy
+51|Kstardirsno | absorbed direct shortwave by snow
+52|Kstardiffsno | absorbed diffuse shortwave by snow
+53|Lstarcanopy | absorbed longwave by canopy
+54|Lstarsnow | absorbed longwave by snow
+55|Lstarsoil | absorbed longwave by soil 
 56|wind 
 57|windsnow 
 58|windzone 
