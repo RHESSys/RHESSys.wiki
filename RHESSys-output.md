@@ -672,20 +672,20 @@ Column|RHESSys Output Abbreviation|Description|Units
 53|Lstarcanopy | absorbed longwave by canopy
 54|Lstarsnow | absorbed longwave by snow
 55|Lstarsoil | absorbed longwave by soil 
-56|wind 
+56|wind | windspeed
 57|windsnow 
 58|windzone 
-59|ga |
+59|ga | aerodynamic conductance | mm/s 
 60|gasnow 
 61|trans_reduc_perc | percent that potential transpiration is reduced by storage limitations 
 62|pch_field_cap | patch field capacity
 63|overland_flow 
 64|height 
 65|ustar | 
-66|snow_albedo  
-67|Kstarsoil 
-68|Kdowndirsurf 
-69|Kdowndifsurf 
+66|snow_albedo | albedo of snow 
+67|Kstarsoil | absorbed shortwave by soil
+68|Kdowndirsurf | downward direct shortwave 
+69|Kdowndifsurf | downward diffuse shortwave radiation 
 70|exfil_unsat | exfiltrated water from unsat zone
 71|snow_Rnet | net incoming radiation on snowpack
 72|snow_QLE | latent heat into snowpack
