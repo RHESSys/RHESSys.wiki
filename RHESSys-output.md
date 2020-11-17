@@ -737,18 +737,18 @@ soilDON|
 soilDOC|
 denitrif| Denitrification | gN/m2
 netleach|
-DON_loss|
-DOC_loss|
-soilNO3|
-soilNH4| 
-streamNO3|
-streamNH4|
-streamDON|
-streamDOC|
-surfaceNO3|
-surfaceNH4|
-surfaceDOC|
-surfaceDON|
+DON_loss| dissolved organic nitrogen loss
+DOC_loss| dissolved organic carbon loss
+soilNO3| soil nitrate
+soilNH4| soil ammonium 
+streamNO3| streamflow nitrate | gN/m2/day
+streamNH4| streamflow ammonium | gN/m2/day
+streamDON| streamflow dissolved organic nitrogen
+streamDOC| streamflow dissolved organic carbon
+surfaceNO3| surface nitrate
+surfaceNH4| surface ammonium
+surfaceDOC| surface dissolved organic carbon
+surfaceDON| surface dissolved organic nitrogen
 height|
 nuptake| Nitrogen Uptake
 root_depth| Root Depth | m
