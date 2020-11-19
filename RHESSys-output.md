@@ -771,16 +771,16 @@ patchID|
 leach| 
 denitrif|
 soil_moist_deficit|
-et|
-psn|
-DOC|
-DON|
-lai|
-nitrif|
-mineralized|
-uptake|
+et| Evapotranspiration
+psn| Net Photosynthesis | kgC/m2
+DOC| Dissolved Organic Carbon Loss
+DON| Dissolved Organic Nitrogen Loss
+lai| Leef Area Index | m2/m2
+nitrif| Nitrification | gN/m2
+mineralized| Mineralized Nitrate | gN/m2
+uptake| Nitrogen Update
 theta|
-snow|
+snow| Snowfall
 area|
 nitrate|
 sminn|
