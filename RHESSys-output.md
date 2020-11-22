@@ -870,20 +870,20 @@ hillID|
 zoneID|
 patchID|
 stratumID|
-lai|
-evap|
+lai| Leaf Area Index | m2/m2
+evap| Evaporation | mm
 APAR_direct|
 APAR_diffuse|
-sublim|
-trans|
-ga|
+sublim| Sublimation | mm
+trans| Transpiration | mm
+ga| Aerodynamic Conductance | mm/s
 gsurf|
-gs|
+gs| Canopy Conductance | mm/s
 psi|
 leaf_day_mr|
-psn_to_cpool|
-rain_stored|
-snow_stored|
+psn_to_cpool| Net Photosynthesis to Carbon Pool
+rain_stored| Rain Stored
+snow_stored| Snow Stored
 rootzone.S|
 m_APAR|
 m_tavg|
@@ -892,9 +892,9 @@ m_CO2|
 m_tmin|
 m_vpd|
 dC13|
-Kstar_dir|
-Kstar_dif|
-Lstar|
+Kstar_dir| Absorbed Direct Shortwave Radiation
+Kstar_dif| Absorbed Diffuse Shortwave Radiation
+Lstar| Absorbed Longwave Radiation
 surf_heat|
 height|
 covfrac|
