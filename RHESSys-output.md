@@ -801,22 +801,22 @@ num_threshold_sat_def|
 peaksweday|
 meltday|
 leach|
-denitrif|
-DOC_loss|
-DON_loss|
-psn|
-trans|
-et|
-lai|
-nitrif|
-mineralized|
-uptake|
+denitrif| Denitrification | gN/m2
+DOC_loss| Dissolved Organic Carbon Loss
+DON_loss| Dissolved Organic Nitrogen Loss
+psn| Net Photosynthesis | gC/m2
+trans| Transpiration | mm
+et| Evapotranspiration | mm
+lai| Leaf Area Index | m2/m2
+nitrif| Nitrification | gN/m2
+mineralized| Mineralized Nitrate | gN/m2
+uptake| Nitrogen Uptake | gN/m2
 Theta|
 sd|
-pkswe|
-pktrans|
-pkpet|
-streamflow|
+pkswe| Peak Snow Water Equivalent | mm
+pktrans| Peak Transpiration | mm
+pkpet| Peak Potential Evapotranspiration | mm
+streamflow| Total Stream Outflow | mm
 Qin|
 Qout|
 rec.wyd|
