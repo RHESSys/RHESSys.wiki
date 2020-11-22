@@ -825,7 +825,7 @@ ndays_sat|
 ndays_sat70|
 midsm_wyd|
 area|
-pet|
+pet| Potential Evapotranspiration | mm
 pcp|
 burn|
 snowin|
@@ -846,13 +846,13 @@ basinID|
 hillID|
 zoneID|
 patchID|
-litter_c| 
-soil_c|
-litter_n|
-soil_n|
-nitrate|
-sminn|
-root_depth|
+litter_c| Litter Carbon | kgC/m2
+soil_c| Soil Carbon | kgC/m2
+litter_n| Litter Nitrogen | kgN/m2
+soil_n| Soil Nitrogen | kgN/m2
+nitrate| Nitrate | kgN/m2
+sminn| Mineralized Nitrate | kgN/m2
+root_depth| Root Depth | m
 
 
 [Back to top](#output-options) 
