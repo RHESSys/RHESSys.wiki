@@ -1,18 +1,20 @@
-Variable Name|Description|Units
+## Patch Output
+
+Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|          
-acc_year_trans|          |m water      
-base_flow|               |m water 
-cap_rise|                |m water / day 
-tmp|                     |diagnostic variable - open units 
-daily_fire_litter_turnover|                      |(DIM) 0-1 
-          delta_rain_stored       m water      
-          delta_snow_stored       m water      
-          detention_store         m water      
-          effective_lai           avg of strata m^2/m^2        
-          evaporation             m  water
-          evaporation_surf        m  water
-          family_horizon          angle (theta) from flat to family horizon in radians 
-          family_pct_cover        0 - 1, pct of patch family covered by patch 
+acc_year_trans|          m water|      
+base_flow|               m water |
+cap_rise|                m water / day |
+tmp|                     diagnostic variable - open units |
+daily_fire_litter_turnover|                      (DIM) 0-1 |
+delta_rain_stored|       m water|      
+delta_snow_stored|       m water|      
+detention_store|         m water|      
+effective_lai|           avg of strata m^2/m^2|        
+evaporation|             m  water|
+evaporation_surf|        m  water|
+family_horizon|          angle (theta) from flat to family horizon in radians| 
+family_pct_cover|        0 - 1| pct of patch family covered by patch 
           ga                      m/s 
           ga_final                m/s 
           gasnow                  m/s 
