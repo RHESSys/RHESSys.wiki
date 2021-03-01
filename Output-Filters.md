@@ -1,0 +1,176 @@
+Variable Name|Description|Units
+|--------------------|---------------------------|-----------------|          
+acc_year_trans|          |m water      
+base_flow|               |m water 
+cap_rise|                |m water / day 
+tmp|                     |diagnostic variable - open units 
+daily_fire_litter_turnover|                      |(DIM) 0-1 
+          delta_rain_stored       m water      
+          delta_snow_stored       m water      
+          detention_store         m water      
+          effective_lai           avg of strata m^2/m^2        
+          evaporation             m  water
+          evaporation_surf        m  water
+          family_horizon          angle (theta) from flat to family horizon in radians 
+          family_pct_cover        0 - 1, pct of patch family covered by patch 
+          ga                      m/s 
+          ga_final                m/s 
+          gasnow                  m/s 
+          gasnow_final            m/s 
+          gw_drainage             m/day 
+	  gw_drainage_hourly      m/day  
+          hourly_rz_drainage      m water  
+          hourly_unsat_drainage   m water  
+          hourly_subsur2stream_flow       m water 
+          hourly_sur2stream_flow   m water  
+          hourly_stream_flow      m water 
+          interim_sat             m 
+          stream_gamma            meters**2/day        
+          Kdown_direct            Kj/(m^2*day) 
+          Kup_direct              Kj/(m^2*day) 
+          Kdown_diffuse           Kj/(m^2*day) 
+          Kup_diffuse             Kj/(m^2*day) 
+          Kdown_direct_final      Kj/(m^2*day) 
+          Kup_direct_final        Kj/(m^2*day) 
+          Kdown_diffuse_final     Kj/(m^2*day) 
+          Kup_diffuse_final       Kj/(m^2*day) 
+          Ldown   Kj/(m^2*day) 
+          Ldown_night 	 Kj/(m^2*day) 
+        	Ldown_day		 Kj/(m^2*day) 
+          Ldown_final     Kj/(m^2*day) 
+          Ldown_final_night	 Kj/(m^2*day) 
+         	Ldown_final_day	 Kj/(m^2*day) 
+         Kdown_direct_ovund
+         Kup_direct_ovund
+         Kdown_diffuse_ovund
+         Kup_diffuse_ovund
+         Kdown_direct_und
+         Kup_direct_und
+         Kdown_diffuse_und
+         Kup_diffuse_und
+         Kdown_direct_bare
+         Kup_direct_bare
+         Kdown_diffuse_bare
+         Kup_diffuse_bare
+          Kstar_canopy                    Kj/(m^2*day) 
+          Kstar_canopy_final      Kj/(m^2*day) 
+         LE_canopy   Kj/(m^2*day)      
+         LE_canopy_final   Kj/(m^2*day)        
+         LE_soil          Kj/(m^2*day) 
+          Kstar_soil                      Kj/(m^2*day) 
+          Kdown_direct_subcanopy          Kj/(m^2*day) 
+          Kdown_diffuse_subcanopy                 Kj/(m^2*day) 
+          Ksat_vertical           meters/day   
+          lna                     unitless     
+          lai                     unitless     
+          Lup_soil                Kj/(m^2*day) 
+          Lup            		 Kj/(m^2*day) 
+          Lstar_canopy            Kj/(m^2*day) 
+          Lstar_canopy_night      Kj/(m^2*day) 
+          Lstar_canopy_day        Kj/(m^2*day) 
+          Lstar_snow              Kj/(m^2*day) 
+          Lstar_snow_night        Kj/(m^2*day) 
+          Lstar_snow_day          Kj/(m^2*day) 
+          Lstar_soil              Kj/(m^2*day) 
+          Lstar_soil_night        Kj/(m^2*day) 
+          Lstar_soil_day          Kj/(m^2*day) 
+          Lstar_pond              Kj/(m^2*day) 
+          Lstar_pond_night        Kj/(m^2*day) 
+          Lstar_pond_day          Kj/(m^2*day) 
+          Ldown_subcanopy         Kj/(m^2*day) 
+          m               m^-1 
+          m_z             m^-1 
+          original_m              m^-1 
+          PAR_direct              umol/(m^2*day)       
+          PAR_diffuse             umol/(m^2*day)       
+          PAR_direct_final        umol/(m^2*day)       
+          PAR_diffuse_final       umol(m^2*day)        
+          PH                      DIM 
+          potential_cap_rise      m water/ day 
+          potential_exfiltration  m water/ day 
+          potential_evaporation   m water/ day 
+          psi                     MPa          
+          psi_max_veg  MPa 
+          Qin_total                       m /day       
+          Qout_total                      m /day       
+          Qin                     m /day       
+          Qout                    m /day       
+          streamflow              m /day       
+          streamflow_DOC          kgC/m2/day   
+          streamflow_DON          kgN/m2/day   
+          streamflow_NO3          kg/m2/day    
+          streamflow_NH4          kg/m2/day    
+          road_cut_depth          m 
+          rain_throughfall        m water      
+          recharge        m water      
+          return_flow             m water      
+          snow_throughfall        m water      
+          rain_throughfall_24hours        m water,used for 24 hours accumulated throughfall    
+          rain_throughfall_final  m water      
+          NO3_throughfall         kg/m2 day  
+          NO3_throughfall_final   kg/m2 day 
+          rain_stored             m water      
+		total_water_in		 m water 
+          slope                   degrees              
+          S                       m/m          
+          sat_zone_storage        m water      
+          snow_redist_scale       multiplier   
+          std                     m water      
+          theta_std                       m water      
+          surface_NO3             kg/m2        
+          streamNO3_from_surface  kg/m2        
+          streamNO3_from_sub      kg/m2        
+          surface_NH4             kg/m2        
+          grazing_Closs           kgC/m2       
+          grazing_mean_nc         ratio N:Co   
+          fertilizer_NO3_in          kg/m2        
+	  fertilizer_NH4_in          kg/m2        
+	  fertilizer_NO3          kg/m2        
+          fertilizer_NH4          kg/m2        
+          surface_DOC_Qin_total   kgC/m2 day   
+          surface_DOC_Qout_total  kgC/m2 day   
+          surface_DON_Qin_total   kgN/m2 day   
+          surface_DON_Qout_total  kgN/m2 day   
+          surface_DOC_Qin         kgC/m2 day   
+          surface_DOC_Qout        kgC/m2 day   
+          surface_DON_Qin         kgN/m2 day   
+          surface_DON_Qout        kgN/m2 day   
+          surface_NH4_Qin                 kg/m2 day    
+          surface_NH4_Qout        kg/m2 day    
+          surface_NO3_Qin                 kg/m2 day    
+          surface_NO3_Qout        kg/m2 day    
+          surface_ns_leach        kg/m2 day    
+          surface_Qin             m day        
+          surface_Qout            m day        
+          surface_DON             kgN/m2       
+          surface_DOC             kgC/m2       
+          infiltration_excess     m water      
+          snow_throughfall_final  m water      
+          snow_melt               m water      
+          snow_stored             m water      
+          surface_flow            m water      
+          surface_heat_flux       kJ           
+          transpiration_sat_zone  m water      
+          transpiration_unsat_zone        m water      
+          exfiltration_sat_zone   m water      
+          exfiltration_unsat_zone m water      
+          unsat_drainage          m water      
+          PET             m water      
+          PE              m water      
+          precip_with_assim     m water 
+          rz_drainage             m water      
+          wind                    m/s          
+          wind_final              m/s          
+          windsnow                        m/s          
+          windsnow_final          m/s          
+          ustar                   m/s          
+          ustar_final             m/s          
+          wilting_point           m 
+         overstory_fraction       0-1 
+         trans_reduc_perc         0-1
+         overland_flow            m/s 
+          T_canopy                deg C 
+          T_canopy_final          deg C 
+          rz_transfer             m water      
+          unsat_transfer          m water      
+          sat_transfer            m water 
