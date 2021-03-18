@@ -17,7 +17,9 @@ This new approach (target driven spin-up) merges the two existing methods for in
 
 The header for the target file should list:
 * The number of strata (same as # of patches) in the worldfile    
-   (note the # of patches is listed on the first line of the flowtable as well)
+   (note the # of patches is listed in the flowtable as well;    
+   tips: if you used the same map to define the zone, patch, and stratum levels, then the num_zones state variable in the worldfile will give you the number of patches/stratum;    
+you can also find the number of stratum by querying the instances of patch_ID in the worldfile)
 * The number of targets types being used (e.g. LAI, stemwood, etc.)
 * List each type of target that is used (i.e. LAI) - on consecutive lines
 
