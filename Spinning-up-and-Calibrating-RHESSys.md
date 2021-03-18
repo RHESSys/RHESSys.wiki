@@ -1,7 +1,8 @@
 [About](#introduction)    
 [Spin up the Model](#model-spin-up)    
 [Calibration](#model-calibration)
-[Basic Run](#basic-run)
+[Basic Run](#basic-run)    
+[Target Driven SpinUp Method](https://github.com/RHESSys/RHESSys/wiki/Initializing-vegetation-with-target-driven-spinup)
 
 
 ### Introduction
