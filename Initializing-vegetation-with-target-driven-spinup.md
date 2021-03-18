@@ -47,7 +47,7 @@ Example:
 
 <img src="https://cloud.githubusercontent.com/assets/4107356/26176018/89e9d566-3b09-11e7-84db-23b7b7f9a36c.png" width="400" height="125" />
 
-3. Near the end of the command line (before -g -b, etc.) a the following:
+3. Near the end of the command line (before -g -b, etc.) add the following:    
 -vegspinup ../path_to_target_file_location
 
 4. Separate worldfile that includes a spinup_object_ID state variable (with the appropriate ID number) at the stratum level (under each line that defines the veg_parm_ID).
