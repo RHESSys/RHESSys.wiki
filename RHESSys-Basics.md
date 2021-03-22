@@ -18,6 +18,7 @@
 
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Spatial-Input-Requirements"> Spatial Input Requirements</a>
 + <a href="https://github.com/RHESSys/RHESSys/wiki/MultiScale-Routing-(MSR)"> MultiScale Routing</a>    
+    + <a href="https://github.com/RHESSys/RHESSys/wiki/MSR-application"> Set up and application</a>
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Worldfile#rhessys-preprocessing-in-r"> RHESSysPreprocessing in R</a>    
     + <a href="https://github.com/RHESSys/RHESSys/wiki/Worldfile"> Worldfile</a>    
     + <a href="https://github.com/RHESSys/RHESSys/wiki/Flowtable"> Flowtable</a>    
