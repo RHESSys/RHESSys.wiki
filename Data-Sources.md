@@ -1,4 +1,8 @@
-# STATSGO2-soil data
+### USFS Forest Inventory and Analysis (FIA) Database
+An R(Rstudio) package to more easily access & use USFS Forest Inventory & Analysis database    
+[rFIA](https://rfia.netlify.app/)
+
+### STATSGO2-soil data
 
 Step 1: Get soil data    
 Download state data from here: [1]    
@@ -60,10 +64,9 @@ determine m (how?) from Ksat in MATLAB
 a) Focus is not on carbon cycling - simplify and use WA, lower and upper were the same for all 3 variable Clay -     range is 2.7% to 12.7% Sand - range is 66.3% to 80.4% Silt - range is 15.9% to 24.1%
 
 
-####Incorporating LANDSAT data into GRASS    
+### Incorporating LANDSAT data into GRASS    
 Getting LANDSAT Data    
 Landsat imagery can be downloaded using the USGS Glovis website From inside grass, use the r.in.gdal program to import the TIF files into your GRASS location.
 
 Generating LAI maps from LANDSAT DATA
 
-Running lairead
