@@ -67,45 +67,45 @@ evaporation|             m  water|
 evaporation_surf|        m  water|
 family_horizon|          angle (theta) from flat to family horizon in radians| 
 family_pct_cover|        0 - 1| pct of patch family covered by patch 
-          ga                      m/s 
-          ga_final                m/s 
-          gasnow                  m/s 
-          gasnow_final            m/s 
-          gw_drainage             m/day 
-	  gw_drainage_hourly      m/day  
-          hourly_rz_drainage      m water  
-          hourly_unsat_drainage   m water  
-          hourly_subsur2stream_flow       m water 
-          hourly_sur2stream_flow   m water  
-          hourly_stream_flow      m water 
-          interim_sat             m 
-          stream_gamma            meters**2/day        
-          Kdown_direct            Kj/(m^2*day) 
-          Kup_direct              Kj/(m^2*day) 
-          Kdown_diffuse           Kj/(m^2*day) 
-          Kup_diffuse             Kj/(m^2*day) 
-          Kdown_direct_final      Kj/(m^2*day) 
-          Kup_direct_final        Kj/(m^2*day) 
-          Kdown_diffuse_final     Kj/(m^2*day) 
-          Kup_diffuse_final       Kj/(m^2*day) 
-          Ldown   Kj/(m^2*day) 
-          Ldown_night 	 Kj/(m^2*day) 
-        	Ldown_day		 Kj/(m^2*day) 
-          Ldown_final     Kj/(m^2*day) 
-          Ldown_final_night	 Kj/(m^2*day) 
-         	Ldown_final_day	 Kj/(m^2*day) 
-         Kdown_direct_ovund
-         Kup_direct_ovund
-         Kdown_diffuse_ovund
-         Kup_diffuse_ovund
-         Kdown_direct_und
-         Kup_direct_und
-         Kdown_diffuse_und
-         Kup_diffuse_und
-         Kdown_direct_bare
-         Kup_direct_bare
-         Kdown_diffuse_bare
-         Kup_diffuse_bare
+ga|                      m/s| 
+ga_final|                m/s| 
+gasnow|                  m/s| 
+gasnow_final|            m/s| 
+gw_drainage|             m/day| 
+gw_drainage_hourly|      m/day|  
+hourly_rz_drainage|      m water|  
+hourly_unsat_drainage|   m water|  
+hourly_subsur2stream_flow|       m water| 
+hourly_sur2stream_flow|   m water|  
+hourly_stream_flow|      m water| 
+interim_sat|             m|
+stream_gamma|            meters**2/day|        
+Kdown_direct|            Kj/(m^2*day)| 
+Kup_direct|              Kj/(m^2*day)| 
+Kdown_diffuse|           Kj/(m^2*day)| 
+Kup_diffuse|             Kj/(m^2*day)| 
+Kdown_direct_final|      Kj/(m^2*day)| 
+Kup_direct_final|        Kj/(m^2*day)| 
+Kdown_diffuse_final|     Kj/(m^2*day)| 
+Kup_diffuse_final|       Kj/(m^2*day)| 
+Ldown|   Kj/(m^2*day)| 
+Ldown_night| 	 Kj/(m^2*day)| 
+Ldown_day|		 Kj/(m^2*day)| 
+Ldown_final|     Kj/(m^2*day)| 
+Ldown_final_night|	 Kj/(m^2*day)| 
+Ldown_final_day|	 Kj/(m^2*day)| 
+Kdown_direct_ovund|      |
+Kup_direct_ovund|      |
+Kdown_diffuse_ovund|      |
+Kup_diffuse_ovund|      |
+Kdown_direct_und|      |
+Kup_direct_und|      |
+Kdown_diffuse_und|      |
+Kup_diffuse_und|      |
+Kdown_direct_bare|      |
+Kup_direct_bare|      |
+Kdown_diffuse_bare|      |
+Kup_diffuse_bare|      |
           Kstar_canopy                    Kj/(m^2*day) 
           Kstar_canopy_final      Kj/(m^2*day) 
          LE_canopy   Kj/(m^2*day)      
