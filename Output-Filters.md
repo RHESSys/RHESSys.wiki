@@ -3,52 +3,52 @@
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|         
 x|                            meters|  
-          y                            meters  
-          z                       meters       
-          area                    sq meters 
-          riparian_area           sq meters 
-          slope                   degrees 
-          base_flow               meters               
-          hourly_base_flow        meters   
-          streamflow_NO3          kgN/m2/day           
-          streamflow_NH4          kgN/m2/day           
-          streamflow_DON          kgN/m2/day           
-          streamflow_DOC          kgC/m2/day           
-          hourly_streamflow_NO3   kgN/m2/day           
-          hourly_streamflow_NH4   kgN/m2/day           
-          hourly_streamflow_DON   kgN/m2/day           
-          hourly_streamflow_DOC   kgN/m2/day 
+y|                            meters|  
+z|                       meters|       
+area|                    sq meters| 
+riparian_area|           sq meters| 
+slope|                   degrees| 
+base_flow|               meters|               
+hourly_base_flow|        meters|   
+streamflow_NO3|          kgN/m2/day|           
+streamflow_NH4|          kgN/m2/day|           
+streamflow_DON|          kgN/m2/day|           
+streamflow_DOC|          kgC/m2/day|           
+hourly_streamflow_NO3|   kgN/m2/day|           
+hourly_streamflow_NH4|   kgN/m2/day|           
+hourly_streamflow_DON|   kgN/m2/day|           
+hourly_streamflow_DOC|   kgN/m2/day| 
 
 ## Hillslope Growth Output
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
 abshd|           (kg/m3)| absolute humidity deficit 
-         dayl            (s)     daylength 
-         dayl_ravg       (s) 21 day running average of daylength 
-         pa              (Pa)    atmospheric pressure 
-         ppfd            (umol/m2/s) PAR photon flux density 
-         prcp            (m) precipitation                     
-         rootup_temp     temperature multiplier for root N uptake 
-         swavgfd         (W/m2)  daylight average shortwave flux 
-         swabs           (W/m2)  canopy absorbed shortwave flux 
-         swtrans         (W/m2)  transmitted shortwave flux 
-         temp_mult       (DIM) runningsavg temperature for decomp (NEW) 
-         tmax            (deg C) daily maximum air temperature 
-         tmin            (deg C) daily minimum air temperature 
-         tmin_ravg       (def C) 21 day running avg of daily min air temperature 
-         tavg            (deg C) daily average air temperature 
-         tday            (deg C) daylight average air temperature 
-         tnight          (deg C) nightime average air temperature 
-         tnightmax       (deg C) nighttime maximum air temperature 
-         tsoil           (deg C) daily soil temperature, avg, top 10 cm 
-         tsoil_avg       avg soil temp over the branching period 
-         tsoil_sum       (deg C) daily summation of soil temp     (NEW) 
-         tnight_max      (deg C) nighttime max average air temperature 
-         vpd             (Pa)    vapor pressure deficit 
-         vpd_ravg        (Pa) 21 day running average of vpd 
-         vpd_day		    (Pa)    vapor pressure deficit during day time hours 
-         vpd_night		    (Pa)    vapor pressure deficit during night time hours
+dayl|            (s)|     daylength 
+dayl_ravg|       (s)| 21 day running average of daylength 
+pa|              (Pa)|    atmospheric pressure 
+ppfd|            (umol/m2/s)| PAR photon flux density 
+prcp|            (m)| precipitation                     
+rootup_temp|        |   temperature multiplier for root N uptake 
+swavgfd|         (W/m2)|  daylight average shortwave flux 
+swabs|           (W/m2)|  canopy absorbed shortwave flux 
+swtrans|         (W/m2)|  transmitted shortwave flux 
+temp_mult|       (DIM)| runningsavg temperature for decomp (NEW) 
+tmax|            (deg C)| daily maximum air temperature 
+tmin|            (deg C)| daily minimum air temperature 
+tmin_ravg|       (def C)| 21 day running avg of daily min air temperature 
+tavg|            (deg C)| daily average air temperature 
+tday|            (deg C)| daylight average air temperature 
+tnight|          (deg C)| nightime average air temperature 
+tnightmax|       (deg C)| nighttime maximum air temperature 
+tsoil|           (deg C)| daily soil temperature, avg, top 10 cm 
+tsoil_avg|       |        avg soil temp over the branching period 
+tsoil_sum|       (deg C)| daily summation of soil temp     (NEW) 
+tnight_max|      (deg C)| nighttime max average air temperature 
+vpd|             (Pa)|    vapor pressure deficit 
+vpd_ravg|        (Pa)| 21 day running average of vpd 
+vpd_day|	(Pa)|    vapor pressure deficit during day time hours 
+vpd_night|	(Pa)|    vapor pressure deficit during night time hours
 
 ## Patch Output
 
