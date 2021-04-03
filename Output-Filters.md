@@ -154,23 +154,23 @@ streamflow_DOC|          kgC/m2/day|
 streamflow_DON|          kgN/m2/day|   
 streamflow_NO3|          kg/m2/day|    
 streamflow_NH4|          kg/m2/day|    
-          road_cut_depth          m 
-          rain_throughfall        m water      
-          recharge        m water      
-          return_flow             m water      
-          snow_throughfall        m water      
-          rain_throughfall_24hours        m water,used for 24 hours accumulated throughfall    
-          rain_throughfall_final  m water      
-          NO3_throughfall         kg/m2 day  
-          NO3_throughfall_final   kg/m2 day 
-          rain_stored             m water      
-		total_water_in		 m water 
-          slope                   degrees              
-          S                       m/m          
-          sat_zone_storage        m water      
-          snow_redist_scale       multiplier   
-          std                     m water      
-          theta_std                       m water      
+road_cut_depth|          m| 
+rain_throughfall|        m water|      
+recharge|        m water|      
+return_flow|             m water|      
+snow_throughfall|        m water|      
+rain_throughfall_24hours|        m water| used for 24 hours accumulated throughfall   
+rain_throughfall_final|  m water|      
+NO3_throughfall|         kg/m2 day| 
+NO3_throughfall_final|   kg/m2 day| 
+rain_stored|             m water|      
+total_water_in|		 m water| 
+slope|                   degrees|              
+S|                       m/m|          
+sat_zone_storage|        m water|      
+snow_redist_scale|       multiplier|   
+std|                     m water|      
+theta_std|                       m water|      
           surface_NO3             kg/m2        
           streamNO3_from_surface  kg/m2        
           streamNO3_from_sub      kg/m2        
