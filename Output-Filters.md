@@ -106,54 +106,54 @@ Kdown_direct_bare|      |
 Kup_direct_bare|      |
 Kdown_diffuse_bare|      |
 Kup_diffuse_bare|      |
-          Kstar_canopy                    Kj/(m^2*day) 
-          Kstar_canopy_final      Kj/(m^2*day) 
-         LE_canopy   Kj/(m^2*day)      
-         LE_canopy_final   Kj/(m^2*day)        
-         LE_soil          Kj/(m^2*day) 
-          Kstar_soil                      Kj/(m^2*day) 
-          Kdown_direct_subcanopy          Kj/(m^2*day) 
-          Kdown_diffuse_subcanopy                 Kj/(m^2*day) 
-          Ksat_vertical           meters/day   
-          lna                     unitless     
-          lai                     unitless     
-          Lup_soil                Kj/(m^2*day) 
-          Lup            		 Kj/(m^2*day) 
-          Lstar_canopy            Kj/(m^2*day) 
-          Lstar_canopy_night      Kj/(m^2*day) 
-          Lstar_canopy_day        Kj/(m^2*day) 
-          Lstar_snow              Kj/(m^2*day) 
-          Lstar_snow_night        Kj/(m^2*day) 
-          Lstar_snow_day          Kj/(m^2*day) 
-          Lstar_soil              Kj/(m^2*day) 
-          Lstar_soil_night        Kj/(m^2*day) 
-          Lstar_soil_day          Kj/(m^2*day) 
-          Lstar_pond              Kj/(m^2*day) 
-          Lstar_pond_night        Kj/(m^2*day) 
-          Lstar_pond_day          Kj/(m^2*day) 
-          Ldown_subcanopy         Kj/(m^2*day) 
-          m               m^-1 
-          m_z             m^-1 
-          original_m              m^-1 
-          PAR_direct              umol/(m^2*day)       
-          PAR_diffuse             umol/(m^2*day)       
-          PAR_direct_final        umol/(m^2*day)       
-          PAR_diffuse_final       umol(m^2*day)        
-          PH                      DIM 
-          potential_cap_rise      m water/ day 
-          potential_exfiltration  m water/ day 
-          potential_evaporation   m water/ day 
-          psi                     MPa          
-          psi_max_veg  MPa 
-          Qin_total                       m /day       
-          Qout_total                      m /day       
-          Qin                     m /day       
-          Qout                    m /day       
-          streamflow              m /day       
-          streamflow_DOC          kgC/m2/day   
-          streamflow_DON          kgN/m2/day   
-          streamflow_NO3          kg/m2/day    
-          streamflow_NH4          kg/m2/day    
+Kstar_canopy|                    Kj/(m^2*day)| 
+Kstar_canopy_final|      Kj/(m^2*day)| 
+LE_canopy|   Kj/(m^2*day)|      
+LE_canopy_final|   Kj/(m^2*day)|        
+LE_soil|          Kj/(m^2*day)| 
+Kstar_soil|                      Kj/(m^2*day)| 
+Kdown_direct_subcanopy|          Kj/(m^2*day)| 
+Kdown_diffuse_subcanopy|                 Kj/(m^2*day)| 
+Ksat_vertical|           meters/day|   
+lna|                     unitless|     
+lai|                     unitless|     
+Lup_soil|                Kj/(m^2*day)| 
+Lup|            		 Kj/(m^2*day)|
+Lstar_canopy|            Kj/(m^2*day)| 
+Lstar_canopy_night|      Kj/(m^2*day)| 
+Lstar_canopy_day|        Kj/(m^2*day)| 
+Lstar_snow|              Kj/(m^2*day)| 
+Lstar_snow_night|        Kj/(m^2*day)| 
+Lstar_snow_day|          Kj/(m^2*day)| 
+Lstar_soil|              Kj/(m^2*day)| 
+Lstar_soil_night|        Kj/(m^2*day)| 
+Lstar_soil_day|          Kj/(m^2*day)| 
+Lstar_pond|              Kj/(m^2*day)| 
+Lstar_pond_night|        Kj/(m^2*day)| 
+Lstar_pond_day|          Kj/(m^2*day)| 
+Ldown_subcanopy|         Kj/(m^2*day)| 
+m|               m^-1| 
+m_z|             m^-1| 
+original_m|              m^-1| 
+PAR_direct|              umol/(m^2*day)|       
+PAR_diffuse|             umol/(m^2*day)|       
+PAR_direct_final|        umol/(m^2*day)|       
+PAR_diffuse_final|       umol(m^2*day)|        
+PH|                      DIM| 
+potential_cap_rise|      m water/ day| 
+potential_exfiltration|  m water/ day| 
+potential_evaporation|   m water/ day| 
+psi|                     MPa|          
+psi_max_veg|  MPa| 
+Qin_total|                       m /day|       
+Qout_total|                      m /day|       
+Qin|                     m /day|       
+Qout|                    m /day|       
+streamflow|              m /day|       
+streamflow_DOC|          kgC/m2/day|   
+streamflow_DON|          kgN/m2/day|   
+streamflow_NO3|          kg/m2/day|    
+streamflow_NH4|          kg/m2/day|    
           road_cut_depth          m 
           rain_throughfall        m water      
           recharge        m water      
