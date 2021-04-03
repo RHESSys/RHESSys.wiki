@@ -171,26 +171,26 @@ sat_zone_storage|        m water|
 snow_redist_scale|       multiplier|   
 std|                     m water|      
 theta_std|                       m water|      
-          surface_NO3             kg/m2        
-          streamNO3_from_surface  kg/m2        
-          streamNO3_from_sub      kg/m2        
-          surface_NH4             kg/m2        
-          grazing_Closs           kgC/m2       
-          grazing_mean_nc         ratio N:Co   
-          fertilizer_NO3_in          kg/m2        
-	  fertilizer_NH4_in          kg/m2        
-	  fertilizer_NO3          kg/m2        
-          fertilizer_NH4          kg/m2        
-          surface_DOC_Qin_total   kgC/m2 day   
-          surface_DOC_Qout_total  kgC/m2 day   
-          surface_DON_Qin_total   kgN/m2 day   
-          surface_DON_Qout_total  kgN/m2 day   
-          surface_DOC_Qin         kgC/m2 day   
-          surface_DOC_Qout        kgC/m2 day   
-          surface_DON_Qin         kgN/m2 day   
-          surface_DON_Qout        kgN/m2 day   
-          surface_NH4_Qin                 kg/m2 day    
-          surface_NH4_Qout        kg/m2 day    
+surface_NO3|             kg/m2|        
+streamNO3_from_surface|  kg/m2|        
+streamNO3_from_sub|      kg/m2|       
+surface_NH4|             kg/m2|        
+grazing_Closs|           kgC/m2|       
+grazing_mean_nc|         ratio N:Co|   
+fertilizer_NO3_in|          kg/m2|        
+fertilizer_NH4_in|          kg/m2|        
+fertilizer_NO3|          kg/m2|        
+fertilizer_NH4|          kg/m2|        
+surface_DOC_Qin_total|   kgC/m2 day|   
+surface_DOC_Qout_total|  kgC/m2 day|   
+surface_DON_Qin_total|   kgN/m2 day|   
+surface_DON_Qout_total|  kgN/m2 day|   
+surface_DOC_Qin|         kgC/m2 day|   
+surface_DOC_Qout|        kgC/m2 day|   
+surface_DON_Qin|         kgN/m2 day|   
+surface_DON_Qout|        kgN/m2 day|   
+surface_NH4_Qin|         kg/m2 day|    
+surface_NH4_Qout|        kg/m2 day|    
           surface_NO3_Qin                 kg/m2 day    
           surface_NO3_Qout        kg/m2 day    
           surface_ns_leach        kg/m2 day    
