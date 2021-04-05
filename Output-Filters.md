@@ -191,43 +191,43 @@ surface_DON_Qin|         kgN/m2 day|
 surface_DON_Qout|        kgN/m2 day|   
 surface_NH4_Qin|         kg/m2 day|    
 surface_NH4_Qout|        kg/m2 day|    
-          surface_NO3_Qin                 kg/m2 day    
-          surface_NO3_Qout        kg/m2 day    
-          surface_ns_leach        kg/m2 day    
-          surface_Qin             m day        
-          surface_Qout            m day        
-          surface_DON             kgN/m2       
-          surface_DOC             kgC/m2       
-          infiltration_excess     m water      
-          snow_throughfall_final  m water      
-          snow_melt               m water      
-          snow_stored             m water      
-          surface_flow            m water      
-          surface_heat_flux       kJ           
-          transpiration_sat_zone  m water      
-          transpiration_unsat_zone        m water      
-          exfiltration_sat_zone   m water      
-          exfiltration_unsat_zone m water      
-          unsat_drainage          m water      
-          PET             m water      
-          PE              m water      
-          precip_with_assim     m water 
-          rz_drainage             m water      
-          wind                    m/s          
-          wind_final              m/s          
-          windsnow                        m/s          
-          windsnow_final          m/s          
-          ustar                   m/s          
-          ustar_final             m/s          
-          wilting_point           m 
-         overstory_fraction       0-1 
-         trans_reduc_perc         0-1
-         overland_flow            m/s 
-          T_canopy                deg C 
-          T_canopy_final          deg C 
-          rz_transfer             m water      
-          unsat_transfer          m water      
-          sat_transfer            m water     
+surface_NO3_Qin|         kg/m2 day|    
+surface_NO3_Qout|        kg/m2 day|    
+surface_ns_leach|        kg/m2 day|    
+surface_Qin|             m day|        
+surface_Qout|            m day|        
+surface_DON|             kgN/m2|       
+surface_DOC|             kgC/m2|       
+infiltration_excess|     m water|      
+snow_throughfall_final|  m water|      
+snow_melt|               m water|      
+snow_stored|             m water|      
+surface_flow|            m water|      
+surface_heat_flux|       kJ|           
+transpiration_sat_zone|  m water|      
+transpiration_unsat_zone|        m water|      
+exfiltration_sat_zone|   m water|      
+exfiltration_unsat_zone| m water|      
+unsat_drainage|          m water|      
+PET|             m water|      
+PE|              m water|      
+precip_with_assim|     m water| 
+rz_drainage|             m water|      
+wind|                    m/s|          
+wind_final|              m/s|          
+windsnow|                m/s|          
+windsnow_final|          m/s|          
+ustar|                   m/s|          
+ustar_final|             m/s|          
+wilting_point|           m| 
+overstory_fraction|      0-1| 
+trans_reduc_perc|        0-1|
+overland_flow|           m/s| 
+T_canopy|                deg C| 
+T_canopy_final|          deg C| 
+rz_transfer|             m water|      
+unsat_transfer|          m water|      
+sat_transfer|            m water|     
 
 
 ## Canopy Stratum Output   
