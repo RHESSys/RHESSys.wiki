@@ -240,35 +240,35 @@ cover_fraction|     |
 dC13|            |% discrimination of C13
 T_canopy|   deg C| 
 evaporation|                                     meters/day|   
-          ga                                              m/s          
-          gap_fraction                                    unitless     
-          gs                                              m/s          
-          potential_gs_sunlit                                     m/s          
-          potential_gs_shade                                      m/s          
-          gs_sunlit                                       m/s          
-          gs_shade                                        m/s          
-          gsurf                                           m/s          
-          gxylem                                           m/s          
-          gplant_sunlit                                           m/s          
-          gplant_shade                                           m/s          
-          Kstar_potential_both                                    Kj/(m2*day)  
-          Kstar_direct                                    Kj/(m2*day)  
-          Kstar_diffuse                                   Kj/(m2*day)  
-          Lstar                                           Kj/(m2*day)  
-          Lstar_night									 Kj/(m2*day)  
-          Lstar_day										 Kj/(m2*day)  
-          NO3_stored                                      kg/m2        
-          PAR_after_reflection                            (umol photon/m2*day) 
-          ppfd_sunlit                      (umol/m2/s) PAR photon flux density 
-          ppfd_shade                       (umol/m2/s) PAR photon flux density 
-          potential_evaporation                            meters/day  
-          rain_stored                                      meters      
-          snow_stored                                      meters      
-          sublimation                                      meters      
-          surface_heat_flux                                kJ/day      
-          PET                                              m water/day 
-          PE                                               m water/day 
-          transpiration_unsat_zone                         m water/day 
-          transpiration_sat_zone                          m water /day 
-          wind                                            1/meters     
-          canopy_drip
+ga|                                              m/s|          
+gap_fraction|                                    unitless|     
+gs|                                              m/s|          
+potential_gs_sunlit|                             m/s|          
+potential_gs_shade|                              m/s|          
+gs_sunlit|                                       m/s|          
+gs_shade|                                        m/s|          
+gsurf|                                           m/s|          
+gxylem|                                          m/s|          
+gplant_sunlit|                                   m/s|          
+gplant_shade|                                    m/s|          
+Kstar_potential_both|                            Kj/(m2*day)|  
+Kstar_direct|                                    Kj/(m2*day)|  
+Kstar_diffuse|                                   Kj/(m2*day)|  
+Lstar|                                           Kj/(m2*day)|  
+Lstar_night|					 Kj/(m2*day)|  
+Lstar_day|					 Kj/(m2*day)|  
+NO3_stored|                                      kg/m2|        
+PAR_after_reflection|                            (umol photon/m2*day)| 
+ppfd_sunlit|                      (umol/m2/s)| PAR photon flux density 
+ppfd_shade|                       (umol/m2/s)| PAR photon flux density 
+potential_evaporation|                            meters/day|  
+rain_stored|                                      meters|      
+snow_stored|                                      meters|      
+sublimation|                                      meters|      
+surface_heat_flux|                                kJ/day|      
+PET|                                              m water/day| 
+PE|                                               m water/day| 
+transpiration_unsat_zone|                         m water/day| 
+transpiration_sat_zone|                           m water/day| 
+wind|                                             1/meters|     
+canopy_drip|      |
