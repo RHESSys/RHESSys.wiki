@@ -235,11 +235,11 @@ sat_transfer|            m water|
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|    
 APAR_direct|    (umol photon/m2*day)| 
-          APAR_diffuse                                    
-          cover_fraction
-          dC13            % discrimination of C13 
-          T_canopy   deg C 
-          evaporation                                     meters/day   
+APAR_diffuse|     |                                   
+cover_fraction|     |
+dC13|            |% discrimination of C13
+T_canopy|   deg C| 
+evaporation|                                     meters/day|   
           ga                                              m/s          
           gap_fraction                                    unitless     
           gs                                              m/s          
