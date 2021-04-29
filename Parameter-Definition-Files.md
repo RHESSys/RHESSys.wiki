@@ -215,16 +215,17 @@ epc.cpool_mort_fract | | | 0.001
 epc.froot_turnover|	Annual fine root turnover fraction (percent carbon per year)|	range (0-1) | 0.27
 epc.deadleaf_turnover | | | 1.0
 epc.livewood_turnover | | | 0.7
-epc.kfrag_base
-epc.froot_cn63.700000 epc.livewood_cn
-epc.leaflitr_flab
-epc.leaflitr_fcel
-epc.leaflitr_flig
-epc.frootlitr_flab
-epc.frootlitr_fcel
-epc.frootlitr_flig
-epc.deadwood_fcel
-epc.deadwood_flig
+epc.kfrag_base | | | 0.01
+epc.froot_cn | | | 139.7
+epc.livewood_cn | | | 200.0
+epc.leaflitr_flab | | | 0.31
+epc.leaflitr_fcel | | |
+epc.leaflitr_flig | | | 0.24
+epc.frootlitr_flab | | | 0.23
+epc.frootlitr_fcel | | |
+epc.frootlitr_flig | | | 0.36
+epc.deadwood_fcel | | |
+epc.deadwood_flig | | | 0.48 
 epc.alloc_frootc_leafc
 epc.alloc_crootc_stemc
 epc.alloc_stemc_leafc
@@ -247,9 +248,9 @@ epc.root_growth_direction
 epc.root_distrib_parm
 epc.branch_turnover
 epc.crown_ratio
-epc.max_daily_mortality
-epc.min_daily_mortality
-epc.daily_mortality_threshold
+epc.max_daily_mortality | | | 0.005
+epc.min_daily_mortality | | | 0.005
+epc.daily_mortality_threshold | | | 0.0
 epc.dyn_alloc_prop_day_growth
 epc.min_leaf_carbon
 epc.max_years_resprout
