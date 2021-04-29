@@ -10,7 +10,7 @@ This new approach (target driven spin-up) merges the two existing methods for in
 
 ## To run the target driven method in spin-up mode, users will need:
 
-1. A spin-up target file that lists targets for each patch, stored in the tec directory (see example). This is created using an LAI (or other vegetation data layer) in ascii format, along with patch and hillslope maps. Note: users can include one or more targets. When running with multiple targets, each patch will spin up until all targets have been met. There is an R script in the [rhessys/utils/Rutilities](https://github.com/RHESSys/RHESSys/tree/develop/util) directory (included with the code download) that users can modify to create their target files using ascii data layers. Current targets that RHESSys is set up to process include:
+1. A spin-up target file that lists targets for each patch, to be stored in the tec directory (see example). This is created using an LAI (or other vegetation data layer) in ascii format, along with patch and hillslope maps. Note: users can include one or more targets. When running with multiple targets, each patch will spin up until all targets have been met. There is an R script ([generateTargets.R](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/generateTargets.R)) included in the [RHESSysIOinR package](https://github.com/RHESSys/RHESSysIOinR) that users can modify to create their target files using ascii data layers. Current targets that RHESSys is set up to process include:
 * LAI
 * Stemwood C
 * Stand Age
