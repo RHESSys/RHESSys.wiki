@@ -173,16 +173,24 @@ mrc.q10|	Q10 for maintenance respiration (The proportional change in respiration
 mrc.per_N|	Maintenance respiration per unit nitrogen|	Kg C / kg N / day | 1.5
 epc.gr_perc|	Percent of new carbon allocation that is lost to growth respiration|	range (0 - 1) | 0.2
 lai_stomatal_fraction|	Stomatal fraction|	range (0 - 1) | 1.0
-epc.flnr|	Ration Leaf nitrogen in Rubisco to leaf nitrogen|	Kg / kg | 
-epc.ppfd_coef|	Shape parameter for APAR / conductance hyperbola curve|	s/metres2/micromol
-epc.topt|	Optimum air temperature for stomatal conductance|	º C
-epc.tmax|	Maximum air temperature for stomatal conductance|	º C
-epc.tcoef|	Coefficient of temperature curve for stomatal conductance|	dimensionless
-epc.psi_open|	Leaf water potential for full stomatal conductance|	Mpa
-epc.psi_close|	Leaf water potential for complete stomatal closure|	Mpa
-epc.vpd_open|	Vapour pressure deficit for full stomatal conductance|	Pa
-epc.vpd_close|	Vapour pressure deficit for complete stomatal closure|	Pa
-epc.gl_smax|	Maximum stomatal conductance|	metres / s
+epc.netpabs_age_mult | | | 0.0
+epc.netpabs | | | 0.7
+epc.netpabs_sunlit | | | 9999
+epc.flnr_age_mult | | | 0.0
+epc.flnr|	Ration Leaf nitrogen in Rubisco to leaf nitrogen|	Kg / kg | 0.1
+epc.flnr_sunlit | | | 9999
+epc.flnr_shade | | | 9999
+epc.ppfd_coef|	Shape parameter for APAR / conductance hyperbola curve|	s/metres2/micromol | 0.03
+epc.topt|	Optimum air temperature for stomatal conductance|	º C | 15.0
+epc.tmax|	Maximum air temperature for stomatal conductance|	º C | 40.0
+epc.tcoef|	Coefficient of temperature curve for stomatal conductance|	dimensionless |0.2
+epc.psi_open|	Leaf water potential for full stomatal conductance|	Mpa | -0.65
+epc.psi_close|	Leaf water potential for complete stomatal closure|	Mpa | -2.5
+epc.vpd_open|	Vapour pressure deficit for full stomatal conductance|	Pa | 0.0
+epc.vpd_close|	Vapour pressure deficit for complete stomatal closure|	Pa | 3500.0
+epc.gl_smax|	Maximum stomatal conductance|	metres / s | 0.006
+epc.gl_smax_sunlit | | | 9999
+epc.gl_smax_shade | | | 9999
 epc.gl_c|	Leaf-scale cuticular conductance|	metres/ s
 gsurf_slope|	Slope of nonvascular conductance vs storage curve - use 0 for vascular strata|	dimensionless
 gsurf_intercept|	Intercept for nonvascular conductance vs storage curve -|	dimensionless
