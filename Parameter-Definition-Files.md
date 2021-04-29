@@ -226,15 +226,16 @@ epc.frootlitr_fcel | | |
 epc.frootlitr_flig | | | 0.36
 epc.deadwood_fcel | | |
 epc.deadwood_flig | | | 0.48 
-epc.alloc_frootc_leafc
-epc.alloc_crootc_stemc
-epc.alloc_stemc_leafc
-epc.alloc_livewoodc_woodc
-epc.maxlgf
-epc.alloc_prop_day_growth
-epc.daily_fire_turnover
-epc.height_to_stem_exp
-epc.height_to_stem_coef
+epc.alloc_frootc_crootc | | | 1.0
+epc.alloc_frootc_leafc | | | 1.325
+epc.alloc_crootc_stemc | | | 0.3
+epc.alloc_stemc_leafc | | | 1.62
+epc.alloc_livewoodc_woodc | | | 0.073
+epc.maxlgf | | | 0.05
+epc.alloc_prop_day_growth | | | 0.5
+epc.daily_fire_turnover | | | 0.0
+epc.height_to_stem_exp | | | 0.57
+epc.height_to_stem_coef | | | 4.5510415
 epc.gs_tmin
 epc.gs_tmax
 epc.gs_vpd_min
@@ -244,20 +245,23 @@ epc.gs_dayl_max
 epc.gs_psi_min
 epc.gs_psi_max
 epc.gs_ravg_days
-epc.root_growth_direction
-epc.root_distrib_parm
+epc.root_growth_direction | | | 0.7
+epc.root_distrib_parm | | | 19
+epc.max_root_depth | | | 9999.0
+epc.max_stem_density | | | 1.5 
+epc.resprout_stem_density | | | 0.03
 epc.branch_turnover
-epc.crown_ratio
+epc.crown_ratio | | | 0.6
 epc.max_daily_mortality | | | 0.005
 epc.min_daily_mortality | | | 0.005
 epc.daily_mortality_threshold | | | 0.0
-epc.dyn_alloc_prop_day_growth
-epc.min_leaf_carbon
-epc.max_years_resprout
-epc.resprout_leaf_carbon
-epc.litter_gsurf_slope
-epc.litter_gsurf_intercept
-epc.coef_CO2
+epc.dyn_alloc_prop_day_growth | | | 0
+epc.min_leaf_carbon | | | 0.0005
+epc.max_years_resprout | | | 100
+epc.resprout_leaf_carbon | | | 0.001
+epc.litter_gsurf_slope | | | 0.0
+epc.litter_gsurf_intercept | | | 100000000
+epc.coef_CO2 | | | 1.0
 epc.max_storage_percent
 epc.min_percent_leafg
 epc.dickenson_pa
