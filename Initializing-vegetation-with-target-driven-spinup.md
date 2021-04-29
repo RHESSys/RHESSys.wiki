@@ -1,6 +1,7 @@
 # Initializing vegetation using the target-driven approach
 
-This is an alternative to [LAI-read](https://github.com/RHESSys/RHESSys/wiki/Redefining-the-worldfile) and/or traditional [spin-up](https://github.com/RHESSys/RHESSys/wiki/Calibrating-and-running-RHESSys#model-spin-up) methods. See Hanan et al. 2017 (in prep.).
+This is an alternative to [LAI-read](https://github.com/RHESSys/RHESSys/wiki/Redefining-the-worldfile) and/or traditional [spin-up](https://github.com/RHESSys/RHESSys/wiki/Calibrating-and-running-RHESSys#model-spin-up) methods. For information on the method, see:   
+Hanan, E., Tague, C., Choate, J., Liu, M., Kolden, C., Adam, J.C., (2018) Accounting for disturbance history in models: using remote sensing to constrain carbon and nitrogen pool spin-up, Ecological Applications 28(5): 1197-1214. doi:10.1002/eap.1718
 
 In past versions of RHESSys, users could choose between two methods for initializing vegetation carbon and nitrogen stores:    
 1. they could spin up these pools from zero until they are stable based on characteristics in the vegetation definition files (i.e. [spin-up](https://github.com/RHESSys/RHESSys/wiki/Calibrating-and-running-RHESSys#model-spin-up)), however, this method assumes the vegetation across the entire watershed is the same age, or    
