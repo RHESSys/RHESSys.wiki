@@ -156,24 +156,24 @@ grazing_Closs      |
 
 Variable Name| Description|Units|Default Value    
 ----------------|----------------------------------|---------------|-----------|
-stratum_default_ID|	Identifier used by stratum objects to indicate their stratum default files|	unique value for each default file
-epc.veg.type|Vegetation type|	TREE or GRASS
-K_absorptance|	Direct radiation absorption coefficient|	range (0 - 1)
-K_reflectance|	Direct radiation reflection coefficient i.e albedo|	range (0 - 1)
-K_transmittance|	Direct radiation transmittance coefficient|	range (0 - 1)
-PAR_absorptance|	PAR radiation absorption coefficient|	range (0 - 1)
-PAR_reflectance|	PAR radiation reflection coefficient i.e albedo|	range (0 - 1)
-PAR_transmittance|	PAR radiation transmittance coefficient|	range (0 - 1)
-epc.ext_coef|	Canopy light extinction coefficient|	range (0-1)
-specific_rain_capacity|	Intercepted rain storage capacity per LAI|	metres / LAI
-specific_snow_capacity|	Intercepted snow storage capacity per LAI|	metres / LAI
-wind_attenuation_coef|	Wind speed attenuation through canopy (exponential decay)|	1/metres
-ustar_overu|	If u*/u ratio is available for aerodynamic conductance computation the use; otherwise set to -999.9|	(metres/s) / (metres/s)
-mrc.q10|	Q10 for maintenance respiration (The proportional change in respiration per 10C rise in temperature)|	dimensionless
-mrc.per_N|	Maintainance respiration per unit nitrogen|	Kg C / kg N / day
-epc.gr_perc|	Percent of new carbon allocation that is lost to growth respiration|	range (0 - 1)
-lai_stomatal_fraction|	Stomatal fraction|	range (0 - 1)
-epc.flnr|	Ration Leaf nitrogen in Rubisco to leaf nitrogen|	Kg / kg
+stratum_default_ID|	Identifier used by stratum objects to indicate their stratum default files|	unique value for each default file | 7
+epc.veg.type|Vegetation type|	TREE or GRASS | TREE
+K_absorptance|	Direct radiation absorption coefficient|	range (0 - 1) | 0.8
+K_reflectance|	Direct radiation reflection coefficient i.e albedo|	range (0 - 1) | 0.1
+K_transmittance|	Direct radiation transmittance coefficient|	range (0 - 1) | 0.1
+PAR_absorptance|	PAR radiation absorption coefficient|	range (0 - 1) | 1.0
+PAR_reflectance|	PAR radiation reflection coefficient i.e albedo|	range (0 - 1) | 0.0
+PAR_transmittance|	PAR radiation transmittance coefficient|	range (0 - 1) | 0.0
+epc.ext_coef|	Canopy light extinction coefficient|	range (0-1) | 0.5
+specific_rain_capacity|	Intercepted rain storage capacity per LAI|	metres / LAI | 0.00024
+specific_snow_capacity|	Intercepted snow storage capacity per LAI|	metres / LAI | 0.00024
+wind_attenuation_coef|	Wind speed attenuation through canopy (exponential decay)|	1/metres | 0.4
+ustar_overu|	If u*/u ratio is available for aerodynamic conductance computation the use; otherwise set to -999.9|	(metres/s) / (metres/s) | -999.9
+mrc.q10|	Q10 for maintenance respiration (The proportional change in respiration per 10C rise in temperature)|	dimensionless | 1.5
+mrc.per_N|	Maintenance respiration per unit nitrogen|	Kg C / kg N / day | 1.5
+epc.gr_perc|	Percent of new carbon allocation that is lost to growth respiration|	range (0 - 1) | 0.2
+lai_stomatal_fraction|	Stomatal fraction|	range (0 - 1) | 1.0
+epc.flnr|	Ration Leaf nitrogen in Rubisco to leaf nitrogen|	Kg / kg | 
 epc.ppfd_coef|	Shape parameter for APAR / conductance hyperbola curve|	s/metres2/micromol
 epc.topt|	Optimum air temperature for stomatal conductance|	º C
 epc.tmax|	Maximum air temperature for stomatal conductance|	º C
