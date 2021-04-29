@@ -191,28 +191,30 @@ epc.vpd_close|	Vapour pressure deficit for complete stomatal closure|	Pa | 3500.
 epc.gl_smax|	Maximum stomatal conductance|	metres / s | 0.006
 epc.gl_smax_sunlit | | | 9999
 epc.gl_smax_shade | | | 9999
-epc.gl_c|	Leaf-scale cuticular conductance|	metres/ s
-gsurf_slope|	Slope of nonvascular conductance vs storage curve - use 0 for vascular strata|	dimensionless
-gsurf_intercept|	Intercept for nonvascular conductance vs storage curve -|	dimensionless
-epc.phenology_flag|	Phenology flag (currently must be static, not modeled)|	STATIC or DYNAMIC
-epc.phenology.type|	Phenology type|	EVERGREEN or DECIDUOUS
-epc.max_lai|	Maximum leaf area|	meters2 / kg C
-epc.proj_sla|	Specific leaf area|	meters2 / kg C
-epc.lai_ratio|	All-sided LAI / one-sided LAI ratio|	dimensionless
-epc.proj_swa|	Specific wood area (i.e pai per kg C of stem biomass)|	1/kg C
-epc.leaf_turnover|	Annual leaf turnover fraction|	range (0-1)
-epc.day_leafon|	Start of growing season|	range(1-365)
-epc.day_leafoff|	Beginning of leaf drop|	range(1-365)
-epc.ndays_expand|	Number of days for leaf out period|	# days
-epc.ndays_litfall|	Number of days for litterfall period|	# days
-epc.leaf_cn|	Carbon:nitrogen ratio of leaves|	Kg C / kg N
-epc.leaflitr_cn|	Carbon:nitrogen ratio of leaf litter after translocation|	Kg C / kg N
-min_heat_capacity|	Maximum stratum heat capacity - 0 will ignore heat flux model|	J/m3/ºK
-max_heat_capacity|	Minimum stratum heat capacity - 0 will ignore heat flux model|	J/m3/ ºK
-epc.allocation_flag|	Carbon Allocation strategy|	Constant, Dickenson, Waring
-epc.storage_transfer_prop|	Amount of this year's annual allocation to be used - value < 1.0 will maintain a carbon store for use in bad years	|range (0-1)
-epc.froot_turnover|	Annual fine root turnover fraction (percent carbon per year)|	range (0-1)
-epc.livewood_turnover
+epc.gl_c|	Leaf-scale cuticular conductance|	metres/ s | 0.00006
+gsurf_slope|	Slope of nonvascular conductance vs storage curve - use 0 for vascular strata|	dimensionless | 0.0
+gsurf_intercept|	Intercept for nonvascular conductance vs storage curve -|	dimensionless | 1000000.0
+epc.phenology_flag|	Phenology flag (currently must be static, not modeled)|	STATIC or DYNAMIC | STATIC
+epc.phenology.type|	Phenology type|	EVERGREEN or DECIDUOUS | EVERGREEN
+epc.max_lai|	Maximum leaf area|	meters2 / kg C | 12.0
+epc.proj_sla|	Specific leaf area|	meters2 / kg C | 9.0
+epc.lai_ratio|	All-sided LAI / one-sided LAI ratio|	dimensionless | 2.6
+epc.proj_swa|	Specific wood area (i.e pai per kg C of stem biomass)|	1/kg C | 1.4
+epc.leaf_turnover|	Annual leaf turnover fraction|	range (0-1) | 0.27
+epc.day_leafon|	Start of growing season|	range(1-365) | 91
+epc.day_leafoff|	Beginning of leaf drop|	range(1-365) | 260
+epc.ndays_expand|	Number of days for leaf out period|	# days | 30
+epc.ndays_litfall|	Number of days for litterfall period|	# days | 30
+epc.leaf_cn|	Carbon:nitrogen ratio of leaves|	Kg C / kg N | 45.0
+epc.leaflitr_cn|	Carbon:nitrogen ratio of leaf litter after translocation|	Kg C / kg N | 70.0 
+min_heat_capacity|	Maximum stratum heat capacity - 0 will ignore heat flux model|	J/m3/ºK | 0.0
+max_heat_capacity|	Minimum stratum heat capacity - 0 will ignore heat flux model|	J/m3/ ºK | 0.0
+epc.allocation_flag|	Carbon Allocation strategy|	Constant, Dickenson, Waring | Waring
+epc.storage_transfer_prop|	Amount of this year's annual allocation to be used - value < 1.0 will maintain a carbon store for use in bad years	|range (0-1) | 0.7
+epc.cpool_mort_fract | | | 0.001
+epc.froot_turnover|	Annual fine root turnover fraction (percent carbon per year)|	range (0-1) | 0.27
+epc.deadleaf_turnover | | | 1.0
+epc.livewood_turnover | | | 0.7
 epc.kfrag_base
 epc.froot_cn63.700000 epc.livewood_cn
 epc.leaflitr_flab
