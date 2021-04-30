@@ -287,6 +287,14 @@ epc.psi_curve | | | 0
 epc.psi_threshold | | | -1
 epc.psi_slp | | | 0.2
 epc.psi_intercpt | | | 1.0
+epc.gxylem_min_gs | | | epc.gl_c*10
+epc.gxylem_max | | | epc.gl_smax
+epc.LWP_gxylem_min | | | -9999.0
+epc.gxylem_recovery_rate | | | epc.gxylem_max*0.1
+epc.gxylem_csat | | | 4.08
+epc.gxylem_bsat | | | -3.47
+epc.shade_sla_mult | | | 1.0
+epc.alternative_ra_surface | | | 0 
 epc.zero_turnover_sprouts | suppress turnover of sprouting vegetation for the initial period of growth, number of years turnover suppressed based on value used for epc.leaf_turnover (i.e. if leaf turnover set to 0.25, then turnover of resprouting vegetation will be suppressed for the first 4 years, i.e. 1/.25); Plants with age less than 1/leaf_turnover will not have any turn over; account for change in rz_storage as roots grow|0 = off, 1 = on|1
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)    
