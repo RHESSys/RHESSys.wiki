@@ -236,21 +236,29 @@ epc.alloc_prop_day_growth | | | 0.5
 epc.daily_fire_turnover | | | 0.0
 epc.height_to_stem_exp | | | 0.57
 epc.height_to_stem_coef | | | 4.5510415
-epc.gs_tmin
-epc.gs_tmax
-epc.gs_vpd_min
-epc.gs_vpd_max
-epc.gs_dayl_min
-epc.gs_dayl_max
-epc.gs_psi_min
-epc.gs_psi_max
-epc.gs_ravg_days
+epc.gs_tmin | | | -2.0
+epc.gs_tmax | | | 5.0
+epc.gs_vpd_min | | | 900
+epc.gs_vpd_max | | | 4100
+epc.gs_dayl_min | | | 36000
+epc.gs_dayl_max | | | 39600
+epc.gs_psi_min | | | -15.0
+epc.gs_psi_max | | | -14.0
+epc.gs_ravg_days | | | 6
+epc.gsi_thresh | | | 0.5
+epc.gs_npp_on | | | 1
+epc.gs_npp_slp | | | 187
+epc.gs_npp_intercpt | | | 197
 epc.root_growth_direction | | | 0.7
 epc.root_distrib_parm | | | 19
 epc.max_root_depth | | | 9999.0
 epc.max_stem_density | | | 1.5 
 epc.resprout_stem_density | | | 0.03
-epc.branch_turnover
+understory_mort | | | 1
+consumption | | | 1
+overstory_mort_k1 | | | -10
+overstory_mort_k2 | | | 1
+epc.branch_turnover | | | 0.0
 epc.crown_ratio | | | 0.6
 epc.max_daily_mortality | | | 0.005
 epc.min_daily_mortality | | | 0.005
@@ -262,23 +270,23 @@ epc.resprout_leaf_carbon | | | 0.001
 epc.litter_gsurf_slope | | | 0.0
 epc.litter_gsurf_intercept | | | 100000000
 epc.coef_CO2 | | | 1.0
-epc.max_storage_percent
-epc.min_percent_leafg
-epc.dickenson_pa
-epc.waring_pa
-epc.waring_pb
-epc.Tacclim
-epc.Tacclim_intercpt
-epc.Tacclim_slp
-epc.Tacclim_days
-epc.litter_moist_coef
-epc.litter_density
-epc.nfix
-epc.edible
-epc.psi_curve
-epc.psi_threshold
-epc.psi_slp
-epc.psi_intercpt
+epc.max_storage_percent | | | 0.2
+epc.min_percent_leafg | | | epc.leaf_turnover
+epc.dickenson_pa | | | 0.25
+epc.waring_pa | | | 0.8
+epc.waring_pb | | | 2.5
+epc.Tacclim | | | 0
+epc.Tacclim_intercpt | | | 3.22
+epc.Tacclim_slp | | | 0.046
+epc.Tacclim_days | | | 30
+epc.litter_moist_coef | | | 2.0/1000.0
+epc.litter_density | | | 100.0/2.0
+epc.nfix | | | 0
+epc.edible | | | 1
+epc.psi_curve | | | 0
+epc.psi_threshold | | | -1
+epc.psi_slp | | | 0.2
+epc.psi_intercpt | | | 1.0
 epc.zero_turnover_sprouts | suppress turnover of sprouting vegetation for the initial period of growth, number of years turnover suppressed based on value used for epc.leaf_turnover (i.e. if leaf turnover set to 0.25, then turnover of resprouting vegetation will be suppressed for the first 4 years, i.e. 1/.25); Plants with age less than 1/leaf_turnover will not have any turn over; account for change in rz_storage as roots grow|0 = off, 1 = on|1
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)    
