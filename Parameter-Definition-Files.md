@@ -42,40 +42,41 @@ gw_loss_fast_coeff|  |  |
 
 Variable Name|	Description|	Units| Default Value    
 |-------|----------------------------|-----------|----------|
-zone_default_ID| Identifier used by zone objects to indicate their zone definition files| unique value for each default file    
-atm_trans_lapse_rate|	Lapse rate of atmospheric transmissivity with elevation|	1/metre    
-dewpoint_lapse_rate|	Lapse rate of dewpoint with elevation|	º C /metre
-max_effective_lai |Maximum effective lai to be used with lai temperature adjustment|	metres/metres
-lapse_rate|	Temperature lapse rate with elevation|	º C /metre
-pptmin|	Minimum precipitation to intiate cloud cover|	metres
-sea_level_clear_sky_trans|	Sea level clear sky transmissivity|	range (0 - 1)
-temcf|	Daylight average temperature coefficient|	dimensionless (0.212 if sine from assumed)
-wind| Wind speed | metres/s |  |
-max_snow_temp|	Maximum temperature at which precip falls as snow|	º C
-min_rain_temp|	Minimum temperature at which precip falls as rain|	º C
-n_deposition|  | Nitrogen Deposition |  |
-wet_lapse_rate| Temperature lapse rate with elevation when its raining  |  |  |
-psen.ptypelow|  |  |  |
-psen.p1low|  |  |  |
-psen.p2low|  |  |  |
-psen.ptypehigh|  |  |  |
-psen.p1high|  |  |  |
-psen.p2high|  |  |  |
-lapse_rate_precip_default| Increase in precipitation with elevation |  |  |
-trans_coeff1|  Coefficient on atmospheric transmissivity calculation|  |  |
-trans_coeff2|  | Coefficient on atmospheric transmissivity calculation |  |
-trans_coeff1_sum| Coefficient on atmospheric transmissivity calculation in summer |  |  |
-trans_coeff2_sum|  |  |  |
-trans_startmonth_sum|  |  |  |
-trans_coeff1_win|  |  |  |
-trans_coeff2_win|  |  |  |
-trans_startmonth_win|  What month do you switch to using winter transmissivity coefficients|  |  |
-wind_direction|  |  |  |
-lapse_rate_tmax| Maximum temperature lapse rate with elevation (defaults to lapse rate)|	º C/meter 
-lapse_rate_tmin| Minimum temperature lapse rate with elevation (defaults to lapse rate)|	º C/meter
-psen.pthresh|  |  |  |
-ravg_days|  |  |  |
-atm_C02| Atmospheric CO2 concentration |  | 322 |
+zone_default_ID| Identifier used by zone objects to indicate their zone definition files| unique value for each default file | 1    
+atm_trans_lapse_rate|	Lapse rate of atmospheric transmissivity with elevation|	1/metre   | 0.000029
+dewpoint_lapse_rate|	Lapse rate of dewpoint with elevation|	º C /metre | 0.0015
+max_effective_lai |Maximum effective lai to be used with lai temperature adjustment|	metres/metres | 10
+lapse_rate|	Temperature lapse rate with elevation|	º C /metre | 0.0064
+pptmin|	Minimum precipitation to intiate cloud cover|	metres | 0.0254
+sea_level_clear_sky_trans|	Sea level clear sky transmissivity|	range (0 - 1) | 0.75
+temcf|	Daylight average temperature coefficient|	dimensionless (0.212 if sine from assumed) | 0.4
+wind| Wind speed | metres/s | 1 
+max_snow_temp|	Maximum temperature at which precip falls as snow|	º C | 1
+min_rain_temp|	Minimum temperature at which precip falls as rain|	º C | -1
+n_deposition|  Nitrogen Deposition |  | 0.001/365.0
+wet_lapse_rate| Temperature lapse rate with elevation when its raining  |  |  0.0049
+psen.ptypelow|  |  |  1
+psen.p1low|  |  |  0
+psen.p2low|  |  |  0
+psen.ptypehigh|  |  |  1
+psen.p1high|  |  |  0
+psen.p2high|  |  |  0
+lapse_rate_precip_default| Increase in precipitation with elevation |  |  -999
+trans_coeff1|  Coefficient on atmospheric transmissivity calculation|  |  -999
+trans_coeff2|  Coefficient on atmospheric transmissivity calculation |  | 2.2
+trans_coeff1_sum| Coefficient on atmospheric transmissivity calculation in summer |  |  -999
+trans_coeff2_sum|  |  |  -999
+trans_startmonth_sum|  |  |  5
+trans_coeff1_win|  |  |  -999
+trans_coeff2_win|  |  |  -999
+trans_startmonth_win|  What month do you switch to using winter transmissivity coefficients|  |  11
+wind_direction|  |  |  1
+lapse_rate_tmax| Maximum temperature lapse rate with elevation (defaults to lapse rate)|	º C/meter | lapse_rate
+lapse_rate_tmin| Minimum temperature lapse rate with elevation (defaults to lapse rate)|	º C/meter | lapse_rate
+lapse_rate_tavg | | | lapse_rate
+psen.pthresh|  |  |  0
+ravg_days|  |  |  6
+atm_C02| Atmospheric CO2 concentration |  | 322 
      
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)
 
