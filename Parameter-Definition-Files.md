@@ -30,11 +30,11 @@ basin_default_ID|Unique identifier used by basin objects to indicate basin defin
   
 Variable Name|	Description|	Units| Default Value    
 |-------|----------------------------|-----------|----------|
-hillslope_default_ID|Identifier used by hillslope objects to indicate hillslope definition files|unique value for each definition file| 
-gw_loss_coeff| Percent of groundwater store lost to stream |  |
-n_routing_timesteps|Number of routing timesteps  |  |
-gw_loss_fast_threshold|  |  |
-gw_loss_fast_coeff|  |  |
+hillslope_default_ID|Identifier used by hillslope objects to indicate hillslope definition files|unique value for each definition file| 1 
+gw_loss_coeff| Percent of groundwater store lost to stream |  | 1
+n_routing_timesteps|Number of routing timesteps  |  | 24
+gw_loss_fast_threshold|  |  | -1
+gw_loss_fast_coeff|  |  | 3.0*gw_loss_coeff
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)
 
