@@ -98,7 +98,9 @@ pore_size_index|	Soil pore size index|	dimensionless | 0.204
 psi_air_entry|	Soil air entry pressure|	metres of water | 0.218
 psi_max|	Maximum soil water tension, psi, >psi_air_entry|	metres of water | 0.001
 soil_depth|	Maximum soil depth|	metres | 200
-m_z|	Decay of saturated conductivity with actual soil depth. If porosity does not scale with depth then m_z should be m/porosity_0|	1/metres
+m_z|	Decay of saturated conductivity with actual soil depth. If porosity does not scale with depth then m_z should be m/porosity_0|	1/metres | m/porosity_0
+mz_v | | | m_v/porosity_0
+soil_water_cap | | |formula
 detention_store_size|	Surface detention storage capacity|	metres of water | 0
 deltaZ|	Soil depth over which soil heat flux is computed - use 0 to ignore heat flux model|	metres | 1
 active_zone_z|	Active zone for potential exfiltration calculations - a large number will cause saturation deficit to be used|	metres | 5
@@ -111,28 +113,34 @@ min_heat_capacity|	Minimum soil heat capacity - 0 will ignore heat flux model|	J
 albedo|	Soil albedo|	range (0 - 1) |0.28
 N03_adsorption_rate|	_The proportion of available N that can be leached i.e. % nitrate N that is temorary and should be replaced_|	range (0 - 1) | 0 
 N_decay|	The decay rate of nitrogen throughout the profile|	kg N/m | 0.12
-sand|	Fraction of the soil that is sand, where sand + clay + silt must equal 1|	range (0 - 1)
-clay|	Fraction of the soil that is clay, where sand + clay + silt must equal 1|	range (0 - 1)
-silt|	Fraction of the soil that is silt, where sand + clay + silt must equal 1|	range (0 - 1)
-sat_to_gw_coeff| the amount of water moving from the saturated store to the groundwater store; bypasses roots|%
-snow_albedo_flag|age| | | age
+fixed_t_mult | | | -999
+fixed_w_mult | | | -999
+nitrif_parm_smax | | | 0.68
+sand|	Fraction of the soil that is sand, where sand + clay + silt must equal 1|	range (0 - 1) | 0.7
+clay|	Fraction of the soil that is clay, where sand + clay + silt must equal 1|	range (0 - 1) | 0.1
+silt|	Fraction of the soil that is silt, where sand + clay + silt must equal 1|	range (0 - 1) | 0.2
+sat_to_gw_coeff| the amount of water moving from the saturated store to the groundwater store; bypasses roots|% | 1
+snow_albedo_flag| | | age
 bats_b | | | 2
 bats_r3 | | | 0.3
-fs_spill
-fs_percolation
-fs_threshold
-theta_mean_std_p1 | relationship between mean soil moisture and its variance ()
-theta_mean_std_p2 | relationship between mean soil moisture and its variance ()
-gl_c
-gsurf_slope | slope of soil moisture vs soil moisture conductance (to evaporation) curve
-gsurf_intercept | intercept of soil moisture vs soil moisture conductance (to evaporation) curve
-p4
-DOM_decay_rate | decay of dissolved organic matter with soil depth (distribution of total with depth) 
-NH4_adsorption_rate
-DON_production_rate | DON production as a function of mineralization rate
-DOC_adsorption_rate
-DON_adsorption_rate
-interval_size
+fs_spill | | | 1
+fs_percolation | | | 1
+fs_threshold | | | 0.2
+theta_mean_std_p1 | relationship between mean soil moisture and its variance () | | 0
+theta_mean_std_p2 | relationship between mean soil moisture and its variance () | | 0
+gl_c | | | 0.0062
+gsurf_slope | slope of soil moisture vs soil moisture conductance (to evaporation) curve | | 0.01
+gsurf_intercept | intercept of soil moisture vs soil moisture conductance (to evaporation) curve | | 0.001
+p4 | | | -1.5
+DOM_decay_rate | decay of dissolved organic matter with soil depth (distribution of total with depth) | | 0.05 
+NH4_adsorption_rate | | | 0.000005
+DON_production_rate | DON production as a function of mineralization rate | | 0.03
+DOC_adsorption_rate | | | 0.000023
+DON_adsorption_rate | | | 0.000001
+interval_size | | | INTERVAL_SIZE
+recompute_gamma_flag | | | 1
+overstory_height_thresh | | | 6
+understory_height_thresh | | | 4
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)    
 
