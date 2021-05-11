@@ -287,6 +287,84 @@ unsat_storage	| meters water |
 rz_storage	| meters water |
 unsat_zone_volume	| meters water |
 
+#### Snowpack
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+APAR_direct	| umol/(m2*day) |
+APAR_diffuse	| umol(m2*day) |
+energy_deficit	| degree days |
+evaporation	| m water |
+ga	| m/s |
+gap_fraction	| unitless |
+height	| meters |
+Kstar_direct	| Kj/(m2*day) |
+Kstar_diffuse	| Kj/(m2*day) |
+K_reflectance	| unitless 0-1 |
+K_absorptance	| unitless 0-2 |
+PAR_reflectance	| unitless 0-3 |
+PAR_absorptance	| unitless 0-4 |
+surface_age	| days |
+sublimation	| m water |
+T	| degrees C |
+water_depth	| m water |
+water_equivalent_depth	| m water |
+overstory_fraction	| percent |
+overstory_height	| m |
+Rnet	| net SW+LW radiation in Kj/m2/d |
+Q_LE	| latent heat exchange with atmos in KJ/m2/d |
+Q_H	| sensible heat flux in KJ/m2/d |
+Q_rain	| rain sdvective heat flux in KJ/m2/d |
+Q_melt	| net input for melt in KJ/m2/d |
+
+#### Forest Floor
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+surface_Tday	| dec C |
+surface_Tnight	| dec C |
+soil_height	| m relative to surface |
+gsurf	| m/s |
+stability_correction	| Dimensionless |
+Tday_surface_offset	| deg C |
+Tday_surface_offset_final	| deg C |
+Tsoil	| deg C |
+
+#### Soil/Litter Carbon/Nitrogen
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+burn	| 0-1 % burned |
+net_plant_psn	| kgC/m2 net carbon flux into patch |
+preday_totalc	| kgC/m2 total carbon |
+totalc	| kgC/m2 total carbon |
+carbon_balance	| kgC/m2 |
+preday_totaln	| kgC/m2 total nitrogen |
+totaln	| kgC/m2 total nitrogen |
+nitrogen_balance	| kgC/m2 |
+satzone_nitrate	| kgN/m2 saturated zone |
+
+#### Soil Carbon
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+frootc |	 (kgC/m2) total soil fine root C   |
+DOC	| (kgC/m2) DOC |
+DOC_Qin |	(kgC/m2/day) DON |
+DOC_Qout |	(kgC/m2/day) DON |
+DOC_Qin_total | (kgC/m2/day) DON |
+DOC_Qout_total |	(kgC/m2/day) DON |
+totalc	| (kgC/m2) total soil  C |
+soil_cpool |	(kgC/m2) temporary soil carbon pool |
+soil1c	| (kgC/m2) microbial recycling pool C (fast) |
+soil2c	| (kgC/m2) microbial recycling pool C (medium) |
+soil3c	| (kgC/m2) microbial recycling pool C (slow) |
+soil4c	| (kgC/m2) recalcitrant SOM C (humus, slowest) |
+soil1c_hr_snk	| (kgC/m2) SUM of fast microbial respiration |
+soil2c_hr_snk	| (kgC/m2) SUM of medium microbial respiration |
+soil3c_hr_snk	| (kgC/m2) SUM of slow microbial respiration |
+soil4c_hr_snk	| (kgC/m2) SUM of recalcitrant SOM respiration |
+
 
 ## Canopy Stratum Output   
 
