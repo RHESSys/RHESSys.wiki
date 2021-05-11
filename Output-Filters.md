@@ -242,6 +242,51 @@ preday_depth	| |
 S	| | 
 T |	decrees C | 
 
+#### Reservoir
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------| 
+month_max_storage	|  m3 | 
+min_storage	|  m3 |  
+min_outflow	|  m3/day | 
+initial_storage	| m3 |  
+
+#### Fire Water
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------| 
+pet	| mm |
+et	| mm |
+understory_et	| mm |
+understory_pet	| mm |
+
+#### Surface Hydrology
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------| 
+drainage_type	| unitless 1=stream, 0=land, 2=road |
+water_balance	| meters water | 
+delta_snowpack	| meters | 
+delta_canopy_storage	| meters water | 
+deltaS	| meters water |
+evap_potential	| Joules |
+field_capacity	| meters water |
+percent_soil_water_unfrozen	| 0-1 |
+preday_snow_stored	| meters water |
+preday_detention_store	| meters water |
+preday_rain_stored	| meters water |
+preday_snowpack	| meters water |
+preday_sat_deficit	| meters water |
+preday_sat_deficit_z	| meters |
+sat_deficit	| meters water |
+sat_deficit_z	| meters |
+*transmissivity_profile	| array (m/day) |
+preday_unsat_storage	| meters water |
+preday_rz_storage	| meters water |
+unsat_storage	| meters water |
+rz_storage	| meters water |
+unsat_zone_volume	| meters water |
+
 
 ## Canopy Stratum Output   
 
