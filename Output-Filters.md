@@ -227,7 +227,20 @@ T_canopy|                deg C|
 T_canopy_final|          deg C| 
 rz_transfer|             m water|      
 unsat_transfer|          m water|      
-sat_transfer|            m water|     
+sat_transfer|            m water|   
+
+#### Rooting Zone
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|  
+field_capacity	| |
+potential_sat	| |
+sat	| |
+unsat	| |
+depth	| |
+preday_depth	| |
+S	| | 
+T |	decrees C | 
 
 
 ## Canopy Stratum Output   
