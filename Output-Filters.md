@@ -229,18 +229,18 @@ rz_transfer|             m water|
 unsat_transfer|          m water|      
 sat_transfer|            m water|   
 
-#### Rooting Zone
+#### Rooting Zone Patch Substructure
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|  
-field_capacity	| |
-potential_sat	| |
-sat	| |
-unsat	| |
-depth	| |
-preday_depth	| |
-S	| | 
-T |	decrees C | 
+rootzone.field_capacity	| |
+rootzone.potential_sat	| |
+rootzone.sat	| |
+rootzone.unsat	| |
+rootzone.depth	| |
+rootzone.preday_depth	| |
+rootzone.S	| | 
+rootzone.T |	decrees C | 
 
 #### Reservoir
 
