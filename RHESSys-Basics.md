@@ -48,7 +48,7 @@
 + <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#output-design"> Output Design</a>    
 + <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#spatialtemporal-output-options"> Spatial/Temporal combination output options</a>    
     + <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#output-variables"> Output Variables</a>    
-+ <a href="https://github.com/RHESSys/RHESSys/wiki/Output-Filtering"> Output Filtering - how to</a>.    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Output-Filtering"> Output Filtering - how to</a>    
     + <a href="https://github.com/RHESSys/RHESSys/wiki/Output-Filters"> Output Filter Variables</a>
     
 </details>   
