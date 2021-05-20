@@ -344,11 +344,11 @@ totaln	| kgC/m2 total nitrogen |
 nitrogen_balance	| kgC/m2 |
 satzone_nitrate	| kgN/m2 saturated zone |
 
-#### Soil Carbon
+#### Soil Carbon Patch Substructure
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
-frootc |	 (kgC/m2) total soil fine root C   |
+soil_cs.frootc |	 (kgC/m2) total soil fine root C   |
 DOC	| (kgC/m2) DOC |
 DOC_Qin |	(kgC/m2/day) DON |
 DOC_Qout |	(kgC/m2/day) DON |
