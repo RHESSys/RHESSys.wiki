@@ -2,7 +2,7 @@ You will need a filter - a text file which includes the output filter options.
 
 There are 3 parts to a filter:
 1. **timestep**:  specify daily or monthly, etc...
-2. **output**:
+2. **output**:     
    a. specify the output format you want (i.e. csv),     
    b. specify the path where to write the output to (i.e. the _out_ directory),     
    c. specify the prefix you want to give to the output filename (so if you tell it you want _csv_ format with a filename prefix of _W8_basin_daily_, a file titled _W8_basin_daily.csv_ will be produced in the directory you specified)    
