@@ -499,6 +499,45 @@ cdf.cwdc_to_litr2c	|    (kgC/m2/d) | CWD to unshielded cellulose litter
 cdf.cwdc_to_litr3c	|    (kgC/m2/d) | CWD to shielded cellulose litter 
 cdf.cwdc_to_litr4c	|    (kgC/m2/d) | CWD to lignin litter 
 
+#### _Daily Heterotroph Respiration Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cdf.litr1c_hr	  |        (kgC/m2/d) | labile litter respiration 
+cdf.litr2c_hr	  |        (kgC/m2/d) | unshielded cellulose litter resp 
+cdf.litr3c_hr	  |        (kgC/m2/d) | cellulose litter resp 
+cdf.litr4c_hr	  |        (kgC/m2/d) | lignin litter respiration 
+cdf.soil1c_hr	  |        (kgC/m2/d) | fast microbial recycling resp 
+cdf.soil2c_hr	  |        (kgC/m2/d) | medium microbial recycling resp 
+cdf.soil3c_hr	  |        (kgC/m2/d) | slow microbial recycling resp 
+cdf.soil4c_hr	  |        (kgC/m2/d) | recalcitrant SOM respiration 
+
+#### _Daily MORTALITY Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cdf.m_leafc_to_litr1c	  |      (kgC/m2/d) | leaf to labile c
+cdf.m_leafc_to_litr2c	  |      (kgC/m2/d) | leaf to unshielded cell. 
+cdf.m_leafc_to_litr3c	  |      (kgC/m2/d) | leaf to shielded cell. 
+cdf.m_leafc_to_litr4c	  |      (kgC/m2/d) | leaf to lignin 
+cdf.m_frootc_to_litr1c	  |     (kgC/m2/d) | froot to labile 
+cdf.m_frootc_to_litr2c	  |     (kgC/m2/d) | froot to un shielded cell. 
+cdf.m_frootc_to_litr3c	  |     (kgC/m2/d) | froot to shielded cell. 
+cdf.m_frootc_to_litr4c	  |     (kgC/m2/d) | froot to lignin 
+cdf.m_leafc_store_to_litr1c |	  (kgC/m2/d) | leaf store to labile 
+cdf.m_frootc_store_to_litr1c |	  (kgC/m2/d) | froot store to labile 
+cdf.m_livestemc_store_to_litr1c |	  (kgC/m2/d) | live stem store to labile 
+cdf.m_deadstemc_store_to_litr1c	|   (kgC/m2/d) | dead stem store to labile cdf.m_livecrootc_store_to_litr1c |	  (kgC/m2/d) | live coarse root store to labile 
+cdf.m_deadcrootc_store_to_litr1c |	  (kgC/m2/d) | dead coarse root store to labile 
+cdf.m_leafc_transfer_to_litr1c	 | (kgC/m2/d) | leaf transfer to labile 
+cdf.m_frootc_transfer_to_litr1c	 | (kgC/m2/d) | froot transfer to labile 
+cdf.m_livestemc_transfer_to_litr1c |	  (kgC/m2/d) | live stem transfer to labile 
+cdf.m_deadstemc_transfer_to_litr1c |	  (kgC/m2/d) | dead stem transfer to labile 
+cdf.m_livecrootc_transfer_to_litr1c |	  (kgC/m2/d) | live coarse root transfer to labile 
+cdf.m_deadcrootc_transfer_to_litr1c |	  (kgC/m2/d) | dead coarse root transfer to labile 
+cdf.m_gresp_store_to_litr1c	    |   (kgC/m2/d) | 
+cdf.m_gresp_transfer_to_litr1c	    |  (kgC/m2/d) | 
+
 
 ## Canopy Stratum Output   
 
