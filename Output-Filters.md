@@ -538,6 +538,19 @@ cdf.m_deadcrootc_transfer_to_litr1c |	  (kgC/m2/d) | dead coarse root transfer t
 cdf.m_gresp_store_to_litr1c	    |   (kgC/m2/d) | 
 cdf.m_gresp_transfer_to_litr1c	    |  (kgC/m2/d) | 
 
+#### _Fire Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cdf.m_litr1c_to_atmos	  |      (kgC/m2) | labile to atmosphere 
+cdf.m_litr2c_to_atmos	  |      (kgC/m2) | unshielded cellulose to atmosphere 
+cdf.m_litr3c_to_atmos	  |      (kgC/m2) | shielded cellulose to atmosphere 
+cdf.m_litr4c_to_atmos	  |      (kgC/m2) | lignin to atmosphere 
+cdf.m_soil1c_to_atmos	  |      (kgC/m2) | microbial recycling pool to atmosphere 
+cdf.m_soil2c_to_atmos	  |      (kgC/m2) | microbial recycling pool to atmosphere 
+cdf.m_soil3c_to_atmos	  |      (kgC/m2) | microbial recycling pool to atmosphere 
+cdf.m_soil4c_to_atmos	  |      (kgC/m2) | microbial recycling pool to atmosphere 
+
 
 ## Canopy Stratum Output   
 
