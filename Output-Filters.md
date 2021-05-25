@@ -476,6 +476,28 @@ cdf.kl4	                |  (1/day) | rate constant for lignin litter decomp
 cdf.decomp_w_scalar	|  | (0-1) soil moisture scalar on decomp 
 cdf.decomp_t_scalar	|  | (0-1) temperature scalar on decomp 
 
+#### _Daily Turnover Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cdf.leafc_to_litr1c	|   (kgC/m2/d) | leaf litfall (labile) 
+cdf.leafc_to_litr2c	|   (kgC/m2/d) | leaf litfall (cell., unshielded) 
+cdf.leafc_to_litr3c	|   (kgC/m2/d) | leaf litfall (cell., shielded) 
+cdf.leafc_to_litr4c	|   (kgC/m2/d) | leaf litfall (lignin) 
+cdf.frootc_to_litr1c	|  (kgC/m2/d) | froot litfall (labile) 
+cdf.frootc_to_litr2c	|  (kgC/m2/d) | froot litfall (cell., unshielded) 
+cdf.frootc_to_litr3c	|  (kgC/m2/d) | froot litfall (cell., shielded) 
+cdf.frootc_to_litr4c	|  (kgC/m2/d) | froot litfall (lignin) 
+cdf.litr1c_to_soil1c	|  (kgC/m2/d) | microbial assim. of labile lit 
+cdf.litr2c_to_soil2c	|  (kgC/m2/d) | microbial assim. of cellulose lit 
+cdf.litr3c_to_litr2c	|  (kgC/m2/d) | release of shielded cellulose 
+cdf.litr4c_to_soil3c	|  (kgC/m2/d) | microbial assim. of lignin lit 
+cdf.soil1c_to_soil2c	|  (kgC/m2/d) | fast microbial recycling 
+cdf.soil2c_to_soil3c	|  (kgC/m2/d) | slow microbial recycling 
+cdf.soil3c_to_soil4c	|  (kgC/m2/d) | recalcitrant SOM formation 
+cdf.cwdc_to_litr2c	|    (kgC/m2/d) | CWD to unshielded cellulose litter 
+cdf.cwdc_to_litr3c	|    (kgC/m2/d) | CWD to shielded cellulose litter 
+cdf.cwdc_to_litr4c	|    (kgC/m2/d) | CWD to lignin litter 
 
 
 ## Canopy Stratum Output   
