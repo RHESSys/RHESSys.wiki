@@ -460,6 +460,23 @@ cdf.do_soil4c_loss	     |  (kgC/m2/day) 	       |recalcitrant DOC loss
 cdf.total_DOC_loss	      | (kgC/m2/day) 	|
 cdf.DOC_to_gw	       |(kgC/m2/day) 	|
 
+#### _Potential Decomp Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cdf.plitr1c_loss	|         (kgC/m2/d) | microbial assim. of labile lit 	
+cdf.plitr2c_loss	|         (kgC/m2/d) | microbial assim. of cellulose lit 	
+cdf.plitr3c_loss	|         (kgC/m2/d) | microbial assim. of shielded cellulose lit 	
+cdf.plitr4c_loss	|         (kgC/m2/d) | microbial assim. of lignin lit 	
+cdf.psoil1c_loss	|          (kgC/m2/d) | fast microbial recycling 	
+cdf.psoil2c_loss	|         (kgC/m2/d) | slow microbial recycling 	
+cdf.psoil3c_loss	|         (kgC/m2/d) | release of shielded cellulose 	
+cdf.psoil4c_loss	|         (kgC/m2/d) | recalcitrant SOM formation 	
+cdf.kl4	                |  (1/day) | rate constant for lignin litter decomp 
+cdf.decomp_w_scalar	|  | (0-1) soil moisture scalar on decomp 
+cdf.decomp_t_scalar	|  | (0-1) temperature scalar on decomp 
+
+
 
 ## Canopy Stratum Output   
 
