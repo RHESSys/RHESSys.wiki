@@ -444,6 +444,22 @@ litter_ns.litr3n	          | (kgN/m2) litter shielded cellulose N |
 litter_ns.litr4n	          | (kgN/m2) litter lignin N |
 litter_ns.fire_snk	          | (kgC/m2) SUM of losses due to fire |
 
+#### Patch Carbon Daily Fluxes
+#### _Dissolved Organic Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cdf.do_litr1c_loss	|     (kgC/m2/day) 	|       labile DOC loss 
+cdf.do_litr2c_loss	 |    (kgC/m2/day) 	 |      cellulose DOC loss 
+cdf.do_litr3c_loss	 |   (kgC/m2/day) 	  |     shielded cellulose DOC loss 
+cdf.do_litr4c_loss	 |    (kgC/m2/day) 	   |    lignan DOC loss 
+cdf.do_soil1c_loss	  |     (kgC/m2/day) 	    |   fast soil carbon DOC loss 
+cdf.do_soil2c_loss	   |    (kgC/m2/day) 	     |  medium soil DOC loss 
+cdf.do_soil3c_loss	    |   (kgC/m2/day) 	      | slow DOC loss 
+cdf.do_soil4c_loss	     |  (kgC/m2/day) 	       |recalcitrant DOC loss 
+cdf.total_DOC_loss	      | (kgC/m2/day) 	|
+cdf.DOC_to_gw	       |(kgC/m2/day) 	|
+
 
 ## Canopy Stratum Output   
 
