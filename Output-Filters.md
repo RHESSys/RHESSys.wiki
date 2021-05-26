@@ -552,6 +552,22 @@ cdf.m_soil2c_to_atmos	  |      (kgC/m2) | microbial recycling pool to atmosphere
 cdf.m_soil3c_to_atmos	  |      (kgC/m2) | microbial recycling pool to atmosphere 
 cdf.m_soil4c_to_atmos	  |      (kgC/m2) | microbial recycling pool to atmosphere 
 
+#### Patch Nitrogen Daily Fluxes
+#### _Dissolved Organic Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.do_litr1n_loss	       | (kgN/m2/day) | labile DON loss 
+ndf.do_litr2n_loss	       | (kgN/m2/day) | cellulose DON loss 
+ndf.do_litr3n_loss	       | (kgN/m2/day) | shielded cellulose DON loss 
+ndf.do_litr4n_loss	       | (kgN/m2/day) | lignan DON loss 
+ndf.do_soil1n_loss	       | (kgN/m2/day) | fast soil DON loss 
+ndf.do_soil2n_loss	       | (kgN/m2/day) | medium soil DON loss 
+ndf.do_soil3n_loss	       | (kgN/m2/day) | slow DON loss 
+ndf.do_soil4n_loss	       | (kgN/m2/day) | recalcitrant DON loss 
+ndf.total_DON_loss	       | (kgN/m2/day) | 
+ndf.DON_to_gw	    | (kgN/m2/day) | 
+
 
 ## Canopy Stratum Output   
 
