@@ -568,6 +568,67 @@ ndf.do_soil4n_loss	       | (kgN/m2/day) | recalcitrant DON loss
 ndf.total_DON_loss	       | (kgN/m2/day) | 
 ndf.DON_to_gw	    | (kgN/m2/day) | 
 
+#### _Potential Decomp Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.mineralized	          | (kgN/m2/d) | total mineralized N 
+ndf.potential_immob	  | (kgN/m2/d) | potential immobilized N 
+ndf.net_mineralized	  | (kgN/m2/d) | net mineralization 
+
+#### _Potential Mineralization_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.pmnf_l1s1	            | (kgN/m2/d) | microbial assim. of labile lit 
+ndf.pmnf_l2s2	            | (kgN/m2/d) | microbial assim. of cellulose lit 
+ndf.pmnf_l3l2	            | (kgN/m2/d) | microbial assim. of cellulose lit 
+ndf.pmnf_l4s3	            | (kgN/m2/d) | microbial assim. of lignin lit 
+ndf.pmnf_s1s2	            | (kgN/m2/d) | fast microbial recycling 
+ndf.pmnf_s2s3	            | (kgN/m2/d) | slow microbial recycling 
+ndf.pmnf_s3s4	            | (kgN/m2/d) | recalcitrant SOM formation 
+ndf.pmnf_s4	            | (kgN/m2/d) | recalcitrant SOM decay 
+
+#### _Daily Turnover Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.leafn_to_litr1n	   | (kgN/m2/d) | leaf litfall labile 
+ndf.leafn_to_litr2n	   | (kgN/m2/d) | leaf litfall unshielded cellulose 
+ndf.leafn_to_litr3n	   | (kgN/m2/d) | leaf litfall shielded cellulose 
+ndf.leafn_to_litr4n	   | (kgN/m2/d) | leaf litfall lignin 
+ndf.frootn_to_litr1n	  | (kgN/m2/d) | froot litfall labile 
+ndf.frootn_to_litr2n	  | (kgN/m2/d) | froot litfall unshielded cellulose 
+ndf.frootn_to_litr3n	  | (kgN/m2/d) | froot litfall shielded cellulose 
+ndf.frootn_to_litr4n	  | (kgN/m2/d) |froot litfall lignin 
+ndf.litr1n_to_soil1n	  | (kgN/m2/d) | microbial assim. of labile N 
+ndf.litr2n_to_soil2n	  | (kgN/m2/d) | microbial assim. of cellulose N 
+ndf.litr4n_to_soil3n	  | (kgN/m2/d) | microbial assim. of lignin N 
+ndf.litr3n_to_litr2n	  | (kgN/m2/d) | release of shielded cellulose N 
+ndf.soil1n_to_soil2n	  | (kgN/m2/d) | fast microbial recycling 
+ndf.soil2n_to_soil3n	  | (kgN/m2/d) | slow microbial recycling 
+ndf.soil3n_to_soil4n	  | (kgN/m2/d) | formation of recalcitrant SOM N 
+ndf.cwdn_to_litr2n	  | (kgN/m2/d) | CWD to unshielded cellulose N 
+ndf.cwdn_to_litr3n	  |  (kgN/m2/d) | CWD to shielded cellulose N 
+ndf.cwdn_to_litr4n	  |  (kgN/m2/d) | CWD to lignin N 
+
+#### _Daily N Immobilization & Mineralization Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.plant_potential_ndemand	  | (kgN/m2/d) | potential N demand from plants              
+ndf.plant_avail_uptake	  | (kgN/m2/d) | available N uptake from plants           
+ndf.sminn_to_soil1n_l1	  | (kgN/m2/d) | N immob. between litr1 and soil1 
+ndf.sminn_to_soil2n_l2	  | (kgN/m2/d) | N immob. between litr2 and soil2 
+ndf.sminn_to_soil2n_l3	  | (kgN/m2/d) | N immob. between litr3 and soil2 
+ndf.sminn_to_soil3n_l4	  | (kgN/m2/d) | N immob. between litr4 and soil3 
+ndf.sminn_to_soil2n_s1	  | (kgN/m2/d) | N immob. between soil1 and soil2 
+ndf.sminn_to_soil3n_s2	  | (kgN/m2/d) | N immob. between soil2 and soil3 
+ndf.sminn_to_soil4n_s3	  | (kgN/m2/d) | N immob. between soil3 and soil4 
+ndf.sminn_to_npool	      | (kgN/m2/d) | N mineralized to plant pool uptake 
+ndf.soil4n_to_sminn	     | (kgN/m2/d) | N from soil4 to mineral pool 
+ndf.sminn_to_nitrate	     |  (kgN/m2/d) | nitrification  
+
 
 ## Canopy Stratum Output   
 
