@@ -348,22 +348,22 @@ satzone_nitrate	| kgN/m2 saturated zone |
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
-soil_cs.frootc |	 (kgC/m2) total soil fine root C   |
-soil_cs.DOC	| (kgC/m2) DOC |
-soil_cs.DOC_Qin |	(kgC/m2/day) DON |
-soil_cs.DOC_Qout |	(kgC/m2/day) DON |
-soil_cs.DOC_Qin_total | (kgC/m2/day) DON |
-soil_cs.DOC_Qout_total |	(kgC/m2/day) DON |
-soil_cs.totalc	| (kgC/m2) total soil  C |
-soil_cs.soil_cpool |	(kgC/m2) temporary soil carbon pool |
-soil_cs.soil1c	| (kgC/m2) microbial recycling pool C (fast) |
-soil_cs.soil2c	| (kgC/m2) microbial recycling pool C (medium) |
-soil_cs.soil3c	| (kgC/m2) microbial recycling pool C (slow) |
-soil_cs.soil4c	| (kgC/m2) recalcitrant SOM C (humus, slowest) |
-soil_cs.soil1c_hr_snk	| (kgC/m2) SUM of fast microbial respiration |
-soil_cs.soil2c_hr_snk	| (kgC/m2) SUM of medium microbial respiration |
-soil_cs.soil3c_hr_snk	| (kgC/m2) SUM of slow microbial respiration |
-soil_cs.soil4c_hr_snk	| (kgC/m2) SUM of recalcitrant SOM respiration |
+soil_cs.frootc |	 (kgC/m2)    | total soil fine root C
+soil_cs.DOC	| (kgC/m2)  | DOC
+soil_cs.DOC_Qin |	(kgC/m2/day)  | DON
+soil_cs.DOC_Qout |	(kgC/m2/day)  | DON
+soil_cs.DOC_Qin_total | (kgC/m2/day)  | DON
+soil_cs.DOC_Qout_total |	(kgC/m2/day)  | DON
+soil_cs.totalc	| (kgC/m2)  | total soil  C
+soil_cs.soil_cpool | (kgC/m2) | temporary soil carbon pool 
+soil_cs.soil1c	| (kgC/m2) | microbial recycling pool C (fast) 
+soil_cs.soil2c	| (kgC/m2) | microbial recycling pool C (medium) 
+soil_cs.soil3c	| (kgC/m2) | microbial recycling pool C (slow) 
+soil_cs.soil4c	| (kgC/m2) | recalcitrant SOM C (humus, slowest) 
+soil_cs.soil1c_hr_snk	| (kgC/m2) | SUM of fast microbial respiration 
+soil_cs.soil2c_hr_snk	| (kgC/m2) | SUM of medium microbial respiration 
+soil_cs.soil3c_hr_snk	| (kgC/m2) | SUM of slow microbial respiration 
+soil_cs.soil4c_hr_snk	| (kgC/m2) | SUM of recalcitrant SOM respiration 
 
 #### Soil Nitrogen
 
@@ -373,31 +373,31 @@ soil_ns.nlimit	                         |  DIM (0 or 1) |
 soil_ns.fract_potential_immob	                              | DIM (0-1) |
 soil_ns.fract_potential_uptake	                              | DIM (0-1) |
 soil_ns.totaln	         | (kgN/m2) total soil  N    |
-soil_ns.soil_npool	      | (kgN/m2) temporary soil nitrogen pool    |
-soil_ns.DON	            | (kgN/m2) DON |
-soil_ns.DON_Qin	     | (kgM/m2/day) DON |
-soil_ns.DON_Qout	    | (kgN/m2/day) DON |
-soil_ns.DON_Qin_total	       | (kgN/m2/day) DON |
-soil_ns.DON_Qout_total	      | (kgN/m2/day) DON |
-soil_ns.soil1n	          | (kgN/m2) microbial recycling pool N (fast) |
-soil_ns.soil2n	          | (kgN/m2) microbial recycling pool N (medium) |
-soil_ns.soil3n	          | (kgN/m2) microbial recycling pool N (slow) |
-soil_ns.soil4n	          | (kgN/m2) recalcitrant SOM N (humus, slowest) |
-soil_ns.sminn	           | (kgN/m2) soil mineral N |
-soil_ns.nitrate	          | (kgN/m2) soil mineral N in nitrate form |
-soil_ns.NO3_Qin_total	             | (kgN/m2/day) soil mineral N output |
-soil_ns.NO3_Qout_total	            | (kgN/m2/day) soil mineral N input |
-soil_ns.NO3_Qin	             | (kgN/m2/day) soil mineral N output |
-soil_ns.NO3_Qout	            | (kgN/m2/day) soil mineral N input |
-soil_ns.NH4_Qin	             | (kgN/m2/day) soil mineral N output |
-soil_ns.NH4_Qout	            | (kgN/m2/day) soil mineral N input |
-soil_ns.NH4_Qin_total	             | (kgN/m2/day) soil mineral N output |
-soil_ns.NH4_Qout_total	            | (kgN/m2/day) soil mineral N input |
-soil_ns.leach	            | (kgN/m2) soil mineral N input |
-soil_ns.nfix_src	        | (kgN/m2) SUM of biological N fixation |
-soil_ns.ndep_src	        | (kgN/m2) SUM of N deposition inputs |
-soil_ns.nleached_snk	    | (kgN/m2) SUM of N leached |
-soil_ns.nvolatilized_snk	 | (kgN/m2) SUM of N lost to volatilization |
+soil_ns.soil_npool	      | (kgN/m2) | temporary soil nitrogen pool    
+soil_ns.DON	            | (kgN/m2) | DON 
+soil_ns.DON_Qin	     | (kgM/m2/day) | DON 
+soil_ns.DON_Qout	    | (kgN/m2/day) | DON 
+soil_ns.DON_Qin_total	       | (kgN/m2/day) | DON 
+soil_ns.DON_Qout_total	      | (kgN/m2/day) | DON 
+soil_ns.soil1n	          | (kgN/m2) | microbial recycling pool N (fast) 
+soil_ns.soil2n	          | (kgN/m2) | microbial recycling pool N (medium) 
+soil_ns.soil3n	          | (kgN/m2) | microbial recycling pool N (slow) 
+soil_ns.soil4n	          | (kgN/m2) | recalcitrant SOM N (humus, slowest) 
+soil_ns.sminn	           | (kgN/m2) | soil mineral N 
+soil_ns.nitrate	          | (kgN/m2) | soil mineral N in nitrate form 
+soil_ns.NO3_Qin_total	             | (kgN/m2/day) | soil mineral N output 
+soil_ns.NO3_Qout_total	            | (kgN/m2/day) | soil mineral N input 
+soil_ns.NO3_Qin	             | (kgN/m2/day) | soil mineral N output 
+soil_ns.NO3_Qout	            | (kgN/m2/day) | soil mineral N input 
+soil_ns.NH4_Qin	             | (kgN/m2/day) | soil mineral N output 
+soil_ns.NH4_Qout	            | (kgN/m2/day) | soil mineral N input 
+soil_ns.NH4_Qin_total	             | (kgN/m2/day) | soil mineral N output 
+soil_ns.NH4_Qout_total	            | (kgN/m2/day) | soil mineral N input 
+soil_ns.leach	            | (kgN/m2) | soil mineral N input 
+soil_ns.nfix_src	        | (kgN/m2) | SUM of biological N fixation 
+soil_ns.ndep_src	        | (kgN/m2) | SUM of N deposition inputs 
+soil_ns.nleached_snk	    | (kgN/m2) | SUM of N leached 
+soil_ns.nvolatilized_snk	 | (kgN/m2) | SUM of N lost to volatilization 
 
 #### Litter
 
@@ -421,28 +421,28 @@ litter.T	               | degress C |
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
-litter_cs.totalc		| (kgC/m2) total litter C |
-litter_cs.litr1c	         | (kgC/m2) litter labile C |
-litter_cs.litr2c	         | (kgC/m2) litter unshielded cellulose C |
-litter_cs.litr3c	         | (kgC/m2) litter shielded cellulose C |
-litter_cs.litr4c	         | (kgC/m2) litter lignin C |
-litter_cs.litr1c_hr_snk	     | (kgC/m2) SUM of labile litr microbial resp |
-litter_cs.litr2c_hr_snk	     | (kgC/m2) SUM of cellulose litr microbial resp |
-litter_cs.litr4c_hr_snk	     | (kgC/m2) SUM of lignin litr microbial resp |
-litter_cs.fire_snk	          | (kgC/m2) SUM of losses due to fire |
-litter_cs.t_scalar	    | (DIM) tempertaure scalar for decomposition |
-litter_cs.w_scalar	    | (DIM) tempertaure scalar for decomposition |
+litter_cs.totalc		| (kgC/m2) | total litter C
+litter_cs.litr1c	         | (kgC/m2) | litter labile C 
+litter_cs.litr2c	         | (kgC/m2) | litter unshielded cellulose C 
+litter_cs.litr3c	         | (kgC/m2) | litter shielded cellulose C 
+litter_cs.litr4c	         | (kgC/m2) | litter lignin C 
+litter_cs.litr1c_hr_snk	     | (kgC/m2) | SUM of labile litr microbial resp 
+litter_cs.litr2c_hr_snk	     | (kgC/m2) | SUM of cellulose litr microbial resp 
+litter_cs.litr4c_hr_snk	     | (kgC/m2) | SUM of lignin litr microbial resp 
+litter_cs.fire_snk	          | (kgC/m2) | SUM of losses due to fire 
+litter_cs.t_scalar	    | (DIM) | tempertaure scalar for decomposition 
+litter_cs.w_scalar	    | (DIM) | tempertaure scalar for decomposition 
 
 #### Litter Nitrogen
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
-litter_ns.totaln	  | (kgN/m2) total litter N |
-litter_ns.litr1n	          | (kgN/m2) litter labile N |
-litter_ns.litr2n	          | (kgN/m2) litter unshielded cellulose N |
-litter_ns.litr3n	          | (kgN/m2) litter shielded cellulose N |
-litter_ns.litr4n	          | (kgN/m2) litter lignin N |
-litter_ns.fire_snk	          | (kgC/m2) SUM of losses due to fire |
+litter_ns.totaln	  | (kgN/m2) | total litter N 
+litter_ns.litr1n	          | (kgN/m2) | litter labile N 
+litter_ns.litr2n	          | (kgN/m2) | litter unshielded cellulose N 
+litter_ns.litr3n	          | (kgN/m2) | litter shielded cellulose N 
+litter_ns.litr4n	          | (kgN/m2) | litter lignin N 
+litter_ns.fire_snk	          | (kgC/m2) | SUM of losses due to fire 
 
 #### Patch Carbon Daily Fluxes
 #### _Dissolved Organic Fluxes_
