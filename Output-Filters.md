@@ -527,7 +527,8 @@ cdf.m_frootc_to_litr4c	  |     (kgC/m2/d) | froot to lignin
 cdf.m_leafc_store_to_litr1c |	  (kgC/m2/d) | leaf store to labile 
 cdf.m_frootc_store_to_litr1c |	  (kgC/m2/d) | froot store to labile 
 cdf.m_livestemc_store_to_litr1c |	  (kgC/m2/d) | live stem store to labile 
-cdf.m_deadstemc_store_to_litr1c	|   (kgC/m2/d) | dead stem store to labile cdf.m_livecrootc_store_to_litr1c |	  (kgC/m2/d) | live coarse root store to labile 
+cdf.m_deadstemc_store_to_litr1c	|   (kgC/m2/d) |  dead stem store to labile
+cdf.m_livecrootc_store_to_litr1c |	  (kgC/m2/d) | live coarse root store to labile 
 cdf.m_deadcrootc_store_to_litr1c |	  (kgC/m2/d) | dead coarse root store to labile 
 cdf.m_leafc_transfer_to_litr1c	 | (kgC/m2/d) | leaf transfer to labile 
 cdf.m_frootc_transfer_to_litr1c	 | (kgC/m2/d) | froot transfer to labile 
