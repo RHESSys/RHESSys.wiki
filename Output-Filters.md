@@ -629,6 +629,62 @@ ndf.sminn_to_npool	      | (kgN/m2/d) | N mineralized to plant pool uptake
 ndf.soil4n_to_sminn	     | (kgN/m2/d) | N from soil4 to mineral pool 
 ndf.sminn_to_nitrate	     |  (kgN/m2/d) | nitrification  
 
+#### _Daily N Mortality Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.m_leafn_to_litr1n	        | (kgN/m2/d) | leaf to labile 
+ndf.m_leafn_to_litr2n	        | (kgN/m2/d) | leaf to unshielded cell. 
+ndf.m_leafn_to_litr3n	        | (kgN/m2/d) | leaf to shielded cell. 
+ndf.m_leafn_to_litr4n	        | (kgN/m2/d) | leaf to lignin 
+ndf.m_frootn_to_litr1n	       | (kgN/m2/d) | froot to labile 
+ndf.m_frootn_to_litr2n	       | (kgN/m2/d) | froot to un shielded cell. 
+ndf.m_frootn_to_litr3n	       | (kgN/m2/d) | froot to shielded cell. 
+ndf.m_frootn_to_litr4n	       | (kgN/m2/d) | froot to lignin 
+ndf.m_livestemn_to_litr1n	   | (kgN/m2/d) | live stem to labile 
+ndf.m_livecrootn_to_litr1n	   | (kgN/m2/d) | live coarse root to labile 
+ndf.m_leafn_store_to_litr1n	  | (kgN/m2/d) | leaf store to labile 
+ndf.m_frootn_store_to_litr1n	  | (kgN/m2/d) | froot store to labile 
+ndf.m_livestemn_store_to_litr1n	  | (kgN/m2/d) | live stem store to labile 
+ndf.m_deadstemn_store_to_litr1n	  | (kgN/m2/d) | dead stem store to labile 
+ndf.m_livecrootn_store_to_litr1n	  | (kgN/m2/d) | live noarse root store to labile 
+ndf.m_deadcrootn_store_to_litr1n	  | (kgN/m2/d) | dead noarse root store to labile 
+ndf.m_leafn_transfer_to_litr1n	  | (kgN/m2/d) | leaf transfer to labile 
+ndf.m_frootn_transfer_to_litr1n	  | (kgN/m2/d) | froot transfer to labile 
+ndf.m_livestemn_transfer_to_litr1n	  | (kgN/m2/d) | live stem transfer to labile 
+ndf.m_deadstemn_transfer_to_litr1n	  | (kgN/m2/d) | dead stem transfer to labile 
+ndf.m_livecrootn_transfer_to_litr1n	  | (kgN/m2/d) | live coarse root transfer to labile 
+ndf.m_deadcrootn_transfer_to_litr1n	  | (kgN/m2/d) | dead coarse root transfer to labile 
+ndf.m_retransn_to_litr1n	          |  (kgN/m2/d) |  
+
+#### _Denitrification (volatilization)_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.sminn_to_nvol	            |     (kgN/ms/d)  | 
+ndf.denitrif	                    |     (kgN/m2/day)  | 
+
+#### _Daily N Sources and Sinks_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.ndep_to_sminn	     | (kgN/m2/d) | deposition to soil min N pool 
+ndf.nfix_to_sminn	              | (kgN/m2/d) | biological n fixation 
+ndf.N_to_gw	         | (kgN/m2/day) | loss due to leaching to gw 
+
+#### _Fire Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.m_litr1n_to_atmos	        | (kgN/m2) | labile to atmosphere 
+ndf.m_litr2n_to_atmos	        | (kgN/m2) | unshielded cellulose to atmosphere 
+ndf.m_litr3n_to_atmos	        | (kgN/m2) | shielded cellulose to atmosphere 
+ndf.m_litr4n_to_atmos	        | (kgN/m2) | lignin to atmosphere 
+ndf.m_soil1n_to_atmos	        | (kgN/m2) | microbial recycling pool to atmosphere 
+ndf.m_soil2n_to_atmos	        | (kgN/m2) | microbial recycling pool to atmosphere 
+ndf.m_soil3n_to_atmos	        | (kgN/m2) | microbial recycling pool to atmosphere 
+ndf.m_soil4n_to_atmos	        | (kgN/m2) | microbial recycling pool to atmosphere 
+
 
 ## Canopy Stratum Output   
 
