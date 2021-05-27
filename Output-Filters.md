@@ -255,10 +255,10 @@ initial_storage	| m3 |
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------| 
-pet	| mm |
-et	| mm |
-understory_et	| mm |
-understory_pet	| mm |
+fire.pet	| mm |
+fire.et	| mm |
+fire.understory_et	| mm |
+fire.understory_pet	| mm |
 
 #### Surface Hydrology
 
