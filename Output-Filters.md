@@ -1,4 +1,4 @@
-Output Options    
+Output Filters    
 
 1. [Hillslope](#hillslope-output)    
    * [Daily](#daily-hillslope-output)   
