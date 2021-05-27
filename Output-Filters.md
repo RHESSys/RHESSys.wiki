@@ -782,3 +782,31 @@ phen.nretdays	     | (days) | days between allocations
 phen.gwseasonday	  | (day) | day within the growing season 
 phen.lfseasonday	  | (day) | day within litter fall period 
 phen.pheno_flag	  | (0 or 1) | flag to prevent green-up more than once per year in drought/dynamic mode 
+
+#### Ecophysiological Variables
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+epv.height	| meters |       
+epv.all_pai	         | (DIM) | all-sided plant area index 
+epv.proj_pai	        | (DIM) | projected plant area index 
+epv.all_lai	         | (DIM) | live all-sided leaf area index 
+epv.proj_lai	        | (DIM) | live projected leaf area index 
+epv.proj_sla_sunlit	        | (DIM) | live projected leaf area index 
+epv.proj_sla_shade	        | (DIM) | live projected leaf area index 
+epv.proj_lai_sunlit	        | (DIM) | live projected leaf area index 
+epv.proj_lai_shade	        | (DIM) | live projected leaf area index 
+epv.max_proj_lai	    | (DIM) | this year's max growing season LAI 
+epv.prev_leafcalloc	  | (kgC/m2/y) | last year's leaf C allocation 
+epv.canopy_w	        | (kgH2O/m2) | water store on canopy 
+epv.psi	             | (MPa) | water potential of soil and leaves 
+epv.psi_ravg	             | (MPa) | water potential of soil and leaves 
+epv.wstress_days	     | | # of days in which water stress occurs 
+epv.crit_vwc	        | (m/m) | water content at stomatal closure 
+epv.min_vwc	        | (m/m) | this growing season minimum water content 
+epv.max_fparabs	     | (DIM) | maximum fraction of PAR absorbed 
+epv.leafon	             | (flag) | binary flag, leaves on=1, not on=0 
+epv.day_livestem_turnover	  | (kgC/m2/day) | livestem turnover to dead wood 
+epv.day_livecroot_turnover	  | (kgC/m2/day) | livestem turnover to dead wood 
+epv.day_deadleaf_turnover	  | (kgC/m2/day) | dead grass turnover to soil 
+
