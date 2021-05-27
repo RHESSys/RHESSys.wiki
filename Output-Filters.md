@@ -728,3 +728,33 @@ transpiration_unsat_zone|                         m water/day|
 transpiration_sat_zone|                           m water/day| 
 wind|                                             1/meters|     
 canopy_drip|      |
+
+#### Nitrogen State Variables (including sums for sources and sinks)
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ns.nlimit |	           (0-1) | 0 is not limited on that day 
+ns.preday_totaln |	    (kgN/m2) | previous days plant nitrogen total 
+ns.totaln |	           (kgN/m2)  | plant nitrogen total 
+ns.npool |	            (kgN/m2) | temporary plant N pool 
+ns.leafn |	            (kgN/m2) | leaf N 
+ns.dead_leafn	|       (kgN/m2) | standing dead leaf N for grasses 
+ns.live_stemn	|       (kgN/m2) | live stem N 
+ns.dead_stemn	|       (kgN/m2) | dead stem N 
+ns.live_crootn	|      (kgN/m2) | live coarse root N 
+ns.dead_crootn	|      (kgN/m2) | dead coarse root N 
+ns.frootn	|           (kgN/m2) | fine root N 
+ns.retransn	|         (kgN/m2) | retranslocated N 
+ns.leafn_transfer | 	       (kgN/m2) | leaf C to be allocated from last season 
+ns.livestemn_transfer	|  (kgN/m2) | live stemwood C to be allocated from last season 
+ns.deadstemn_transfer	|   (kgN/m2) | dead stemwood C to be allocated from last season 
+ns.livecrootn_transfer	|  (kgN/m2) | live coarse root C to be allocated from last season     ns.deadcrootn_transfer	| (kgN/m2) | dead coarse root C to be allocated from last season 
+ns.frootn_transfer	|      (kgN/m2) | leaf C to be allocated from last season 
+ns.leafn_store	      | (kgN/m2) | stored leaf N stored from year's growth 
+ns.livestemn_store	|   (kgN/m2) | live stemwood C stored from this years growth 
+ns.deadstemn_store	|  (kgN/m2) | dead stemwood C  stored from this years growth
+ns.livecrootn_store	| (kgN/m2) | live coarse root C  stored from this years growth
+ns.deadcrootn_store	| (kgN/m2) | dead coarse root C  stored from this years growth
+ns.frootn_store	     | (kgN/m2) | fine root N  stored from this years growth 
+ns.cwdn	            | (kgN/m2) | coarse woody debris N
+ns.fire_snk	    |    (kgC/m2) | SUM of nitrogen loss due to fire 
