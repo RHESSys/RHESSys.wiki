@@ -758,3 +758,27 @@ ns.deadcrootn_store	| (kgN/m2) | dead coarse root C  stored from this years grow
 ns.frootn_store	     | (kgN/m2) | fine root N  stored from this years growth 
 ns.cwdn	            | (kgN/m2) | coarse woody debris N
 ns.fire_snk	    |    (kgC/m2) | SUM of nitrogen loss due to fire 
+
+#### struct phenology_struct
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+phen.leaflitfallc	  | (kgC/m2) | current growth year leaflitter carbon 
+phen.leaflitfallc_wstress | (kgC/m2) | accumulated leaf drop due to water stress for that year 
+phen.leaflitfalln	  | (kgN/m2) | current growth year leaflitter nitrogen 
+phen.leafretransn	  | (kgN/m2) | current growth year leaf N retranslocation 
+phen.frootlitfallc	  | (kgC/m2) | current growth year leaflitter carbon 
+phen.frootlitfalln	  | (kgN/m2) | current growth year leaflitter nitrogen 
+phen.daily_allocation	     | (DIM) | signal to allocate when set to 1 
+phen.gsi	              | (0 to 1) | growing season phenology index 
+phen.annual_allocation	     | (DIM) | signal to allocate when set to 1 
+phen.expand_startday	        | (yday) | yearday of first leaf growth 
+phen.litfall_startday	        | (yday) | yearday of litterfall growth 
+phen.expand_stopday	        | (yday) | yearday of last leaf growth 
+phen.litfall_stopday	        | (yday) | yearday of last litterfall growth 
+phen.litfall_nppstart	        | (yday) | yearday of litterfall for drought deciduous 
+phen.ngrowthdays	  | (days) | days between onday and next offday 
+phen.nretdays	     | (days) | days between allocations 
+phen.gwseasonday	  | (day) | day within the growing season 
+phen.lfseasonday	  | (day) | day within litter fall period 
+phen.pheno_flag	  | (0 or 1) | flag to prevent green-up more than once per year in drought/dynamic mode 
