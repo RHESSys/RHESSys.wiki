@@ -920,3 +920,71 @@ cdf.cpool_deadcroot_gr	            | (kgC/m2/d) |
 cdf.transfer_deadcroot_gr	         | (kgC/m2/d) | 
 cdf.transfer_gr	        | (kgC/m2/d) |
 cdf.total_gr	        | (kgC/m2/d) |
+
+#### Daily Nitrogen Flux Variables
+#### _Daily Flux to Plant Pool_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.sminn_to_npool	   | (kgN/m2/d) | plant N uptake 
+
+#### _Daily Phenology Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.leafn_to_deadleafn	      | (kgN/m2/d) | standing dead grass accumulation 
+ndf.leafn_store_to_leafn	    | (kgN/m2/d) | leaf expansion N 
+ndf.frootn_store_to_frootn	  | (kgN/m2/d) | fine root expansion N 
+
+#### _Phenology Fluxes from Transfer Pool_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.leafn_transfer_to_leafn	            | (kgN/m2/d) | 
+ndf.frootn_transfer_to_frootn	          | (kgN/m2/d) | 
+ndf.livestemn_transfer_to_livestemn	    | (kgN/m2/d) | 
+ndf.deadstemn_transfer_to_deadstemn	    | (kgN/m2/d) | 
+ndf.livecrootn_transfer_to_livecrootn	  | (kgN/m2/d) | 
+ndf.deadcrootn_transfer_to_deadcrootn	  | (kgN/m2/d) |
+
+#### _Daily Growth Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.potential_N_uptake	  | (kgN/m2) | potential uptake from soil 
+ndf.actual_N_uptake	  | (kgN/m2) | potential uptake from soil 
+ndf.retransn_to_npool	              | (kgN/m2/d) | 
+ndf.npool_to_leafn	                 | (kgN/m2/d) | 
+ndf.npool_to_leafn_store	         | (kgN/m2/d) |
+ndf.npool_to_frootn	                | (kgN/m2/d) | 
+ndf.npool_to_frootn_store	        | (kgN/m2/d) |
+ndf.npool_to_livestemn	             | (kgN/m2/d) | 
+ndf.npool_to_livestemn_store	     | (kgN/m2/d) |
+ndf.npool_to_deadstemn	             | (kgN/m2/d) |
+ndf.npool_to_deadstemn_store	     | (kgN/m2/d) | 
+ndf.npool_to_livecrootn	            | (kgN/m2/d) | 
+ndf.npool_to_livecrootn_store	    | (kgN/m2/d) | 
+ndf.npool_to_deadcrootn	            | (kgN/m2/d) | 
+ndf.npool_to_deadcrootn_store	    | (kgN/m2/d) | 
+
+#### _Annual Turnover of Storage to Transfer_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.leafn_store_to_leafn_transfer	            | (kgN/m2/d) | 
+ndf.frootn_store_to_frootn_transfer	          | (kgN/m2/d) | 
+ndf.livestemn_store_to_livestemn_transfer	    | (kgN/m2/d) | 
+ndf.deadstemn_store_to_deadstemn_transfer	    | (kgN/m2/d) |
+ndf.livecrootn_store_to_livecrootn_transfer	  | (kgN/m2/d) | 
+ndf.deadcrootn_store_to_deadcrootn_transfer	  | (kgN/m2/d) | 
+ndf.carbohydrate_transfer				 | (kgN/m2/day) | 
+
+#### _Turnover of Live Wood to Dead Wood, with retranslocation_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.livestemn_to_deadstemn	         | (kgN/m2/d) | 
+ndf.livestemn_to_retransn	          | (kgN/m2/d) | 
+ndf.livecrootn_to_deadcrootn	       | (kgN/m2/d) |
+ndf.livecrootn_to_retransn	        | (kgN/m2/d) | 
+
