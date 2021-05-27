@@ -839,3 +839,84 @@ Variable Name|Units|Description
 cdf.leafc_to_deadleafc	      | (kgC/m2/d) | standing dead grass accumulation 
 cdf.leafc_store_to_leafc	    | (kgC/m2/d) | leaf expansion 
 cdf.frootc_store_to_frootc	  | (kgC/m2/d) | froot expansion 
+
+#### _Phenology Fluxes from Transfer Pool_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cdf.leafc_transfer_to_leafc	           | (kgC/m2/d) | 
+cdf.frootc_transfer_to_frootc	         | (kgC/m2/d) | 
+cdf.livestemc_transfer_to_livestemc	   | (kgC/m2/d) | 
+cdf.deadstemc_transfer_to_deadstemc	   | (kgC/m2/d) | 
+cdf.livecrootc_transfer_to_livecrootc	 | (kgC/m2/d) | 
+cdf.deadcrootc_transfer_to_deadcrootc	 | (kgC/m2/d) | 
+
+#### _Daily Growth Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cdf.cpool_to_leafc	                | (kgC/m2/d) | 
+cdf.cpool_to_leafc_store	        | (kgC/m2/d) | 
+cdf.cpool_to_frootc	               | (kgC/m2/d) |
+cdf.cpool_to_frootc_store	       | (kgC/m2/d) | 
+cdf.cpool_to_livestemc	            | (kgC/m2/d) | 
+cdf.cpool_to_livestemc_store	    | (kgC/m2/d) |
+cdf.cpool_to_deadstemc	            | (kgC/m2/d) | 
+cdf.cpool_to_deadstemc_store	    | (kgC/m2/d) |
+cdf.cpool_to_livecrootc	           | (kgC/m2/d) | 
+cdf.cpool_to_livecrootc_store	   | (kgC/m2/d) | 
+cdf.cpool_to_deadcrootc	           | (kgC/m2/d) | 
+cdf.cpool_to_deadcrootc_store	   | (kgC/m2/d) | 
+cdf.cpool_to_gresp_store	        | (kgC/m2/d) | 
+cdf.actual_C_growth	    | (kgC/m2) | total C used for growth 
+
+#### _Annual Turnover of Storage to Transfer Pools_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cdf.leafc_store_to_leafc_transfer	            | (kgC/m2/d) | 
+cdf.frootc_store_to_frootc_transfer	          | (kgC/m2/d) | 
+cdf.livestemc_store_to_livestemc_transfer	     | (kgC/m2/d) | 
+cdf.deadstemc_store_to_deadstemc_transfer	     | (kgC/m2/d) |
+cdf.livecrootc_store_to_livecrootc_transfer	  | (kgC/m2/d) | 
+cdf.deadcrootc_store_to_deadcrootc_transfer	  | (kgC/m2/d) | 
+cdf.gresp_store_to_gresp_transfer	          | (kgC/m2/d) | 
+cdf.carbohydrate_transfer				 | (kg/m2/day) | 
+cdf.storage_transfer_prop				 | 0-1 |  
+
+#### _Turnover of Live Wood to Dead Wood_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cdf.livestemc_to_deadstemc	         | (kgC/m2/d) | 
+cdf.livecrootc_to_deadcrootc	       | (kgC/m2/d) |
+
+#### _Daily Autotroph Respiration Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cdf.leaf_day_mr	      | (kgC/m2/d) | day leaf maintenance respiration 
+cdf.leaf_night_mr	    | (kgC/m2/d) | night leaf maintenance respiration 
+cdf.froot_mr	         | (kgC/m2/d) | froot maintenance respiration 
+cdf.livestem_mr	     | (kgC/m2/d) | live stem maintenance respiration 
+cdf.livecroot_mr	    | (kgC/m2/d) | live croot maint. respiration 
+cdf.total_mr	        | (kgC/m2/d) | total maintenance respiration 
+
+#### _Daily Growth Respiration Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cdf.cpool_leaf_gr	                 | (kgC/m2/d) | 
+cdf.transfer_leaf_gr	              | (kgC/m2/d) |
+cdf.cpool_froot_gr	                | (kgC/m2/d) | 
+cdf.transfer_froot_gr	             | (kgC/m2/d) | 
+cdf.cpool_livestem_gr	             | (kgC/m2/d) |
+cdf.transfer_livestem_gr	          | (kgC/m2/d) | 
+cdf.cpool_deadstem_gr	             | (kgC/m2/d) | 
+cdf.transfer_deadstem_gr	          | (kgC/m2/d) |
+cdf.cpool_livecroot_gr	            | (kgC/m2/d) | 
+cdf.transfer_livecroot_gr	         | (kgC/m2/d) | 
+cdf.cpool_deadcroot_gr	            | (kgC/m2/d) |
+cdf.transfer_deadcroot_gr	         | (kgC/m2/d) | 
+cdf.transfer_gr	        | (kgC/m2/d) |
+cdf.total_gr	        | (kgC/m2/d) |
