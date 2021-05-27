@@ -1,3 +1,11 @@
+1. [Hillslope](#hillslope-output)    
+   * [Daily](#daily-hillslope-output)   
+   * [Daily Growth](#daily-hillslope-growth-output)    
+2. [Patch](#patch-output)    
+   * [Daily](#daily-patch-output)    
+   * [Daily Growth](#daily-patch-growth-output)    
+3. [Canopy Stratum](#canopy-stratum-output)    
+
 # Hillslope Output    
 ## Daily Hillslope Output
 
@@ -53,7 +61,15 @@ vpd_night|	(Pa)|    vapor pressure deficit during night time hours
 
 ***
 
-# Patch Output
+# Patch Output    
+* [Daily](#daily-patch-output)    
+* [Daily Growth](#daily-patch-growth-output)    
+* [Rooting Zone](#rooting-zone-patch-substructure)    
+* [Surface Hydrology](#surface-hydrology)    
+* [Snowpack](#snowpack)    
+* [Forest Floor](#forest-floor)    
+* [Soil/Litter Carbon/Nitrogen](#soil-litter-carbon-nitrogen)    
+* [Soil Carbon](#soil-carbon)
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|          
@@ -333,7 +349,7 @@ Tday_surface_offset	| deg C |
 Tday_surface_offset_final	| deg C |
 Tsoil	| deg C |
 
-#### Soil/Litter Carbon/Nitrogen
+#### Soil Litter Carbon Nitrogen
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -347,7 +363,7 @@ totaln	| kgC/m2 total nitrogen |
 nitrogen_balance	| kgC/m2 |
 satzone_nitrate	| kgN/m2 saturated zone |
 
-#### Soil Carbon Patch Substructure
+#### Soil Carbon
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
