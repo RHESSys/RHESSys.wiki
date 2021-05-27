@@ -810,3 +810,32 @@ epv.day_livestem_turnover	  | (kgC/m2/day) | livestem turnover to dead wood
 epv.day_livecroot_turnover	  | (kgC/m2/day) | livestem turnover to dead wood 
 epv.day_deadleaf_turnover	  | (kgC/m2/day) | dead grass turnover to soil 
 
+#### Carbon Daily Fluxes
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cdf.fcroot	  | 0-1 | 
+cdf.fleaf	  | 0-1 | 
+cdf.froot	  | 0-1 | 
+cdf.fwood	  | 0-1 | 
+
+#### _Gross PSN Input_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cdf.added_carbon | (kgC/m2) | carbon added due to resprouting, height adjustments to prevent > 100 cover
+cdf.assim_sunlit | (umol/m2/s per leaf) | 
+cdf.assim_shade	 | (umol/m2/s  per leaf) | 
+cdf.psn_to_cpool	    | (kgC/m2/d) | gross photosynthesis 
+cdf.potential_psn_to_cpool	    | (kgC/m2/d) | potential gross photosynthesis 
+cdf.DOC_to_gw	    | (kgC/m2/day) | 
+cdf.trans_sunlit	 | (m/m2/s) |  
+cdf.trans_shade	  | (m/m2/s ) |
+
+#### _Daily Phenology Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cdf.leafc_to_deadleafc	      | (kgC/m2/d) | standing dead grass accumulation 
+cdf.leafc_store_to_leafc	    | (kgC/m2/d) | leaf expansion 
+cdf.frootc_store_to_frootc	  | (kgC/m2/d) | froot expansion 
