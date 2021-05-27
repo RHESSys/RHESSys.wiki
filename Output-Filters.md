@@ -1,4 +1,5 @@
-## Hillslope Output    
+# Hillslope Output    
+## Daily Hillslope Output
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|         
@@ -19,7 +20,7 @@ hourly_streamflow_NH4|   kgN/m2/day|
 hourly_streamflow_DON|   kgN/m2/day|           
 hourly_streamflow_DOC|   kgN/m2/day| 
 
-## Hillslope Growth Output
+## Daily Hillslope Growth Output
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -50,7 +51,9 @@ vpd_ravg|        (Pa)| 21 day running average of vpd
 vpd_day|	(Pa)|    vapor pressure deficit during day time hours 
 vpd_night|	(Pa)|    vapor pressure deficit during night time hours
 
-## Patch Output
+***
+
+# Patch Output
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|          
