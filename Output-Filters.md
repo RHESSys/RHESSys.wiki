@@ -1015,3 +1015,59 @@ ndf.livestemn_to_retransn	          | (kgN/m2/d) |
 ndf.livecrootn_to_deadcrootn	       | (kgN/m2/d) |
 ndf.livecrootn_to_retransn	        | (kgN/m2/d) | 
 
+#### Carbon State Variables (including sums for sources and sinks)
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cs.num_resprout	  | (num years) | running index of years of resprouting 
+cs. age	  | (num years) | 
+cs.mortality_fract	    |   |percentage lost to carbonhydrate storage mortality this year 
+cs.preday_totalc	    | (kgC/m2) | previous days plant carbon total 
+cs.totalc	           | (kgC/m2) | plant carbon total 
+cs.net_psn	          | (kgC/m2)  | net photosynthesis (psn-respiration) 
+cs.nppcum	          | (kgC/m2) | cumulative daily npp (net_psn) 
+cs.cpool	          | (kgC/m2) | temporary plant C pool 
+cs.availc	          | (kgC/m2) | plant C from photosynthesis available for growth
+cs.leafc	          | (kgC/m2) | leaf C 
+cs.leafc_age1	          | (kgC/m2) | leaf C in first year leaves 
+cs.leafc_age2	            | (kgC/m2) | leaf C in older leaves 
+cs.stem_density	  |    | number per m2   
+cs.dead_leafc	       | (kgC/m2) | standing dead leaf C for grasses 
+cs.live_stemc	       | (kgC/m2) | live stem C 
+cs.dead_stemc	       | (kgC/m2) | dead stem C 
+cs.live_crootc	      | (kgC/m2) | live coarse root C 
+cs.dead_crootc	      | (kgC/m2) | dead coarse root C 
+cs.frootc	           | (kgC/m2) | fine root C 
+cs.leafc_transfer	       | (kgC/m2) | leaf C to be allocated from last season 
+cs.livestemc_transfer	  | (kgC/m2) | live stemwood C to be allocated from last season 
+cs.deadstemc_transfer	  | (kgC/m2) | dead stemwood C to be allocated from last season 
+cs.livecrootc_transfer	 | (kgC/m2) | live coarse root C to be allocated from last season 
+cs.deadcrootc_transfer	 | (kgC/m2) | dead coarse root C to be allocated from last season 
+cs.frootc_transfer	      | (kgC/m2) | leaf C to be allocated from last season 
+cs.gresp_transfer	     | (kgC/m2) | growth respiration C to be allocated from last season
+cs.leafc_store	      | (kgC/m2) | stored leaf C stored from year's growth 
+cs.livestemc_store	  | (kgC/m2) | live stemwood C stored from this years growth 
+cs.deadstemc_store	  | (kgC/m2) | dead stemwood C  stored from this years growth
+cs.livecrootc_store	 | (kgC/m2) | live coarse root C  stored from this years growth
+cs.deadcrootc_store	 | (kgC/m2) | dead coarse root C  stored from this years growth
+cs.frootc_store	     | (kgC/m2) | fine root C  stored from this years growth 
+cs.gresp_store	     | (kgC/m2) | growth respiration C stored from this years growth 
+cs.cwdc	            | (kgC/m2) | coarse woody debris C
+
+#### _Sink for Respiration and Fire Losses_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cs.gpsn_src	        | (kgC/m2) | SUM of gross PSN carbon inputs 
+cs.fire_snk	        | (kgC/m2) | SUM of carbon loss due to fire 
+cs.leaf_mr_snk	       | (kgC/m2) | SUM of leaf maint resp 
+cs.leaf_gr_snk	       | (kgC/m2) | SUM of leaf growth resp 
+cs.froot_mr_snk	      | (kgC/m2) | SUM of fine root maint resp 
+cs.froot_gr_snk	      | (kgC/m2) | SUM of fine root growth resp 
+cs.livestem_mr_snk	   | (kgC/m2) | SUM of live stem maint resp 
+cs.livestem_gr_snk	   | (kgC/m2) | SUM of live stem growth resp 
+cs.deadstem_gr_snk	   | (kgC/m2) | SUM of dead stem growth resp 
+cs.livecroot_mr_snk	  | (kgC/m2) | SUM of live coarse root maint resp 
+cs.livecroot_gr_snk	  | (kgC/m2) | SUM of live coarse root growth resp 
+cs.deadcroot_gr_snk	  | (kgC/m2) | SUM of dead coarse root growth resp 
+cs.Tacc	      | degrees C | temperature during growth/acclimation period 
