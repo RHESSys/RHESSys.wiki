@@ -1071,3 +1071,27 @@ cs.livecroot_mr_snk	  | (kgC/m2) | SUM of live coarse root maint resp
 cs.livecroot_gr_snk	  | (kgC/m2) | SUM of live coarse root growth resp 
 cs.deadcroot_gr_snk	  | (kgC/m2) | SUM of dead coarse root growth resp 
 cs.Tacc	      | degrees C | temperature during growth/acclimation period 
+
+#### Fire Effects
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+fe.m_cwdc_to_atmos | | 
+fe.m_cwdn_to_atmos | | 
+fe.canopy_target_height | | 
+fe.canopy_target_height_u_prop | | 
+fe.canopy_target_prop_mort | | 
+fe.canopy_target_prop_mort_consumed | | 
+fe.canopy_target_prop_mort_u_component | | 
+fe.canopy_target_prop_mort_o_component | | 
+fe.canopy_target_prop_c_consumed | | 
+fe.canopy_target_prop_c_remain | | 
+fe.canopy_target_prop_c_remain_adjusted | | 
+fe.canopy_target_prop_c_remain_adjusted_leafc | | 
+fe.canopy_subtarget_height | | 
+fe.canopy_subtarget_height_u_prop | | 
+fe.canopy_subtarget_prop_mort  | | 
+fe.canopy_subtarget_prop_mort_consumed | | 
+fe.canopy_subtarget_prop_c_consumed | | 
+fe.canopy_subtarget_c | | 
+fe.understory_c_consumed | | 
