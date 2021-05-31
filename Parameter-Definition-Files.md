@@ -94,7 +94,7 @@ m|	Decay of saturated hydraulic conductivity with saturation deficit|	1/ (metre 
 m_v | | | 0.12
 porosity_0|	Porosity at soil surface|	range (0 - 1) | 0.435
 porosity_decay|	Porosity scaling parameter with depth - porosity decays as|	1/metre | 4000
-p3|	Van.G. parameter - should be renamed - only used if theta_psi_curve is 2;|	dimensionless | 0
+P3|	Van.G. parameter - should be renamed - only used if theta_psi_curve is 2;|	dimensionless | 0
 pore_size_index|	Soil pore size index|	dimensionless | 0.204
 psi_air_entry|	Soil air entry pressure|	metres of water | 0.218
 psi_max|	Maximum soil water tension, psi, >psi_air_entry|	metres of water | 0.001
