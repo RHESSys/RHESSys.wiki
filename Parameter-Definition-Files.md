@@ -112,7 +112,7 @@ snow_melt_Tcoef|	Temperature melt coefficient|	metres of water / º C | 0.05
 max_heat_capacity|	Maximum soil heat capacity - 0 will ignore heat flux model|	J/m3/º K | 0
 min_heat_capacity|	Minimum soil heat capacity - 0 will ignore heat flux model|	J/m3/º K | 0
 albedo|	Soil albedo|	range (0 - 1) |0.28
-N03_adsorption_rate|	_The proportion of available N that can be leached i.e. % nitrate N that is temorary and should be replaced_|	range (0 - 1) | 0 
+N03_adsorption_rate|	Maximum nitrate absorbed per kilogram of soil_The proportion of available N that can be leached i.e. % nitrate N that is temorary and should be replaced_|	range (0 - 1) | 0 
 N_decay|	The decay rate of nitrogen throughout the profile|	kg N/m | 0.12
 fixed_t_mult | | | -999
 fixed_w_mult | | | -999
