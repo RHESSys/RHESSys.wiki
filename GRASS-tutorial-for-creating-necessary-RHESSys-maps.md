@@ -7,7 +7,7 @@
 1. [East and West Horizons](#generate-east-and-west-horizon-maps)    
 1. [Subbasin, Hillslope, Steams, Drainage direction, & Accumulation](#generate-subbasin-hillslope-drainage-direction-and-stream-maps)    
 1. [Patches](#create-patch-map)    
-     [Topographical](#patches#topographical)    
+     [Topographical](#topographical)    
      [Grid](#grid)    
      [Multiple Resolution](#multiple-resolution)    
      [Aspatial](#aspatial)    
@@ -297,7 +297,7 @@ Four methods for creating patch maps are given here (Topographical, Grid, Multip
 Please keep naming convention in mind – all patch maps should start with the prefix p, appended by a name that identifies something about it, i.e. resolution at 30m, or based on a 30m grid, etc…    
 The GRASS manual or online help can tell you more about any of the GRASS commands.     
 
-#### Topographical   
+#### Topographical    
 
 (You will need to know the max ID value for the hillslope map and the DEM; find this information with:    
 
