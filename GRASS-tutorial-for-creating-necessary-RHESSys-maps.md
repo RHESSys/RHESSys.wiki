@@ -318,6 +318,8 @@ Then you end up with a new patch map named p.30m.cl
 New patch map p.g30.h1000.cl    
 
 **Multiple resolution**   
+
+Example here is for a 'natural' riparian area, i.e. based on the topography and areas that would naturally be 'wetter', rather than a fixed riparian area based on distance from the stream on both sides    
 (requires making additional interim maps)    
 	Example: riparian area set to 30m patches, upland area set to 90m patches 
    
