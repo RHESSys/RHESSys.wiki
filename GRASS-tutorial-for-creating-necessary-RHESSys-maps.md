@@ -298,6 +298,7 @@ Please keep naming convention in mind – all patch maps should start with the p
 The GRASS manual or online help can tell you more about any of the GRASS commands.     
 
 #### Topographical   
+
 (You will need to know the max ID value for the hillslope map and the DEM; find this information with:    
 
         G> r.info h.t1000	G> r.info hjadem30m    
