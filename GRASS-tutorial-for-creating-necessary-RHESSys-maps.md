@@ -317,7 +317,8 @@ Then you end up with a new patch map named p.30m.cl
 
 New patch map p.g30.h1000.cl    
 
-**Multiple resolution** (requires making additional interim maps)    
+**Multiple resolution**   
+(requires making additional interim maps)    
 	Example: riparian area set to 30m patches, upland area set to 90m patches 
    
 •	Aggregate the DEM up to 90 meters and save as a new map:    
