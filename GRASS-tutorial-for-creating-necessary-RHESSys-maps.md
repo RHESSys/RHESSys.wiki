@@ -7,10 +7,10 @@
 1. [East and West Horizons](#generate-east-and-west-horizon-maps)    
 1. [Subbasin, Hillslope, Steams, Drainage direction, & Accumulation](#generate-subbasin-hillslope-drainage-direction-and-stream-maps)    
 1. [Patches](#create-patch-map)    
-    1. [Topographical](#patches#topographical)    
-    1. [Grid](#grid)    
-    1. [Multiple Resolution](#multiple-resolution)    
-    1. [Aspatial](#aspatial)    
+     [Topographical](#patches#topographical)    
+     [Grid](#grid)    
+     [Multiple Resolution](#multiple-resolution)    
+     [Aspatial](#aspatial)    
 1. [Watershed Basin](#define-a-watershed-boundary)
 
 
