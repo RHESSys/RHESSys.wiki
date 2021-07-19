@@ -1,3 +1,5 @@
+## RHESSys6.0 new functionality
+
 Currently - with the **MASTER** version of RHESSys 6.0, existing worldfiles and flowtables can be used - HOWEVER - the worldfile must be transformed for compatibility as described below for [Read by tag](#worldfile-read-by-tag---required-for-use-with-rhessys60) functionality.
 
 NOTE: existing _**[Flowtables](https://github.com/RHESSys/RHESSys/wiki/Flowtable)**_ are not compatible with the **DEVELOP** version of RHESSys 7.0 - a new flowtable must be generated with CreateFlownet.R ([RHESSysPreprocessing package](https://github.com/RHESSys/RHESSys/wiki/Worldfile#rhessys-preprocessing-in-r))    
