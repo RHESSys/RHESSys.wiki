@@ -63,12 +63,12 @@ Ksat_vertical|	value| 1.0	|_homogeneous_ cover initialized by **value**
 ## Edit the template     
 Edit each level of the spatial hierarchy to correspond with the appropriate map. For example, if you were using the hja example mapset, you would edit as follows:    
 
-	_world hjabasin 1    
-		_basin hjabasin 1    
-			_hillslope h.t1000 1    
-				_zone  p.30m.cl 1    
-					_patch p.30mdem.cl 1    
-						_canopy_strata p.30mdem.cl 1    
+	_world hjabasin.tif 1    
+		_basin hjabasin.tif 1    
+			_hillslope bt1000.tif 1. (use subbasin rather than hillslope map here)    
+				_zone  p30mcl.tif 1    
+					_patch p30mdemcl.tif 1    
+						_canopy_strata p30mdemcl.tif 1    
 
 •	Within each of the basin, hillslope, zone, and patch levels, edit the z state variable to correspond to the DEM map:    
 
