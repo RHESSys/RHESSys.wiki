@@ -12,7 +12,7 @@ The worldfile that is necessary as an input file to run RHESSys has traditionall
  
 ## RHESSys Preprocessing in R    
 Create a worldfile and flowtable with the new [RHESSys Preprocessing R](https://github.com/RHESSys/RHESSysPreprocessing) program.        
-These instructions are meant to be used with [RStudio](https://github.com/RHESSys/RHESSysPreprocessing) (you must first have R installed to run Rstudio).
+These instructions are meant to be used with [RStudio](https://www.rstudio.com/products/rstudio/download/) (you must first have R installed to run Rstudio).
 
 **_Compatibility_**    
 * Developed using R Version 3.4.0. May be incompatible with older R versions (some packages or updates that the WorldGen program requires may not be available in older versions.)    
