@@ -60,7 +60,7 @@ Variable Name|Function|Constant Value or Map Name|Notes
 Ksat_vertical|	aver|	 permeable|    _heterogeneous_ cover initialized by **map** where the map has 2 values: 1.0 & 0.1    
 Ksat_vertical|	value| 1.0	|_homogeneous_ cover initialized by **value**	
     
-Edit the template     
+## Edit the template     
 Edit each level of the spatial hierarchy to correspond with the appropriate map. For example, if you were using the hja example mapset, you would edit as follows:    
 
 	_world hjabasin 1    
@@ -88,12 +88,12 @@ Variable Name|Function|Constant Value or Map Name|Notes
 -------------|--------|--------------------------|------ 
 aspect|	spavg|  aspect  slope|  (takes the spherical average - so for this state variable both maps are used)    
 
-•	Within the zone level, edit the base_station_ID state variable to use the base station ID or a base.stations map:  
+•	Within the zone level, edit the zone_basestation_ID state variable to use the base station ID or a base.stations map:  
   
 Variable Name|Function|Constant Value or Map Name|Notes
 -------------|--------|--------------------------|------ 
-base_station_ID|	mode|	base.stations | use a map if multiple base stations are used
-base_station_ID| value | 101 | if only one climate station - just use the ID of the base station   
+zone_basestation_ID|	mode|	base.stations | use a map if multiple base stations are used
+zone_basestation_ID| value | 101 | if only one climate station - just use the ID of the base station   
 
 •	In this example - single values are used for soil and vegetation across the landscape (i.e. homogeneous soil & veg, only one type of soil, one type of veg):	    
 
