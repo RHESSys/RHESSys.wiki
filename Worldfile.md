@@ -40,7 +40,7 @@ Of note are:
 ### _**Installation**_  
 Installation/loading of this package can be done a few ways:    
 
-**Method 1**: You can install RHESSysPreprocessing directly from R    
+**Method 1**: (Recommended) You can install RHESSysPreprocessing directly from R    
 
 install.packages("devtools")    
 devtools::install_github("RHESSys/RHESSysPreprocessing")    
