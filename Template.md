@@ -68,7 +68,7 @@ Edit each level of the spatial hierarchy to correspond with the appropriate map.
 			_hillslope h.t1000 1    
 				_zone  p.30m.cl 1    
 					_patch p.30mdem.cl 1    
-						_stratum p.30mdem.cl 1    
+						_canopy_strata p.30mdem.cl 1    
 
 •	Within each of the basin, hillslope, zone, and patch levels, edit the z state variable to correspond to the DEM map:    
 
