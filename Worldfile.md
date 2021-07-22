@@ -71,8 +71,8 @@ The world_gen.R program requires raster data.
 * Recommend that all necessary maps are exported from GIS program as GeoTIFF's, ascii's, or any raster format supported by R GDAL.    
 For example, to export raster as a GeoTiff file from GRASS GIS - use the **[r.out.gdal](https://grass.osgeo.org/grass64/manuals/r.out.gdal.html)** command    
  
-* Template - template must point to the spatial data you want to use, i.e. levels and state variables defined by applicable map names.    
-If maps were output from GIS, be sure template map names exactly match output map names, i.e. if output DEM map name is dem30m.asc, be sure to set template state variable z to the name dem30m.asc         
+* [Template](https://github.com/RHESSys/RHESSys/wiki/Template) - template must point to the spatial data you want to use, i.e. levels and state variables defined by applicable map names.    
+If maps were output from GIS, be sure template map names exactly match output map names, i.e. if output DEM map name is dem30m.tif, be sure to set template state variable z to the name dem30m.tif         
 * Additional map(s) for flowtable - stream map (required), and potentially roofs, roads, and impervious area (optional - only necessary if your project calls for these) must be generated as well.    
 
 ##### 1) Method 1: All-in-one (creates both worldfile and flowtable, as well as a metadata file)    
