@@ -3,13 +3,35 @@ Author: Will Burke
 Date: Fall 2019    
 
 Notes
--	Download and use RHESSysPreprocessing R package for setup. Package is included along with RHESSys via RHESSys git (https://github.com/RHESSys/RHESSys/tree/Multiscale/RHESSysPreprocessing)
--	Begin setup normally with a template and associated input maps
--	Setup/modify/write your rules file. The “rules file” is needed for multiscale routing, and it defines the setups of patch families and patches within them. A rule ID will at minimum have the information on the number of patches in the patch family (subpatch_count), and the percent coverage of each of the constituent patches (pct_family_area). Additional information, to overwrite any information included in the template can be included specifically for each patch, and basics such as the cover type should probably be included with any use of multiscale routing. See term definitions and example rules file.
--	In the worldfile template, add a patch level state variable called “asp_rule” and have it point to the input map or value being used to define your patch family rules. In this way either a single patch family rule, or many different patch family rules, varying spatially can be used. Example: “asp_rule    mode    rule_map” or “asp_rule    value    1.0”
--	When running the RHESSysPreprocess function, follow existing instructions, and add the “asprules” argument, with it set to your rules file, e.g. asprules = "rules/p301.rules"
+-	Download and use the [RHESSysPreprocessing R package](https://github.com/RHESSys/RHESSysPreprocessing) to setup the [_worldfile_](https://github.com/RHESSys/RHESSys/wiki/Worldfile) and [_flowtable_](https://github.com/RHESSys/RHESSys/wiki/Flowtable) input files.    
+-	Begin setup normally with a [template](https://github.com/RHESSys/RHESSys/wiki/Worldfile#template-format) and associated input maps
+-	Setup/modify/write your rules file. The “rules file” is needed for multiscale routing, and it defines the setups of patch families and patches within them. A rule ID will at minimum have the information on the number of patches in the patch family (subpatch_count), and the percent coverage of each of the constituent patches (pct_family_area). Additional information, to overwrite any information included in the template can be included specifically for each patch, and basics such as the cover type should probably be included with any use of multiscale routing. See term definitions and [example rules file](https://github.com/RHESSys/RHESSys/blob/develop/util/Multiscale/Example.rules).
+-	In the worldfile template, add a patch level state variable called “asp_rule” (insert before the state variable **lna**) and have it point to the input map or value being used to define your patch family rules. In this way either a single patch family rule, or multiple patch family rules for spatial variation can be used. Example:     
+
+>    asp_rule    mode    rule_map    
+     or   
+     asp_rule    value    1.0    
+
+-	When running the RHESSysPreprocess function, follow existing instructions, and add the “asprules” argument, with it set to your rules file, e.g.   
+>   asprules = "worldfiles/asp_rules"    
+(this is setting the argument asprules to find the rules file called asp_rules in the worldfiles directory)    
+    (include this with all the other arguments, i.e. type=X, raster=X, template=X)    
+
+Then include the asprules command option to the RHESSysPreprocess command:    
+
+>   RHESSysPreprocess(    
+  template = template,     
+  name = name,     
+  type = type,     
+  typepars = typepars,     
+  streams = streams,     
+  overwrite = overwrite,     
+  asprules = asprules,     
+  skip_hillslope_check = T)    
+
 Running RHESSys
--	Run multiscale routing by using the RHESSys github and specifically the “Multiscale” branch (this will create RHESSys with a version=>7.1.1). When running RHESSys from the command line, include the multiscale routing argument: “-msr” which has no arguments to it and will on its own trigger multiscale routing to run.  If desired, the verbose flag being used to debug multiscale routing is negative six, i.e. “-v -6”.
+-	Multiscale routing is available in the develop version of RHESSys on GitHub. When running RHESSys from the command line, include the multiscale routing argument: “-msr” which has no arguments to it and will on its own trigger multiscale routing to run.  If desired, the verbose flag being used to debug multiscale routing using negative six, i.e. “-v -6”.    
+
 Output
 -	In addition to existing patchIDs, familyIDs will indicate the overarching families that individual patches belong to.
 -	Rz_transfer, unsat_transfer, and sat_transfer are new outputs at the patch level that capture the amount being laterally transferred to other patches within the patch family (positive values of gains, negative for loses).
