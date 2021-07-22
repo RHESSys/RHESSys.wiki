@@ -2,7 +2,7 @@
 * [[About RHESSys]]
 
 ## **What's New**
-* [[RHESSys6.0 new functionality]]
+* [[New Functionality]]
 * [[Version Changes]]
 
 ## **Getting Started**
