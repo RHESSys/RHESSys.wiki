@@ -11,7 +11,7 @@ _Spatial level_ indicates the level of the spatial heirarchy (i.e. _basin, _hill
 
 ### 2. Initialization of state variables    
 (in orange text in annotated template)    
-Generally, there are two ways to initialize state variables: 1) assign a constant value, or 2) use a map to assign values. This allows landscape characteristics (i.e. soil/veg) to either be of one homogenous coverage type, or multiple types throughout the landscape - in which case you would reference a map containing multiple parameter ID's. The **parm_ID** used in the template corresponds to the **default_ID** in the associated _definition file_. The format for state variables in the template is as follows:   
+Generally, there are two ways to initialize state variables: 1) assign a constant value, or 2) use a map to assign values. This allows landscape characteristics (i.e. soil/veg) to either be of one homogenous coverage type, or multiple types throughout the landscape - in which case you would reference a map containing multiple parameter ID's. The **parm_ID** used in the template corresponds to the **default_ID** in the associated _definition file_ (see [Linked by ID](https://github.com/RHESSys/RHESSys/wiki/Linked-by-ID) for more explanation). The format for state variables in the template is as follows:   
  
 	    Variable_name   Function   Constant_Value/Map_Name      
 
