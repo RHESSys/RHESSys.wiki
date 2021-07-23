@@ -1,0 +1,10 @@
+For state variables that may have multiple behavioral characteristics (like vegetation and soil) or temporal inputs (like climate), an ID establishes a link between the spatial extent of occurrence and the behavioral input information (linking together what’s happening to where it’s happening). A map delineates where something occurs, and the def files and clim files specify what or how something occurs in a location/area (i.e. a map indicates where a soil type of sandy loam occurs, and a def file specifies the behavior of that soil type).
+ 
+Each definition and climate base station file is assigned a unique ID. If a landscape characteristic is homogenous (i.e. one soil type, one veg type, or one set of climate inputs across the entire landscape), a single parameter ID (parm_ID) is used to define a state variable. If a landscape characteristic is heterogeneous (i.e. climate inputs from multiple sources, multiple soil/veg types, across the landscape), a map name that corresponds to multiple ID’s assigned in a GIS spatial layer is used to define a state variable. 
+
+For example, if your model includes multiple vegetation types, you would need a GRASS map designating the spatial extent of each veg type - with a unique number identifying each type. You would then have a veg def file for each of those veg types, and each veg def file would be defined by a default_ID that corresponds to the parm_ID used in the GRASS map for that veg type; i.e. if your veg map uses the parm_ID 7 to designate areas of Douglas fir in your GRASS map, then use a default_ID of 7 in the def file veg_douglasfir.def.
+
+The worldfile header tells RHESSys what clim/def files to read in and where to find them. The corresponding ID assigned to a state variable and a clim/def file links the worldfile to the input def/clim file (worldfile indicates where a thing is occurring, and def/clim files indicate what or how a thing is occurring).
+
+
+![ID_diagram](https://user-images.githubusercontent.com/3721146/126724297-89b1eb03-4c00-4f69-bffc-3e54b5962563.jpg)
