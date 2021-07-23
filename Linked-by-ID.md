@@ -1,8 +1,23 @@
-For state variables that may have multiple behavioral characteristics (like vegetation and soil) or temporal inputs (like climate), an ID establishes a link between the spatial extent of occurrence and the behavioral input information (linking together what’s happening to where it’s happening). A map delineates where something occurs, and the def files and clim files specify what or how something occurs in a location/area (i.e. a map indicates where a soil type of sandy loam occurs, and a def file specifies the behavior of that soil type).
+Each level of the spatial hierarchy has [definition files](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files) associated with it (zone also has [climate files](https://github.com/RHESSys/RHESSys/wiki/Climate-Inputs) associated with it), linked by a parameter ID (parm_ID: basin_parm_ID, hill_parm_ID, in zone level: zone_parm_ID & zone_basestation_ID, in patch level: soil_parm_ID & landuse_parm_ID, in canopy_strata level: veg_parm_ID). These parameter ID state variables are defined by an ID which corresponds to the associated ID in a definition (default) file (or climate file). The definition file contains parameters describing typical behavioral characteristics.    
+
+For example, the __canopy_strata_ spatial level includes a state variable called _veg_parm_ID_ - it can be defined either by a single ID (homogeneous vegetation), or a map of multiple ID's (when there are multiple vegetation types in the landscape).    
+
+If using a single vegetation type, i.e. deciduous with an ID of 3, the _veg_parm_ID_ is defined by a value of 3.0 (in the _template_, which will assign it in the _worldfile_):
+
+    veg_parm_ID value 3.0    
+
+This will reference the [_veg_deciduous.def_](https://github.com/RHESSys/ParameterLibrary/blob/master/Stratum/veg_deciduous.def) file (file name & directions to the directory where the file is are listed in the _worldfile_ header), which contains the parameter _stratum_default_ID_ with a value of 3.0.    
+This is how the _worldfile_ knows what behavioral parameters to use for a particular kind of vegetation for a __canopy_strata_ defined as 3.0 (i.e. deciduous).
+
+For state variables that may have multiple behavioral characteristics (like vegetation and soil) or temporal inputs (like climate), an ID establishes a link between the spatial extent of occurrence and the behavioral input information (linking together what’s happening to where it’s happening). A map delineates where something occurs, and the def files and clim files specify what or how something occurs in a location/area (i.e. a map indicates where a soil type of sandy loam occurs, and a def file specifies the behavior of that soil type).     
+
+When there are multiple types of something (veg, soil, landuse), the parm_ID state variable is linked with the map of multiple ID's (in the _template_, which will assign it in the _worldfile_) by:     
+
+     veg_parm_ID mode VEG_MAP
  
 Each definition and climate base station file is assigned a unique ID. If a landscape characteristic is homogenous (i.e. one soil type, one veg type, or one set of climate inputs across the entire landscape), a single parameter ID (parm_ID) is used to define a state variable. If a landscape characteristic is heterogeneous (i.e. climate inputs from multiple sources, multiple soil/veg types, across the landscape), a map name that corresponds to multiple ID’s assigned in a GIS spatial layer is used to define a state variable. 
 
-For example, if your model includes multiple vegetation types, you would need a GRASS map designating the spatial extent of each veg type - with a unique number identifying each type. You would then have a veg def file for each of those veg types, and each veg def file would be defined by a default_ID that corresponds to the parm_ID used in the GRASS map for that veg type; i.e. if your veg map uses the parm_ID 7 to designate areas of Douglas fir in your GRASS map, then use a default_ID of 7 in the def file veg_douglasfir.def.
+For example, if your model includes multiple vegetation types, you would need a map designating the spatial extent of each veg type - with a unique number identifying each type. You would then have a veg def file for each of those veg types, and each veg def file would be defined by a parm_ID that corresponds to the parm_ID used in the map for that veg type; i.e. if your veg map uses the parm_ID 7 to designate areas of Douglas fir in your map, then use a stratum_default_ID of 7 in the def file veg_douglasfir.def.
 
 The worldfile header tells RHESSys what clim/def files to read in and where to find them. The corresponding ID assigned to a state variable and a clim/def file links the worldfile to the input def/clim file (worldfile indicates where a thing is occurring, and def/clim files indicate what or how a thing is occurring).
 
