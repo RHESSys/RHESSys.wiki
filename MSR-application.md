@@ -26,7 +26,7 @@ Then include the asprules command option to the RHESSysPreprocess command:
   typepars = typepars,     
   streams = streams,     
   overwrite = overwrite,     
-  asprules = asprules,     
+  **asprules = asprules**,     
   skip_hillslope_check = T)    
 
 Running RHESSys
