@@ -6,7 +6,7 @@ If using a single vegetation type, i.e. deciduous with an ID of 3, the _veg_parm
 
     veg_parm_ID value 3.0    
 
-This will reference the [_veg_deciduous.def_](https://github.com/RHESSys/ParameterLibrary/blob/master/Stratum/veg_deciduous.def) file (file name & directions to the directory where the file is are listed in the _worldfile_ header), which contains the parameter _stratum_default_ID_ with a value of 3.0.    
+This will reference the [_veg_deciduous.def_](https://github.com/RHESSys/ParameterLibrary/blob/master/Stratum/veg_deciduous.def) file (directory/file name must be listed in the _worldfile_ header so RHESSys knows where to locate the file), which contains the parameter _stratum_default_ID_ with a value of 3.0.    
 This is how the _worldfile_ knows what behavioral parameters to use for a particular kind of vegetation for a __canopy_strata_ defined as 3.0 (i.e. deciduous).
 
 For state variables that may have multiple behavioral characteristics (like vegetation and soil) or temporal inputs (like climate), an ID establishes a link between the spatial extent of occurrence and the behavioral input information (linking together what’s happening to where it’s happening). A map delineates where something occurs, and the def files and clim files specify what or how something occurs in a location/area (i.e. a map indicates where a soil type of sandy loam occurs, and a def file specifies the behavior of that soil type).     
