@@ -78,6 +78,8 @@ After all patches are listed for the first hillslope, the next hillslope ID is l
 
 
 ***
+RHESSysPreprocess() refers to the rasters listed in the template used to make the associated worldfile - additionally, the stream raster must be given with the argument streams=XXXX (i.e. streams=streams1000.tif) in the run_RHESSysPreprocess.R script. The RHESSysPreprocess() command will look for the stream raster image in directory that the typepars= argument is set to in the run_RHESSysPreprocess.R script.
+
 Rasters required to create flowtable with the cf10.0b3 GRASS command:
     
 File Extension|Description|Type - GRASS raster
