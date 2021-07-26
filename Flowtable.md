@@ -21,7 +21,8 @@ RHESSysPreprocessing R package functions RHESSysPreprocess() or CreateFlownet() 
 * Created from GRASS rasters using a program called cf10.0b3    
 * Not required if TOPMODEL is used as lateral soil moisture redistribution option (I.e. no –r on the command line)
 
-#### Flow Table Format 
+#### Flow Table Format     
+(hillslope parallelized format)
 
 |Number of Hillslopes|
 |--------------------|    
