@@ -4,7 +4,7 @@
 1. [Setting the region](#set-the-region)    
 1. [Import Point Data](#import-ascii-vector-map-files-point-data)    
 1. [Slope and Aspect](#generate-slope-and-aspect-maps)    
-1. [East and West Horizons](#generate-east-and-west-horizon-maps)    
+1. [East and West Horizons](https://github.com/RHESSys/RHESSys/wiki/East-and-West-Horizon-Maps)    
 1. [Subbasin, Hillslope, Steams, Drainage direction, & Accumulation](#generate-subbasin-hillslope-drainage-direction-and-stream-maps)    
 1. [Patches](#create-patch-map)    
      [Topographical](#topographical)    
