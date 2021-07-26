@@ -106,6 +106,8 @@ veg_parm_ID|		dvalue| 7.0| default_ID 7 in Douglas fir veg def file
     
 Save the template with the prefix template and with any extension name you choose. This should be something to identify it, such as template.hja.    
 
+### Annotated Template
+
 [Annotated_Template.pdf](https://github.com/RHESSys/RHESSys/files/2790415/Annotated_Template.pdf)    
 ![anntemplate1](https://user-images.githubusercontent.com/3721146/51659336-0c495f00-1f5f-11e9-8534-88112d40ede3.jpg)    
 ![anntemplate2](https://user-images.githubusercontent.com/3721146/51659437-50d4fa80-1f5f-11e9-8064-d1fac049a382.jpg)    
