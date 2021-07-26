@@ -133,7 +133,7 @@ You must either be within the same directory where the template resides, or you 
 
 ### Template Format    
 A template consists of two parts.    
-First is a list of support files - these are a list definition files and meteorological station information (the header information).    
+First is a list of support files - these are a list definition (default) files and meteorological station information (the header information). This is the _worldfile header_ ([example headers](https://github.com/RHESSys/RHESSys/wiki/Worldfile-Header)).    
 Second, the largest section, sets initial values for various parameters (state variables) at various spatial levels.    
 A generic template file would be layed out like so:
 
