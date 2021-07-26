@@ -32,7 +32,7 @@ Of note are:
 * GIS_read.R - Reads the type of GIS input (raster or from GRASS mapset) and produces a LargeSpatialGridDataFrame containing all maps.    
 * build_meta.R - Builds a metadata file, automatically generates most fields.
 ###### These functions convert the flowtable    
-* convert_flowtable.R - Converts an old flowtable (generated with Master version of RHESSysPreprocessing R package or GRASS/RHESSys interface program Create Flowtable - i.e. any cf version - cf10.0b3) to a [hillslope parallelized flowtable](https://github.com/RHESSys/RHESSys/wiki/Parellization). This is both a format change as well as checking for and rerouting flow that crosses hillslopes.    
+* convert_flowtable.R - Converts an old flowtable (generated with Master version of RHESSysPreprocessing R package or GRASS/RHESSys interface program Create Flowtable - i.e. any cf version - cf10.0b3) to a [hillslope parallelized flowtable](https://github.com/RHESSys/RHESSys/wiki/Parallelization). This is both a format change as well as checking for and rerouting flow that crosses hillslopes.    
 * read_in_flow.RHESSys - Reads in a flow table and creates an R list format of the flowtable that is more useful for manipulation/analysis.    
 
 
