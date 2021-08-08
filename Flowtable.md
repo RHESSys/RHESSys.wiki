@@ -14,6 +14,7 @@
 * starting with rhessys7.0 - we now use a sub-basin map rather than a hillslope map to define the __hillslope_ level in the template/worldfile. For example (following our established tradition of defining sub-basins & hillslopes (which is just the two sides of the sub-basin) in GRASS GIS - our procedure has been to use r.watershed to create a sub-basin map (i.e. b.t1000) and a hillslope map (i.e. h.t1000), and then to use that hillslope map (i.e. h.t1000) to define the __hillslope level in the template. With the advent of rhessys7.0, users should now use the sub-basin (i.e. b.t1000) map to define the __hillslope_ level - so it is compatible with the newer method of routing water).    
 * To run rhessys in [parallel](https://github.com/RHESSys/RHESSys/wiki/Parallelization) - you must use rhessys7.0 version, and the new hillslope parallelized flowtable format (generate with  RHESSysPreprocessing package CreateFlownet.R function or convert old flowtable with convert_flowtable.R)
 ***
+[Back to top](#flowtable)    
 
 ### Description     
 A **Flowtable** is used to describe the connectivity between patches and hillslopes.    
