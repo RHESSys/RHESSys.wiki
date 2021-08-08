@@ -19,7 +19,9 @@ RHESSysPreprocessing R package functions RHESSysPreprocess() or CreateFlownet() 
 * Differentiates between patches which contain streams and upslope patches    
 * Defines flow network topology    
 * Created from GRASS rasters using a program called cf10.0b3    
-* Not required if TOPMODEL is used as lateral soil moisture redistribution option (I.e. no –r on the command line)
+* Not required if TOPMODEL is used as lateral soil moisture redistribution option (I.e. no –r on the command line)     
+
+To generate the flowtable, RHESSysPreprocess() refers to the rasters listed in the template used to make the associated worldfile - additionally, the stream raster must be given with the argument streams=XXXX (i.e. streams=streams1000.tif) in the run_RHESSysPreprocess.R script. The RHESSysPreprocess() command will look for the stream raster image in directory that the typepars= argument is set to in the run_RHESSysPreprocess.R script.
 
 #### Flow Table Format     
 (hillslope parallelized format)
@@ -35,7 +37,7 @@ RHESSysPreprocessing R package functions RHESSysPreprocess() or CreateFlownet() 
 
 Then for each adjacent patch: 
    
-|Patch ID|Zone ID|Hill ID|Local Gamma|
+|Patch ID|Zone ID|Hill ID|% water inflow|
 |---------|-------|--------|---------|
 
 
@@ -67,7 +69,7 @@ Example of flowtable (just the first two occurring patches) - hillslope parallel
 
 The first line is the total number of hillslopes (36 in above example).    
 The second line is the first hillslope_ID and the number of patches in that hillslope (hillslope ID 6178 with 2800 patches in above example).    
-The third line lists a patch - the patch ID (1132301), zone Id (11322), hill ID (6178), centroids X (75), Y (82), Z (926), Accumulated area (449.9266), Area (449.9266), Land type (0), Total Gamma (475.3544), and number of adjacent patches (6).    
+The third line lists a patch - the patch ID (1132301), zone Id (11322), hill ID (6178), centroids X (75), Y (82), Z (926), Accumulated area (449.9266), Area (449.9266), [Land type](#land-type)(0, i.e. land), Total Gamma (475.3544), and number of adjacent patches (6).    
 The next six lines give info for the 6 adjacent patches: the patch/zone/hill ID's, and the percent of water flowing into each of the six patches from patch 1132301 (ie. patches 1132201/1132202 receive ~ 30% each, patches 1163001/1163002 receive ~ 4% each, and patch 1163101/1163102 receive ~ 16% each.    
 After all patches are listed for the first hillslope, the next hillslope ID is listed with its associated patch information.
 
@@ -78,9 +80,28 @@ After all patches are listed for the first hillslope, the next hillslope ID is l
 
 
 ***
-To generate the flowtable, RHESSysPreprocess() refers to the rasters listed in the template used to make the associated worldfile - additionally, the stream raster must be given with the argument streams=XXXX (i.e. streams=streams1000.tif) in the run_RHESSysPreprocess.R script. The RHESSysPreprocess() command will look for the stream raster image in directory that the typepars= argument is set to in the run_RHESSysPreprocess.R script.
+Non-parallelized flowtable format     
 
-Rasters required to create flowtable with the old cf10.0b3 GRASS command (now unsupported):
+|Number of Patches|
+|--------------------|    
+
+|Patch ID|Zone ID|Hill ID| Centroid X|Centroid Y|Centroid Z|Accumulated Area*|Area*|[Land type](#land-type)|Total Gamma|# of adjacent patches|
+|-------|------|--------|----------|----------|----------|-----------------|-----|---------|-----------|-------|
+
+Then for each adjacent patch: 
+   
+|Patch ID|Zone ID|Hill ID|% water inflow|
+|---------|-------|--------|---------|
+
+
+And for road patches only - print ID of closest downslope stream patch:
+
+Patch ID|	Zone ID|	Hill ID|	Road Width
+|--------|----------|---------|---------|
+***    
+### Old Method (no longer supported)    
+
+Rasters required to create flowtable with the old cf10.0b3 GRASS command (no longer supported):
     
 File Extension|Description|Type - GRASS raster
 |-------------|------------|------------------|    
