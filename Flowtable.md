@@ -42,7 +42,7 @@ To generate the flowtable, RHESSysPreprocess() refers to the rasters listed in t
 |Hill ID|Number of patches in that hillslope|
 |-------|-----------------------------------|
 
-|Patch ID|Zone ID|Hill ID| Centroid X|Centroid Y|Centroid Z|Accumulated Area*|Area*|[Land type](#land-type)|Total Gamma|# of adjacent patches|
+|Patch ID|Zone ID|Hill ID| Centroid X|Centroid Y|Centroid Z|Accumulated Area*|Area*|[Land type](#land-type-id)|Total Gamma|# of adjacent patches|
 |-------|------|--------|----------|----------|----------|-----------------|-----|---------|-----------|-------|
 
 Then for each adjacent patch: 
@@ -84,7 +84,7 @@ The third line lists a patch - the patch ID (1132301), zone Id (11322), hill ID 
 The next six lines give info for the 6 adjacent patches: the patch/zone/hill ID's, and the percent of water flowing into each of the six patches from patch 1132301 (ie. patches 1132201/1132202 receive ~ 30% each, patches 1163001/1163002 receive ~ 4% each, and patch 1163101/1163102 receive ~ 16% each.    
 After all patches are listed for the first hillslope, the next hillslope ID is listed with its associated patch information.
 
-##### Land type:     
+##### Land type ID:     
 0 = land    
 1 = stream    
 2 = road    
@@ -96,7 +96,7 @@ After all patches are listed for the first hillslope, the next hillslope ID is l
 |Number of Patches|
 |--------------------|    
 
-|Patch ID|Zone ID|Hill ID| Centroid X|Centroid Y|Centroid Z|Accumulated Area*|Area*|[Land type](#land-type)|Total Gamma|# of adjacent patches|
+|Patch ID|Zone ID|Hill ID| Centroid X|Centroid Y|Centroid Z|Accumulated Area*|Area*|[Land type](#land-type-id)|Total Gamma|# of adjacent patches|
 |-------|------|--------|----------|----------|----------|-----------------|-----|---------|-----------|-------|
 
 Then for each adjacent patch: 
