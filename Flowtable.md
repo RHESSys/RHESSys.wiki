@@ -23,8 +23,8 @@ RHESSysPreprocessing R package functions RHESSysPreprocess() or CreateFlownet() 
 
 To generate the flowtable, RHESSysPreprocess() refers to the rasters listed in the template used to make the associated worldfile - additionally, the stream raster must be given with the argument streams=XXXX (i.e. streams=streams1000.tif) in the run_RHESSysPreprocess.R script. The RHESSysPreprocess() command will look for the stream raster image in directory that the typepars= argument is set to in the run_RHESSysPreprocess.R script.
 
-#### Flow Table Format     
-(hillslope parallelized format)
+### Flow Table Format     
+#### Hillslope Parallelized Format
 
 |Number of Hillslopes|
 |--------------------|    
@@ -47,7 +47,7 @@ Patch ID|	Zone ID|	Hill ID|	Road Width
 |--------|----------|---------|---------|
  
 ****
-Example of flowtable (just the first two occurring patches) - hillslope parallelized format (default format for flowtables generated with RHESSysPreprocessing R package):    
+Example of flowtable (just the first two occurring patches) - **hillslope parallelized format** (default format for flowtables generated with RHESSysPreprocessing R package):    
 
     36    
     6178    2800    
@@ -80,7 +80,7 @@ After all patches are listed for the first hillslope, the next hillslope ID is l
 
 
 ***
-Non-parallelized flowtable format     
+#### Non-parallelized flowtable format     
 
 |Number of Patches|
 |--------------------|    
@@ -98,6 +98,21 @@ And for road patches only - print ID of closest downslope stream patch:
 
 Patch ID|	Zone ID|	Hill ID|	Road Width
 |--------|----------|---------|---------|
+
+Example NON-parallelized flowtable format   
+
+     6095        
+       26701  26701    641   95.0  203.0 1258.0   1.000000 1    0 308.831177    5    
+                26700  26700    642 0.11666667    
+                26702  26702    641 0.06666667    
+                26998  26998    642 0.30000001    
+                26999  26999    641 0.26666668    
+                27000  27000    641 0.25000000    
+       31670  31670    642  112.0  195.0 1256.0   1.000000 1    0 148.886200    3    
+                31384  31384    642 0.52631581    
+                31671  31671    642 0.26315790    
+                31960  31960    642 0.21052632    
+
 ***    
 ### Old Method (no longer supported)    
 
