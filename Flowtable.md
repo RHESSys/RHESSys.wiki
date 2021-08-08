@@ -57,7 +57,8 @@ Patch ID|	Zone ID|	Hill ID|	Road Width
 |--------|----------|---------|---------|
  
 ****
-Example of flowtable (just the first two occurring patches) - **hillslope parallelized format** (default format for flowtables generated with RHESSysPreprocessing R package):    
+Example of **hillslope parallelized flowtable** format (just the first two occurring patches)    
+(hillslope parallelized is the default format for flowtables generated with RHESSysPreprocessing R package):    
 
     36    
     6178    2800    
