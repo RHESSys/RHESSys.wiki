@@ -30,10 +30,13 @@ RHESSysPreprocessing R package functions RHESSysPreprocess() or CreateFlownet() 
 * Differentiates between patches which contain streams and upslope patches    
 * Defines flow network topology    
 * Created from GRASS rasters using a program called cf10.0b3    
-* Not required if TOPMODEL is used as lateral soil moisture redistribution option (I.e. no –r on the command line)     
+* Not required if TOPMODEL is used as lateral soil moisture redistribution option (I.e. no –r on the command line)  
+[Back to top](#flowtable)
 
 ### Generate
 To generate the flowtable, RHESSysPreprocess() refers to the rasters listed in the template used to make the associated worldfile - additionally, the stream raster must be given with the argument streams=XXXX (i.e. streams=streams1000.tif) in the run_RHESSysPreprocess.R script. The RHESSysPreprocess() command will look for the stream raster image in directory that the typepars= argument is set to in the run_RHESSysPreprocess.R script.
+
+[Back to top](#flowtable)
 
 ### Flowtable Format     
 #### Hillslope Parallelized Format
@@ -91,7 +94,7 @@ After all patches are listed for the first hillslope, the next hillslope ID is l
 1 = stream    
 2 = road    
 
-
+[Back to top](#flowtable)
 ***
 #### Non-parallelized flowtable format     
 
@@ -126,7 +129,8 @@ Patch ID|	Zone ID|	Hill ID|	Road Width
                 31671  31671    642 0.26315790    
                 31960  31960    642 0.21052632    
 
-***    
+***
+[Back to top](#flowtable)    
 ### Old Method   
 (no longer supported)    
 
