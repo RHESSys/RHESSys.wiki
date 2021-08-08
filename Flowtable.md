@@ -1,3 +1,12 @@
+1. [New Functionality](#new-functionality)    
+2. [Description](#description)    
+3. [Generate](#generate)    
+4. [Flowtable Format](#flowtable-format)    
+     * [Hillslope Parallelized](#hillslope-parallelized-format)    
+     * [Non-parallelized](#non-parallelized-flowtable-format)    
+5. [Old Method](#old-method)
+
+
 ### New Functionality
 * Older Flowtables generated with the GRASS/RHESSys interface program CreateFlowpaths (i.e. cf10.0b3) can continue to be used with the MASTER version of RHESSys6.0, however, these older Flowtables are not compatible with RHESSys7.0 and above.     
 * In order to use RHESSys7.0, you must first regenerate or convert your flowtable.    
@@ -6,7 +15,7 @@
 * To run rhessys in [parallel](https://github.com/RHESSys/RHESSys/wiki/Parallelization) - you must use rhessys7.0 version, and the new hillslope parallelized flowtable format (generate with  RHESSysPreprocessing package CreateFlownet.R function or convert old flowtable with convert_flowtable.R)
 ***
 
-
+### Description     
 A **Flowtable** is used to describe the connectivity between patches and hillslopes.    
 RHESSysPreprocess() or CreateFlownet() (or CREATE_FLOWPATHS - old GRASS/RHESSys interface program - no longer supported) generate a table, called a _flowtable_, that can be used as input into RHESSys. A flowtable is a required input when the **-r** (invokes explicit routing) option is included on the RHESSys command line.  
   
@@ -21,9 +30,10 @@ RHESSysPreprocessing R package functions RHESSysPreprocess() or CreateFlownet() 
 * Created from GRASS rasters using a program called cf10.0b3    
 * Not required if TOPMODEL is used as lateral soil moisture redistribution option (I.e. no –r on the command line)     
 
+### Generate
 To generate the flowtable, RHESSysPreprocess() refers to the rasters listed in the template used to make the associated worldfile - additionally, the stream raster must be given with the argument streams=XXXX (i.e. streams=streams1000.tif) in the run_RHESSysPreprocess.R script. The RHESSysPreprocess() command will look for the stream raster image in directory that the typepars= argument is set to in the run_RHESSysPreprocess.R script.
 
-### Flow Table Format     
+### Flowtable Format     
 #### Hillslope Parallelized Format
 
 |Number of Hillslopes|
@@ -114,7 +124,8 @@ Example NON-parallelized flowtable format
                 31960  31960    642 0.21052632    
 
 ***    
-### Old Method (no longer supported)    
+### Old Method   
+(no longer supported)    
 
 Rasters required to create flowtable with the old cf10.0b3 GRASS command (no longer supported):
     
