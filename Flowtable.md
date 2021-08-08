@@ -110,7 +110,7 @@ And for road patches only - print ID of closest downslope stream patch:
 Patch ID|	Zone ID|	Hill ID|	Road Width
 |--------|----------|---------|---------|
 
-Example NON-parallelized flowtable format   
+**Example NON-parallelized flowtable format**   
 
      6095        
        26701  26701    641   95.0  203.0 1258.0   1.000000 1    0 308.831177    5    
