@@ -76,8 +76,11 @@ For example, to export raster as a GeoTiff file from GRASS GIS - use the **[r.ou
 * [Template](https://github.com/RHESSys/RHESSys/wiki/Template) - template must point to the spatial data you want to use, i.e. levels and state variables defined by applicable map names.    
 If maps were output from GIS, be sure template map names exactly match output map names, i.e. if output DEM map name is dem30m.tif, be sure to set template state variable z to the name dem30m.tif         
 * Additional map(s) for flowtable - stream map (required), and potentially roofs, roads, and impervious area (optional - only necessary if your project calls for these) must be generated as well.    
+* If setting up with aspatial patches/MultiScale Routing ([MSR](https://github.com/RHESSys/RHESSys/wiki/MSR-application)), you will need a [rules file](https://github.com/RHESSys/RHESSys/blob/develop/util/Multiscale/Example.rules).    
 
 ##### 1) Method 1: All-in-one (creates both worldfile and flowtable, as well as a metadata file)    
+[Run_RHESSysPreprocess.pdf](https://github.com/RHESSys/RHESSys/blob/develop/Run_RHESSysPreprocess.pdf)    
+
 * Open the set-up/example run script ["Script_run_RHESSysPreprocess.R"](https://github.com/RHESSys/RHESSysPreprocessing/blob/master/Script_Run_RHESSysPreprocess.R)    
 (in the Rstudio tab pane 'Files/Plots/Packages/Help' located in the lower right corner by default, under the Files tab  navigate to the RHESSysPreprocessing directory, click on run_RHESSysPreprocess.R and the script will open in the Rstudio source editor pane located in the upper left corner by default)    
 * Follow the instructions included in the script    
