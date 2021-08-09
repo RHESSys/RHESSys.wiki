@@ -2,6 +2,8 @@ Multi-Scale Routing Setup
 Author: Will Burke    
 Date: Fall 2019    
 
+[Back to About MSR](https://github.com/RHESSys/RHESSys/wiki/MultiScale-Routing-(MSR))
+
 Notes
 -	Download and use the [RHESSysPreprocessing R package](https://github.com/RHESSys/RHESSysPreprocessing) to setup the [_worldfile_](https://github.com/RHESSys/RHESSys/wiki/Worldfile) and [_flowtable_](https://github.com/RHESSys/RHESSys/wiki/Flowtable) input files.    
 -	Begin setup normally with a [template](https://github.com/RHESSys/RHESSys/wiki/Template) and associated input maps. Example templates are included with the RHESSys develop branch code download, in the util/templates/Standard directory, for both [standard](https://github.com/RHESSys/RHESSys/blob/develop/util/templates/Standard/template.new_tags) and [MSR](https://github.com/RHESSys/RHESSys/blob/develop/util/templates/Standard/template.msr) setups (the MSR example is set up for an overstory and an understory, i.e. two stratum, and uses an asp_rule map). 
