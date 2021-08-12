@@ -132,6 +132,7 @@ RHESSys 6.0 and above required and optional state variable names, default values
 |	|z|	Required|	map||		meters|
 |	|soil_parm_ID|	Required|	value/map||		integer|
 |	|landuse_parm_ID|	Required|	value/map||		integer|
+|       |fire_parm_ID|Optional| | | |[about](https://github.com/RHESSys/RHESSys/wiki/WMFire:-Running-RHESSys-with-Fire-Spread-&-Fire-Effects) |
 |	|area|	Required|	use ‘area’||		meters2|
 |	|slope|	Required|	map||		degrees|
 |	|lna|	Optional|		|7|	unitless|
