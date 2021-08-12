@@ -149,7 +149,7 @@ month
 year 
 basinID 
 pot_surface_infil | Rain Throughfall | mm
-sat_def_z | Saturation deficit with depth | mm of depth
+sat_def_z | Saturation deficit with depth (depth to water table, note that large values mean greater depth to water table so drier conditions) | mm of depth
 sat_def | Saturation Deficit - volume | mm of water
 rz_stor | Rooting Zone Storage | mm of water
 unsat_stor | Unsaturated Storage | mm
@@ -205,7 +205,7 @@ year
 basinID 
 pot_surface_infil| Rain Throughfall|mm 
 snow_thr|Snow Throughfall|mm
-sat_def_z|Saturation Deficit with depth| mm of depth 
+sat_def_z|Saturation deficit with depth (depth to water table, note that large values mean greater depth to water table so drier conditions)| mm of depth 
 sat_def | Saturation Deficit - volume| mm of water
 rz_storage| Rooting Zone Storage| mm of water 
 unsat_stor| Unsaturated Storage| mm 
@@ -396,7 +396,7 @@ basinID
 hillID 
 rain_thr  | Rain Throughfall | mm 
 snow_thr |Snow Throughfoall | mm
-sat_def_z |Saturation Deficit with depth |mm of depth
+sat_def_z |Saturation deficit with depth (depth to water table, note that large values mean greater depth to water table so drier conditions) |mm of depth
 sat_def | Saturation Deficit - volume | mm of water
 unsat_stor | Unsaturated Storage |mm
 unsat_drain |Unsaturated Drainage | mm
@@ -626,7 +626,7 @@ Column|RHESSys Output Abbreviation|Description|Units
 7|patchID 
 8|rain_thr | rain throughfall | mm 
 9|detention_store | Detention Store | mm
-10|sat_def_z | Saturation deficit w/ depth | mm of depth
+10|sat_def_z | Saturation deficit with depth (depth to water table, note that large values mean greater depth to water table so drier conditions) | mm of depth
 11|sat_def | Saturation deficit - volume | mm of water
 12|rz_storage | Rooting Zone Storage | mm of water
 13|potential_rz_store | Potential Rooting Storage | mm of water
