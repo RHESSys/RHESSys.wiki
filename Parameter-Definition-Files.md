@@ -190,7 +190,7 @@ epc.netpabs_age_mult | | | 0.0
 epc.netpabs | | | 0.7
 epc.netpabs_sunlit | | | 9999
 epc.flnr_age_mult | | | 0.0
-epc.flnr|	Ration Leaf nitrogen in Rubisco to leaf nitrogen|	Kg / kg | 0.1
+epc.flnr|	Ratio Leaf nitrogen in Rubisco to leaf nitrogen|	Kg / kg | 0.1
 epc.flnr_sunlit | | | 9999
 epc.flnr_shade | | | 9999
 epc.ppfd_coef|	Shape parameter for APAR / conductance hyperbola curve|	s/metres2/micromol | 0.03
