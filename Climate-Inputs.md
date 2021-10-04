@@ -28,7 +28,7 @@ Climate inputs are linked to particular zones by the climate station ID affiliat
 ../clim/X_prime_monthly| monthly_climate_prefix    
 0 |number_non_critical_monthly_sequences    
 ../clim/EXAMPLE |daily_climate_prefix    
-2   |number of optional inputs| 
+2   |number_non_critical_daily_sequences| 
 ndep_NO3 |extension of optional input|   
 ndep_NH4   |extension of optional input| 
 0  |number_non_critical_hourly_sequences  
