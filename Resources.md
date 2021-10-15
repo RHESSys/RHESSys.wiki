@@ -24,7 +24,7 @@
 
 ### More    
 * Building [Shiny](https://shiny.rstudio.com/tutorial/) apps    
-* Building R packages[R packages](https://r-pkgs.org/)    
+* Building [R packages](https://r-pkgs.org/)    
 * Various [cheatsheets](https://www.rstudio.com/resources/cheatsheets/)    
 * [Tips and Tricks](https://rstats.wtf/)    
 * A plethora of [books](https://www.rstudio.com/resources/books/) on using R in RStudio, some already linked above    
