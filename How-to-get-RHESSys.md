@@ -30,7 +30,7 @@ _(requires installation of the Git client)_
 
 RHESSys now uses Git for version control.  These instructions assume that you have 
 installed Git.  If Git is not installed on your computer, we recommend you use your operating system's package manager (For OS X you can use either Homebrew or MacPorts). You can also download Git binaries from 
-http://git-scm.com/downloads and install.
+http://git-scm.com/downloads and install. (GitHub, R and Rstudio [resources](https://github.com/RHESSys/RHESSys/wiki/Resources)).
 
 Git is a distributed version control system.  For users familiar with centralized version
 control systems such as Subversion, there are many guides to help you learn Git (e.g.
