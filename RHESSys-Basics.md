@@ -14,6 +14,13 @@
 </details>    
 
 <details>
+<summary>Resources</summary>
+
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Resources"> R, RStudio, and GitHub resources</a>
+
+</details>
+
+<details>
 <summary>Preprocessing and input files</summary>
 
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Spatial-Input-Requirements"> Spatial Input Requirements</a>
