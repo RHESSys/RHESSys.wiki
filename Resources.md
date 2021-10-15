@@ -12,6 +12,7 @@
 * [RStudio cheatsheets](https://www.rstudio.com/resources/cheatsheets/)    
 * [Rmarkdown documents](https://rmarkdown.rstudio.com/lesson-1.html): a great way to organize your R workflow ([cheatsheet](https://www.rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf))    
 * [Tidyverse](https://www.tidyverse.org/packages/): a helpful package for data wrangling etc.    
+* YouTube has numerous tutorial videos - search on RStudio Tutorial, RStudio for beginners, Intro to RStudio, Getting started with R, or a particular function (i.e. Import data into RStudio).
 
 ### Graphs and viz    
 * [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/)    
