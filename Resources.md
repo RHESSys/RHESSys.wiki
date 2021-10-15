@@ -6,13 +6,14 @@
 * [Installing R](https://cran.r-project.org/)    
 * To use R, you will also need to install [RStudio](https://www.rstudio.com/products/rstudio/)    
 * For R data science basics, check out [R for Data Science](https://r4ds.had.co.nz/index.html)    
+* YouTube has numerous tutorial videos - search on RStudio Tutorial, RStudio for beginners, Intro to RStudio, Getting started with R, or a particular function (i.e. Import data into RStudio).
 * If you need help, stackoverflow and RStudio support are great resources and are often what comes up when you google your error or what you are trying to do    
 * [R4DS Online Learning Community](https://www.rfordatasci.com/) for a community of knowledgeable folks     
 * [Keyboard shortcuts](https://support.rstudio.com/hc/en-us/articles/200711853-Keyboard-Shortcuts)    
 * [RStudio cheatsheets](https://www.rstudio.com/resources/cheatsheets/)    
 * [Rmarkdown documents](https://rmarkdown.rstudio.com/lesson-1.html): a great way to organize your R workflow ([cheatsheet](https://www.rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf))    
 * [Tidyverse](https://www.tidyverse.org/packages/): a helpful package for data wrangling etc.    
-* YouTube has numerous tutorial videos - search on RStudio Tutorial, RStudio for beginners, Intro to RStudio, Getting started with R, or a particular function (i.e. Import data into RStudio).
+
 
 ### Graphs and viz    
 * [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/)    
