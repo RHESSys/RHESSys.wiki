@@ -29,5 +29,5 @@
 
 
 ## GitHub
-[Setting up Git and GitHub](https://happygitwithr.com/index.html) to use with RStudio for version control and collaboration
+[Setting up Git and GitHub](https://happygitwithr.com/index.html) to use with RStudio for version control and collaboration     
 You’ll want to use a Personal Access Token ([PAT](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token)) instead of your password when connecting to RStudio ([MacOS](https://docs.github.com/en/get-started/getting-started-with-git/caching-your-github-credentials-in-git), [Linux or Windows](https://github.com/microsoft/Git-Credential-Manager-Core))
