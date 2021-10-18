@@ -17,6 +17,7 @@
 <summary>Resources</summary>
 
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Resources"> R, RStudio, and GitHub resources</a>
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Data-Sources"> Data Sources</a>
 
 </details>
 
