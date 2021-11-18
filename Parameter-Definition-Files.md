@@ -338,7 +338,7 @@ _fire_write_|Internal WMFire output for debugging; should be 0 unless testing; 0
 fire_in_buffer|If set to 1 can go out of boundary; if set to 0 stays in boundary, restricted||0    
 _n_rows_|number of rows in the raster grid||    
 _n_cols_|number of columns in the raster grid||    
-spread_calc_type|this is for testing, leave default||1    
+spread_calc_type|this is for testing, leave default||9    
 _mean_log_wind_|mean of the log of windspeeds|m/s|    
 _sd_log_wind_|standard deviation of the log of windspeeds||    
 _mean1_rvm_|this and the next four rows involve estimating empirical bimodal circular distributions for wind direction||    
