@@ -254,7 +254,7 @@ sat_transfer|            m water|
 
 [Back to top](#output-filters)
 
-#### Rooting Zone Patch Substructure
+#### Patch: Rooting Zone Patch Substructure
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|  
@@ -267,7 +267,7 @@ rootzone.preday_depth	| |
 rootzone.S	| | 
 rootzone.T |	decrees C | 
 
-#### Reservoir
+#### Patch: Reservoir
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------| 
@@ -276,7 +276,7 @@ min_storage	|  m3 |
 min_outflow	|  m3/day | 
 initial_storage	| m3 |  
 
-#### Fire Water
+#### Patch: Fire Water
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------| 
@@ -285,7 +285,7 @@ fire.et	| mm |
 fire.understory_et	| mm |
 fire.understory_pet	| mm |
 
-#### Surface Hydrology
+#### Patch: Surface Hydrology
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------| 
@@ -314,7 +314,7 @@ unsat_zone_volume	| meters water |
 
 [Back to top](#output-filters)
 
-#### Snowpack
+#### Patch: Snowpack
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -344,7 +344,7 @@ snowpack.Q_H	| sensible heat flux in KJ/m2/d |
 snowpack.Q_rain	| rain sdvective heat flux in KJ/m2/d |
 snowpack.Q_melt	| net input for melt in KJ/m2/d |
 
-#### Forest Floor
+#### Patch: Forest Floor
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -357,7 +357,7 @@ Tday_surface_offset	| deg C |
 Tday_surface_offset_final	| deg C |
 Tsoil	| deg C |
 
-#### Soil Litter Carbon Nitrogen
+#### Patch: Soil Litter Carbon Nitrogen
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -371,7 +371,7 @@ totaln	| kgC/m2 total nitrogen |
 nitrogen_balance	| kgC/m2 |
 satzone_nitrate	| kgN/m2 saturated zone |
 
-#### Soil Carbon
+#### Patch: Soil Carbon
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -392,7 +392,7 @@ soil_cs.soil2c_hr_snk	| (kgC/m2) | SUM of medium microbial respiration
 soil_cs.soil3c_hr_snk	| (kgC/m2) | SUM of slow microbial respiration 
 soil_cs.soil4c_hr_snk	| (kgC/m2) | SUM of recalcitrant SOM respiration 
 
-#### Soil Nitrogen
+#### Patch: Soil Nitrogen
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -426,7 +426,7 @@ soil_ns.ndep_src	        | (kgN/m2) | SUM of N deposition inputs
 soil_ns.nleached_snk	    | (kgN/m2) | SUM of N leached 
 soil_ns.nvolatilized_snk	 | (kgN/m2) | SUM of N lost to volatilization 
 
-#### Litter
+#### Patch: Litter
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -444,7 +444,7 @@ litter.gsurf_intercept	                                | m/s |
 litter.moist_coef	                                     | m/kg | 
 litter.T	               | degress C |
 
-#### Litter Carbon
+#### Patch: Litter Carbon
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -460,7 +460,7 @@ litter_cs.fire_snk	          | (kgC/m2) | SUM of losses due to fire
 litter_cs.t_scalar	    | (DIM) | tempertaure scalar for decomposition 
 litter_cs.w_scalar	    | (DIM) | tempertaure scalar for decomposition 
 
-#### Litter Nitrogen
+#### Patch: Litter Nitrogen
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -472,7 +472,7 @@ litter_ns.litr4n	          | (kgN/m2) | litter lignin N
 litter_ns.fire_snk	          | (kgC/m2) | SUM of losses due to fire 
 
 #### Patch Carbon Daily Fluxes
-#### _Dissolved Organic Fluxes_
+#### _Patch:_ _Dissolved Organic Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -487,7 +487,7 @@ cdf.do_soil4c_loss	     |  (kgC/m2/day) 	       |recalcitrant DOC loss
 cdf.total_DOC_loss	      | (kgC/m2/day) 	|
 cdf.DOC_to_gw	       |(kgC/m2/day) 	|
 
-#### _Potential Decomp Fluxes_
+#### _Patch:_ _Potential Decomp Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -503,7 +503,7 @@ cdf.kl4	                |  (1/day) | rate constant for lignin litter decomp
 cdf.decomp_w_scalar	|  | (0-1) soil moisture scalar on decomp 
 cdf.decomp_t_scalar	|  | (0-1) temperature scalar on decomp 
 
-#### _Daily Turnover Fluxes_
+#### _Patch:_ _Daily Turnover Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -526,7 +526,7 @@ cdf.cwdc_to_litr2c	|    (kgC/m2/d) | CWD to unshielded cellulose litter
 cdf.cwdc_to_litr3c	|    (kgC/m2/d) | CWD to shielded cellulose litter 
 cdf.cwdc_to_litr4c	|    (kgC/m2/d) | CWD to lignin litter 
 
-#### _Daily Heterotroph Respiration Fluxes_
+#### _Patch:_ _Daily Heterotroph Respiration Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -539,7 +539,7 @@ cdf.soil2c_hr	  |        (kgC/m2/d) | medium microbial recycling resp
 cdf.soil3c_hr	  |        (kgC/m2/d) | slow microbial recycling resp 
 cdf.soil4c_hr	  |        (kgC/m2/d) | recalcitrant SOM respiration 
 
-#### _Daily MORTALITY Fluxes_
+#### _Patch:_ _Daily MORTALITY Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -566,7 +566,7 @@ cdf.m_deadcrootc_transfer_to_litr1c |	  (kgC/m2/d) | dead coarse root transfer t
 cdf.m_gresp_store_to_litr1c	    |   (kgC/m2/d) | 
 cdf.m_gresp_transfer_to_litr1c	    |  (kgC/m2/d) | 
 
-#### _Fire Fluxes_
+#### _Patch:_ _Fire Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -580,7 +580,7 @@ cdf.m_soil3c_to_atmos	  |      (kgC/m2) | microbial recycling pool to atmosphere
 cdf.m_soil4c_to_atmos	  |      (kgC/m2) | microbial recycling pool to atmosphere 
 
 #### Patch Nitrogen Daily Fluxes
-#### _Dissolved Organic Fluxes_
+#### _Patch:_ _Dissolved Organic Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -595,7 +595,7 @@ ndf.do_soil4n_loss	       | (kgN/m2/day) | recalcitrant DON loss
 ndf.total_DON_loss	       | (kgN/m2/day) | 
 ndf.DON_to_gw	    | (kgN/m2/day) | 
 
-#### _Potential Decomp Fluxes_
+#### _Patch:_ _Potential Decomp Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -603,7 +603,7 @@ ndf.mineralized	          | (kgN/m2/d) | total mineralized N
 ndf.potential_immob	  | (kgN/m2/d) | potential immobilized N 
 ndf.net_mineralized	  | (kgN/m2/d) | net mineralization 
 
-#### _Potential Mineralization_
+#### _Patch:_ _Potential Mineralization_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -616,7 +616,7 @@ ndf.pmnf_s2s3	            | (kgN/m2/d) | slow microbial recycling
 ndf.pmnf_s3s4	            | (kgN/m2/d) | recalcitrant SOM formation 
 ndf.pmnf_s4	            | (kgN/m2/d) | recalcitrant SOM decay 
 
-#### _Daily Turnover Fluxes_
+#### _Patch:_ _Daily Turnover Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -639,7 +639,7 @@ ndf.cwdn_to_litr2n	  | (kgN/m2/d) | CWD to unshielded cellulose N
 ndf.cwdn_to_litr3n	  |  (kgN/m2/d) | CWD to shielded cellulose N 
 ndf.cwdn_to_litr4n	  |  (kgN/m2/d) | CWD to lignin N 
 
-#### _Daily N Immobilization & Mineralization Fluxes_
+#### _Patch:_ _Daily N Immobilization & Mineralization Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -656,7 +656,7 @@ ndf.sminn_to_npool	      | (kgN/m2/d) | N mineralized to plant pool uptake
 ndf.soil4n_to_sminn	     | (kgN/m2/d) | N from soil4 to mineral pool 
 ndf.sminn_to_nitrate	     |  (kgN/m2/d) | nitrification  
 
-#### _Daily N Mortality Fluxes_
+#### _Patch:_ _Daily N Mortality Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -684,14 +684,14 @@ ndf.m_livecrootn_transfer_to_litr1n	  | (kgN/m2/d) | live coarse root transfer t
 ndf.m_deadcrootn_transfer_to_litr1n	  | (kgN/m2/d) | dead coarse root transfer to labile 
 ndf.m_retransn_to_litr1n	          |  (kgN/m2/d) |  
 
-#### _Denitrification (volatilization)_
+#### _Patch:_ _Denitrification (volatilization)_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
 ndf.sminn_to_nvol	            |     (kgN/ms/d)  | 
 ndf.denitrif	                    |     (kgN/m2/day)  | 
 
-#### _Daily N Sources and Sinks_
+#### _Patch:_ _Daily N Sources and Sinks_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -699,7 +699,7 @@ ndf.ndep_to_sminn	     | (kgN/m2/d) | deposition to soil min N pool
 ndf.nfix_to_sminn	              | (kgN/m2/d) | biological n fixation 
 ndf.N_to_gw	         | (kgN/m2/day) | loss due to leaching to gw 
 
-#### _Fire Fluxes_
+#### _Patch:_ _Fire Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -757,7 +757,7 @@ transpiration_sat_zone|                           m water/day|
 wind|                                             1/meters|     
 canopy_drip|      |
 
-#### Nitrogen State Variables (including sums for sources and sinks)
+#### Stratum: Nitrogen State Variables (including sums for sources and sinks)
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -787,7 +787,7 @@ ns.frootn_store	     | (kgN/m2) | fine root N  stored from this years growth
 ns.cwdn	            | (kgN/m2) | coarse woody debris N
 ns.fire_snk	    |    (kgC/m2) | SUM of nitrogen loss due to fire 
 
-#### struct phenology_struct
+#### Stratum: struct phenology_struct
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -811,7 +811,7 @@ phen.gwseasonday	  | (day) | day within the growing season
 phen.lfseasonday	  | (day) | day within litter fall period 
 phen.pheno_flag	  | (0 or 1) | flag to prevent green-up more than once per year in drought/dynamic mode 
 
-#### Ecophysiological Variables
+#### Stratum: Ecophysiological Variables
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -838,7 +838,7 @@ epv.day_livestem_turnover	  | (kgC/m2/day) | livestem turnover to dead wood
 epv.day_livecroot_turnover	  | (kgC/m2/day) | livestem turnover to dead wood 
 epv.day_deadleaf_turnover	  | (kgC/m2/day) | dead grass turnover to soil 
 
-#### Carbon Daily Fluxes
+#### Stratum: Carbon Daily Fluxes
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -847,7 +847,7 @@ cdf.fleaf	  | 0-1 |
 cdf.froot	  | 0-1 | 
 cdf.fwood	  | 0-1 | 
 
-#### _Gross PSN Input_
+#### _Stratum:_ _Gross PSN Input_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -860,7 +860,7 @@ cdf.DOC_to_gw	    | (kgC/m2/day) |
 cdf.trans_sunlit	 | (m/m2/s) |  
 cdf.trans_shade	  | (m/m2/s ) |
 
-#### _Daily Phenology Fluxes_
+#### _Stratum:_ _Daily Phenology Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -868,7 +868,7 @@ cdf.leafc_to_deadleafc	      | (kgC/m2/d) | standing dead grass accumulation
 cdf.leafc_store_to_leafc	    | (kgC/m2/d) | leaf expansion 
 cdf.frootc_store_to_frootc	  | (kgC/m2/d) | froot expansion 
 
-#### _Phenology Fluxes from Transfer Pool_
+#### _Stratum:_ _Phenology Fluxes from Transfer Pool_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -879,7 +879,7 @@ cdf.deadstemc_transfer_to_deadstemc	   | (kgC/m2/d) |
 cdf.livecrootc_transfer_to_livecrootc	 | (kgC/m2/d) | 
 cdf.deadcrootc_transfer_to_deadcrootc	 | (kgC/m2/d) | 
 
-#### _Daily Growth Fluxes_
+#### _Stratum:_ _Daily Growth Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -898,7 +898,7 @@ cdf.cpool_to_deadcrootc_store	   | (kgC/m2/d) |
 cdf.cpool_to_gresp_store	        | (kgC/m2/d) | 
 cdf.actual_C_growth	    | (kgC/m2) | total C used for growth 
 
-#### _Annual Turnover of Storage to Transfer Pools_
+#### _Stratum:_ _Annual Turnover of Storage to Transfer Pools_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -912,14 +912,14 @@ cdf.gresp_store_to_gresp_transfer	          | (kgC/m2/d) |
 cdf.carbohydrate_transfer				 | (kg/m2/day) | 
 cdf.storage_transfer_prop				 | 0-1 |  
 
-#### _Turnover of Live Wood to Dead Wood_
+#### _Stratum:_ _Turnover of Live Wood to Dead Wood_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
 cdf.livestemc_to_deadstemc	         | (kgC/m2/d) | 
 cdf.livecrootc_to_deadcrootc	       | (kgC/m2/d) |
 
-#### _Daily Autotroph Respiration Fluxes_
+#### _Stratum:_ _Daily Autotroph Respiration Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -930,7 +930,7 @@ cdf.livestem_mr	     | (kgC/m2/d) | live stem maintenance respiration
 cdf.livecroot_mr	    | (kgC/m2/d) | live croot maint. respiration 
 cdf.total_mr	        | (kgC/m2/d) | total maintenance respiration 
 
-#### _Daily Growth Respiration Fluxes_
+#### _Stratum:_ _Daily Growth Respiration Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -950,13 +950,13 @@ cdf.transfer_gr	        | (kgC/m2/d) |
 cdf.total_gr	        | (kgC/m2/d) |
 
 #### Daily Nitrogen Flux Variables
-#### _Daily Flux to Plant Pool_
+#### _Stratum:_ _Daily Flux to Plant Pool_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
 ndf.sminn_to_npool	   | (kgN/m2/d) | plant N uptake 
 
-#### _Daily Phenology Fluxes_
+#### _Stratum:_ _Daily Phenology Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -964,7 +964,7 @@ ndf.leafn_to_deadleafn	      | (kgN/m2/d) | standing dead grass accumulation
 ndf.leafn_store_to_leafn	    | (kgN/m2/d) | leaf expansion N 
 ndf.frootn_store_to_frootn	  | (kgN/m2/d) | fine root expansion N 
 
-#### _Phenology Fluxes from Transfer Pool_
+#### _Stratum:_ _Phenology Fluxes from Transfer Pool_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -975,7 +975,7 @@ ndf.deadstemn_transfer_to_deadstemn	    | (kgN/m2/d) |
 ndf.livecrootn_transfer_to_livecrootn	  | (kgN/m2/d) | 
 ndf.deadcrootn_transfer_to_deadcrootn	  | (kgN/m2/d) |
 
-#### _Daily Growth Fluxes_
+#### _Stratum:_ _Daily Growth Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -995,7 +995,7 @@ ndf.npool_to_livecrootn_store	    | (kgN/m2/d) |
 ndf.npool_to_deadcrootn	            | (kgN/m2/d) | 
 ndf.npool_to_deadcrootn_store	    | (kgN/m2/d) | 
 
-#### _Annual Turnover of Storage to Transfer_
+#### _Stratum:_ _Annual Turnover of Storage to Transfer_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -1007,7 +1007,7 @@ ndf.livecrootn_store_to_livecrootn_transfer	  | (kgN/m2/d) |
 ndf.deadcrootn_store_to_deadcrootn_transfer	  | (kgN/m2/d) | 
 ndf.carbohydrate_transfer				 | (kgN/m2/day) | 
 
-#### _Turnover of Live Wood to Dead Wood, with retranslocation_
+#### _Stratum:_ _Turnover of Live Wood to Dead Wood, with retranslocation_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -1016,7 +1016,7 @@ ndf.livestemn_to_retransn	          | (kgN/m2/d) |
 ndf.livecrootn_to_deadcrootn	       | (kgN/m2/d) |
 ndf.livecrootn_to_retransn	        | (kgN/m2/d) | 
 
-#### Carbon State Variables (including sums for sources and sinks)
+#### Stratum: Carbon State Variables (including sums for sources and sinks)
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -1055,7 +1055,7 @@ cs.frootc_store	     | (kgC/m2) | fine root C  stored from this years growth
 cs.gresp_store	     | (kgC/m2) | growth respiration C stored from this years growth 
 cs.cwdc	            | (kgC/m2) | coarse woody debris C
 
-#### _Sink for Respiration and Fire Losses_
+#### _Stratum:_ _Sink for Respiration and Fire Losses_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -1073,7 +1073,7 @@ cs.livecroot_gr_snk	  | (kgC/m2) | SUM of live coarse root growth resp
 cs.deadcroot_gr_snk	  | (kgC/m2) | SUM of dead coarse root growth resp 
 cs.Tacc	      | degrees C | temperature during growth/acclimation period 
 
-#### Fire Effects
+#### _Stratum:_ Fire Effects
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
