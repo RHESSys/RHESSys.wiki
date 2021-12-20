@@ -14,6 +14,10 @@ so if you want output aggregated to basin level, you must first give the spatial
 
 then on the command line you include the -of option followed by the name of the filter textfile, i.e.:    
 -of tecfiles/filter.yml    
+and **DO NOT** include the command line option for spatial level of output, i.e. -b, -h, -z, -p, -c    
+as the spatial level of output is now designated in the output filter.    
+however - **DO** continue to include the growth command line output option (-g) if you want growth.    
+
 
 Example filter text file with several different types of filters.    
 you need to know where your variables of choice are processed (or if the output you are eventually after is comprised of several variables that will then need to be combined post output).     
