@@ -714,6 +714,7 @@ ndf.m_soil4n_to_atmos	        | (kgN/m2) | microbial recycling pool to atmospher
 
 
 ## Canopy Stratum Output   
+(for level name use _stratum_)
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|    
