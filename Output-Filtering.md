@@ -12,11 +12,13 @@ There are 3 parts to a filter:
 pretty much all processing inside RHESSys is done at the sub-levels to basin, i.e. in the patch or stratum levels.
 so if you want output aggregated to basin level, you must first give the spatial level the processing is done followed by a dot (.) then the exact variable name. for example - streamflow is processed at the patch level, so if you want basin level streamflow (and you listed basin as the spatial level), then the variable must be written as patch.streamflow. if you are requesting spatial level patch output, (rather than basin) then you just list the name of the variable in patch and don't need the prefix.    
 
-then on the command line you include the -of option followed by the name of the filter textfile, i.e.:    
+
+On the command line include the -of option followed by the name of the filter textfile, i.e.:    
 -of tecfiles/filter.yml    
-and **DO NOT** include the command line option for spatial level of output, i.e. -b, -h, -z, -p, -c    
+continue to include the standard tecfile as well to indicate the date & type of output.    
+**DO NOT** include the command line option for spatial level of output, i.e. -b, -h, -z, -p, -c    
 as the spatial level of output is now designated in the output filter.    
-however - **DO** continue to include the growth command line output option (-g) if you want growth.    
+**DO** continue to include the growth command line output option (-g) if you want growth.    
 
 
 Example filter text file with several different types of filters.    
