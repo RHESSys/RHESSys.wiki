@@ -1,7 +1,7 @@
 1. [Output Filter Content](#construct-the-output-filter)     
     * [Filter Parts](#there-are-3-parts-to-a-filter)     
     * [Level and Variable composition](#level-and-variable-composition)    
-        * [Sub-Level Output](#sublevel-ouput)    
+        ** [Sub-Level Output](#sublevel-ouput)    
         * [Sub-Routine Output](#subroutine-output)     
 2. [Example Filters](https://github.com/RHESSys/RHESSys/tree/develop/util/OutputFilters)    
 3. [List of Output Varialbes](https://github.com/RHESSys/RHESSys/wiki/Output-Filters)    
