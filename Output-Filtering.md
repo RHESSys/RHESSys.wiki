@@ -1,3 +1,4 @@
+# Output Filtering
 1. [Output Filter Content](#construct-the-output-filter)     
     * [Filter Parts](#there-are-3-parts-to-a-filter)     
     * [Level and Variable composition](#level-and-variable-composition)    
