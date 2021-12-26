@@ -23,6 +23,8 @@ An output filter is a text file which includes the output filter options.
 Most processing inside RHESSys is done at the sub-levels to basin, i.e. in the patch or stratum levels.
 For output aggregated to basin level, give the spatial level the processing is done at followed by a dot (.) then the exact variable name. For example - streamflow is processed at the patch level, so if you want basin level streamflow (and you listed basin as the spatial level), then the variable must be written as patch.streamflow. If requesting spatial level patch output, (rather than basin) then you just list the name of the variable in patch and don't need the prefix.      
 
+[Back to top](#output-filtering)
+
 #### Level and Variable composition    
 You need to know where your variables of choice are processed (or if the output you are eventually after is comprised of several variables that can be combined in the filter before output, i.e. evaporation+transporation=ET).  
 When output is needed at a spatial level different than the level that variable is processed at - the processing level must be included as a prefix to that variable name. i.e. to get Basin level output for a Patch level processed variable:   
@@ -49,7 +51,9 @@ For patch level output (the level this sub-routine is processed at), include jus
 
 Examples of filter text files can be seen [here](https://github.com/RHESSys/RHESSys/tree/master/util/OutputFilters).  
 
-These state variables can be found listed [here](https://github.com/RHESSys/RHESSys/wiki/Output-Filters) and in rhessys/include/rhessys.h
+These state variables can be found listed [here](https://github.com/RHESSys/RHESSys/wiki/Output-Filters) and in rhessys/include/rhessys.h    
+
+[Back to top](#output-filtering)
 
 ### RHESSys command line when using an output filter    
 On the command line include the -of option followed by the name of the filter textfile, i.e.:    
@@ -57,4 +61,6 @@ On the command line include the -of option followed by the name of the filter te
 continue to include the standard tecfile as well to indicate the date & type of output.    
 **DO NOT** include the command line option for spatial level of output, i.e. -b, -h, -z, -p, -c    
 as the spatial level of output is now designated in the output filter.    
-**DO** continue to include the growth command line output option (-g) if you want growth.    
+**DO** continue to include the growth command line output option (-g) if you want growth.       
+
+[Back to top](#output-filtering)
