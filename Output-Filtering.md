@@ -1,8 +1,8 @@
 1. [Output Filter Content](#construct-the-output-filter)     
     * [Filter Parts](#there-are-3-parts-to-a-filter)     
     * [Level and Variable composition](#level-and-variable-composition)    
-    * [Sub-Level Output](#sublevel-ouput)    
-    * [Sub-Routine Output](#subroutine-output)     
+        * [Sub-Level Output](#sublevel-output)    
+        * [Sub-Routine Output](#subroutine-output)     
 2. [Example Filters](https://github.com/RHESSys/RHESSys/tree/develop/util/OutputFilters)    
 3. [List of Output Varialbes](https://github.com/RHESSys/RHESSys/wiki/Output-Filters)    
 4. [Command Line](#rhessys-command-line-when-using-an-output-filter)
@@ -34,14 +34,14 @@ Some variables are subroutines of a variable - so 2 prefixes may need to be incl
     processing_level_name.subroutine_name.variable_name     
 
 
-##### _SubLevel output_
+##### SubLevel output
 For example, _streamflow_ is processed at the **PATCH** level.    
 To get **BASIN** level output for this **patch** level variable, include the sub-level name that the variable is processed at as a prefix to the variable name, i.e.     
 for **Basin** level output of the **Patch** level variable **streamflow**, the _variable_ name to list when setting _level_=_basin_ is _patch.streamflow_    
 If the variable is being output is at the level it is also processed at, then you just need to include the variable name, i.e.    
 for patch level output of the patch level processed variable _streamflow_, the variable name to list when setting _level_=_patch_ is just list the variable name _streamflow_.   
 
-##### _SubRoutine output_    
+##### SubRoutine output    
 _nitrification_ (variable name sminn_to_nitrate) is a subroutine (called ndf) processed at the **PATCH** level:    
 For **BASIN** level output, include the prefix of both the sub-level name it is processed at (patch) and the subroutine prefix of the processing level (ndf) = patch.ndf.sminn_to_nitrate    
 For patch level output (the level this sub-routine is processed at), include just the subroutine prefix = ndf.sminn_to_nitrate    
