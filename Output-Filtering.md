@@ -15,14 +15,39 @@ An output filter is a text file which includes the output filter options.
 ##### There are 3 parts to a filter:
 1. **timestep**:  specify daily or monthly, etc...
 2. **output**:     
-   a. _format_: specify the output format you want (i.e. csv),     
-   b. _path_: specify the path where to write the output to (i.e. the _out_ directory),     
-   c. _filename_: specify the prefix you want to give to the output filename (so if you tell it you want _csv_ format with a filename prefix of _W8_basin_daily_, a file titled _W8_basin_daily.csv_ will be produced in the directory you specified)    
+   a. **_format_**: specify the output format you want (i.e. csv),     
+   b. **_path_**: specify the path where to write the output to (i.e. the _out_ directory),     
+   c. **_filename_**: specify the prefix you want to give to the output filename (so if you tell it you want _csv_ format with a filename prefix of _W8_basin_daily_, a file titled _W8_basin_daily.csv_ will be produced in the directory you specified)    
 3. **level**: simply list the spatial level you want: _basin_, _hillslope_, _zone_, _patch_, _stratum_ (you don't write the word level - you just put the name of the spatial level you want   
-   a. _ids_: indicate what spatial ID's (ids) t to output (if you are requesting basin output, the _ids:_ option would just be 1 since there is only 1 basin, if you want hill/patch/stratum output and you want ALL patches or stratum, _ids:_ would be 1 - BUT if you only wanted specific patches you would list the 'address' of those patches: the basinID, hillslopeID, zoneID, and patchID for each patch you want output for - so if you wanted output for patch 123 that lives in zone 123, that lives in hillslope 12, that lives in basin 1 - you would define the ids: options as: 1:12:123:123)    
-   b. _variables_: list the variables you want to output    
+   a. **_ids_**: indicate what spatial ID's (ids) to output (if you are requesting basin output, the _ids:_ option would just be 1 since there is only 1 basin, if you want hill/patch/stratum output and you want ALL patches or stratum, _ids:_ would be 1 - BUT if you only wanted specific patches you would list the 'address' of those patches: the basinID, hillslopeID, zoneID, and patchID for each patch you want output for - so if you wanted output for patch 123 that lives in zone 123, that lives in hillslope 12, that lives in basin 1 - you would define the ids: options as: 1:12:123:123)    
+   b. **_variables_**: list the variables you want to output    
 Most processing inside RHESSys is done at the sub-levels to basin, i.e. in the patch or stratum levels.
-For output aggregated to basin level, give the spatial level the processing is done at followed by a dot (.) then the exact variable name. For example - streamflow is processed at the patch level, so if you want basin level streamflow (and you listed basin as the spatial level), then the variable must be written as patch.streamflow. If requesting spatial level patch output, (rather than basin) then you just list the name of the variable in patch and don't need the prefix.      
+For output aggregated to basin level, give the spatial level the processing is done at followed by a dot (.) then the exact variable name. For example - streamflow is processed at the patch level, so if you want basin level streamflow (and you listed basin as the spatial level), then the variable must be written as patch.streamflow. If requesting spatial level patch output, (rather than basin) then you just list the name of the variable in patch and don't need the prefix.   
+
+Example output filter text file containing two filters, one for monthly basin output & one for daily stratum output for two specific stratum (note the basinID:hillslopeID:zoneID:patchID:stratumID are listed for 2 specific stratum):
+
+    filter:     
+      timestep: monthly    
+      output:    
+        format: csv    
+        path: "../out"    
+        filename: "XXX_basin"    
+      basin:    
+        ids: 1    
+        variables: patch.streamflow, stratum.lai, hill.pcp     
+
+    filter:     
+          timestep: daily    
+          output:    
+            format: csv    
+            path: "../out"    
+            filename: "XXX_stratum"    
+          stratum:    
+            ids: 1:162:135119:135119:135119, 1:162:136790:136790:136790    
+            variables: epv.height, epv.proj_lai 
+
+This filter will produce to output files in csv format: XXX_basin.csv, XXX_stratum.csv
+
 
 [Back to top](#output-filtering)
 
