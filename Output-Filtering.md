@@ -10,19 +10,34 @@
 
 
 ### Construct the Output Filter    
-An output filter is a text file which includes the output filter options.    
+#### Rules
+* An output filter is a text file (object) which includes the output filter options.    
+* More than one filter can be included in an output filter text file.    
+* Each filter in the text file can only designate one temporal level (Daily, Monthly, Yearly) and one spatial level (basin, hillslope, zone, patch, stratum (i.e. Monthly/Basin, Daily/Patch, Yearly/Stratum;    
+to get two different temporal outputs for the same spatial level, write a separate filter for each, i.e. a filter for Monthly/Basin and a filter for Daily/Basin)    
+* Each filter will produce a separate output file (i.e. five filters in a text file will produce five separate output files)    
+* The “path” and “filename” elements need to be enclosed in double quotes.    
+* Exact state variable names as defined in the code must be used for the filter variable names. However, name re-assignment is possible so that a user specified name is used in the output file instead of the actual code variable name (i.e. the state variable name that must be used in the filter for Stratum Gross Photosynthesis is cdf.psn_to_cpool - but the output filter allows that name to be reassigned to _gpsn_ for output purposes by using **gpsn=cdf.psn_to_cpool** in the filter variable list).   
+* Patch and stratum level variables can be defined as arithmetic expressions (operators include: *, /, +, -, parentheses for groups, and negation). For example, to generate the output evapotranspiration (ET) in the output file, add the appropriate state variables together in the filter and re-assign to the name ET for the output file:   
+**ET**=evaporation+evaporation_surf+exfiltration_sat_zone+exfiltration_unsat_zone+transpiration_unsat_zone+transpiration_sat_zone    
+Other example output variables:    
+**plantC**=cs.frootc+cs.leafc+cs.live_stemc+cs.dead_stemc+cs.live_crootc+cs.dead_crootc    
+**streamflow_NO3**=streamflow_NO3+gw.NO3out    
+**streamflow_DON**=streamflow_DON+gw.DONout    
+**plant_resp**=cdf.total_mr+cdf.total_gr    
+**canopy_store**=canopy_rain_stored+canopy_snow_stored    
 
-##### There are 3 parts to a filter:
+#### There are 3 parts to a filter:
 1. **timestep**:  specify daily or monthly, etc...
 2. **output**:     
-   a. **_format_**: specify the output format you want (i.e. csv),     
+   a. **_format_**: specify the output format wanted (i.e. csv),     
    b. **_path_**: specify the path where to write the output to (i.e. the _out_ directory),     
-   c. **_filename_**: specify the prefix you want to give to the output filename (so if you tell it you want _csv_ format with a filename prefix of _W8_basin_daily_, a file titled _W8_basin_daily.csv_ will be produced in the directory you specified)    
-3. **level**: simply list the spatial level you want: _basin_, _hillslope_, _zone_, _patch_, _stratum_ (you don't write the word level - you just put the name of the spatial level you want   
+   c. **_filename_**: specify the prefix to give to the output filename (if _csv_ format with a filename prefix of _W8_basin_daily_ is designated, a file titled _W8_basin_daily.csv_ will be produced in the directory specified for path)    
+3. **level**: simply list the spatial level wanted: _basin_, _hillslope_, _zone_, _patch_, _stratum_ (don't write the word _level_ - just specify the name of the spatial level of output wanted)   
    a. **_ids_**: indicate what spatial ID's (ids) to output (if you are requesting basin output, the _ids:_ option would just be 1 since there is only 1 basin, if you want hill/patch/stratum output and you want ALL patches or stratum, _ids:_ would be 1 - BUT if you only wanted specific patches you would list the 'address' of those patches: the basinID, hillslopeID, zoneID, and patchID for each patch you want output for - so if you wanted output for patch 123 that lives in zone 123, that lives in hillslope 12, that lives in basin 1 - you would define the ids: options as: 1:12:123:123)    
    b. **_variables_**: list the variables you want to output    
 Most processing inside RHESSys is done at the sub-levels to basin, i.e. in the patch or stratum levels.
-For output aggregated to basin level, give the spatial level the processing is done at followed by a dot (.) then the exact variable name. For example - streamflow is processed at the patch level, so if you want basin level streamflow (and you listed basin as the spatial level), then the variable must be written as patch.streamflow. If requesting spatial level patch output, (rather than basin) then you just list the name of the variable in patch and don't need the prefix.   
+To have output variables aggregated to basin level, variables must be designated by the spatial level the processing is done at followed by a dot (.) then the exact variable name. For example - streamflow is processed at the patch level, so if you want streamflow aggregated to basin level output - list basin for level, then the variable must be written as patch.streamflow. If requesting patch level streamflow output (rather than basin), then you just list the name of the variable and don't need the prefix (since streamflow is processed within that spatial level already).   
 
 Example output filter text file containing two filters, one for monthly basin output & one for daily stratum output for two specific stratum (note the basinID:hillslopeID:zoneID:patchID:stratumID are listed for 2 specific stratum):
 
