@@ -167,28 +167,9 @@ grazing_Closs      |
 ## Canopy Strata Definition File Parameters    
 [[Parameterizing areas of rock or water]]    
 
-<style>
-table th:first-of-type {
-    width: 10%;
-}
-table th:nth-of-type(2) {
-    width: 20%;
-}
-table th:nth-of-type(3) {
-    width: 10%;
-}
-table th:nth-of-type(4) {
-    width: 10%;
-}
-table th:nth-of-type(5) {
-    width: 50%;
-}
-</style>
-
-
-Variable Name| Description|Units|Default Value|Notes    
-----------------|----------------------------------|---------------|-----------|----------------------|
-stratum_default_ID|	Identifier used by stratum objects to indicate their stratum default files|	unique value for each default file | 7
+|Variable Name|Description|Units|Default<br>Value|Notes| 
+|---|---|---|---|---|
+|stratum_default_ID|	Identifier used by stratum objects to indicate their stratum default files|unique value for each default file |7| |
 epc.veg.type|Vegetation type|	TREE or GRASS | TREE
 K_absorptance|	Direct radiation absorption coefficient|	range (0 - 1) | 0.8
 K_reflectance|	Direct radiation reflection coefficient i.e albedo|	range (0 - 1) | 0.1
@@ -243,7 +224,7 @@ epc.leaflitr_cn|	Carbon:nitrogen ratio of leaf litter after translocation|	Kg C 
 min_heat_capacity|	Maximum stratum heat capacity - 0 will ignore heat flux model|	J/m3/ºK | 0.0
 max_heat_capacity|	Minimum stratum heat capacity - 0 will ignore heat flux model|	J/m3/ ºK | 0.0
 epc.allocation_flag|	Carbon Allocation strategy|	Constant, Dickenson, Waring | Waring
-epc.storage_transfer_prop|	Amount of this year's annual allocation to be used - value < 1.0 will maintain a carbon store for use in bad years	|range (0-1) | 0.7
+epc.<br>storage_transfer_prop|	Amount of this year's annual allocation to be used - value < 1.0 will maintain a carbon store for use in bad years	|range (0-1) | 0.7
 epc.cpool_mort_fract | NSC pool mortality fraction| | 0.001|Fraction of total plant C in NSC pool below which drought stress mortality occurs- can be interpreted as the fraction of the stand biomass that died
 epc.froot_turnover|	Annual fine root turnover fraction (percent carbon per year)|	range (0-1) | 0.27
 epc.deadleaf_turnover | Dead leaf turnover| | 1.0|Proportion of standing, but dead grass to move into litter pool; important with grass understory
@@ -263,12 +244,12 @@ epc.alloc_frootc_crootc | | | 1.0
 epc.alloc_frootc_leafc | | | 1.325
 epc.alloc_crootc_stemc | | | 0.3
 epc.alloc_stemc_leafc | | | 1.62
-epc.alloc_livewoodc_woodc | | | 0.073
+epc.<br>alloc_livewoodc_woodc | | | 0.073
 epc.maxlgf | | | 0.05
-epc.alloc_prop_day_growth | | | 0.5
-epc.daily_fire_turnover | | | 0.0
-epc.height_to_stem_exp | | | 0.57
-epc.height_to_stem_coef | | | 4.5510415
+epc.<br>alloc_prop_day_growth | | | 0.5
+epc.<br>daily_fire_turnover | | | 0.0
+epc.<br>height_to_stem_exp | | | 0.57
+epc.<br>height_to_stem_coef | | | 4.5510415
 epc.gs_tmin |growing season minimum temperature  | | -2.0|important when epc.phenology_flag = DYNAMIC
 epc.gs_tmax |growing season maximum temperature | | 5.0|important when epc.phenology_flag = DYNAMIC
 epc.gs_vpd_min |growing season minimum vapor pressure deficit | | 900|important when epc.phenology_flag = DYNAMIC
@@ -282,11 +263,11 @@ epc.gsi_thresh | | | 0.5
 epc.gs_npp_on | | | 1
 epc.gs_npp_slp | | | 187
 epc.gs_npp_intercpt | | | 197
-epc.root_growth_direction | | | 0.7
+epc.<br>root_growth_<br>direction | | | 0.7
 epc.root_distrib_parm | | | 19
 epc.max_root_depth | | | 9999.0
 epc.max_stem_density | | | 1.5 
-epc.resprout_stem_density | | | 0.03
+epc.<br>resprout_stem_<br>density | | | 0.03
 understory_mort | | | 1
 consumption | | | 1
 overstory_mort_k1 | | | -10
@@ -295,16 +276,16 @@ epc.branch_turnover | | | 0.0
 epc.crown_ratio | | | 0.6
 epc.max_daily_mortality | | | 0.005
 epc.min_daily_mortality | | | 0.005
-epc.daily_mortality_threshold | | | 0.0
-epc.dyn_alloc_prop_day_growth | | | 0
+epc.<br>daily_mortality_<br>threshold | | | 0.0
+epc.<br>dyn_alloc_prop_<br>day_growth | | | 0
 epc.min_leaf_carbon | | | 0.0005
 epc.max_years_resprout | | | 100
-epc.resprout_leaf_carbon | | | 0.001
+epc.<br>resprout_leaf_carbon | | | 0.001
 epc.litter_gsurf_slope | | | 0.0
-epc.litter_gsurf_intercept | | | 100000000
+epc.<br>litter_gsurf_<br>intercept | | | 100000000
 epc.coef_CO2 | | | 1.0
-epc.max_storage_percent | | | 0.2
-epc.min_percent_leafg | | | epc.leaf_turnover
+epc.<br>max_storage_percent | | | 0.2
+epc.<br>min_percent_leafg | | | =epc.<br>leaf_turnover
 epc.dickenson_pa | | | 0.25
 epc.waring_pa | | | 0.8
 epc.waring_pb | | | 2.5
@@ -323,12 +304,12 @@ epc.psi_intercpt | | | 1.0
 epc.gxylem_min_gs | | | epc.gl_c*10
 epc.gxylem_max | | | epc.gl_smax
 epc.LWP_gxylem_min | | | -9999.0
-epc.gxylem_recovery_rate | | | epc.gxylem_max*0.1
+epc.<br>gxylem_recovery_rate | | | =epc.<br>gxylem_max<br>*0.1
 epc.gxylem_csat | | | 4.08
 epc.gxylem_bsat | | | -3.47
 epc.shade_sla_mult |Shaded specific leaf area multiplier | | 1.0|Specific leaf area in shaded leaves (tends to be higher than sunlit leave s you can use that to multipy it (default to 1 ) so no difference; currently turned off because of instability
-epc.alternative_ra_surface | | | 0 |
-epc.zero_turnover_sprouts | suppress turnover of sprouting vegetation for the initial period of growth, number of years turnover suppressed based on value used for epc.leaf_turnover (i.e. if leaf turnover set to 0.25, then turnover of resprouting vegetation will be suppressed for the first 4 years, i.e. 1/.25); Plants with age less than 1/leaf_turnover will not have any turn over; account for change in rz_storage as roots grow|0 = off, 1 = on|1
+epc.<br>alternative_ra_surface | | | 0 |
+epc.<br>zero_turnover_sprouts | suppress turnover of sprouting vegetation for the initial period of growth, number of years turnover suppressed based on value used for epc.leaf_turnover (i.e. if leaf turnover set to 0.25, then turnover of resprouting vegetation will be suppressed for the first 4 years, i.e. 1/.25); Plants with age less than 1/leaf_turnover will not have any turn over; account for change in rz_storage as roots grow|0 = off, 1 = on|1
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)    
 
