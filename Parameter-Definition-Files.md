@@ -167,8 +167,8 @@ grazing_Closs      |
 ## Canopy Strata Definition File Parameters    
 [[Parameterizing areas of rock or water]]    
 
-Variable Name| Description|Units|Default Value    
-----------------|----------------------------------|---------------|-----------|
+Variable Name| Description|Units|Default Value|Notes    
+----------------|----------------------------------|---------------|-----------|----------------------|
 stratum_default_ID|	Identifier used by stratum objects to indicate their stratum default files|	unique value for each default file | 7
 epc.veg.type|Vegetation type|	TREE or GRASS | TREE
 K_absorptance|	Direct radiation absorption coefficient|	range (0 - 1) | 0.8
@@ -186,9 +186,10 @@ mrc.q10|	Q10 for maintenance respiration (The proportional change in respiration
 mrc.per_N|	Maintenance respiration per unit nitrogen|	Kg C / kg N / day | 1.5
 epc.gr_perc|	Percent of new carbon allocation that is lost to growth respiration|	range (0 - 1) | 0.2
 lai_stomatal_fraction|	Stomatal fraction|	range (0 - 1) | 1.0
-epc.netpabs_age_mult | | | 0.0
-epc.netpabs | | | 0.7
-epc.netpabs_sunlit | | | 9999
+epc.netpabs_age_mult |Net fPAR age multiplier |0-1 | 0.0|(percent) multiplier (added to 100%) on the sunlit and shaded netpabs (before used in compute_farq_psn), modifying only the leaf age < 1 year component (leafc_age1)
+epc.netpabs |Net fPAR effectively absorbed | | 0.7|f netpabs_sunlit or netpabs_shaded are not provided, they are intialized using netpabs
+epc.netpabs_sunlit |Net fPAR effectively absorbed for sunlit  | | 9999|Modified by leaf age and netpabs_age_mult, then used in compute_farq_psn (separate from shaded)    
+epc.netpabs_shaded|Net fPAR effectively absorbed for shaded| |9999|Modified by leaf age and netpabs_age_mult, then used in compute_farq_psn (separate from sunlit)
 epc.flnr_age_mult | | | 0.0
 epc.flnr|	Ratio Leaf nitrogen in Rubisco to leaf nitrogen|	Kg / kg | 0.1
 epc.flnr_sunlit | | | 9999
@@ -224,9 +225,9 @@ min_heat_capacity|	Maximum stratum heat capacity - 0 will ignore heat flux model
 max_heat_capacity|	Minimum stratum heat capacity - 0 will ignore heat flux model|	J/m3/ ºK | 0.0
 epc.allocation_flag|	Carbon Allocation strategy|	Constant, Dickenson, Waring | Waring
 epc.storage_transfer_prop|	Amount of this year's annual allocation to be used - value < 1.0 will maintain a carbon store for use in bad years	|range (0-1) | 0.7
-epc.cpool_mort_fract | | | 0.001
+epc.cpool_mort_fract | NSC pool mortality fraction| | 0.001|Fraction of total plant C in NSC pool below which drought stress mortality occurs- can be interpreted as the fraction of the stand biomass that died
 epc.froot_turnover|	Annual fine root turnover fraction (percent carbon per year)|	range (0-1) | 0.27
-epc.deadleaf_turnover | | | 1.0
+epc.deadleaf_turnover | Dead leaf turnover| | 1.0|Proportion of standing, but dead grass to move into litter pool; important with grass understory
 epc.livewood_turnover | | | 0.7
 epc.kfrag_base | | | 0.01
 epc.froot_cn | | | 139.7
@@ -306,7 +307,7 @@ epc.LWP_gxylem_min | | | -9999.0
 epc.gxylem_recovery_rate | | | epc.gxylem_max*0.1
 epc.gxylem_csat | | | 4.08
 epc.gxylem_bsat | | | -3.47
-epc.shade_sla_mult | | | 1.0
+epc.shade_sla_mult |Shaded specific leaf area multiplier | | 1.0|Specific leaf area in shaded leaves (tends to be higher than sunlit leave s you can use that to multipy it (default to 1 ) so no difference; currently turned off because of instability
 epc.alternative_ra_surface | | | 0 
 epc.zero_turnover_sprouts | suppress turnover of sprouting vegetation for the initial period of growth, number of years turnover suppressed based on value used for epc.leaf_turnover (i.e. if leaf turnover set to 0.25, then turnover of resprouting vegetation will be suppressed for the first 4 years, i.e. 1/.25); Plants with age less than 1/leaf_turnover will not have any turn over; account for change in rz_storage as roots grow|0 = off, 1 = on|1
 
