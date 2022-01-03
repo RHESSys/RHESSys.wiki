@@ -190,10 +190,10 @@ epc.netpabs_age_mult |Net fPAR age multiplier |0-1 | 0.0|(percent) multiplier (a
 epc.netpabs |Net fPAR effectively absorbed | | 0.7|f netpabs_sunlit or netpabs_shaded are not provided, they are intialized using netpabs
 epc.netpabs_sunlit |Net fPAR effectively absorbed for sunlit  | | 9999|Modified by leaf age and netpabs_age_mult, then used in compute_farq_psn (separate from shaded)    
 epc.netpabs_shaded|Net fPAR effectively absorbed for shaded| |9999|Modified by leaf age and netpabs_age_mult, then used in compute_farq_psn (separate from sunlit)
-epc.flnr_age_mult | | | 0.0
-epc.flnr|	Ratio Leaf nitrogen in Rubisco to leaf nitrogen|	Kg / kg | 0.1
-epc.flnr_sunlit | | | 9999
-epc.flnr_shade | | | 9999
+epc.flnr_age_mult | | | 0.0|fraction of nitrogen in rubisco (higher values give you more efficient (carbon wide) leaves, higher for younger leaves
+epc.flnr|	Ratio Leaf nitrogen in Rubisco to leaf nitrogen|	Kg / kg | 0.1|fraction of nitrogen in rubisco in needles
+epc.flnr_sunlit | | | 9999|fraction of nitrogen in rubisco in needles for sunlit leaves
+epc.flnr_shade | | | 9999|fraction of nitrogen in rubisco in leaves for shaded
 epc.ppfd_coef|	Shape parameter for APAR / conductance hyperbola curve|	s/metres2/micromol | 0.03
 epc.topt|	Optimum air temperature for stomatal conductance|	º C | 15.0
 epc.tmax|	Maximum air temperature for stomatal conductance|	º C | 40.0
@@ -250,14 +250,14 @@ epc.alloc_prop_day_growth | | | 0.5
 epc.daily_fire_turnover | | | 0.0
 epc.height_to_stem_exp | | | 0.57
 epc.height_to_stem_coef | | | 4.5510415
-epc.gs_tmin | | | -2.0
-epc.gs_tmax | | | 5.0
-epc.gs_vpd_min | | | 900
-epc.gs_vpd_max | | | 4100
-epc.gs_dayl_min | | | 36000
-epc.gs_dayl_max | | | 39600
-epc.gs_psi_min | | | -15.0
-epc.gs_psi_max | | | -14.0
+epc.gs_tmin |growing season minimum temperature  | | -2.0|important when epc.phenology_flag = DYNAMIC
+epc.gs_tmax |growing season maximum temperature | | 5.0|important when epc.phenology_flag = DYNAMIC
+epc.gs_vpd_min |growing season minimum vapor pressure deficit | | 900|important when epc.phenology_flag = DYNAMIC
+epc.gs_vpd_max |growing season maximum vapor pressure deficit | | 4100|important when epc.phenology_flag = DYNAMIC
+epc.gs_dayl_min |growing season day length minimum | | 36000|This with gs_dayl_max, gs_psi_min/max together determine the Growing Season Index (GSI), or when green-up and senescence occur. These thresholds constrain the GSI - if any of these variables are above or below the min or max, it could set the GSI to be below the threshold for growth, or zero, causing senescence; important when epc.phenology_flag = DYNAMIC
+epc.gs_dayl_max | | | 39600|see epc.gs_dayl_min
+epc.gs_psi_min | | | -15.0|see epc.gs_dayl_min
+epc.gs_psi_max | | | -14.0|see epc.gs_dayl_min
 epc.gs_ravg_days | | | 6
 epc.gsi_thresh | | | 0.5
 epc.gs_npp_on | | | 1
@@ -308,7 +308,7 @@ epc.gxylem_recovery_rate | | | epc.gxylem_max*0.1
 epc.gxylem_csat | | | 4.08
 epc.gxylem_bsat | | | -3.47
 epc.shade_sla_mult |Shaded specific leaf area multiplier | | 1.0|Specific leaf area in shaded leaves (tends to be higher than sunlit leave s you can use that to multipy it (default to 1 ) so no difference; currently turned off because of instability
-epc.alternative_ra_surface | | | 0 
+epc.alternative_ra_surface | | | 0 |
 epc.zero_turnover_sprouts | suppress turnover of sprouting vegetation for the initial period of growth, number of years turnover suppressed based on value used for epc.leaf_turnover (i.e. if leaf turnover set to 0.25, then turnover of resprouting vegetation will be suppressed for the first 4 years, i.e. 1/.25); Plants with age less than 1/leaf_turnover will not have any turn over; account for change in rz_storage as roots grow|0 = off, 1 = on|1
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)    
