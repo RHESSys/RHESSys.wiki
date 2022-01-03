@@ -167,6 +167,25 @@ grazing_Closs      |
 ## Canopy Strata Definition File Parameters    
 [[Parameterizing areas of rock or water]]    
 
+<style>
+table th:first-of-type {
+    width: 10%;
+}
+table th:nth-of-type(2) {
+    width: 20%;
+}
+table th:nth-of-type(3) {
+    width: 10%;
+}
+table th:nth-of-type(4) {
+    width: 10%;
+}
+table th:nth-of-type(5) {
+    width: 50%;
+}
+</style>
+
+
 Variable Name| Description|Units|Default Value|Notes    
 ----------------|----------------------------------|---------------|-----------|----------------------|
 stratum_default_ID|	Identifier used by stratum objects to indicate their stratum default files|	unique value for each default file | 7
