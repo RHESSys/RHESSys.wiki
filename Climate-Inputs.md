@@ -2,7 +2,8 @@
 
 ## Implementing different types of climate data
 
-1. [Standard Climate Input](#met-station-based-climate-data)     
+1. [Standard Climate Input](#met-station-based-climate-data)   
+    [Climate Input Extensions](#climate-input-extensions)  
 2. [Gridded Climate Input](#ascii-gridded-climate-data)
 3. [NetCDF](#netcdf)
 
@@ -38,7 +39,7 @@ clim\rbw_prime_hourly| hourly_climate_prefix
 This would correspond to a set of daily climate inputs with the prefix EXAMPLE, and include:    
 EXAMPLE.rain, EXAMPLE.tmax, EXAMPLE.tmin, EXAMPLE.ndep_NO3, EXAMPLE.ndep_NH4  
 
-## Climate Input
+## Climate Input Extensions
 
 |File Extension | Description | Units    
 |----------------|-------------|---------|    
