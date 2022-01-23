@@ -16,6 +16,8 @@
 * Each filter in the text file can only designate one temporal level (Daily, Monthly, Yearly) and one spatial level (basin, hillslope, zone, patch, stratum (i.e. Monthly/Basin, Daily/Patch, Yearly/Stratum;    
 to get two different temporal outputs for the same spatial level, write a separate filter for each, i.e. a filter for Monthly/Basin and a filter for Daily/Basin)    
 * Each filter will produce a separate output file (i.e. five filters in a text file will produce five separate output files)    
+* Standard RHESSys output files (i.e. _basin.daily, _patch.daily) will not be produced when using an output filter - but the .params files will continue to be output.   
+* The filter output files (the .csv or .netcdf files) will be named by the prefix designated in the **output filter file** - while the .params RHESSys output files will be named by the prefix designated on the RHESSys command line with the -out option.    
 * The “path” and “filename” elements need to be enclosed in double quotes.    
 * Any defined state variable in the code can be output.    
 * Exact state variable names as defined in the code must be used for the filter variable names. However, name re-assignment is possible so that a user specified name is used in the output file instead of the actual code variable name (i.e. the state variable name that must be used in the filter for Stratum Gross Photosynthesis is cdf.psn_to_cpool - but the output filter allows that name to be reassigned to _gpsn_ for output purposes by using **gpsn=cdf.psn_to_cpool** in the filter variable list).   
@@ -31,7 +33,7 @@ Other example output variables:
 #### There are 3 parts to a filter:
 1. **timestep**:  specify daily or monthly, etc...
 2. **output**:     
-   a. **_format_**: specify the output format wanted (i.e. csv),     
+   a. **_format_**: specify the output format wanted (i.e. csv, netcdf),     
    b. **_path_**: specify the path where to write the output to (i.e. the _out_ directory),     
    c. **_filename_**: specify the prefix to give to the output filename (if _csv_ format with a filename prefix of _W8_basin_daily_ is designated, a file titled _W8_basin_daily.csv_ will be produced in the directory specified for path)    
 3. **level**: simply list the spatial level wanted: _basin_, _hillslope_, _zone_, _patch_, _stratum_ (don't write the word _level_ - just specify the name of the spatial level of output wanted)   
