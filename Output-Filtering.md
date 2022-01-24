@@ -13,7 +13,7 @@
 #### Rules
 * An output filter is a text file (object) which includes the output filter options.    
 * More than one filter can be included in an output filter text file.    
-* Each filter in the text file can only designate one temporal level (Daily, Monthly, Yearly) and one spatial level (basin, hillslope, zone, patch, stratum (i.e. Monthly/Basin, Daily/Patch, Yearly/Stratum;    
+* Each filter in the text file can only designate one [temporal level](#timestep) (timestep: Daily, Monthly, Yearly) and one [spatial level](#level) (basin, hillslope, zone, patch, stratum (i.e. Monthly/Basin, Daily/Patch, Yearly/Stratum;    
 to get two different temporal outputs for the same spatial level, write a separate filter for each, i.e. a filter for Monthly/Basin and a filter for Daily/Basin)    
 * Each filter will produce a separate output file (i.e. five filters in a text file will produce five separate output files)    
 * Standard RHESSys output files (i.e. _basin.daily, _patch.daily) will not be produced when using an output filter - but the .params files will continue to be output.   
@@ -31,12 +31,12 @@ Other example output variables:
 **canopy_store**=canopy_rain_stored+canopy_snow_stored    
 
 #### There are 3 parts to a filter:
-1. **timestep**:  specify daily or monthly, etc...
+1. **timestep**:<a name="timestep"> specify daily or monthly, etc...
 2. **output**:     
    a. **_format_**: specify the output format wanted (i.e. csv, netcdf),     
    b. **_path_**: specify the path where to write the output to (i.e. the _out_ directory),     
    c. **_filename_**: specify the prefix to give to the output filename (if _csv_ format with a filename prefix of _W8_basin_daily_ is designated, a file titled _W8_basin_daily.csv_ will be produced in the directory specified for path)    
-3. **level**: simply list the spatial level wanted: _basin_, _hillslope_, _zone_, _patch_, _stratum_ (don't write the word _level_ - just specify the name of the spatial level of output wanted)   
+3. **level**:<a name="level"> simply list the spatial level wanted: _basin_, _hillslope_, _zone_, _patch_, _stratum_ (don't write the word _level_ - just specify the name of the spatial level of output wanted)   
    a. **_ids_**: indicate what spatial ID's (ids) to output (if you are requesting basin output, the _ids:_ option would just be 1 since there is only 1 basin, if you want hill/patch/stratum output and you want ALL patches or stratum, _ids:_ would be 1 - BUT if you only wanted specific patches you would list the 'address' of those patches: the basinID, hillslopeID, zoneID, and patchID for each patch you want output for - so if you wanted output for patch 123 that lives in zone 123, that lives in hillslope 12, that lives in basin 1 - you would define the ids: options as: 1:12:123:123)    
    b. **_variables_**: list the variables you want to output    
 Most processing inside RHESSys is done at the sub-levels to basin, i.e. in the patch or stratum levels.
