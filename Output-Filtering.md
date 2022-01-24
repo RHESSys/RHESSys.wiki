@@ -31,7 +31,7 @@ Other example output variables:
 **canopy_store**=canopy_rain_stored+canopy_snow_stored    
 
 #### There are 3 parts to a filter:
-1. **timestep**:<a name="timestep"> specify daily or monthly, etc...
+1. **[timestep](#example)**:<a name="timestep"> specify daily or monthly, etc...
 2. **output**:     
    a. **_format_**: specify the output format wanted (i.e. csv, netcdf),     
    b. **_path_**: specify the path where to write the output to (i.e. the _out_ directory),     
@@ -42,7 +42,8 @@ Other example output variables:
 Most processing inside RHESSys is done at the sub-levels to basin, i.e. in the patch or stratum levels.
 To have output variables aggregated to basin level, variables must be designated by the spatial level the processing is done at followed by a dot (.) then the exact variable name. For example - streamflow is processed at the patch level, so if you want streamflow aggregated to basin level output - list basin for level, then the variable must be written as patch.streamflow. If requesting patch level streamflow output (rather than basin), then you just list the name of the variable and don't need the prefix (since streamflow is processed within that spatial level already).   
 
-Example output filter text file containing two filters, one for monthly basin output & one for daily stratum output for two specific stratum (note the basinID:hillslopeID:zoneID:patchID:stratumID are listed for 2 specific stratum):
+Example<a name="example"> output filter text file containing two filters, one for monthly basin output & one for daily stratum output for two specific stratum (note the basinID:hillslopeID:zoneID:patchID:stratumID are listed for 2 specific stratum):
+
 
     filter:     
       timestep: monthly    
