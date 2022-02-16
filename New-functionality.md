@@ -326,7 +326,7 @@ Then run the world_redefine function.
 ||n_basestations|		-9999||	
 |_canopy_strata|map name|||			
 ||veg_parm_ID|		-9999||	
-||cover_fraction|			|0.5|
+||_**cover_fraction**_|			|0.5|
 ||rootzone.depth|		-9999||	
 ||n_basestations|		-9999||	
  
