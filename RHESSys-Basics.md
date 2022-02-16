@@ -32,6 +32,7 @@
     + <a href="https://github.com/RHESSys/RHESSys/wiki/Template"> Template</a>    
         + <a href="https://github.com/RHESSys/RHESSys/wiki/Linked-by-ID"> Linked by ID</a>
     + <a href="https://github.com/RHESSys/RHESSys/wiki/Worldfile"> Worldfile</a>    
+        + <a href="https://github.com/RHESSys/RHESSys/wiki/New-functionality#redefine-world-events-with-new-rhessys-version-60-and-above"> Redefine Worldfile</a>    
     + <a href="https://github.com/RHESSys/RHESSys/wiki/Flowtable"> Flowtable</a>    
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Climate-Inputs"> Climate</a>    
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files"> Definition (Default) Files</a>    
