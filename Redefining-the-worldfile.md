@@ -73,10 +73,19 @@ Generate the redefine worldfile in the RHESSysPreprocessing R package, using the
 This will give you a new redefine worldfile written to the directory you specified and given the name you specified with the world_redefine function **worldfile** option (or if using g2w, the –w option on the command line). This is a redefinition worldfile and will not have a header. If you open it up, you should see the value of -9999 for all state variables except those you defined with new information. The redefinition worldfile must have the same name as the existing worldfile that you will be changing, followed by the date extension designating the day the redefine will occur.    
 
 ### Apply the redefinition worldfile 
-Use the redefinition worldfile in a very short simulation in order to incorporate the new information into the existing worldfile you want to change.    
-1. Make sure both the worldfile you want to change and the redefinition worldfile have the same name, but the redefinition worldfile will also include a date extension on it, i.e.: world.example    
+Redefinition worldfiles can be used to apply changes during the course of a simulation (i.e. simulation is run for 10 years, redefine_world event is used to cut vegetation, and simulation continues to run another 20 years), or use the redefinition worldfile in a very short simulation in order to incorporate the new information into the existing worldfile you want to change - and generate a new changed worldfile as the input worldfile for subsequent simulations.    
+1. A redefinition worldfile **must** include a date extension on it, i.e.   
 world.example.Y2000M10D2H1    
-(format for the date extension is Year, Month, Day, Hour)    
+
+* Format for the date extension is Year, Month, Day, Hour    
+* RHESSys identifies a redefine worldfile by the inclusion of a date extension.        
+* The worldfile you want to change and the redefinition worldfile must have the same name, or use the -redefn command line option if you want to give the redefinition worldfile a different prefix from the worldfile you are redefining.    
+
+Prefix|Worldfile|Redefine WF|command line<br>option needed|
+------|---------|-----------|--------------------------|
+Same  |example.world|example.world.Y2000M10D1H1|None|
+Different|example.world|RedefVeg.Y2000M10D1H1|[-redefn](https://github.com/RHESSys/RHESSys/wiki/RHESSys-command-line-options#command-line-options-and-format) RedefVeg|
+
 2. The [TECfile](https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29) should include a redefine_world event that occurs on the date that matches the date extension on the redefinition worldfile, as well as an output_current_state event that will generate a new worldfile that includes the newly incorporated info.    
 Example file - tec.redef:    
 2000 10 2 1 redefine_world    
