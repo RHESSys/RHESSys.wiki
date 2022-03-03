@@ -160,7 +160,7 @@ detention_store_size|	Detention pond storage size|
 PH|           |
 landuse.percent_impervious|      |
 grazing_Closs      |
-
+routing_threshold| When the patches within a patch family compare their individual moisture contents against the mean, this is the threshold a patch in a patch family must exceed to move water between patches of that family. If the difference from the mean (e.g. the deficit or excess) doesn't exceed this threshold, it's ignored. The default is 0.001 - and in most cases should be left at the default value.| mm    
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)
 
