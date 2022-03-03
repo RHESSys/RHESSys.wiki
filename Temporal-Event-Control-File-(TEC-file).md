@@ -66,7 +66,7 @@ redefine_world_thin_remain|[Redefine strata for forest thinning](https://github.
 redefine_world_thin_harvest|[Redefine strata for forest thinning](https://github.com/RHESSys/RHESSys/wiki/Implementing-forest-thinning-%5C--insect-mortality)
 redefine_world_thin_snags|[Redefine strata for thinning/mortality](https://github.com/RHESSys/RHESSys/wiki/Implementing-forest-thinning-%5C--insect-mortality)
 redefine_strata	|Redefinition of strata (e.g. needed logging event)
-output_current_state|	Outputs the current state of the world in worldfile format
+output_current_state|	Outputs a new worldfile of the current state of the world,<br>appended by the date of this event and the identifier <em>.state</em><br>(i.e. hja30m.world.Y2015M9D30H1.state)
 
 
 #### Important Notes    
