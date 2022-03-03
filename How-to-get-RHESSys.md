@@ -10,11 +10,11 @@ _(does not require installation of the Git client)_
 For users that simply want to download the most recent version of the code for use - and are not interested in code development or regular code updates, you can download a zip file of the latest version of the code here: https://github.com/RHESSys/RHESSys    
 (Note: downloading the code via a zip file will not allow you to download updates made to parts of the code - without downloading the entire code again)    
 * the above link will take you to the most recently released versions
-* make sure the branch is on **MASTER**
+* make sure the branch is on **trunk**
 * in the right hand column, click **Download ZIP**
 ![](https://user-images.githubusercontent.com/3721146/47043383-58a42800-d142-11e8-90b7-5b3913087221.jpg)
 * move the file to the directory where you want to keep the RHESSys files , i.e. create a RHESSys directory on your hard drive 
-* untar/unzip the master.zip file 
+* untar/unzip the trunk.zip file 
 * contents:    
 <bf />1. cf (create flowpaths) 
 <br />2. g2w (grass to world) 
@@ -55,12 +55,12 @@ Before you can start developing RHESSys, you must clone the RHESSys source
 	
   RHESSys code is organized in two main branches within the Git repository.  Day-to-day 
 development takes place in the "develop" branch.  RHESSys releases are periodically
-made by merging the develop branch with the "master" branch; each release is signified
-by a tag number.  Both the develop and master branches exist on each developer's local 
+made by merging the develop branch with the "trunk" branch; each release is signified
+by a tag number.  Both the develop and trunk branches exist on each developer's local 
 repository as well on the GitHub repository.  Developers may wish to create "feature"
 branches on their local repositories to help better organize the work they are doing.
 
-  This branching model--master, develop, and feature branches--is a simplified version of
+  This branching model: trunk, develop, and feature branches--is a simplified version of
 that described in "A successful Git branching model" 
 (http://nvie.com/posts/a-successful-git-branching-model/).  This short document also
 explains how Git works; it is highly recommended that RHESSys developers read this
