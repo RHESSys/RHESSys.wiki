@@ -28,12 +28,16 @@ i.e.: hja30m.world7.Y2015M9D30H1.state
 #### RHESSys command line option -redefn     
 • [Date extension](https://github.com/RHESSys/RHESSys/wiki/Redefining-the-worldfile#apply-the-redefinition-worldfile) of the redefine event must still be appended to redefine worldfile    
 • [redefine_world](https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29#tec-event-options) TEC event must still be included in tecfile    
-• simulation worldfile=example.world & redefine worldfile=example.world.Y2010M8D15H1: -redefn does not need to be included    
-• simulation worldfile=example.world & redefine worldfile=different_name.Y2010M8D15H1: must include -redefn with the prefix name of the input redefine worldfile, i.e.    
-* where the redefine worldfile name is    
-redef_veg.Y2010M8D15H1    
-* and the tec event is    
-2010 8 1 1 redefine_world        
+
+Simulation Worldfile Name used with -w|Redefine Worldfile Name|Command line option
+|------------------------|-----------------------|--------------------|
+example.world            |example.world.Y2010M8D15H1| None - redefine worldfile does not need to be referenced on command line; tec event triggers RHESSys to automatically look for redefine world by same name of simulation worldfile+date extension     
+example.world            |different_name.Y2010M8D15H1| must include -redefn with just the ***prefix*** name of the input redefine worldfile    
+
+Example command line using the -redefn command line option:    
+* where the simulation worldfile name is: hja30m.world
+* where the redefine worldfile name is: redef_veg.Y**2010**M**8**D**15**H**1**    
+* and the tec event is: **2010 8 15 1** redefine_world        
 
 >rhessys7.4  **-t** ../tecfiles/tec.spinup  **-w** ../worldfiles/hja30m.world    
 **-whdr** ../worldfiles/hja30m.hdr  <u>**-redefn ../worldfiles/redef_veg**</u>    
