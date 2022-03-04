@@ -31,5 +31,5 @@ i.e.: hja30m.world7.Y2015M9D30H1.state
 
 >rhessys7.4  **-t** ../tecfiles/tec.spinup  **-w** ../worldfiles/hja30m.world    
 **-whdr** ../worldfiles/hja30m.hdr  <u>**-redefn ../worldfiles/redef_veg**</u>    
-**-r** ../flowtables/hja30m.flow<br>  **-st** 1960 10 1 1  **-ed** 2015 10 1 1  **-pre** ../out/hja30m    
+**-r** ../flowtables/hja30m.flow  **-st** 1960 10 1 1  **-ed** 2015 10 1 1  **-pre** ../out/hja30m    
 **-s** 1.2 204  **-sv** 1.2 204  **-svalt** .84 1.8 **-gw** .14 .62  -b  -g    
