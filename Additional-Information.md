@@ -27,7 +27,11 @@ i.e.: hja30m.world7.Y2015M9D30H1.state
 • [Date extension](https://github.com/RHESSys/RHESSys/wiki/Redefining-the-worldfile#apply-the-redefinition-worldfile) of the redefine event must still be appended to redefine worldfile    
 • [redefine_world](https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29#tec-event-options) TEC event must still be included in tecfile    
 • simulation worldfile=example.world & redefine worldfile=example.world.Y2010M8D15H1: -redefn does not need to be included    
-• simulation worldfile=example.world & redefine worldfile=different_name.Y2010M8D15H1: must include -redefn with the prefix name of the input redefine worldfile, i.e. <br />-redefn redef_veg    
+• simulation worldfile=example.world & redefine worldfile=different_name.Y2010M8D15H1: must include -redefn with the prefix name of the input redefine worldfile, i.e.    
+* where the redefine worldfile name is    
+redef_veg.Y2010M8D15H1    
+* and the tec event is    
+2010 8 1 1 redefine_world        
 
 >rhessys7.4  **-t** ../tecfiles/tec.spinup  **-w** ../worldfiles/hja30m.world    
 **-whdr** ../worldfiles/hja30m.hdr  <u>**-redefn ../worldfiles/redef_veg**</u>    
