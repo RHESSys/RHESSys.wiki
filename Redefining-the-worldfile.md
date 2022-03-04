@@ -75,11 +75,12 @@ This will give you a new redefine worldfile written to the directory you specifi
 ### Apply the redefinition worldfile 
 Redefinition worldfiles can be used to apply changes during the course of a simulation (i.e. simulation is run for 10 years, redefine_world event is used to cut vegetation, and simulation continues to run another 20 years), or use the redefinition worldfile in a very short simulation in order to incorporate the new information into the existing worldfile you want to change - and generate a new changed worldfile as the input worldfile for subsequent simulations.    
 1. A redefinition worldfile **must** include a date extension on it, i.e.   
-world.example.Y2000M10D2H1    
+name_prefix.world.Y####M##D##H#    
+example.world.Y2015M8D15H1        
 
-* Format for the date extension is Year, Month, Day, Hour    
+* Format for the date extension is Year, Month, Day, Hour (**Y**_year_**M**_month_**D**_day_**H**_hour_)    
 * RHESSys identifies a redefine worldfile by the inclusion of a date extension.        
-* The worldfile you want to change and the redefinition worldfile must have the same name, or use the -redefn command line option if you want to give the redefinition worldfile a different prefix from the worldfile you are redefining.    
+* The worldfile you want to change and the redefinition worldfile must have the same name, or use the -redefn command line option if you want to give the redefinition worldfile a different prefix name from the worldfile you are redefining.    
 
 Prefix|Worldfile|Redefine WF|command line<br>option needed|
 ------|---------|-----------|--------------------------|
