@@ -79,7 +79,8 @@ name_prefix.world.Y####M##D##H#
 example.world.Y2015M8D15H1        
 
 * Format for the date extension is Year, Month, Day, Hour (**Y**_year_**M**_month_**D**_day_**H**_hour_)    
-* RHESSys identifies a redefine worldfile by the inclusion of a date extension.        
+* Redefine worldfile must be in the same directory as the simulation worldfile    
+* When a redefine_world tec event is evoked - RHESSys identifies the redefine worldfile by the inclusion of a date extension in the same directory as the simulation worldfile.        
 * The worldfile you want to change and the redefinition worldfile must have the same name, or use the -redefn command line option if you want to give the redefinition worldfile a different prefix name from the worldfile you are redefining.    
 
 Prefix|Worldfile|Redefine WF|command line<br>option needed|
