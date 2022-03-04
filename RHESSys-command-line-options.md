@@ -30,8 +30,8 @@ For Example
 -redefn|Prefix of a redefine worldfile|Only used IF the **prefix** of the redefine world is different from the worldfile name being used in the simulation ([(format/usage information)](https://github.com/RHESSys/RHESSys/wiki/Additional-Information#rhessys-command-line-option--redefn)|    
 -t|Name of the [tecfile](https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29) (and path to the file)|<strong>REQUIRED</strong>     
 -r|Name of the flowtable (and path to the file)|Necessary for explicit routing (if "-r" is not used then TOPMODEL routing will be used by default
--st|Start Date in the format: year month day hour|REQUIRED (example: -st 2005 10 1 1)  
--ed|End Date in the format : year month day hour|REQUIRED (example: -ed 2015 10 1 1)
+-st|Start Date in the format: year month day hour|<strong>REQUIRED</strong> (example: -st 2005 10 1 1)  
+-ed|End Date in the format : year month day hour|<strong>REQUIRED</strong> (example: -ed 2015 10 1 1)
 -pre|character string - name for output|Prefix to be used for output files (example: _-pre hja.30m_ produces the output files hja.30m_basin.daily, hja.30m_basin.monthly, etc...) 
 
 ### Spatial level output options    
