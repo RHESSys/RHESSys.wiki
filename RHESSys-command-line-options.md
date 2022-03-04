@@ -24,11 +24,11 @@ For Example
 ### File and temporal options
 |Command|Input|Info|
 |------|-----|----|
--w|Name of the [worldfile](https://github.com/RHESSys/RHESSys/wiki/Worldfile) _(and path to the file)_|REQUIRED     
+-w|Name of the [worldfile](https://github.com/RHESSys/RHESSys/wiki/Worldfile) _(and path to the file)_|<strong>REQUIRED</strong>     
 -whdr| Name of the worldfile header with the .hdr extension on file name _(and path to the file)_|Only required if **prefix** name of header file is different from worldfile name, i.e. <br />• example.world & example.world.hdr: -whdr does not have to be included <br />• example.world & different_name.hdr: **must** include -whdr with the name of the input worldfile header file    
--par| integer > 0 <br>syntax: "-par 1",<br>"-par 25", "-par 12345"|used for parallel output state of the world creation; appends the integer to the output worldfile name
--redefn|Prefix of a redefine worldfile|Only used IF the **prefix** of the redefine world is different from the worldfile name being used in the simulation <br />• [Date extension](https://github.com/RHESSys/RHESSys/wiki/Redefining-the-worldfile#apply-the-redefinition-worldfile) must still be appended to redefine worldfile <br />• [redefine_world](https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29#tec-event-options) TEC event must still be included in tecfile <br />• example.world & example.world.Y2010M8D15H1: -redefn does not need to be included <br />• example.world & different_name.Y2010M8D15H1: must include -redefn with the prefix name of the input redefine worldfile, i.e. <br />-redefn different_name|    
--t|Name of the [tecfile](https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29) (and path to the file)|REQUIRED     
+-par| integer > 0 <br>syntax: "-par 1",<br>"-par 25", "-par 12345"|used for parallel output state of the world creation; appends the integer to the output worldfile name [(additional information/example usage)](https://github.com/RHESSys/RHESSys/wiki/Additional-Information#rhessys-command-line-option--par)
+-redefn|Prefix of a redefine worldfile|Only used IF the **prefix** of the redefine world is different from the worldfile name being used in the simulation ([(format/usage information)](https://github.com/RHESSys/RHESSys/wiki/Additional-Information#rhessys-command-line-option--redefn)|    
+-t|Name of the [tecfile](https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29) (and path to the file)|<strong>REQUIRED</strong>     
 -r|Name of the flowtable (and path to the file)|Necessary for explicit routing (if "-r" is not used then TOPMODEL routing will be used by default
 -st|Start Date in the format: year month day hour|REQUIRED (example: -st 2005 10 1 1)  
 -ed|End Date in the format : year month day hour|REQUIRED (example: -ed 2015 10 1 1)
