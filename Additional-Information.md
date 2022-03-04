@@ -20,5 +20,15 @@ With a tecfile including the output current state tec event:
 
 This will produce an output current state worldfile in the worldfiles/ParWorlds directory called:
 ```
-i.e.: hja30m.world7.Y2015M9D30H1.state 
-```
+i.e.: hja30m.world7.Y2015M9D30H1.state     
+```    
+
+#### RHESSys command line option -redefn     
+• [Date extension](https://github.com/RHESSys/RHESSys/wiki/Redefining-the-worldfile#apply-the-redefinition-worldfile) of the redefine event must still be appended to redefine worldfile    
+• [redefine_world](https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29#tec-event-options) TEC event must still be included in tecfile    
+• simulation worldfile=example.world & redefine worldfile=example.world.Y2010M8D15H1: -redefn does not need to be included    
+• simulation worldfile=example.world & redefine worldfile=different_name.Y2010M8D15H1: must include -redefn with the prefix name of the input redefine worldfile, i.e. <br />-redefn redef_veg    
+
+>rhessys7.4  **-t** ../tecfiles/tec.spinup  **-w** ../worldfiles/hja30m.world  **-whdr** ../worldfiles/hja30m.hdr     
+<u>**-redefn ../worldfiles/redef_veg**</u> **-r** ../flowtables/hja30m.flow<br>  **-st** 1960 10 1 1  **-ed** 2015 10 1 1  **-pre** ../out/hja30m    
+**-s** 1.2 204  **-sv** 1.2 204  **-svalt** .84 1.8 **-gw** .14 .62  -b  -g    
