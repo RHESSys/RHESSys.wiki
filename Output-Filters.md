@@ -1,3 +1,5 @@
+# Any state variable can be output with an output filter    
+
 # Output Filters    
 
 1. [Hillslope](#hillslope-output)    
