@@ -1,4 +1,4 @@
-### Any state variable can be output with an output filter    
+### Any state variable in the RHESSys code can be output with an output filter    
 
 # Output Filters    
 
