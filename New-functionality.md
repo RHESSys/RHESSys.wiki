@@ -165,6 +165,7 @@ RHESSys 6.0 and above required and optional state variable names, default values
 |	|cover_fraction|	Optional|		|1|	% 0-1|
 |	|gap_fraction|	Optional	|	|0|	% 0-1|
 |	|rootzone.depth|	Required|	value/map||	meters|
+|       |cs.stem_density| Optional      |       |0.02| |
 |	|snow_stored|	Optional	|	|0|	meters|
 |	|rain_stored|	Optional	|	|0|	meters|
 |	|cs.cpool|	Optional	|	|0|	kg C m2|
