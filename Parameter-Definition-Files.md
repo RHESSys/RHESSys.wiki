@@ -182,7 +182,7 @@ specific_snow_capacity|	Intercepted snow storage capacity per LAI|	metres / LAI 
 wind_attenuation_coef|	Wind speed attenuation through canopy (exponential decay)|	1/metres | 0.4
 ustar_overu|	If u*/u ratio is available for aerodynamic conductance computation the use; otherwise set to -999.9|	(metres/s) / (metres/s) | -999.9
 mrc.q10|	Q10 for maintenance respiration (The proportional change in respiration per 10C rise in temperature)|	dimensionless | 1.5
-mrc.per_N|	Maintenance respiration per unit nitrogen|	Kg C / kg N / day | 1.5
+mrc.per_N|	Maintenance respiration per unit nitrogen|	Kg C / kg N / day | 0.21
 epc.gr_perc|	Percent of new carbon allocation that is lost to growth respiration|	range (0 - 1) | 0.2
 lai_stomatal_fraction|	Stomatal fraction|	range (0 - 1) | 1.0
 epc.netpabs_age_mult |Net fPAR age multiplier |0-1 | 0.0|(percent) multiplier (added to 100%) on the sunlit and shaded netpabs (before used in compute_farq_psn), modifying only the leaf age < 1 year component (leafc_age1)
