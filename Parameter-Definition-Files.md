@@ -116,7 +116,7 @@ N03_adsorption_rate|	Maximum nitrate absorbed per kilogram of soil_The proportio
 N_decay|	The decay rate of nitrogen throughout the profile|	kg N/m | 0.12
 fixed_t_mult | | | -999
 fixed_w_mult | | | -999
-nitrif_parm_smax | | | 0.68
+nitrif_parm_smax |parameters to reduce sensitivity to water stress from NGAS model (Parton et al, 1996 Global Biogeochemical cycles, 10:3, 401-412)| | 0.68
 sand|	Fraction of the soil that is sand, where sand + clay + silt must equal 1|	range (0 - 1) | 0.7
 clay|	Fraction of the soil that is clay, where sand + clay + silt must equal 1|	range (0 - 1) | 0.1
 silt|	Fraction of the soil that is silt, where sand + clay + silt must equal 1|	range (0 - 1) | 0.2
