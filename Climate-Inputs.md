@@ -23,17 +23,17 @@ Time series climate inputs are linked to a zone by the climate station ID (base_
 100.0| y_coordinate | _not currently used_   
 XXX| z_coordinate (meters) | _Elevation of station climate comes from_   
 XX| effective_lai (m2/m2)|_General LAI for watershed_   
-X| screen_height (meters)|_sensor height climate data collected from_     
-annual| annual_climate_prefix|_include if using annual climate data inputs_    
+X| screen_height (meters)|_height of sensor the climate data came from_     
+annual| annual_climate_prefix|_include path to & timeseries PREFIX if including annual climate data inputs_    
 0 |number_non_critical_annual_sequences    
-monthly| monthly_climate_prefix|_include if using monthly climate data inputs_    
+monthly| monthly_climate_prefix|_include path to & timeseries PREFIX if including monthly climate data inputs_    
 0 |number_non_critical_monthly_sequences    
-../clim/EXAMPLE |daily_climate_prefix|_path to and name of daily timeseries **PREFIX**_    
+../clim/EXAMPLE |daily_climate_prefix|_path to & name of daily timeseries **PREFIX**_    
 0   |number_non_critical_daily_sequences|  
-hourly| hourly_climate_prefix|_include if using hourly climate data inputs_    
+hourly| hourly_climate_prefix|_include path to & timeseries PREFIX if including hourly climate data inputs_    
 0| number_non_critical_hourly_sequences
 
-This base_station file references a set of daily climate timeseries inputs with the prefix EXAMPLE, and includes:    
+The above base_station file references a set of daily climate timeseries inputs with the prefix EXAMPLE, and includes:    
 * The required climate input files: EXAMPLE.rain, EXAMPLE.tmax, EXAMPLE.tmin    
 
 **Example Base Station File: including optional climate inputs**
@@ -45,24 +45,25 @@ This base_station file references a set of daily climate timeseries inputs with 
 100.0| y_coordinate | _not currently used_   
 XXX| z_coordinate (meters) | _Elevation of station climate comes from_   
 XX| effective_lai (m2/m2)|_General LAI for watershed_   
-X| screen_height (meters)|_sensor height climate data collected from_     
-annual| annual_climate_prefix|_include if using annual climate data inputs_    
+X| screen_height (meters)|_height of sensor the climate data came from_     
+annual| annual_climate_prefix|_include path to & timeseries PREFIX if including annual climate data inputs_ 
 0 |number_non_critical_annual_sequences    
-monthly| monthly_climate_prefix|_include if using monthly climate data inputs_    
+monthly| monthly_climate_prefix|_include path to & timeseries PREFIX if including monthly climate data inputs_ 
 0 |number_non_critical_monthly_sequences    
 ../clim/EXAMPLE |daily_climate_prefix|_path to and name of daily timeseries prefix_    
 **2**   |number_non_critical_daily_sequences|_**number** of optional inputs included_     
 **.daytime_rain_duration** |**extension** of optional input|_timeseries file must have same PREFIX as rain/tmax/tmin files_   
 **.relative_humidity**|**extension** of optional input| 
-hourly| hourly_climate_prefix|_include if using hourly climate data inputs_    
+hourly| hourly_climate_prefix|_include path to & timeseries PREFIX if including hourly climate data inputs_ 
 0| number_non_critical_hourly_sequences
   
 
-This base_station file references a set of daily climate timeseries inputs with the prefix EXAMPLE, and includes:    
-* The required climate input files: EXAMPLE.rain, EXAMPLE.tmax, EXAMPLE.tmin    
-* And in this example, the optional input files: EXAMPLE.daytime_rain_duration, EXAMPLE.relative_humidity  
+The above base_station file references a set of daily climate timeseries inputs with the prefix EXAMPLE, and includes:    
+* The required climate input files: EXAMPLE.rain, EXAMPLE.tmax, EXAMPLE.tmin (designated by the PREFIX given on the _daily_climate_prefix_ line)    
+* And in this example, also the optional input files: EXAMPLE.daytime_rain_duration, EXAMPLE.relative_humidity (designated by the EXTENSIONS listed under the _number_non_critical_daily_sequences_ line - RHESSys assumes these optional inputs will have the same prefix as the required files). 
 
-## Climate Input Extensions
+## Climate Input Extensions    
+RHESSys can take both natural timeseries inputs (i.e. precipitation, n-deposition), as well as human-induced timeseries inputs (irrigation, fertilizer application, septic system leakage). For all inputs other than the required rain/tmin/tmax inputs, use the appropriate extension (with the same PREFIX used to name the rain/tmin/tmax files).    
 
 |File Extension | Description | Units    
 |----------------|-------------|---------|    
@@ -91,13 +92,12 @@ This base_station file references a set of daily climate timeseries inputs with 
 .lapse_rate_tmax | maximum daily temperature lapse rate with elevation | °C/m
 
 
-
-All possible base station filenames must be listed in the worldfile header, as described in the discussion of grass2world below.
+All base station filenames being used in a simulation must be listed in the [worldfile header](https://github.com/RHESSys/RHESSys/wiki/Worldfile-Header).
 
 
 ### **Format for Time Series Input Files**
 
-The first line of each input time series file must give the start date of the time series. Following the start date, time series values are listed sequentially (beginning date of data followed by one value for each day, so the first value will represent the precip for the first day, followed by each consecutive day). For example: example_simulation_daily.rain will contain the following: 
+The first line of each input timeseries file must give the start date of the time series in standard RHESSys date fashion: Year Month Day Hour. Following the start date (on the first line), timeseries values are listed sequentially -beginning date of data followed by one value for each day - so the first input value (on the second line) will represent the precipitation for the first day, followed by each consecutive day. For example: example_daily.rain will contain the following: 
 
 1986 1 1 1    
 0.0028    
