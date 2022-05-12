@@ -10,34 +10,57 @@
 
 ## Met Station Based Climate Data
 
-Climate data in this form is based on having a single file for each meteorological station available. Each base station is represented by it's own base station file, and separate files for each climate variable as listed in the base station file. At the very least, daily time series of tmin, tmax, and rain are required.
+Climate data in this form is based on having a single file for each meteorological station available. Each climate station is represented by a unique base_station file, which references the set of climate data inputs (one time series file for each of the climate variables, all connected by the same prefix) that will be applied to all areas linked to that base_station file (by the ID). At the very least, daily time series of tmin, tmax, and rain are required.
 
-Climate inputs are linked to particular zones by the climate station ID affiliated with that zone. A single climate station (or base station) will typically serve multiple zones within the landscape. Each base station is described by a base station file.
+Time series climate inputs are linked to a zone by the climate station ID (base_station_id) affiliated with that zone. A single climate station (or base station) will typically serve multiple (or all) zones within the landscape. Each set of climate station data is described by a base_station file.
 
-**Example Base Station File:**
+**Example Base Station File: with the minimum required input files referenced**
 
-|Input|Description|
-|---------|---------|    
-101| base_station_id    
-100.0| x_coordinate    
-100.0| y_coordinate    
-22.9| z_coordinate    
-2.0| effective_lai    
-22.9| screen_height    
-../clim/X_prime_annual| annual_climate_prefix    
+|Input|Description|Explanatory Information|
+|---------|---------|---------------------|    
+101| base_station_id| _use same ID to define zone_basestation_ID state variable in worldfile_    
+100.0| x_coordinate| _not currently used_    
+100.0| y_coordinate | _not currently used_   
+XXX| z_coordinate (meters) | _Elevation of station climate comes from_   
+XX| effective_lai (m2/m2)|_General LAI for watershed_   
+X| screen_height (meters)|_sensor height climate data collected from_     
+annual| annual_climate_prefix|_include if using annual climate data inputs_    
 0 |number_non_critical_annual_sequences    
-../clim/X_prime_monthly| monthly_climate_prefix    
+monthly| monthly_climate_prefix|_include if using monthly climate data inputs_    
 0 |number_non_critical_monthly_sequences    
-../clim/EXAMPLE |daily_climate_prefix    
-2   |number_non_critical_daily_sequences| 
-ndep_NO3 |extension of optional input|   
-ndep_NH4   |extension of optional input| 
-0  |number_non_critical_hourly_sequences  
-clim\rbw_prime_hourly| hourly_climate_prefix    
-0| number_non_critical_hourly_sequences   
+../clim/EXAMPLE |daily_climate_prefix|_path to and name of daily timeseries **PREFIX**_    
+0   |number_non_critical_daily_sequences|  
+hourly| hourly_climate_prefix|_include if using hourly climate data inputs_    
+0| number_non_critical_hourly_sequences
 
-This would correspond to a set of daily climate inputs with the prefix EXAMPLE, and include:    
-EXAMPLE.rain, EXAMPLE.tmax, EXAMPLE.tmin, EXAMPLE.ndep_NO3, EXAMPLE.ndep_NH4  
+This base_station file references a set of daily climate timeseries inputs with the prefix EXAMPLE, and includes:    
+* The required climate input files: EXAMPLE.rain, EXAMPLE.tmax, EXAMPLE.tmin    
+
+**Example Base Station File: including optional climate inputs**
+
+|Input|Description|Explanatory Information|
+|---------|---------|---------------------|    
+101| base_station_id| _use same ID to define zone_basestation_ID state variable in worldfile_    
+100.0| x_coordinate| _not currently used_    
+100.0| y_coordinate | _not currently used_   
+XXX| z_coordinate (meters) | _Elevation of station climate comes from_   
+XX| effective_lai (m2/m2)|_General LAI for watershed_   
+X| screen_height (meters)|_sensor height climate data collected from_     
+annual| annual_climate_prefix|_include if using annual climate data inputs_    
+0 |number_non_critical_annual_sequences    
+monthly| monthly_climate_prefix|_include if using monthly climate data inputs_    
+0 |number_non_critical_monthly_sequences    
+../clim/EXAMPLE |daily_climate_prefix|_path to and name of daily timeseries prefix_    
+**2**   |number_non_critical_daily_sequences|_**number** of optional inputs included_     
+**.daytime_rain_duration** |**extension** of optional input|_timeseries file must have same PREFIX as rain/tmax/tmin files_   
+**.relative_humidity**|**extension** of optional input| 
+hourly| hourly_climate_prefix|_include if using hourly climate data inputs_    
+0| number_non_critical_hourly_sequences
+  
+
+This base_station file references a set of daily climate timeseries inputs with the prefix EXAMPLE, and includes:    
+* The required climate input files: EXAMPLE.rain, EXAMPLE.tmax, EXAMPLE.tmin    
+* And in this example, the optional input files: EXAMPLE.daytime_rain_duration, EXAMPLE.relative_humidity  
 
 ## Climate Input Extensions
 
@@ -66,6 +89,8 @@ EXAMPLE.rain, EXAMPLE.tmax, EXAMPLE.tmin, EXAMPLE.ndep_NO3, EXAMPLE.ndep_NH4
 .CO2 | Carbon Dioxide | parts per million/year    
 .lapse_rate_tmin | minimum daily temperature lapse rate with elevation | °C/m    
 .lapse_rate_tmax | maximum daily temperature lapse rate with elevation | °C/m
+
+
 
 All possible base station filenames must be listed in the worldfile header, as described in the discussion of grass2world below.
 
