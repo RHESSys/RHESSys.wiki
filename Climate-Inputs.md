@@ -28,7 +28,7 @@ annual| annual_climate_prefix|_include path to & timeseries PREFIX if including 
 0 |number_non_critical_annual_sequences    
 monthly| monthly_climate_prefix|_include path to & timeseries PREFIX if including monthly climate data inputs_    
 0 |number_non_critical_monthly_sequences    
-../clim/EXAMPLE |daily_climate_prefix|_path to & name of daily timeseries **PREFIX**_    
+**../clim/EXAMPLE** |daily_climate_prefix|_path to & name of daily timeseries **PREFIX**_    
 0   |number_non_critical_daily_sequences|  
 hourly| hourly_climate_prefix|_include path to & timeseries PREFIX if including hourly climate data inputs_    
 0| number_non_critical_hourly_sequences
