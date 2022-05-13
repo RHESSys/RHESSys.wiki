@@ -94,7 +94,9 @@ The map variable_soils is a map of soils that vary across the landscape. The fun
 
 ##### 3. Assigning default ID's and base-stations
 The beginning (header) of the template file lists the default and climate station files that will be used to describe the parameters associated with the world objects. Each level of the spatial hierarchy (basin, hillslope, zone, patch, and stratum) has default files associated with it. A climate base station that links to the climate data files must also be listed. The template format lists the number of default files that correspond to a given variable (i.e. number of soil or vegetation types), as well as the number of climate base stations, followed by the location and name of the default file or base station file.
-Climate inputs are linked to particular zones by the climate station ID affiliated with that zone. A single climate station (or base station) will typically serve multiple zones within the landscape.
+Climate inputs are linked to particular zones by the climate station ID affiliated with that zone. A single climate station (or base station) will typically serve multiple zones within the landscape.    
+(see [Linked by ID](https://github.com/RHESSys/RHESSys/wiki/Linked-by-ID))    
+(diagram of [ID Connections](https://github.com/RHESSys/RHESSys/wiki/Linked-by-ID#connections))
 
 ##### Editing the Template
 Edit the header by defining the number of default files for each level (i.e. one or more veg or soil types), and including the correct paths _to_ and the file names _of_ the default and climate base station files to use.    
