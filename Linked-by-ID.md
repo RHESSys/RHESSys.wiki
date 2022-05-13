@@ -29,5 +29,6 @@ For example, if your model includes multiple vegetation types, you would need a 
 
 The worldfile header tells RHESSys what clim/def files to read in and where to find them. The corresponding ID assigned to a state variable and a clim/def file links the worldfile to the input def/clim file (worldfile indicates where a thing is occurring, and def/clim files indicate what or how a thing is occurring).
 
+### Connections
 
 ![ID_diagram](https://user-images.githubusercontent.com/3721146/126724297-89b1eb03-4c00-4f69-bffc-3e54b5962563.jpg)
