@@ -100,7 +100,7 @@ Or, you can export it as a text file to edit & input manually, as follows:
 
     write.table(example_base, file="example_base", row.names=F, col.names=F, quote=F)    
 
-that you can edit manually.
+
 
 ## Climate Input Extensions    
 RHESSys can take both natural timeseries inputs (i.e. precipitation, n-deposition), as well as human-induced timeseries inputs (irrigation, fertilizer application, septic system leakage). For all inputs other than the required rain/tmin/tmax inputs, use the appropriate extension (with the same PREFIX used to name the rain/tmin/tmax files).    
