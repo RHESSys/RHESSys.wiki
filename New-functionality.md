@@ -1,7 +1,10 @@
 ## RHESSys7.0 new functionality
 
+##### Flowtable     
 * Older _**[Flowtables](https://github.com/RHESSys/RHESSys/wiki/Flowtable)**_ are not compatible with RHESSys 7.0 - a new flowtable must be generated with CreateFlownet.R ([RHESSysPreprocessing package](https://github.com/RHESSys/RHESSys/wiki/Worldfile#rhessys-preprocessing-in-r))    
 Or - you may be able to convert an older flowtable to the new format with the [convert_flowtable.R](https://github.com/RHESSys/RHESSysPreprocessing/blob/master/R/convert_flowtable.R) function in the RHESSysPreprocessing package.   
+
+##### Hillslope level     
 * Starting with rhessys7.0 - we now use a sub-basin map rather than a hillslope map to define the **_hillslope** level in the **template/worldfile**. For example (following our established tradition of defining sub-basins & hillslopes (which is just the two sides of the sub-basin) in GRASS GIS - our procedure has been to use r.watershed to create a sub-basin map (i.e. b.t1000) and a hillslope map (i.e. h.t1000), and then to use that hillslope map (i.e. h.t1000) to define the **_hillslope** level in the template. With the advent of rhessys7.0, users should now use the sub-basin (i.e. b.t1000) map to define the **_hillslope** level - so it is compatible with the newer method of routing water).    
 NOTE - one of the hesitations of moving from an older version of the worldfile may be that the old worldfile state variables are already 'spun-up' and stable. Recommend generating a new wordfile compatible with rhessys7.0, then using the state variable values from the old worldfile to initialize the new worldfile.
 
