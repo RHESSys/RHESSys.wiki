@@ -149,6 +149,8 @@ The first line of each input timeseries file must give the start date of the tim
 
 ***
 
+***
+
 ## ASCII Gridded Climate Data   
 Climate data in gridded form is not tied to any particular met station, but is a grid of climate data over the watershed such as an interpolation between multiple climate stations, or downscaled data from a climate model. While it is possible to fake gridded climate data by representing each grid cell as a unique climate station, using gridded climate files is easier to work with.
 
