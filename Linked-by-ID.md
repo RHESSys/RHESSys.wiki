@@ -1,6 +1,12 @@
-Each level of the spatial hierarchy has [definition files](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files) associated with it (zone also has [climate files](https://github.com/RHESSys/RHESSys/wiki/Climate-Inputs) associated with it), linked by a parameter ID (parm_ID: basin_parm_ID, hill_parm_ID, in zone level: zone_parm_ID & zone_basestation_ID, in patch level: soil_parm_ID & landuse_parm_ID, in canopy_strata level: veg_parm_ID). These parameter ID state variables are defined by an ID which corresponds to the associated ID in a definition (default) file (or climate file). The definition file contains parameters describing typical behavioral characteristics.    
+Each level of the spatial hierarchy has [definition files](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files) associated with it (zone also has [climate files](https://github.com/RHESSys/RHESSys/wiki/Climate-Inputs) associated with it), linked by a parameter ID (parm_ID):    
+Basin level: basin_parm_ID    
+Hillslope level: hill_parm_ID    
+Zone level: zone_parm_ID & zone_basestation_ID    
+Patch level: soil_parm_ID & landuse_parm_ID    
+Canopy_strata level: veg_parm_ID    
+These parameter ID state variables are defined by an ID which corresponds to the associated ID in a definition (default) file, as well as a base station ID that references climate files. The definition files contain parameters describing typical behavioral characteristics.    
 
-For example, the __canopy_strata_ spatial level includes a state variable called _veg_parm_ID_ - it can be defined either by a single ID (homogeneous vegetation), or a map of multiple ID's (when there are multiple vegetation types in the landscape).    
+For example, the _canopy_strata_ spatial level includes a state variable called _veg_parm_ID_ - it can be defined either by a single ID (homogeneous vegetation), or a map of multiple ID's (when there are multiple vegetation types in the landscape).    
 
 If using a single vegetation type, i.e. deciduous with an ID of 3, the _veg_parm_ID_ is defined by a value of 3.0 (in the _template_, which will assign it in the _worldfile_):
 
