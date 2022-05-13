@@ -8,9 +8,9 @@
 3. [NetCDF](#netcdf)
 
 
-## Standard point data - Met Station Based Climate Data
+## Met Station Based Climate Data
 
-Climate data in this format is based on having a single file for each meteorological station available. Each climate station is represented by a unique base_station file, which references the set of climate data inputs (one time series file for each of the climate variables, all connected by the same prefix) that will be applied to all areas linked to that base_station file by an ID (listed as _base_station_ID_ in the _base_station_ file and _zone_basestation_ID_ in the _worldfile_). At the very least, daily time series of tmin, tmax, and rain are required.
+Climate data in this format (point data from a meteorologic station) is based on having a single file for each meteorological station available. Each climate station is represented by a unique base_station file, which references the set of climate data inputs (one time series file for each of the climate variables, all connected by the same prefix) that will be applied to all areas linked to that base_station file by an ID (listed as _base_station_ID_ in the _base_station_ file and _zone_basestation_ID_ in the _worldfile_). At the very least, daily time series of tmin, tmax, and rain are required.
 
 Time series climate inputs are linked to a zone by the climate station ID (base_station_id) affiliated with that zone. A single climate station (or base station) will typically serve multiple (or all) zones within the landscape. Each set of climate station data is described by a base_station file.
 
