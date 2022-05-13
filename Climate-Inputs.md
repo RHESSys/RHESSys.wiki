@@ -96,7 +96,7 @@ To generate in Rstudio (set all the variables, i.e. z_coordinate=945 for elevati
 
 This will create an R object called example_base (referencing your daily climate inputs with the prefix example_daily).    
 You can use this R object as an input to the RHESSysIOinR functions run_rhessys_single and run_rhessys_multi by setting the clim_base option = example_base.    
-Or, you can write it out as a text file with:      
+Or, you can export it as a text file to edit & input manually, as follows:      
 
     write.table(example_base, file="example_base", row.names=F, col.names=F, quote=F)    
 
