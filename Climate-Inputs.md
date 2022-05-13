@@ -8,9 +8,9 @@
 3. [NetCDF](#netcdf)
 
 
-## Met Station Based Climate Data
+## Standard point data - Met Station Based Climate Data
 
-Climate data in this form is based on having a single file for each meteorological station available. Each climate station is represented by a unique base_station file, which references the set of climate data inputs (one time series file for each of the climate variables, all connected by the same prefix) that will be applied to all areas linked to that base_station file (by the ID). At the very least, daily time series of tmin, tmax, and rain are required.
+Climate data in this format is based on having a single file for each meteorological station available. Each climate station is represented by a unique base_station file, which references the set of climate data inputs (one time series file for each of the climate variables, all connected by the same prefix) that will be applied to all areas linked to that base_station file by an ID (listed as _base_station_ID_ in the _base_station_ file and _zone_basestation_ID_ in the _worldfile_). At the very least, daily time series of tmin, tmax, and rain are required.
 
 Time series climate inputs are linked to a zone by the climate station ID (base_station_id) affiliated with that zone. A single climate station (or base station) will typically serve multiple (or all) zones within the landscape. Each set of climate station data is described by a base_station file.
 
@@ -60,7 +60,24 @@ hourly| hourly_climate_prefix|_include path to & timeseries PREFIX if including 
 
 The above base_station file references a set of daily climate timeseries inputs with the prefix EXAMPLE, and includes:    
 * The required climate input files: EXAMPLE.rain, EXAMPLE.tmax, EXAMPLE.tmin (designated by the PREFIX given on the _daily_climate_prefix_ line)    
-* And in this example, also the optional input files: EXAMPLE.daytime_rain_duration, EXAMPLE.relative_humidity (designated by the EXTENSIONS listed under the _number_non_critical_daily_sequences_ line - RHESSys assumes these optional inputs will have the same prefix as the required files). 
+* And in this example, also the optional input files: EXAMPLE.daytime_rain_duration, EXAMPLE.relative_humidity (designated by the EXTENSIONS listed under the _number_non_critical_daily_sequences_ line - RHESSys assumes these optional inputs will have the same prefix as the required files).    
+
+A standard base_station text file looks like this:
+
+    101                     base_station_id
+    100.0                   x_coordinate
+    100.0                   y_coordinate
+    640.0                   z_coordinate
+    3.5                     effective_lai
+    10.0                    screen_height
+    annual                  annual_climate_prefix
+    0                       number_non_critical_annual_sequences
+    monthly                 monthly_climate_prefix
+    0                       number_non_critical_monthly_sequences
+    ../clim/cs2met          daily_climate_prefix
+    0                       number_non_critical_monthly_sequences
+    hourly                  hourly_climate_prefix
+    0                       number_non_critical_hourly_sequences 
 
 ## Climate Input Extensions    
 RHESSys can take both natural timeseries inputs (i.e. precipitation, n-deposition), as well as human-induced timeseries inputs (irrigation, fertilizer application, septic system leakage). For all inputs other than the required rain/tmin/tmax inputs, use the appropriate extension (with the same PREFIX used to name the rain/tmin/tmax files).    
