@@ -27,13 +27,13 @@ XXX| z_coordinate (meters) | _Elevation of station climate comes from_
 XX| effective_lai (m2/m2)|_General LAI for watershed_   
 X| screen_height (meters)|_height of sensor the climate data came from_     
 annual| annual_climate_prefix|_include path to & timeseries PREFIX if including annual climate data inputs_    
-0 |number_non_critical_annual_sequences    
+0 |number_non_critical_annual_sequences  |_**number** of optional inputs included_  
 monthly| monthly_climate_prefix|_include path to & timeseries PREFIX if including monthly climate data inputs_    
-0 |number_non_critical_monthly_sequences    
+0 |number_non_critical_monthly_sequences   |_**number** of optional inputs included_ 
 **../clim/EXAMPLE** |daily_climate_prefix|_path to & name of daily timeseries **PREFIX**_    
-0   |number_non_critical_daily_sequences|  
+0   |number_non_critical_daily_sequences|  _**number** of optional inputs included_
 hourly| hourly_climate_prefix|_include path to & timeseries PREFIX if including hourly climate data inputs_    
-0| number_non_critical_hourly_sequences
+0| number_non_critical_hourly_sequences|_**number** of optional inputs included_
 
 The above base_station file references a set of daily climate timeseries inputs with the prefix EXAMPLE, and includes:    
 * The required climate input files: EXAMPLE.rain, EXAMPLE.tmax, EXAMPLE.tmin    
@@ -49,15 +49,15 @@ XXX| z_coordinate (meters) | _Elevation of station climate comes from_
 XX| effective_lai (m2/m2)|_General LAI for watershed_   
 X| screen_height (meters)|_height of sensor the climate data came from_     
 annual| annual_climate_prefix|_include path to & timeseries PREFIX if including annual climate data inputs_ 
-0 |number_non_critical_annual_sequences    
+0 |number_non_critical_annual_sequences  |_**number** of optional inputs included_  
 monthly| monthly_climate_prefix|_include path to & timeseries PREFIX if including monthly climate data inputs_ 
-0 |number_non_critical_monthly_sequences    
+0 |number_non_critical_monthly_sequences |_**number** of optional inputs included_   
 ../clim/EXAMPLE |daily_climate_prefix|_path to and name of daily timeseries prefix_    
 **2**   |number_non_critical_daily_sequences|_**number** of optional inputs included_     
 **.daytime_rain_duration** |**extension** of optional input|_timeseries file must have same PREFIX as rain/tmax/tmin files_   
 **.relative_humidity**|**extension** of optional input| 
 hourly| hourly_climate_prefix|_include path to & timeseries PREFIX if including hourly climate data inputs_ 
-0| number_non_critical_hourly_sequences
+0| number_non_critical_hourly_sequences|_**number** of optional inputs included_
   
 
 The above base_station file references a set of daily climate timeseries inputs with the prefix EXAMPLE, and includes:    
