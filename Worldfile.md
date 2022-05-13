@@ -116,20 +116,18 @@ For example, if you are using the w8 mapset, you would edit as follows:
     					_stratum w8dem.cl 1  
                                               state variables...   
 
-Within each of the basin, hillslope, zone, and patch levels, edit the z variable to correspond to the DEM map.
+Within each of the basin, hillslope, zone, and patch levels, edit the z variable to correspond to the DEM map, using the aver function.
 
 Template format:
 
-z|aver|hjadem (average of the DEM at that level)    
+z|aver|hjadem     
 |--|---|------|    
 
-Within the zone and patch levels, edit the slope variable to correspond to the slope map. Template format:
-slope aver slope (uses the average Slope)
-Within the zone level edit the aspect variable to correspond to the aspect map. Template format:
-aspect spavg aspect slope (takes the spherical average)
-For this exercise, you will only use single values for soil and vegetation across the landscape (i.e. homogeneous soil type). Within the patch level, edit the soil_default_id from 1.0 (default ID used for a general soil type) to 3.0 (default ID assigned to sandyloam).
-Be sure to save your changes before quitting.
-You can save the template with any extension name you choose. This should be something to identify it, such as template.w8.
+Within the zone and patch levels, edit the slope variable to correspond to the slope map. Template format:    
+slope aver slope (uses the average Slope)    
+Within the zone level edit the aspect variable to correspond to the aspect map. Template format:    
+aspect spavg aspect slope (takes the spherical average)    
+Standard practice is to use the extension .template in the file name, with a name to identify the location and/or criteria. This should be something to identify it, such as w8.template, or w8_msr.template.
 
 ## RHESSys Preprocessing in R    
 Create a worldfile and flowtable with the new [RHESSys Preprocessing R](https://github.com/RHESSys/RHESSysPreprocessing) program.        
