@@ -83,6 +83,24 @@ A standard base_station text file looks like this:
 
 A _base_station_ file can be created manually by editing an existing file (i.e. copy the text above and edit), or generated using the RHESSysIOinR package [IOin_clim](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/IOin_clim.R) function.    
 
+To generate in Rstudio (set all the variables, i.e. z_coordinate=945 for elevation):    
+
+    example_base = IOin_clim(
+      base_station_id = 101,
+      x_coordinate = 100.0,
+      y_coordinate = 100.0,
+      z_coordinate = 945,
+      effective_lai = 3.5,
+      screen_height = 2,
+      daily_prefix = "../clim/example_daily"    
+
+This will create an R object called example_base (referencing your daily climate inputs with the prefix example_daily).    
+You can use this R object as an input to the RHESSysIOinR functions run_rhessys_single and run_rhessys_multi by setting the clim_base option = example_base.    
+Or, you can write it out as a text file with:      
+
+    write.table(example_base, file="example_base", row.names=F, col.names=F, quote=F)    
+
+that you can edit manually.
 
 ## Climate Input Extensions    
 RHESSys can take both natural timeseries inputs (i.e. precipitation, n-deposition), as well as human-induced timeseries inputs (irrigation, fertilizer application, septic system leakage). For all inputs other than the required rain/tmin/tmax inputs, use the appropriate extension (with the same PREFIX used to name the rain/tmin/tmax files).    
