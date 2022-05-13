@@ -8,6 +8,41 @@ Definition files (also sometimes referred to as default files) can be thought of
 6. [Canopy Strata Definition File Parameters](#canopy-strata-definition-file-parameters)    
 7. [Fire Definition File Parameters](#fire-definition-file-parameters)
 
+#### Definition files
+The definition (aka default) files describe characteristics of the variables associated with each object (level) of the spatial hierarchy. The definition parameters are assigned values that stay constant through time and describe the performance of the parameters associated with an object. For example, the patch object would have definition files associated with it that describe the characteristics of the soil type identified in each patch. Such parameter files are associated with each level of the spatial hierarchy. A library of commonly used parameter files assigned to specific soil, vegetation, and land use types have been developed based on extensive literature research. These can be obtained from the RHESSys Parameter Database (https://github.com/RHESSys/ParamDB).    
+
+* The basin and hillslope definition file structures primarily contain definition file identifiers (ID). The definition identifier maintains consistency of every object from basin through strata associated with that basin/hillslope definition identifier. Hillslope def files have optional groundwater and routing timestep parameters that can be included.    
+
+* The zone default file contains atmospheric parameters associated with zone objects. The values provided in the standard zone default file (and set in the code) are likely to be reasonably invariant for many environments, therefore, is a good first source in the absence of atmospheric research specific to a study site.
+
+* The soil and land use default files associated with the patch object address the routing and input of water at the patch level. Soil default files describe characteristics of particular soil types. Land use default files account for additional nitrogen and water inputs from developed areas.    
+
+* The stratum default files describe characteristics of different vegetation types and associated processes such as carbon allocation, radiation interception, respiration, stomatal physiology, phenology, etc...    
+
+The standard naming convention is to include the extension .def to all definition files - all soil type .def files should begin with the prefix soil, all vegetation type .def files should begin with the prefix veg, i.e.:
+basin.def, hill.def, zone.def, lu_undev.def, soil_sandyloam.def, veg_douglasfir.def    
+
+At minimum, definition files must include a default_ID parameter. If no other parameters are defined in a def file, then predetermined values defined in the RHESSys code will be used for all other parameters. RHESSys code defines zone parameter values based on ‘standard’ atmospheric values, vegetation values are defined for a conifer, soil values are set to a sandy loam, and land use is set to undeveloped. You can include all available applicable parameters in a def file, or include just the ones that you want to differ from the value set as the default value in the code. Parameters included in the def files must contain the value you want to assign to a parameter, and the exact parameter name (if the parameter name is incorrect, then RHESSys will use the default value set in the code). Format for all def files is a value followed by the parameter name. Example of a definition file (zone.def):    
+
+    1.000000           zone_default_ID    
+    0.000029           atm_trans_lapse_rate    
+    0.001500           dewpoint_lapse_rate    
+    10.000000          max_effective_lai    
+    0.006400           lapse_rate    
+    0.025400           pptmin    
+    0.750000           sea_level_clear_sky_trans    
+    0.400000           temcf    
+    1.000000           wind    
+    0.000000           max_snow_temp    
+    -1.000000          min_rain_temp    
+    0.001600           n_deposition (kg/m2/yr)  
+  
+This file could include:
+
+* Only the zone_default_ID (so the default values are used for each parameter)
+* zone_default_ID + all zone parameters
+* zone_default_ID + just a few parameters where you want to use a value other than the value set in RHESSys code
+* This structure applies to all def files (basin, hill, zone, soil, land use, veg)
 
 As of RHESSys version 5.16, all parameter values included in a definition file will be read in and set by the precise parameter name labeling the value (as defined within RHESSys code), rather than by an expected order. In versions of the code prior to 5.16, RHESSys expects all definition file parameter values to be listed in the definition files, and they must be in a specific order, i.e. in soil def files, the value listed on the first line would correspond to the parameter _patch_default_ID_, the value listed on the second line would correspond to the parameter _theta_psi_curve_, etc…, regardless of the accuracy of the parameter name that labels that value. 
 
