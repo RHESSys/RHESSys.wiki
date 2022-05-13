@@ -124,9 +124,15 @@ z|aver|hjadem
 |--|---|------|    
 
 Within the zone and patch levels, edit the slope variable to correspond to the slope map. Template format:    
-slope aver slope (uses the average Slope)    
+
+slope| aver| slope     
+|--|---|------|
+
 Within the zone level edit the aspect variable to correspond to the aspect map. Template format:    
-aspect spavg aspect slope (takes the spherical average)    
+
+aspect| spavg| aspect slope (takes the spherical average)    
+|--|---|------|
+
 Standard practice is to use the extension .template in the file name, with a name to identify the location and/or criteria. This should be something to identify it, such as w8.template, or w8_msr.template.
 
 ## RHESSys Preprocessing in R    
