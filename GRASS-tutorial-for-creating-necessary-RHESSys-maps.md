@@ -292,12 +292,14 @@ This will create a new map called base.station in your mapset, which has an ID o
 
 [Back to the top](#top)
 
-### Create patch map    
+## Create patch map    
 Four methods for creating patch maps are given here (Topographical, Grid, Multiple Resolution, Aspatial). You can come up with your own strategy to create a patch map, these are examples designed to expose you to some of the approaches and commands that can be used to create the patch spatial unit. 
 Please keep naming convention in mind – all patch maps should start with the prefix p, appended by a name that identifies something about it, i.e. resolution at 30m, or based on a 30m grid, etc…    
 The GRASS manual or online help can tell you more about any of the GRASS commands.     
 
-#### Topographical    
+#### Methods
+
+#### **Topographical**    
 
 (You will need to know the max ID value for the hillslope map and the DEM; find this information with:    
 
@@ -310,7 +312,7 @@ You want each of these maps to have a unique range of values – no overlap betw
 
 Then you end up with a new patch map named p.30m.cl    
 
-#### Grid    
+####** Grid**    
 
 	G> r.random.cells output=grid30m distance=0    
 	G> r.mapcalc ‘p.g30.h1000 = (grid30m  * 127) + h.t1000’    
@@ -318,7 +320,7 @@ Then you end up with a new patch map named p.30m.cl
 
 New patch map p.g30.h1000.cl    
 
-#### Multiple resolution   
+#### **Multiple resolution **  
 
 Example here is for a 'natural' riparian area, i.e. based on the topography and areas that would naturally be 'wetter', rather than a fixed riparian area based on distance from the stream on both sides    
 (requires making additional interim maps)    
@@ -358,7 +360,7 @@ Display the riparian map – you may want to try different threshold numbers to 
 Display the new patch map.    
 New patch map p.rip30.up90.cl    
 
-#### Aspatial    
+#### **Aspatial **   
 
 	G> r.mapcalc ‘p.lna.h1000 = (lna.int*127) + h.t1000’    
   
@@ -368,7 +370,7 @@ View the differences between these strategies.  Open additional monitors (GIS ma
 
 [Back to the top](#top)
 
-Create ‘road’ map:    
+#### Create ‘road’ map:    
 This model does not have any roads, however, we still need a representative road map that has no roads. So - simply create a ‘zero’ map - a map of the area with just 0 values (need zero's - not null's): 
    
         G> r.mapcalc ‘zero = (hjadem30m > 0)*0’    
