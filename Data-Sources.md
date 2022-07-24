@@ -2,6 +2,9 @@
 National Centers for Environmental Information - National Oceanic and Atmospheric Administration    
 [NOAA NCEI](https://www.ncei.noaa.gov/cdo-web/datasets)     
 
+### Soil Data    
+Use the XPolaris R package to download soil data within the United States    
+[XPolaris](https://github.com/lhmrosso/XPolaris)    
 
 ### USFS Forest Inventory and Analysis (FIA) Database
 An R(Rstudio) package to more easily access & use USFS Forest Inventory & Analysis database    
