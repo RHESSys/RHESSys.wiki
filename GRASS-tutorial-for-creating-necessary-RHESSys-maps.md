@@ -10,7 +10,7 @@
      [Topographical](#topographical)    
      [Grid](#grid)    
      [Multiple Resolution](#multiple-resolution)    
-     [Aspatial](#aspatial)    
+     [Non Structural](#non-structural)    
 1. [Watershed Basin](#define-a-watershed-boundary)
 
 
@@ -364,7 +364,7 @@ Display the new patch map.
 New patch map p.rip30.up90.cl    
 
 #### _Method 4_    
-#### Aspatial   
+#### Non Structural       
 
 	G> r.mapcalc ‘p.lna.h1000 = (lna.int*127) + h.t1000’    
   
