@@ -1,3 +1,10 @@
+<a name="top"></a>    
+1. [DEM](#dem)    
+1. [Climate Data](#climate-data)    
+1. [USFS Forest Inventory](#usfs-forest-inventory-and-analysis-database)    
+1. [Soils](#soil-data)    
+
+
 ### DEM    
 Download DEM's from USGS - The National Map  Download Client  
 [USGS TNM](https://apps.nationalmap.gov/downloader/)    
@@ -6,13 +13,14 @@ Download DEM's from USGS - The National Map  Download Client
 National Centers for Environmental Information - National Oceanic and Atmospheric Administration    
 [NOAA NCEI](https://www.ncei.noaa.gov/cdo-web/datasets)     
 
+
+### USFS Forest Inventory and Analysis Database
+An R(Rstudio) package to more easily access & use USFS Forest Inventory & Analysis (FIA) database    
+[rFIA](https://rfia.netlify.app/)    
+
 ### Soil Data    
 Use the XPolaris R package to download soil data within the United States    
 [XPolaris](https://github.com/lhmrosso/XPolaris)    
-
-### USFS Forest Inventory and Analysis (FIA) Database
-An R(Rstudio) package to more easily access & use USFS Forest Inventory & Analysis database    
-[rFIA](https://rfia.netlify.app/)
 
 ### STATSGO2-soil data
 
@@ -78,7 +86,8 @@ a) Focus is not on carbon cycling - simplify and use WA, lower and upper were th
 
 ### Incorporating LANDSAT data into GRASS    
 Getting LANDSAT Data    
-Landsat imagery can be downloaded using the USGS Glovis website From inside grass, use the r.in.gdal program to import the TIF files into your GRASS location.
+Landsat imagery can be downloaded using the USGS Glovis website    
+From inside grass, use the r.in.gdal program to import the TIF files into your GRASS location.
 
 Generating LAI maps from LANDSAT DATA
 
