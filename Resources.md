@@ -4,7 +4,7 @@
 ### Basics     
 * [This online book](https://rstudio-education.github.io/hopr/starting.html) outlines the basics of installing and using r    
 * [Installing R](https://cran.r-project.org/)    
-* To use R, you will also need to install [RStudio](https://www.rstudio.com/products/rstudio/)    
+* [RStudio](https://www.rstudio.com/products/rstudio/) an integrated development environment (IDE) for R (user interface that makes working in R more efficient)        
 * For R data science basics, check out [R for Data Science](https://r4ds.had.co.nz/index.html)    
 * YouTube has numerous tutorial videos - search on RStudio Tutorial, RStudio for beginners, Intro to RStudio, Getting started with R, or a particular function (i.e. Import data into RStudio).
 * If you need help, stackoverflow and RStudio support are great resources and are often what comes up when you google your error or what you are trying to do    
