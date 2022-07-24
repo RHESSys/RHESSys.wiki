@@ -23,7 +23,7 @@ for met data obtained from a climate station named cs2met, the _base_station_ wo
 101| base_station_id| _use same ID to define zone_basestation_ID state variable in worldfile_    
 100.0| x_coordinate| _not currently used_    
 100.0| y_coordinate | _not currently used_   
-XXX| z_coordinate (meters) | _Elevation of station climate comes from_   
+XXX| z_coordinate (meters) | _Elevation of met station where data was collected_   
 XX| effective_lai (m2/m2)|_General LAI for watershed_   
 X| screen_height (meters)|_height of sensor the climate data came from_     
 annual| annual_climate_prefix|_include path to & timeseries PREFIX if including annual climate data inputs_    
@@ -45,7 +45,7 @@ The above base_station file references a set of daily climate timeseries inputs 
 101| base_station_id| _use same ID to define zone_basestation_ID state variable in worldfile_    
 100.0| x_coordinate| _not currently used_    
 100.0| y_coordinate | _not currently used_   
-XXX| z_coordinate (meters) | _Elevation of station climate comes from_   
+XXX| z_coordinate (meters) | _Elevation of met station where data was collected_   
 XX| effective_lai (m2/m2)|_General LAI for watershed_   
 X| screen_height (meters)|_height of sensor the climate data came from_     
 annual| annual_climate_prefix|_include path to & timeseries PREFIX if including annual climate data inputs_ 
@@ -54,8 +54,8 @@ monthly| monthly_climate_prefix|_include path to & timeseries PREFIX if includin
 0 |number_non_critical_monthly_sequences |_**number** of optional inputs included_   
 ../clim/EXAMPLE |daily_climate_prefix|_path to and name of daily timeseries prefix_    
 **2**   |number_non_critical_daily_sequences|_**number** of optional inputs included_     
-**.daytime_rain_duration** |**extension** of optional input|_timeseries file must have same PREFIX as rain/tmax/tmin files_   
-**.relative_humidity**|**extension** of optional input| 
+**daytime_rain_duration** |**extension** of optional input|_timeseries file must have same PREFIX as rain/tmax/tmin files_   
+**relative_humidity**|**extension** of optional input| 
 hourly| hourly_climate_prefix|_include path to & timeseries PREFIX if including hourly climate data inputs_ 
 0| number_non_critical_hourly_sequences|_**number** of optional inputs included_
   
@@ -77,9 +77,30 @@ A standard base_station text file looks like this:
     monthly                 monthly_climate_prefix
     0                       number_non_critical_monthly_sequences
     ../clim/cs2met          daily_climate_prefix
-    0                       number_non_critical_monthly_sequences
+    0                       number_non_critical_daily_sequences    
     hourly                  hourly_climate_prefix
-    0                       number_non_critical_hourly_sequences 
+    0                       number_non_critical_hourly_sequences     
+
+A base_station text file including 2 optional daily time series inputs (wind speed and relative humidity):    
+
+    101                     base_station_id
+    100.0                   x_coordinate
+    100.0                   y_coordinate
+    640.0                   z_coordinate
+    3.5                     effective_lai
+    10.0                    screen_height
+    annual                  annual_climate_prefix
+    0                       number_non_critical_annual_sequences
+    monthly                 monthly_climate_prefix
+    0                       number_non_critical_monthly_sequences
+    ../clim/cs2met          daily_climate_prefix
+    2                       number_non_critical_daily_sequences    
+    wind    
+    relative_humidity    
+    hourly                  hourly_climate_prefix
+    0                       number_non_critical_hourly_sequences  
+
+
 
 A _base_station_ file can be created manually by editing an existing file (i.e. copy the text above and edit), or generated using the RHESSysIOinR package [IOin_clim](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/IOin_clim.R) function.    
 
