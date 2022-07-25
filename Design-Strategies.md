@@ -1,3 +1,4 @@
+<a name="top"></a>    
 1. [Reproject Dem](#reproject-dem-in-grass-gis)    
 1. [Combine two adjacent maps, i.e. two DEM grids](#make-a-composite-raster-map-layer-from-two-or-more-adjacent-maps)    
 1. [Understory/Overstory Modeling Issues](#modeling-with-an-overstory-and-understory)    
@@ -67,6 +68,7 @@ g.region vect=map_name_v
     * Resolution of output map: 10, 30, etc....    
     * run it, check to make sure it is there (g.list rast), display it.        
 
+[Back to the top](#top)    
 
 ## Make a composite raster map layer from two or more adjacent maps    
 "Stitch" together two adjacent DEM's - as in the case when two grid tiles must be downloaded from USGS The National Map to cover the area of the watershed you want to work on.    
@@ -78,7 +80,8 @@ r.patch input=Map1,Map2 output=New_Composite_Map
 
 NOTE - when initially setting up a GRASS dataset using ONE of the maps as the georeferenced file to set the GRASS dataset projection & region - the region can be extended to accommodate the SECOND map when importing the second map with r.in.gdal by including the -e option (under the Region tab in the GUI). This will extend the region extents based on the new dataset (map) and also updates the default region if in the PERMANENT mapset.   
 This will set the region to the extent of both maps - then r.patch can be used to 'stitch' them together.    
-  
+
+[Back to the top](#top)    
 
 ## Modeling with an overstory and understory    
 ### Problem: understory not growing    
