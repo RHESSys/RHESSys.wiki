@@ -10,8 +10,8 @@
 
 ## Met Station Based Climate Data
 
-(Point Data)
-Climate data in this format is based on having a single rule file (called a _base_station_) for each meteorological station being used. Each met station is represented by a unique _base_station_ file, which references a set of climate data inputs (one timeseries file for each of the climate variable inputs, all sharing the same prefix to create a **set** of climate inputs). A _base_station_ file is linked to the _zone_ level of the _worldfile_ by an ID. The timeseries inputs referenced in the _base_station_ will be applied to all areas of a watershed linked to that _base_station_ file by an ID affiliated with a zone (assigned as the _base_station_ID_ in the _base_station_ file and referenced by the _zone_basestation_ID_ in the _worldfile_). A single met station (_base_station_) will typically serve multiple (or all) zones within the landscape. Each distinct **set** of climate station data is described by a unique _base_station_ file. At minimum, daily time series for tmin, tmax, and rain are required.    
+Observations from a meteorologic station (Point Data - observations come from a single location)    
+Climate data in this format is based on having a single rule file (called a _base_station_) for each meteorological station being used.  Each met station is represented by a unique _base_station_ file, which references a **set** of climate data inputs. At minimum, a set of climate inputs include precipitation, maximum temperature, & minimum temperature (one timeseries file for each of the climate variable inputs, all sharing the same prefix to create a **set** of climate inputs). A _base_station_ file is linked to the _zone_ level of the _worldfile_ by an ID. The timeseries inputs referenced in the _base_station_ will be applied to all areas of a watershed linked to that _base_station_ file by an ID affiliated with a zone (assigned as the _base_station_ID_ in the _base_station_ file and referenced by the _zone_basestation_ID_ in the _worldfile_). A single met station (_base_station_) will typically serve multiple (or all) zones within the landscape. Each distinct **set** of climate station data is described by a unique _base_station_ file. At minimum, daily time series for tmin, tmax, and rain are required.    
 Typically, a _base_station_ file and associated timeseries files are named for the met station, i.e.:    
 for met data obtained from a climate station named cs2met, the _base_station_ would be named cs2met_base, and the timeseries files would be named cs2met_daily.rain, cs2met_daily.tmin, cs2met_daily.tmax.       
 
@@ -104,7 +104,7 @@ A base_station text file including 2 optional daily time series inputs (wind spe
 
 A _base_station_ file can be created manually by editing an existing file (i.e. copy the text above and edit), or generated using the RHESSysIOinR package [IOin_clim](https://github.com/RHESSys/RHESSysIOinR/blob/master/R/IOin_clim.R) function.    
 
-To generate in Rstudio (set all the variables, i.e. z_coordinate=945 for elevation):    
+To generate in Rstudio (set all the variables to reflect base station of interest, i.e. z_coordinate=XXX should be the elevation of the station the observed data was collected from):    
 
     example_base = IOin_clim(
       base_station_id = 101,
