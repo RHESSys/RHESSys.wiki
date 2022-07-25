@@ -7,8 +7,8 @@
 
 
 ### DEM    
-Download DEM's from USGS - The National Map  Download Client  
-[USGS TNM](https://apps.nationalmap.gov/downloader/)    
+USGS - The National Map  
+[Download Data & Maps from The National Map](https://apps.nationalmap.gov/downloader/)    
 [The National Map Dataset Information](https://apps.nationalmap.gov/datasets/)        
 * [10 meter (1/3 arc second)](https://catalog.data.gov/dataset/1-3rd-arc-second-digital-elevation-models-dems-usgs-national-map-3dep-downloadable-data-collect)    
 * [30 meter (1 arc second)](https://catalog.data.gov/dataset/1-arc-second-digital-elevation-models-dems-usgs-national-map-3dep-downloadable-data-collection)    
