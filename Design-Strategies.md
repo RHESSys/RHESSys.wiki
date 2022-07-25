@@ -1,3 +1,8 @@
+1. [Reproject Dem](#reproject-dem-in-grass-gis)    
+1. [Combine two adjacent maps, i.e. two DEM grids](#make-a-composite-raster-map-layer-from-two-or-more-adjacent-maps)    
+1. [Understory/Overstory Modeling Issues](#modeling-with-an-overstory-and-understory)    
+
+
 ## Reproject DEM in GRASS GIS    
 (Watch a [youtube video](https://www.youtube.com/watch?v=Yv5XjSYUtBs) demonstrating the instructions below for reprojecting & patching 2 maps together)    
 
