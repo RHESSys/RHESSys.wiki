@@ -18,7 +18,8 @@
 
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Resources"> R, RStudio, and GitHub resources</a>
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Data-Sources"> Data Sources</a>
-+ <a href="https://github.com/RHESSys/RHESSys/wiki/Utilities-and-Tools"> Utilities and Tools</a>
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Utilities-and-Tools"> Utilities and Tools</a>    
++ <a href="https://github.com/RHESSys/RHESSysPieces">RHESSysPieces</a>
 
 </details>
 
@@ -75,11 +76,6 @@
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Archiving-Project-Data-and-Information"> Archive RHESSys project files</a>   
 </details>
 
-<details>
-<summary>Data Sources</summary>
 
-+ <a href="https://github.com/RHESSys/RHESSys/wiki/Data-Sources"> Data sources and tools</a>
-+ <a href="https://github.com/RHESSys/RHESSysPieces">RHESSysPieces</a>
-</details>
  
     
