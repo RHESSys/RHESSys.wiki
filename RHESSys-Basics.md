@@ -14,13 +14,13 @@
 </details>    
 
 <details>
-<summary>Resources and Help Topics</summary>
+<summary>Troubleshooting</summary>
 
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Resources"> R, RStudio, and GitHub resources</a>
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Data-Sources"> Data Sources</a>
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Utilities-and-Tools"> Utilities and Tools</a>    
 + <a href="https://github.com/RHESSys/RHESSysPieces">RHESSysPieces (useful sub-models to help figure things out)</a>    
-+ <a href="https://github.com/RHESSys/RHESSys/wiki/Design-Strategies">Design Strategies/Issues/Help</a>    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Troubleshooting">Design Strategies/Issues/Help</a>    
 
 </details>
 
