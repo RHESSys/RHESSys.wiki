@@ -20,7 +20,7 @@
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Data-Sources"> Data Sources</a>
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Utilities-and-Tools"> Utilities and Tools</a>    
 + <a href="https://github.com/RHESSys/RHESSysPieces">RHESSysPieces (useful sub-models to help figure things out)</a>    
-+ <a href="https://github.com/RHESSys/RHESSys/wiki/Troubleshooting">Troubleshooting</a>    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Troubleshooting">Resources & Troubleshooting</a>    
 
 </details>
 
