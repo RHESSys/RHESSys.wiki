@@ -14,13 +14,13 @@
 </details>    
 
 <details>
-<summary>Resources & Troubleshooting</summary>
+<summary>Resources</summary>
 
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Resources"> R, RStudio, and GitHub resources</a>
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Data-Sources"> Data Sources</a>
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Utilities-and-Tools"> Utilities and Tools</a>    
 + <a href="https://github.com/RHESSys/RHESSysPieces">RHESSysPieces (useful sub-models to help figure things out)</a>    
-+ <a href="https://github.com/RHESSys/RHESSys/wiki/Troubleshooting">Troubleshooting</a>    
+  
 
 </details>
 
@@ -70,6 +70,15 @@
     + <a href="https://github.com/RHESSys/RHESSys/wiki/Output-Filters"> Output Filter Variables</a>
     
 </details>   
+
+<details>
+<summary>Troubleshooting</summary>    
+
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Troubleshooting#reproject-dem-in-grass-gis">Reproject DEM</a>   
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Troubleshooting#make-a-composite-raster-map-layer-from-two-or-more-adjacent-maps">"Stitch" multiple maps together</a>    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Troubleshooting#modeling-with-an-overstory-and-understory">Understory vegetation not productive</a>    
+
+</details>
 
 <details>
 <summary>Data & Project Archiving</summary>
