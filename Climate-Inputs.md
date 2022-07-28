@@ -130,27 +130,48 @@ RHESSys can take both natural timeseries inputs (i.e. precipitation, n-depositio
 |----------------|-------------|---------|    
 .rain (REQUIRED)| precipitation (rain + snow) | meters     
 .tmin (REQUIRED)| minimum daily temperature | °C    
-.tmax (REQUIRED)| maximum daily temperature | °C    
+.tmax (REQUIRED)| maximum daily temperature | °C       
 .tavg | average daily temperature | °C    
+.tday | Mean Daytime Temperature | °C    
+.tnight | Mean Night time Temperature | °C    
+.tnightmax | Night time temperature at sundown (used for soil heat flux) | °C    
+.surface_Tday |                  | °C    
+.surface_Tnight|                 | °C    
+.tsoil | Soil temperature | °C    
+.snow |           | mm     
+.daytime_rain_duration | duration of rainfall | hours per day    
 .dayl | day length | seconds    
-.daytime_rain_duration | duration of rainfall | hours    
-.LAI_scalar | zone and seasonal scaling of LAI; only applied to stratum of non-zero height | Unitless    
+.ndep_NO3 | nitrogen deposition as NO3 | kg (meters2/day)    
+.ndep_NH4 | nitrogen deposition as NH4 | kg (meters2/day)  
 .Ldown | incoming longwave radiation | KJ (meters2/day)    
 .Kdown_direct | incoming direct shortwave radiation | KJ (meters2/day)    
 .Kdown_diffuse | incoming diffuse shortwave radiation | KJ (meters2/day)    
-.ndep_NO3 | nitrogen deposition as NO3 | kg (meters2/day)    
-.ndep_NH4 | nitrogen deposition as NH4 | kg (meters2/day)    
+.surface_shortwave_rad |           |W m/2 daily average     
 .PAR_direct | incoming direct PAR radiation | KJ (meters2/day)    
 .PAR_diffuse |	incoming diffuse PAR radiation | KJ (meters2/day)    
 .relative_humidity | Relative Humidity | Range (0-1)    
-.tday | Mean Daytime Temperature | °C    
-.tnightmax | Night time temperature at sundown (used for soil heat flux) | °C    
-.tsoil | Soil temperature | °C    
+.relative_humidity_max | Maximum Relative Humidity | Range (0-1)    
+.relative_humidity_min | Minimum Relative Humidity | Range (0-1)    
+.specific_humidity |                | kg/kg daily average
 .vpd | Vapour pressure deficit | Pa    
 .wind | Wind speed | meters/sec    
+.wind_direction |     | degrees    
 .CO2 | Carbon Dioxide | parts per million/year    
+.atm_trans |          | 0-1    
 .lapse_rate_tmin | minimum daily temperature lapse rate with elevation | °C/m    
-.lapse_rate_tmax | maximum daily temperature lapse rate with elevation | °C/m
+.lapse_rate_tmax | maximum daily temperature lapse rate with elevation | °C/m   
+.lapse_rate_tavg | average daily temperature lapse rate with elevation | °C/m    
+.lapse_rate_precip |        | m/m    
+.LAI_scalar | zone and seasonal scaling of LAI; only applied to stratum of non-zero height | Unitless    
+.base_station_effective_lai |     | m2/m2    
+.cloud_fraction |    | 0-1    
+.cloud_opacity |     |0-1    
+.Delta_T |      | °C/day    
+.dewpoint |     | °C       
+.tdewpoint |     | °C   
+
+
+
 
 
 All base station filenames being used in a simulation must be listed in the [worldfile header](https://github.com/RHESSys/RHESSys/wiki/Worldfile-Header).
