@@ -1,5 +1,7 @@
 ## RHESSys7.0 new functionality
 
+[State Variables](#worldfile-contents)
+
 ##### Flowtable     
 * Older _**[Flowtables](https://github.com/RHESSys/RHESSys/wiki/Flowtable)**_ are not compatible with RHESSys 7.0 - a new flowtable must be generated with CreateFlownet.R ([RHESSysPreprocessing package](https://github.com/RHESSys/RHESSys/wiki/Worldfile#rhessys-preprocessing-in-r))    
 Or - you may be able to convert an older flowtable to the new format with the [convert_flowtable.R](https://github.com/RHESSys/RHESSysPreprocessing/blob/master/R/convert_flowtable.R) function in the RHESSysPreprocessing package.   
