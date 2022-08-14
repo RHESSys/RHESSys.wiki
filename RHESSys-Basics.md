@@ -35,6 +35,7 @@
     + <a href="https://github.com/RHESSys/RHESSys/wiki/Template"> Template</a>    
         + <a href="https://github.com/RHESSys/RHESSys/wiki/Linked-by-ID"> Linked by ID</a>
     + <a href="https://github.com/RHESSys/RHESSys/wiki/Worldfile"> Worldfile</a>    
+[[GenWF|Worldfile#instructions-for-using-rhessyspreprocessing]]    
         + <a href="https://github.com/RHESSys/RHESSys/wiki/Worldfile#instructions-for-using-rhessyspreprocessing"> Generate a Worldfile</a>    
         + <a href="https://github.com/RHESSys/RHESSys/wiki/New-functionality#worldfile-contents">State Variables</a>    
         + <a href="https://github.com/RHESSys/RHESSys/wiki/New-functionality#redefine-world-events-with-new-rhessys-version-60-and-above"> Generate a Redefine Worldfile</a>    
