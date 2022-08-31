@@ -3,7 +3,9 @@
     * [File and temporal options](#file-and-temporal-options)
     * [Spatial level output options](#spatial-level-output-options)
     * [Sensitivity parameter options](#sensitivity-parameter-options)
-    * [Additional options](#additional-options)
+    * [Additional options](#additional-options)    
+3. [Using an Output Filter (instead of traditional standard output option)](https://github.com/RHESSys/RHESSys/wiki/Output-Filtering)    
+
 
 ## Anatomy of the RHESSys command line
 Example RHESSys command line structure & content:    
