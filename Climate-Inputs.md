@@ -4,7 +4,7 @@
 
 1. [Standard Climate Input](#met-station-based-climate-data)   
     [Climate Input Extensions](#climate-input-extensions)  
-    [Read already formatted RHESSys climate files into R](#read-rhessys-formatted-climate-files-into-r)
+    [Read already formatted RHESSys climate files into R](#read-already-formatted-rhessys-climate-files-into-r)
 2. [Gridded Climate Input](#ascii-gridded-climate-data)
 3. [NetCDF](#netcdf)
 
