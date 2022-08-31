@@ -188,8 +188,8 @@ The first line of each input timeseries file must give the start date of the tim
 0.0157    
 0.000     
 
-[Read RHESSys formatted climate files into R](https://github.com/RHESSys/RHESSysIOinR/wiki/Climate)    
-When you already have RHESSys formatted climate files (i.e. NAME.rain, NAME.tmax, NAME.tmin, etc....) - they can be read into R and combined into one object.    
+#### Read already formatted RHESSys climate files into R]    
+When you already have RHESSys formatted climate files (i.e. NAME.rain, NAME.tmax, NAME.tmin, etc....) - they can be read into R and combined into one object with the [read_clim](https://github.com/RHESSys/RHESSysIOinR/wiki/Climate) R function.    
 
 
 [Back to the top](#top)
