@@ -8,6 +8,15 @@
 3. [List of Output Varialbes](https://github.com/RHESSys/RHESSys/wiki/Output-Filters)    
 4. [Command Line](#rhessys-command-line-when-using-an-output-filter)
 
+### RHESSys command line when using an output filter    
+On the command line include the -of option followed by the name of the filter textfile, i.e.:    
+-of tecfiles/filter.yml    
+continue to include the standard tecfile as well to indicate the date & type of output.    
+**DO NOT** include the command line option for spatial level of output on the command line (i.e. -b, -h, -z, -p, -c)    
+as the spatial level of output is designated in the output filter instead.    
+**DO** continue to include the growth command line output option (-g) if you want growth.     
+
+
 
 ### Construct the Output Filter    
 #### Rules
