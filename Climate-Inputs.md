@@ -185,7 +185,11 @@ The first line of each input timeseries file must give the start date of the tim
 0.0028    
 0.000    
 0.0157    
-0.000 
+0.000     
+
+[Read RHESSys formatted climate files into R](https://github.com/RHESSys/RHESSysIOinR/wiki/Climate)    
+When you already have RHESSys formatted climate files (i.e. NAME.rain, NAME.tmax, NAME.tmin, etc....) - they can be read into R and combined into one object.    
+
 
 [Back to the top](#top)
 
@@ -248,7 +252,9 @@ The Data:
     24 25 25 21    
     21 23 22 22    
     19 21 19 18    
-    …
+    …    
+
+
 
 ### Running RHESSys with ASCII Gridded Climate Data    
 Edit your template file to refer to the climate base file.    
