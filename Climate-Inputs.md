@@ -413,7 +413,8 @@ r.out.arc input=yloc output=yloc.asc
 ```
 
 ### create base station file
-	* Run create_bas_netcdf to create the base station file
+	* Run [create_base_netcdf](https://github.com/RHESSys/RHESSys/tree/trunk/util/netcdf_data_processes) to create the base station file.    
+
 
 ### Reproject this netCDF grid cell id, i.e. xyid_msk and use it as the zone ID map to generate the worldfile; this defines what patches use each grid cellâs weather data. 
 	* Project the zone ID into main GRASS directory:
