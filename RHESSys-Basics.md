@@ -1,3 +1,28 @@
+<details>    
+<summary>RHESSys Workflow</summary>    
+
++ **Gather Data**    
+    + [[Spatial Sources|Data Sources]]    
+    + [[Temporal Sources|Data Sources]]
+    + [[Behavioral Sources|Data Sources]]         
++ **Prepare Data**    
+    + [[Spatial Data|Spatial Input Requirements]]    
+    + [[Temporal Data|Climate Inputs]]    
++ **Generate RHESSys input files**    
+    + Parameter Definition Files    
+        + [[Structure/Contents|Parameter Definition Files]]    
+        + <a href="https://github.com/RHESSys/ParameterLibrary"> Download from the Parameter Library</a>    
+    + Landscape representation    
+        + [[Worldfile|Worldfile]]    
+        + [[Flowtable|Flowtable]]    
++ **Running RHESSys**   
+    + <a href="https://github.com/RHESSys/RHESSysIOinR/blob/master/vignettes/IOin_examples.Rmd"> RHESSysIOinR</a>    
++ <a href="https://docs.google.com/document/d/1KfrHb6AQJDEK_Aw5CfZ6rjsRau68VqeQZ8NcXGcW5Ek/edit"> See google doc notes</a>
+
+
+</details>  
+
+
 <details>
 <summary>RHESSys Code</summary>
 
