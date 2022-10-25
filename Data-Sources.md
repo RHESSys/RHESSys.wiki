@@ -1,4 +1,8 @@
 <a name="top"></a>    
+To run RHESSys, at minimum you will need a DEM (to generate the necessary spatial inputs) and meteorologic data (precipitation & minimum/maximum daily temperature).    
+Additional spatial data (i.e. land cover/land use, soils), observational input data (i.e. other meteorologic data such as wind speed, humidity, radiation, vpd, or landuse data such as fertilizer or irrigation inputs), behavioral data (i.e. vegetation and soil characteristics), and observational evaluation data (i.e. streamflow, flux tower data) is advantageous.      
+
+
 1. [DEM](#dem)    
 1. [Climate Data](#climate-data)    
 1. [USFS Forest Inventory](#usfs-forest-inventory-and-analysis-database)    
