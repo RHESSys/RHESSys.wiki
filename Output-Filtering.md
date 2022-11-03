@@ -9,7 +9,7 @@
 4. [Command Line](#rhessys-command-line-when-using-an-output-filter)
 
 ### RHESSys command line when using an output filter    
-On the command line include the -of option followed by the name of the filter textfile, i.e.:    
+On the command line include the -of [command line option](https://github.com/RHESSys/RHESSys/wiki/RHESSys-command-line-options#command-line-options-and-format) followed by the name of the filter textfile, i.e.:    
 -of tecfiles/filter.yml    
 continue to include the standard tecfile as well to indicate the date & type of output.    
 **DO NOT** include the command line option for spatial level of output on the command line (i.e. -b, -h, -z, -p, -c)    
