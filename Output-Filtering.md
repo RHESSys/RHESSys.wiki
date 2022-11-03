@@ -30,18 +30,6 @@ Other example output variables:
 **plant_resp**=cdf.total_mr+cdf.total_gr    
 **canopy_store**=canopy_rain_stored+canopy_snow_stored   
 
-
-### RHESSys command line when using an output filter    
-Include the -of [command line option](https://github.com/RHESSys/RHESSys/wiki/RHESSys-command-line-options#command-line-options-and-format) followed by the name of the filter textfile, i.e.:    
--of tecfiles/filter.yml    
-continue to include the standard tecfile as well to indicate the date & type of output.    
-**DO NOT** include the command line option for spatial level of output on the command line (i.e. -b, -h, -z, -p, -c)    
-as the spatial level of output is designated in the output filter instead.    
-**DO** continue to include the growth command line output option (-g) if you want growth.     
-
-
-
-   
  
 
 #### There are 3 parts to a filter:
@@ -115,7 +103,7 @@ These state variables can be found listed [here](https://github.com/RHESSys/RHES
 [Back to top](#output-filtering)
 
 ### RHESSys command line when using an output filter    
-On the command line include the -of option followed by the name of the filter textfile, i.e.:    
+Include the -of option followed by the name of the filter textfile, i.e.:    
 -of tecfiles/filter.yml    
 continue to include the standard tecfile as well to indicate the date & type of output.    
 **DO NOT** include the command line option for spatial level of output, i.e. -b, -h, -z, -p, -c    
