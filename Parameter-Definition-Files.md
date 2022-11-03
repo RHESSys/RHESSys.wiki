@@ -1,4 +1,4 @@
-Definition files (also sometimes referred to as default files) can be thought of as parameters describing typical soil, vegetation, and land use characteristics. The specific definition files that will be used, and the values used for each variable within those definition files, will vary depending on the project at hand.
+Definition files (also referred to as default files) can be thought of as parameters describing typical soil, vegetation, and land use characteristics. The specific definition files that will be used, and the values used for each variable within those definition files, will vary depending on the project at hand.
 
 1. [Basin Definition File Parameters](#basin-definition-file-parameters)  
 2. [Hillslope Definition File Parameters](#hillslope-definition-file-parameters)    
