@@ -8,19 +8,8 @@
 3. [List of Output Varialbes](https://github.com/RHESSys/RHESSys/wiki/Output-Filters)    
 4. [Command Line](#rhessys-command-line-when-using-an-output-filter)
 
-### RHESSys command line when using an output filter    
-Include the -of [command line option](https://github.com/RHESSys/RHESSys/wiki/RHESSys-command-line-options#command-line-options-and-format) followed by the name of the filter textfile, i.e.:    
--of tecfiles/filter.yml    
-continue to include the standard tecfile as well to indicate the date & type of output.    
-**DO NOT** include the command line option for spatial level of output on the command line (i.e. -b, -h, -z, -p, -c)    
-as the spatial level of output is designated in the output filter instead.    
-**DO** continue to include the growth command line output option (-g) if you want growth.     
-
-
-
-### Construct the Output Filter    
 #### Rules
-* An output filter is a text file (object) which includes the output filter options.    
+An output filter is a text file (object) which includes the output filter options.    
 * More than one filter can be included in an output filter text file.    
 * Each filter in the text file can only designate one [temporal level](#timestep) (timestep: Daily, Monthly, Yearly) and one [spatial level](#level) (basin, hillslope, zone, patch, stratum (i.e. Monthly/Basin, Daily/Patch, Yearly/Stratum;    
 to get two different temporal outputs for the same spatial level, write a separate filter for each, i.e. a filter for Monthly/Basin and a filter for Daily/Basin)    
@@ -37,7 +26,21 @@ Other example output variables:
 **streamflow_NO3**=streamflow_NO3+gw.NO3out    
 **streamflow_DON**=streamflow_DON+gw.DONout    
 **plant_resp**=cdf.total_mr+cdf.total_gr    
-**canopy_store**=canopy_rain_stored+canopy_snow_stored    
+**canopy_store**=canopy_rain_stored+canopy_snow_stored   
+
+
+### RHESSys command line when using an output filter    
+Include the -of [command line option](https://github.com/RHESSys/RHESSys/wiki/RHESSys-command-line-options#command-line-options-and-format) followed by the name of the filter textfile, i.e.:    
+-of tecfiles/filter.yml    
+continue to include the standard tecfile as well to indicate the date & type of output.    
+**DO NOT** include the command line option for spatial level of output on the command line (i.e. -b, -h, -z, -p, -c)    
+as the spatial level of output is designated in the output filter instead.    
+**DO** continue to include the growth command line output option (-g) if you want growth.     
+
+
+
+### Construct the Output Filter    
+ 
 
 #### There are 3 parts to a filter:
 1. **[timestep](#example)**:<a name="timestep"> specify daily or monthly, etc...
