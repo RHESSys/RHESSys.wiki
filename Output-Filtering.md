@@ -8,6 +8,8 @@
 3. [List of Output Varialbes](https://github.com/RHESSys/RHESSys/wiki/Output-Filters)    
 4. [Command Line](#rhessys-command-line-when-using-an-output-filter)
 
+
+### Construct the Output Filter 
 #### Rules
 An output filter is a text file (object) which includes the output filter options.    
 * More than one filter can be included in an output filter text file.    
@@ -39,7 +41,7 @@ as the spatial level of output is designated in the output filter instead.
 
 
 
-### Construct the Output Filter    
+   
  
 
 #### There are 3 parts to a filter:
