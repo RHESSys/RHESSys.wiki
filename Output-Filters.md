@@ -720,6 +720,7 @@ ndf.m_soil4n_to_atmos	        | (kgN/m2) | microbial recycling pool to atmospher
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|    
+veg_parm_ID| numeric| Unique ID # for veg type - used in default file    
 APAR_direct|    (umol photon/m2*day)| 
 APAR_diffuse|     |                                   
 cover_fraction|     |
