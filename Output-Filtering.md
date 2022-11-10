@@ -103,7 +103,7 @@ These state variables can be found listed [here](https://github.com/RHESSys/RHES
 [Back to top](#output-filtering)
 
 ### RHESSys command line when using an output filter    
-Include the -of option followed by the name of the filter textfile, i.e.:    
+Include the -of command line option followed by the name of the output filter textfile, i.e.:    
 -of tecfiles/filter.yml    
 Continue to include the standard tecfile as well to indicate the timing for output (i.e. when to start printing output).    
 (The standard tecfile is also need to control other events as well, i.e. redefining the world).    
