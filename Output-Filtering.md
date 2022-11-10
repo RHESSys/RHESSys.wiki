@@ -15,6 +15,7 @@ An output filter is a text file (object) which includes the output filter option
 * More than one filter can be included in an output filter text file (i.e. Filter 1: Daily Basin output, Filter 2: Daily Patch output, Filter 3: Monthly Stratum output for just 3 particular stratum, etc...).    
 * Each filter in the text file can only designate one [temporal level](#timestep) (timestep: Daily, Monthly, Yearly) and one [spatial level](#level) (basin, hillslope, zone, patch, stratum (i.e. Monthly/Basin, Daily/Patch, Yearly/Stratum;    
 to get two different temporal outputs for the same spatial level, write a separate filter for each, i.e. a filter for Monthly/Basin and a filter for Daily/Basin)    
+* A filter indicates the type of temporal & spatial level to output (i.e. Daily Patch output) - but does not indicate the timing for output to occur (i.e. the day to start printing to the output file) - continue to include the standard [[TecFile|Temporal Event Control File (TEC file)]] to include printing event dates.    
 * Each filter will produce a separate output file (i.e. five filters in a text file will produce five separate output files)    
 * Standard RHESSys output files (i.e. _basin.daily, _patch.daily) will not be produced when using an output filter - but the .params files will continue to be output.   
 * The filter output files (the .csv or .netcdf files) will be named by the prefix designated in the **output filter file** - while the .params RHESSys output files will be named by the prefix designated on the RHESSys command line with the -out option.    
@@ -103,8 +104,8 @@ These state variables can be found listed [here](https://github.com/RHESSys/RHES
 [Back to top](#output-filtering)
 
 ### RHESSys command line when using an output filter    
-Include the -of command line option followed by the name of the output filter textfile, i.e.:    
--of tecfiles/filter.yml    
+Include the -of command line option followed by the name of the output filter textfile to invoke the use of an output filter, i.e.:    
+-of ../tecfiles/filter.yml    
 Continue to include the standard tecfile as well to indicate the timing for output (i.e. when to start printing output).    
 (The standard tecfile is also need to control other events as well, i.e. redefining the world).    
 **DO NOT** include the command line option for spatial level of output, i.e. -b, -h, -z, -p, -c    
