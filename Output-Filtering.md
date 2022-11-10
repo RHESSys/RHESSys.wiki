@@ -105,7 +105,8 @@ These state variables can be found listed [here](https://github.com/RHESSys/RHES
 ### RHESSys command line when using an output filter    
 Include the -of option followed by the name of the filter textfile, i.e.:    
 -of tecfiles/filter.yml    
-continue to include the standard tecfile as well to indicate the date & type of output.    
+Continue to include the standard tecfile as well to indicate the timing for output (i.e. when to start printing output).    
+(The standard tecfile is also need to control other events as well, i.e. redefining the world).    
 **DO NOT** include the command line option for spatial level of output, i.e. -b, -h, -z, -p, -c    
 as the spatial level of output is now designated in the output filter.    
 **DO** continue to include the growth command line output option (-g) if you want growth.       
