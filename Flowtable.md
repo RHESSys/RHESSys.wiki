@@ -5,7 +5,7 @@
 4. [Flowtable Format](#flowtable-format)    
      * [Hillslope Parallelized](#hillslope-parallelized-format)    
      * [Non-parallelized](#non-parallelized-flowtable-format)    
-5. [Old Method](#old-method)
+5. [Old Method](#old-method)    
 
 
 ### New Functionality
@@ -129,6 +129,10 @@ Patch ID|	Zone ID|	Hill ID|	Road Width
                 31384  31384    642 0.52631581    
                 31671  31671    642 0.26315790    
                 31960  31960    642 0.21052632    
+
+Note: If running a single patch worldfile/flowtable - then the patch should be treated as a stream patch.    
+In this case, set the land type to 1 and the # of adjacent patches to 0    
+
 
 ***
 [Back to top](#flowtable)    
