@@ -130,8 +130,8 @@ Patch ID|	Zone ID|	Hill ID|	Road Width
                 31671  31671    642 0.26315790    
                 31960  31960    642 0.21052632    
 
-Note: If running a single patch worldfile/flowtable - then the patch should be treated as a stream patch.    
-In this case, set the land type to 1 and the # of adjacent patches to 0    
+Note: If running a single patch worldfile/flowtable - then the patch should be treated as a stream patch. In this case, set the land type to 1 and the # of adjacent patches to 0 in the single patch flowtable.    
+   
 
 
 ***
