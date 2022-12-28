@@ -244,7 +244,7 @@ gsurf_slope|	Slope of nonvascular conductance vs storage curve - use 0 for vascu
 gsurf_intercept|	Intercept for nonvascular conductance vs storage curve -|	dimensionless | 1000000.0
 epc.phenology_flag|	Phenology flag (currently must be static, not modeled)|	STATIC or DYNAMIC | STATIC
 epc.phenology.type|	Phenology type|	EVERGREEN or DECIDUOUS | EVERGREEN
-epc.max_lai **(Should not be used in def file, use code default value)**|	Maximum leaf area|	meters2 / kg C | 30.0|Should not be used in def file, use code default value    
+epc.max_lai **([Use code default value](https://github.com/RHESSys/RHESSys/wiki/Information/_edit#canopy-strata-definition-file-parameter-epcmax_lai))**|	Maximum leaf area|	meters2 / kg C | 30.0|[Additional Info](https://github.com/RHESSys/RHESSys/wiki/Information/_edit#canopy-strata-definition-file-parameter-epcmax_lai)       
 epc.proj_sla|	Specific leaf area|	meters2 / kg C | 9.0
 epc.lai_ratio|	All-sided LAI / one-sided LAI ratio|	dimensionless | 2.6
 epc.proj_swa|	Specific wood area (i.e pai per kg C of stem biomass)|	1/kg C | 1.4
