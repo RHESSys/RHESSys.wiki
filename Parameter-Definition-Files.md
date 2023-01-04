@@ -349,6 +349,9 @@ epc.<br>zero_turnover_sprouts | suppress turnover of sprouting vegetation for th
 
 ## Fire Definition File Parameters    
 (Use default value for all parameters not in italics)      
+Use the [EstimateWindDistrExample.R script](https://github.com/RHESSys/RHESSys/tree/develop/FIRE) (included with code download (develop branch) under RHESSys/FIRE directory) in Rstudio to estimate the values for the following parameters (uses wind speed and wind direction observational data to generate estimates):    
+wind_shift, p_rvm, mean1_rvm, kappa1_rvm, mean2_rvm, kappa2_rvm, mean_log_wind, sd_log_wind    
+
 
 Variable Name| Description|Units|Default Value    
 ----------------|----------------------------------|---------------|-------        
