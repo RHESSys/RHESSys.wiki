@@ -27,7 +27,7 @@
 2. Open the ascii file and note the number of rows and columns in the header information of the patch and DEM map ascii files you exported (these should be the same - you will need this information for the fire definition file).    
 3. Delete the header information from the exported map ascii files.    
 4. Edit the [fire.def](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files#fire-definition-file-parameters) file parameters **n_rows** and **n_cols** to include the correct information for rows/columns that you noted from the header information of the patch/DEM map ascii files.    
-5. In the [fire.def](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files#fire-definition-file-parameters) file, edit the wind parameter values. [Tools to calculate wind values](https://github.com/RHESSys/RHESSys/tree/develop/util/FIRE) have been included in the util/FIRE subdirectory included with the RHESSys code download. (Coming soon)    
+5. In the [fire.def](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files#fire-definition-file-parameters) file, edit the wind parameter values. [Tools to calculate wind values](https://github.com/RHESSys/RHESSys/blob/develop/FIRE/EstimateWindDistrExample.R) have been included in the util/FIRE subdirectory included with the RHESSys code download.     
 6. Add the state variable **fire_parm_ID** into each patch of the worldfile - it must be included within the patch level, immeadiatly after the **landuse_parm_ID** state variable. The **fire_parm_ID** state variable value must match the **fire_parm_ID** assigned in the **fire.def** file, i.e.:    
     
     1.0 fire_parm_ID (in the worldfile)   
