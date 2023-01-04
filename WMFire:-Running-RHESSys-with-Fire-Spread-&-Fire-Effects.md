@@ -87,7 +87,7 @@ before
 -s 3.1 291.8 -sv 3.1 291.8 -svalt 1.3 0.79 -gw 0.18 0.29    
 -b -g **-firespread 30 ../spatial/patch_map.asc ../spatial/dem_map.asc**    
 
-9. At this time, [fire output](https://github.com/RHESSys/RHESSys/wiki/Fire-output) is only available at an annual temporal level.    
+9. At this time, [fire effects output](https://github.com/RHESSys/RHESSys/wiki/Fire-output) is only available at an annual temporal level.    
 To generate Fire Effects model output:
 
 * On the command line include -f    
