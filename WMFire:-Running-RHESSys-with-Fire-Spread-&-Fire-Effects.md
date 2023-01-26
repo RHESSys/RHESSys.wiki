@@ -22,6 +22,7 @@
 ```
 
 ### Running RHESSys-WMFire    
+At this time, the firespread model only works with the standard implementation of the model - not the Multiscale Routing implementation.    
 
 1. Export the patch and DEM maps used in the worldfile you will be running with WMFire as **ascii** files. Null values MUST be exported as -9999. (i.e. if exporting from GRASS gis: r.out.ascii input=dem output=dem.asc dp=0 null=-9999)    
 2. Open the ascii file and note the number of rows and columns in the header information of the patch and DEM map ascii files you exported (these should be the same - you will need this information for the fire definition file).    
@@ -71,9 +72,11 @@ If running RHESSys in R, then run the following line:
 before     
 > system(run_rhessys)
 
-9. On the RHESSys command line, include the command line option **-firespread** followed by the spatial resolution of the patch and DEM maps (i.e. generally the resolution of the DEM the model is set up with: 10m, 30m, etc.. This is NOT the size of the patch unit itself - i.e. you may have 90 meter patch units, or a mix of patch sizes - but the spatial resolution of the map is still 30), and the path to & name of the patch/dem ascii maps:     
+9. On the RHESSys command line, include the command line option **-firespread** followed by the spatial resolution of the patch and DEM maps (i.e. generally the resolution of the DEM the model is set up with: 10m, 30m, etc.. This is NOT the size of the patch unit itself - i.e. you may have 90 meter patch units, or a mix of patch sizes - but the spatial resolution of the map is still 30), and the path to & name of the patch/dem ascii maps (**IMPORTANT!** The PATCH ascii map must be listed on the command line FIRST followed by the DEM ascii map):     
 
+```
     -firespread 30 ../spatial/patch.txt ../spatial/dem.txt    
+```
 
     where 30 is the patch/DEM spatial resolution, and the ascii files _patch.txt_ and _dem.txt_ are in a 
     directory named _spatial_.    
