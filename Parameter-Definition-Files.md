@@ -372,7 +372,7 @@ _ignition_col_|-1 if random, or give the index for the ignition column if fixed 
 _ignition_row_|-1 if random, or give the index for the ignition row if fixed ignition||    
 ignition_tmin|||10    
 _fire_verbose_|||0
-_fire_write_|Internal WMFire output for debugging; should be 0 unless testing; 0=no detailed fire output, 1=fire size in pixels, 2=three grids burn/grid iteration, 3=all grids that rhessys fed in, for most detailed fire output--this is additional WMFire output, not RHESSys||0    
+_fire_write_|Internal WMFire output for debugging; should be 0 unless testing; 0=no detailed fire output, 1=fire size in pixels [(please see more info)](https://github.com/RHESSys/RHESSys/wiki/Information#fire-definition-file-parameter-fire_write), 2=three grids burn/grid iteration, 3=all grids that rhessys fed in, for most detailed fire output--this is additional WMFire output, not RHESSys||0    
 fire_in_buffer|If set to 1 can go out of boundary; if set to 0 stays in boundary, restricted||0    
 _n_rows_|number of rows in the raster grid||    
 _n_cols_|number of columns in the raster grid||    
