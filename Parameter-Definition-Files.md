@@ -242,7 +242,7 @@ epc.gl_smax_shade | | | 9999
 epc.gl_c|	Leaf-scale cuticular conductance|	metres/ s | 0.00006
 gsurf_slope|	Slope of nonvascular conductance vs storage curve - use 0 for vascular strata|	dimensionless | 0.0
 gsurf_intercept|	Intercept for nonvascular conductance vs storage curve -|	dimensionless | 1000000.0
-epc.phenology_flag|	Phenology flag | STATIC or DYNAMIC | STATIC
+epc.phenology_flag|	Phenology flag | STATIC or DYNAMIC | STATIC (grasses should be set to DYNAMIC)
 epc.phenology.type|	Phenology type|	EVERGREEN or DECIDUOUS | EVERGREEN
 epc.max_lai ([Use code default value](https://github.com/RHESSys/RHESSys/wiki/Information#canopy-strata-definition-file-parameter-epcmax_lai))|	Maximum leaf area|	meters2 / kg C | 30.0|[Additional Info](https://github.com/RHESSys/RHESSys/wiki/Information#canopy-strata-definition-file-parameter-epcmax_lai)       
 epc.proj_sla|	Specific leaf area|	meters2 / kg C | 9.0
@@ -257,7 +257,7 @@ epc.leaf_cn|	Carbon:nitrogen ratio of leaves|	Kg C / kg N | 45.0
 epc.leaflitr_cn|	Carbon:nitrogen ratio of leaf litter after translocation|	Kg C / kg N | 70.0 
 min_heat_capacity|	Maximum stratum heat capacity - 0 will ignore heat flux model|	J/m3/ºK | 0.0
 max_heat_capacity|	Minimum stratum heat capacity - 0 will ignore heat flux model|	J/m3/ ºK | 0.0
-epc.allocation_flag|	Carbon Allocation strategy|	Constant, Dickenson, Waring, Combined | Waring
+epc.allocation_flag|	Carbon Allocation strategy|	Constant, Dickenson, Waring, Combined | Waring (grasses should be set to combined)
 epc.<br>storage_transfer_prop|	Amount of this year's annual allocation to be used - value < 1.0 will maintain a carbon store for use in bad years	|range (0-1) | 0.7
 epc.cpool_mort_fract | NSC pool mortality fraction| | 0.001|Fraction of total plant C in NSC pool below which drought stress mortality occurs- can be interpreted as the fraction of the stand biomass that died
 epc.froot_turnover|	Annual fine root turnover fraction (percent carbon per year)|	range (0-1) | 0.27
