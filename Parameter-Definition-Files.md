@@ -348,7 +348,7 @@ epc.<br>zero_turnover_sprouts | suppress turnover of sprouting vegetation for th
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)    
 
 ## Fire Definition File Parameters    
-(Use default value for all parameters not in italics)      
+(Use default value for all parameters NOT in bold italics)      
 Use the [EstimateWindDistrExample.R script](https://github.com/RHESSys/RHESSys/tree/develop/FIRE) (included with code download under RHESSys/FIRE directory) in Rstudio to estimate the values for the following parameters (uses wind speed and wind direction observational data to generate estimates):    
 wind_shift, p_rvm, mean1_rvm, kappa1_rvm, mean2_rvm, kappa2_rvm, mean_log_wind, sd_log_wind    
 
@@ -369,32 +369,32 @@ slope_k2|k2 for the concave up slope function (k1*exp(k2*slope^2)), where sign(k
 ignition_tmin|the minimum temperature for a possible ignition||10 
 ignition_col|allows for ignition x and y coordinates; -1 if random, or give the index for the ignition column if fixed ignition||-1|Random ignitions only, fixed ignitions not yet implemented    
 ignition_row|allows for ignition x and y coordinates; -1 if random, or give the index for the ignition row if fixed ignition||-1|Random ignitions only, fixed ignitions not yet implemented    
-_fire_write_|Output generated: 0=no detailed fire output; 1=fire size in pixels [(please see more info)](https://github.com/RHESSys/RHESSys/wiki/Information#fire-definition-file-parameter-fire_write); 2=three grids burn/grid iteration; 3=all grids that RHESSys fed into WMFire, generates most detailed fire output--this is additional WMFire output, not RHESSys||0|Internal WMFire output for debugging; should be 0 unless testing - or calculating FRI/Probability         
+_**fire_write**_|Output generated: 0=no detailed fire output; 1=fire size in pixels [(please see more info)](https://github.com/RHESSys/RHESSys/wiki/Information#fire-definition-file-parameter-fire_write); 2=three grids burn/grid iteration; 3=all grids that RHESSys fed into WMFire, generates most detailed fire output--this is additional WMFire output, not RHESSys||0|Internal WMFire output for debugging; should be 0 unless testing - or calculating FRI/Probability         
 fire_verbose|for debugging, printf statements giving location in code and status of fire spread||0    
-_n_rows_|number of rows in the Patch/DEM/Hillslope/Zone raster grids||    
-_n_cols_|number of columns in the Patch/DEM/Hillslope/Zone raster grids||    
+_**n_rows**_|number of rows in the raster grids|||ascii raster files are necessary for the Patch/DEM/Hillslope/Zone maps
+_**n_cols**_|number of columns in the raster grids|||ascii raster files are necessary for the Patch/DEM/Hillslope/Zone maps    
 fire_in_buffer|If set to 1 can go out of boundary; if set to 0 stays in boundary, restricted||0   
 spread_calc_type|Temporary for model development. Alternative calculations of p_spread and p_ign. This is for testing, leave default||9    
-_mean_log_wind_|mean of the log of windspeeds|m/s||This value relates to empirical wind distributions. Windspeed is modeled as a lognormal. [Calculate with EstimateWindDistExample.R script](https://github.com/RHESSys/RHESSys/tree/develop/FIRE)    
-_sd_log_wind_|standard deviation of the log of windspeeds|||[Calculate with EstimateWindDistExample.R script](https://github.com/RHESSys/RHESSys/tree/develop/FIRE)    
-_mean1_rvm_|rvm is for a random mixed von mises distribution, bimodal for wind direction. These values are empirically estimated for the wind distribution in the climate record|||This and the next four rows involve estimating empirical bimodal circular distributions for wind direction. [Calculate with EstimateWindDistExample.R script](https://github.com/RHESSys/RHESSys/tree/develop/FIRE)   
-_mean2_rvm_||||[Calculate with EstimateWindDistExample.R script](https://github.com/RHESSys/RHESSys/tree/develop/FIRE)    
-_kappa1_rvm_||||[Calculate with EstimateWindDistExample.R script](https://github.com/RHESSys/RHESSys/tree/develop/FIRE)    
-_kappa2_rvm_||||[Calculate with EstimateWindDistExample.R script](https://github.com/RHESSys/RHESSys/tree/develop/FIRE)    
-_p_rvm_|proportion of wind direction entries observed within each mode|||[Calculate with EstimateWindDistExample.R script](https://github.com/RHESSys/RHESSys/tree/develop/FIRE)   
+_**mean_log_wind**_|mean of the log of windspeeds|m/s||This value relates to empirical wind distributions. Windspeed is modeled as a lognormal. [Calculate with EstimateWindDistExample.R script](https://github.com/RHESSys/RHESSys/tree/develop/FIRE)    
+_**sd_log_wind**_|standard deviation of the log of windspeeds|||[Calculate with EstimateWindDistExample.R script](https://github.com/RHESSys/RHESSys/tree/develop/FIRE)    
+_**mean1_rvm**_|rvm is for a random mixed von mises distribution, bimodal for wind direction. These values are empirically estimated for the wind distribution in the climate record|||This and the next four rows involve estimating empirical bimodal circular distributions for wind direction. [Calculate with EstimateWindDistExample.R script](https://github.com/RHESSys/RHESSys/tree/develop/FIRE)   
+_**mean2_rvm**_||||[Calculate with EstimateWindDistExample.R script](https://github.com/RHESSys/RHESSys/tree/develop/FIRE)    
+_**kappa1_rvm**_||||[Calculate with EstimateWindDistExample.R script](https://github.com/RHESSys/RHESSys/tree/develop/FIRE)    
+_**kappa2_rvm**_||||[Calculate with EstimateWindDistExample.R script](https://github.com/RHESSys/RHESSys/tree/develop/FIRE)    
+_**p_rvm**_|proportion of wind direction entries observed within each mode|||[Calculate with EstimateWindDistExample.R script](https://github.com/RHESSys/RHESSys/tree/develop/FIRE)   
 ign_def_mod|modifier for ignition moisture_k2, multiply the threshold deficit by this value||1    
 veg_k1|for ignition use veg fuel, this is a temporary parameter used in development, not likely to be retained in final model||0.8|not necessary for spread_calc_type=7 or =9
 veg_k2|for ignition use veg fuel, this is a temporary parameter used in development, not likely to be retained in final model||10|not necessary for spread_calc_type=7 or =9    
-_mean_ign_|mean number of ignitions tested per month, for a monthly poisson draw; should be scaled to use size; will affect return intervals||    
-_ran_seed_|0 for true random seed, > 0 integer for fixed random seed--meaning deterministic and repeatable outputs; other than 0 means fixed - get the same sequence of fires occurring in same patches; use 0 for all||0    
+_**mean_ign**_|mean number of ignitions tested per month, for a monthly poisson draw; should be scaled to use size; will affect fire return intervals (FRI)|||Additional info for calculating FRI    
+_**ran_seed**_|0 for true random seed, > 0 integer for fixed random seed--meaning deterministic and repeatable outputs; other than 0 means fixed - get the same sequence of fires occurring in same patches; use 0 for all||0    
 moisture_ign_k1|Alternative model for ignition probability (under development). For spread_calc_type = 8 or 9 (check! might only be 9). If there is no understory, then overall Et and PET is used for ignition moisture. Possibly replace with an AET with a fixed rooting depth, bec def in understory with shallow roots might overrepresent deficit (an imaginary understory) to represent moisture condition down there||3.8    
 moisture_ign_k2|alternative model for ignition probability under development. for spread_calc_type = 8 or 9 (check! might only be 9)||0.27   
 load_ign_k1|alternative model for ignition probability (under development)|||Currently not implemented pending evaluation of moisture ignition model    
 load_ign_k2|alternative model for ignition probability (under development)|||Currently not implemented pending evaluation of moisture ignition model    
-_calc_fire_effects_|**0=not coupled with fire effects, 1=calculate fire effects (should be standard)**. If set to 0 - fires spread, but do not change RHESSys variables||1    
+_**calc_fire_effects**_|**0=not coupled with fire effects, 1=calculate fire effects (should be standard)**. If set to 0 - fires spread, but do not change RHESSys variables||1    
 include_wui|0 in general-not currently functional, in development for special cases as a flag to read in another grid that defines WUI|| 0   
 fire_size_name|Number to assign to FireSizes*X*.txt filename.||1|May want to use when fire_write parameter is set to 1. [Additional Info](https://github.com/RHESSys/RHESSys/wiki/Information#fire-definition-file-parameter-fire_size_name)
-_wind_shift_|shifts the wind direction distribution so the center is pi (splits the modes)|||[Calculate with EstimateWindDistExample.R script](https://github.com/RHESSys/RHESSys/tree/develop/FIRE)    
+_**wind_shift**_|shifts the wind direction distribution so the center is pi (splits the modes)|||[Calculate with EstimateWindDistExample.R script](https://github.com/RHESSys/RHESSys/tree/develop/FIRE)    
 
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)   
