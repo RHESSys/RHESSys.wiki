@@ -7,7 +7,8 @@ Recommend that this parameter not be set in the .def file, recommended to use th
 Internal WMFire output for debugging; should be 0 unless testing.   
 If fire_write parameter is set to: 
 * fire_write 0 = no detailed fire output    
-* **fire_write 1 = outputs fire size in pixels** - setting fire_write to 1 will output a file called FireSizes1.txt that will indicate if there were any ignitions on the landscape per month and if any pixels burned or not (not every ignition results in a fire). Recommend generating this file if you want to see if/when any fires occurred.    
+* **fire_write 1 = outputs fire size in pixels** - setting fire_write to 1 will output a file called FireSizes1.txt (default output name) that will indicate if there were any ignitions on the landscape per month and if any pixels burned or not (not every ignition results in a fire). Recommend generating this file if you want to see if/when any fires occurred (i.e. for calculating fire return interval (FRI) or burn probabilities).    
+Use in conjunction with the fire_size_name parameter when separate FireSizesX.txt output files are necessary (when running simultaneous simulations & generating output).    
 This file is useful in calculating the natural fire rotation (aka fire return interval), as well as calculating fire probability.    
 FireSizes1.txt does not include header information. The column headings are: Size, Year, Month, Wind direction, Wind speed, Number of ignitions.      
 
@@ -17,8 +18,17 @@ Size|Year|Month|Wind Direction|Wind Speed|Number of ignitions
 10  |1984|10   |1.31151       |6.1464    |2    
 0   |1984|11   |3.64495       |2.19864   |3    
 
-> To convert Size output to hectares burned - multiply the Size in pixels by 0.09, i.e.  if model Size output variable is 25: 25*0.09=2.25 hectare size fire
+> NOTE: To convert Size output to hectares burned - multiply the Size in pixels by 0.09, i.e.  if model Size output variable is 25: 25*0.09=2.25 hectare size fire.    
+NOTE: To calculate a fire return interval: FRI = (Patches in watershed * years simulated) / total patches burned    
 
 * fire_write 2 = outputs three grids of burn/grid iteration, will produce grids for every month (so this can generate a lot of files!)        
 * fire_write 3 = outputs all grids that RHESSys fed into WMfire, this will generate the most detailed fire output--this is additional WMFire output, not RHESSys     
+
+### Fire Definition File Parameter fire_size_name    
+Use in conjunction with fire_write parameter when it is set to 1    
+* Number to assign to FireSizes*X*.txt filename (default output file will be FireSizes1.txt - if separate output files are needed, assign number to this parameter to generate FireSizes2.txt, etc....).    
+* This is for running parallel replicates.    
+* Output is appended to this file every time WMFire is called.    
+* Default number assigned to FireSizes*X*.txt name is 1, so if running multiple simulations at the same time, all output will be written to the same file, potentially overwriting output from other runs, or adding duplicate temporal output.    
+* When running multiple simulations at the same time, create a unique fire.def file for each simulation, assign a different number to the fire_size_name parameter in each fire.def file - also generate a header file for each instance referring to the associated fire.def file  
 
