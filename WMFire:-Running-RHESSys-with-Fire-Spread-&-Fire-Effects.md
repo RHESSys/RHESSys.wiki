@@ -27,11 +27,13 @@ At this time, the firespread model only works with the standard implementation o
 1. Export the patch, DEM, hillslope, and zone maps (that were used to generate the worldfile that will be used to run RHESSys with WMFire) as _**ascii**_ files.    
 Null values MUST be exported as -9999; i.e. if exporting from GRASS gis:    
 r.out.ascii input=dem output=dem.asc dp=0 null=-9999    
+Give each of these ascii files the same prefix followed by the raster type, i.e. HJA.dem, HJA.patch, HJA.hillslope, HJA.zone - making it a 'set' of spatial files.    
+Note: RHESSys7.4 only uses the patch & DEM maps, RHESSys7.5 uses all four maps    
 2. Note the number of rows and columns in the header information of the exported raster ascii files (these should be the same numbers for all maps - you will need this information for the fire definition file).    
 3. Delete the header information from the exported raster ascii files.    
 4. Edit the [fire.def](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files#fire-definition-file-parameters) file parameters **n_rows** and **n_cols** to include the correct information for rows/columns that you noted from the header information of the exported raaster ascii files.    
-5. In the [fire.def](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files#fire-definition-file-parameters) file, edit the wind parameter values. [Tools to calculate wind values](https://github.com/RHESSys/RHESSys/blob/develop/FIRE/EstimateWindDistrExample.R) (R script, execute in Rstudio to produce necessary wind parameter values) have been included in the util/FIRE subdirectory included with the RHESSys code download.     
-6. Add the state variable **fire_parm_ID** into each patch of the worldfile - it must be included within the patch level, immeadiatly after the **landuse_parm_ID** state variable. The **fire_parm_ID** state variable value must match the **fire_parm_ID** assigned in the **fire.def** file, i.e.:    
+5. In the [fire.def](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files#fire-definition-file-parameters) file, edit the wind parameter values. An R(studio) script - [EstimateWindDistrExample.R](https://github.com/RHESSys/RHESSys/blob/develop/FIRE/EstimateWindDistrExample.R) contains tools to calculate the necessary wind parameter values. EstimateWindDistrExample.R is included in the util/FIRE subdirectory included with the RHESSys code download.     
+6. Add the state variable **fire_parm_ID** into each patch of the worldfile - it must be included within the patch level, immediately after the **landuse_parm_ID** state variable. The **fire_parm_ID** state variable value must match the **fire_parm_ID** value assigned in the **fire.def** file, i.e.:    
     
     1.0 fire_parm_ID (in the worldfile)   
     matches    
@@ -43,6 +45,7 @@ r.out.ascii input=dem output=dem.asc dp=0 null=-9999
     To apply the awk script and add the fire_parm_ID to a worldfile:    
     > awk -f add_fireparm_var.awk < worldfile_to_add_to > worldfile_with_fireparm_added    
  
+(Format for RHESSys7.4 compiled with WMFire)
 7. In the worldfile header file, include the path to the fire.def file, before the path to the climate base station.  
   
 Worldfile Header Entry|Description    
@@ -65,7 +68,32 @@ Worldfile Header Entry|Description
 1 | number of climate base station files    
 ../clim/climate_base | path to and name of climate base station    
 
-8. Make sure the dynamic library libwmfire.dylib is in the directory where you will run the RHESSys command line from (i.e. the scripts directory). Include the following line before the RHESSys system call (i.e. before the rhessys command line script):    
+(Format for RHESSys7.5 compiled with WMFire)
+7. In the worldfile header file, include the path to the fire.def file, and the path to the set of raster ascii files - before the path to the climate base station.  
+  
+Worldfile Header Entry|Description    
+|----|-----------|    
+1 | number of basin definition files    
+../defs/basin.def | path to and name of basin definition file    
+1 | number of hilllsope (subbasin) definition files    
+../defs/hillslope.def | path to and name of hillslope definition file     
+1 | number of zone definition files    
+../defs/zone.def | path to and name of zone definition file     
+1 | number of patch (soil) definition files    
+../defs/soil_sandyloam.def | path to and name of soil definition file(s)    
+1 | number of landuse definition files    
+../defs/landuse.def | path to and name of landuse definition file      
+2 | number of vegetation definition files    
+../defs/veg_conifer.def | path to and name of vegetation definition file 
+../defs/veg_shrub.def | path to and name of vegetation definition file    
+**1** | number of fire definition files    
+**../defs/fire.def** | path to and name of fire definition file    
+**1** | num_fire_prefix    
+**../spatial/HJA | path to and ascii raster set prefix 
+1 | number of climate base station files    
+../clim/climate_base | path to and name of climate base station
+
+8. Make sure the dynamic library libwmfire.dylib is in the directory where you will run the RHESSys command line from (i.e. the scripts directory). Include the following line before the RHESSys system call (i.e. before the RHESSys command line script):    
 export LD_LIBRARY_PATH=.    
 (see example below next step)    
 
@@ -74,25 +102,33 @@ If running RHESSys in R, then run the following line:
 before     
 > system(run_rhessys)
 
-9. On the RHESSys command line, include the command line option **-firespread** followed by the spatial resolution of the patch and DEM maps (i.e. generally the resolution of the DEM the model is set up with: 10m, 30m, etc.. This is NOT the size of the patch unit itself - i.e. you may have 90 meter patch units, or a mix of patch sizes - but the spatial resolution of the map is still 30), and the path to & name of the patch/dem ascii maps (**IMPORTANT!** The PATCH ascii map must be listed on the command line FIRST followed by the DEM ascii map):     
+(Format for RHESSys7.4 compiled with WMFire)
+9. On the RHESSys command line, include the command line option **-firespread** followed by the spatial resolution of the model setup (i.e. generally the resolution of the DEM the model is set up with: 10m, 30m, etc.. This is NOT the size of the patch unit itself - i.e. you may have 90 meter patch units, or a mix of patch sizes - but the spatial resolution of the map is still 30), and the path to & name of the patch/dem ascii maps (**IMPORTANT!** The PATCH ascii map must be listed on the command line FIRST followed by the DEM ascii map):     
 
 ```
-    -firespread 30 ../spatial/patch.txt ../spatial/dem.txt    
+    -firespread 30 ../spatial/HJA.patch ../spatial/HJA.dem    
 ```
 
-    where 30 is the patch/DEM spatial resolution, and the ascii files _patch.txt_ and _dem.txt_ are in a 
+    where 30 is the patch/DEM spatial resolution, and the ascii files _HJA.patch_ and _HJA.dem_ are in a 
     directory named _spatial_.    
 
     Example script run with firespread:  
 
 > export LD_LIBRARY_PATH=.    
-> rhessys7.1.1fire -t ../tecfiles/tec.fie -w ../worldfiles/example.world    
+> rhessys7.4fire -t ../tecfiles/tec.fire -w ../worldfiles/example.world    
 -whdr ../worldfiles/example.hdr -r ../flowtables/example.flow    
 -st 1990 10 1 1 -ed 2000 10 1 1 -pre ../out/example    
 -s 3.1 291.8 -sv 3.1 291.8 -svalt 1.3 0.79 -gw 0.18 0.29    
--b -g **-firespread 30 ../spatial/patch_map.asc ../spatial/dem_map.asc**    
+-b -g **-firespread 30 ../spatial/Prefix.patch ../spatial/Prefix.dem**    
 
-9. At this time, [fire effects output](https://github.com/RHESSys/RHESSys/wiki/Fire-output) is only available at an annual temporal level.    
+Note: the -s (m/K), -sv (m/K vertical), -svalt (pore size index/psi air entry), -gw (groundwater 1&2) command line options are not necessary if the values for those parameters are set explicitly in the def files.    
+Note: the -b (or -h, -z, -p, -c) command line option(s) are not necessary when using Output Filters - where the level of spatial output is listed in the output filter.    
+
+(Format for RHESSys7.5 compiled with WMFire)
+9. On the RHESSys command line, include the command line option **-firespread** followed by the spatial resolution of the model setup (i.e. generally the resolution of the DEM the model is set up with: 10m, 30m, etc.. This is NOT the size of the patch unit itself - i.e. you may have 90 meter patch units, or a mix of patch sizes - but the spatial resolution of the map is still 30).    
+(as of RHESSys version 7.5 the ascii raster maps do NOT need to be included on the command line with the **-firespread** option, the maps are instead referred to in the worldfile header via the path to and name of the prefix of the four ascii rasters).
+
+10. At this time, [fire effects output](https://github.com/RHESSys/RHESSys/wiki/Fire-output) is only available at an annual temporal level.    
 To generate Fire Effects model output:
 
 * On the command line include -f    
