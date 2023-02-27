@@ -9,7 +9,7 @@ Click on the little map to get to full map viewer.
 Select the download tool.    
 In the Download tool details, select 'LF 2014 (LF_140)'/Fire Regime/us_140 Mean Fire Return Interval.    
 Click the middle icon, Download Area by Template, then select State Boundaries from template dropdown menu.    
-Click on full map viewer within area of interest (i.e. California). This will take you to a new [USGS website](https://landfire.cr.usgs.gov/Website/distreq/RequestSummary.jsp?TID=AT02&ID=1900&IDDESC=California&PL=FB608HZ)       
+Click on full map viewer within area of interest (i.e. California). This will take you to a new [USGS website (example)](https://landfire.cr.usgs.gov/Website/distreq/RequestSummary.jsp?TID=AT02&ID=1900&IDDESC=California&PL=FB608HZ)       
 Area of interest (California) is split into east and west. Click modify and change download to tif with attributes and projection to UTM.    
 Finally, download that data.    
 
