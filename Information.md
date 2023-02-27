@@ -36,11 +36,19 @@ Use in conjunction with fire_write parameter when it is set to 1
 Set this value to produce the fire occurrence reflective of the natural fire rotation (fire return interval) for the area being modeled.    
 The fire return interval (FRI) can be determined with data from [LANDFIRE](https://www.landfire.gov/). ([Notes on downloading the data](https://github.com/RHESSys/RHESSys/wiki/Landfire-Data)).      
 The (FRI) value can be calibrated for by running the model multiple times with a potential mean_ign value, i.e.    
-Run the model 100 times with the same **mean_ign** value (i.e. 2.5), output the FireSizes.txt file (by setting fire_write parameter to 1). Calculate the average Size value from the FireSizes.txt file across all 100 runs (i.e. the average number of patches that burn over 100 years), then sum the Size variable to determine the total patches burned.   
+Run the model 100 times with the same **mean_ign** value (i.e. 2.5), output the FireSizes.txt file (by setting fire_write parameter to 1).    
+Calculate the average Size variable from the FireSizes.txt file across all 100 runs (i.e. the average number of patches that burn over 100 years),    
+then sum the Size variable to determine the total patches burned.   
 To find the modeled FRI - you need the total number of pixels burned, the number of years simulated, and the number of patches in the watershed:    
 
 ```
 FRI = (Patches in watershed * years simulated) / total patches burned     
+```    
+For example, in a watershed with 6062 patches, where a total of 548 patches burned over a 100 year simulation:
+
 ```
+FRI = (6062*100)/548
+```    
+
 
 
