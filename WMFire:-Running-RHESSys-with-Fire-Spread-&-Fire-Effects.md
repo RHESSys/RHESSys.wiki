@@ -24,10 +24,12 @@
 ### Running RHESSys-WMFire    
 At this time, the firespread model only works with the standard implementation of the model - not the Multiscale Routing implementation.    
 
-1. Export the patch and DEM maps used in the worldfile you will be running with WMFire as **ascii** files. Null values MUST be exported as -9999. (i.e. if exporting from GRASS gis: r.out.ascii input=dem output=dem.asc dp=0 null=-9999)    
-2. Open the ascii file and note the number of rows and columns in the header information of the patch and DEM map ascii files you exported (these should be the same - you will need this information for the fire definition file).    
-3. Delete the header information from the exported map ascii files.    
-4. Edit the [fire.def](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files#fire-definition-file-parameters) file parameters **n_rows** and **n_cols** to include the correct information for rows/columns that you noted from the header information of the patch/DEM map ascii files.    
+1. Export the patch, DEM, hillslope, and zone maps (that were used to generate the worldfile that will be used to run RHESSys with WMFire) as _**ascii**_ files.    
+Null values MUST be exported as -9999; i.e. if exporting from GRASS gis:    
+r.out.ascii input=dem output=dem.asc dp=0 null=-9999    
+2. Note the number of rows and columns in the header information of the exported raster ascii files (these should be the same numbers for all maps - you will need this information for the fire definition file).    
+3. Delete the header information from the exported raster ascii files.    
+4. Edit the [fire.def](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files#fire-definition-file-parameters) file parameters **n_rows** and **n_cols** to include the correct information for rows/columns that you noted from the header information of the exported raaster ascii files.    
 5. In the [fire.def](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files#fire-definition-file-parameters) file, edit the wind parameter values. [Tools to calculate wind values](https://github.com/RHESSys/RHESSys/blob/develop/FIRE/EstimateWindDistrExample.R) (R script, execute in Rstudio to produce necessary wind parameter values) have been included in the util/FIRE subdirectory included with the RHESSys code download.     
 6. Add the state variable **fire_parm_ID** into each patch of the worldfile - it must be included within the patch level, immeadiatly after the **landuse_parm_ID** state variable. The **fire_parm_ID** state variable value must match the **fire_parm_ID** assigned in the **fire.def** file, i.e.:    
     
