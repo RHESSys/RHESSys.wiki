@@ -1,5 +1,5 @@
 ## Downloading data from the LANDFIRE Data Distribution Site
-(written by Ryan Bart)
+(information provided by Ryan Bart)
 
 For the 2016 remap, Landfire no longer generates fire return interval as a separate data layer. Instead, it can be found in the Biophysical Setting (BPS) product. That product caontains 2000+ unique IDs for different regions/ vegetation types/ fire characteristics. The 2014 product does generate a fire return interval.    
 
