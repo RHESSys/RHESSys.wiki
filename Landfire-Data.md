@@ -13,9 +13,9 @@ Click on full map viewer within area of interest (i.e. California). This will ta
 Area of interest (California) is split into east and west. Click modify and change download to tif with attributes and projection to UTM.    
 Finally, download that data.    
 
-Landfire Fire Return Interval Table
+Landfire Fire Return Interval (fri) Table
 
-fri_value | fri_description | fri_description_short    
+fri_map_value | fri_description | fri_description_short    
 ----------|-----------------|----------------------|    
 1| 0-5 Years| 5 
 2| 6-10 Years| 10
