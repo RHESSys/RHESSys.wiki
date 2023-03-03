@@ -857,7 +857,7 @@ Variable Name|Units|Description
 cdf.added_carbon | (kgC/m2) | carbon added due to resprouting, height adjustments to prevent > 100 cover
 cdf.assim_sunlit | (umol/m2/s per leaf) | 
 cdf.assim_shade	 | (umol/m2/s  per leaf) | 
-cdf.psn_to_cpool	    | (kgC/m2/d) | gross photosynthesis 
+cdf.psn_to_cpool	    | (kgC/m2/d) | gross photosynthesis (GPP) 
 cdf.potential_psn_to_cpool	    | (kgC/m2/d) | potential gross photosynthesis 
 cdf.DOC_to_gw	    | (kgC/m2/day) | 
 cdf.trans_sunlit	 | (m/m2/s) |  
@@ -1027,7 +1027,7 @@ cs.num_resprout	  | (num years) | running index of years of resprouting
 cs. age	  | (num years) | 
 cs.mortality_fract	    |   |percentage lost to carbonhydrate storage mortality this year 
 cs.preday_totalc	    | (kgC/m2) | previous days plant carbon total 
-cs.totalc	           | (kgC/m2) | plant carbon total 
+cs.totalc	           | (kgC/m2) | total vegetation biomass as carbon (including roots) 
 cs.net_psn	          | (kgC/m2)  | net photosynthesis (psn-respiration) 
 cs.nppcum	          | (kgC/m2) | cumulative daily npp (net_psn) 
 cs.cpool	          | (kgC/m2) | temporary plant C pool 
