@@ -30,6 +30,12 @@ Other example output variables:
 **streamflow_DON**=streamflow_DON+gw.DONout    
 **plant_resp**=cdf.total_mr+cdf.total_gr    
 **canopy_store**=canopy_rain_stored+canopy_snow_stored   
+**GPP**=cdf.psn_to_cpool    
+**Biomass**=cs.totalc    
+**NPP**=cdf.psn_to_cpool-cdf.total_mr-cdf.total_gr (subtract maintenance and growth from GPP)    
+**stemc**=cs.live_stemc+cs.dead_stemc
+**AboveGroundBiomass**=cs.leafc+cs.live_stemc+cs.dead_stemc    
+
 
  
 
