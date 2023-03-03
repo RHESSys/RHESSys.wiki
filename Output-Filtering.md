@@ -33,7 +33,7 @@ Other example output variables:
 **GPP**=cdf.psn_to_cpool    
 **Biomass**=cs.totalc    
 **NPP**=cdf.psn_to_cpool-cdf.total_mr-cdf.total_gr (subtract maintenance and growth from GPP)    
-**stemc**=cs.live_stemc+cs.dead_stemc
+**stemc**=cs.live_stemc+cs.dead_stemc    
 **AboveGroundBiomass**=cs.leafc+cs.live_stemc+cs.dead_stemc    
 
 
