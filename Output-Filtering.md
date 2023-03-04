@@ -22,7 +22,7 @@ to get two different temporal outputs for the same spatial level, write a separa
 * The “path” and “filename” elements need to be enclosed in double quotes.    
 * Any defined state variable in the code can be output.    
 * Exact state variable names as defined in the code must be used for the filter variable names. However, name re-assignment is possible so that a user specified name is used in the output file instead of the actual code variable name (i.e. the state variable name that must be used in the filter for Stratum Gross Photosynthesis is cdf.psn_to_cpool - but the output filter allows that name to be reassigned to _gpsn_ for output purposes by using **gpsn=cdf.psn_to_cpool** in the filter variable list).   
-* Patch and stratum level variables can be defined as arithmetic expressions (operators include: *, /, +, -, parentheses for groups, and negation). For example, to generate the output evapotranspiration (ET) in the output file, add the appropriate state variables together in the filter and re-assign to the name ET for the output file:   
+* Patch and stratum level variables can be defined as arithmetic expressions (operators include: *, /, +, -, parentheses for groups, and negation). (Variables at basin level can only be named variables, not expression variables.) For example, to generate the output evapotranspiration (ET) in the output file, add the appropriate state variables together in the filter and re-assign to the name ET for the output file:   
 **ET**=evaporation+evaporation_surf+exfiltration_sat_zone+exfiltration_unsat_zone+transpiration_unsat_zone+transpiration_sat_zone    
 Other example output variables:    
 **plantC**=cs.frootc+cs.leafc+cs.live_stemc+cs.dead_stemc+cs.live_crootc+cs.dead_crootc    
