@@ -235,6 +235,8 @@ If no change is being applied to the required state variables, give them a value
 
 Example: If you wanted to reduce C&N vegetation stores, as in the case of fire/clearing, then you would include each of the _canopy_strata C&N state variables with a new value or map of values (place after required state variable rootzone.depth and before required state variable n_basestations). However, you would not need to include optional state variables from any of the other hierarchal levels, and the order of the optional state variables would not matter.
 
+
+#### Generate redefine worldfile    
 Generate the redefine worldfile with the RHESSysPreprocessing R package [world_redefine](https://github.com/RHESSys/RHESSysPreprocessing/blob/master/R/world_redefine.R) function.    
 
 You will need to give the world_redefine function the following inputs:    
