@@ -282,8 +282,8 @@ epc.<br>alloc_livewoodc_woodc | | | 0.073
 epc.maxlgf | | | 0.05
 epc.<br>alloc_prop_day_growth | | | 0.5
 epc.<br>daily_fire_turnover | | | 0.0
-epc.<br>height_to_stem_exp | | | 0.57
-epc.<br>height_to_stem_coef | | | 4.5510415
+epc.<br>height_to_stem_exp |Height to stem carbon relation exponent|m Kg C | 0.57
+epc.<br>height_to_stem_coef |Height to stem carbon relation coefficient |m Kg C | 4.5510415
 epc.gs_tmin |growing season minimum temperature  | | -2.0|important when epc.phenology_flag = DYNAMIC
 epc.gs_tmax |growing season maximum temperature | | 5.0|important when epc.phenology_flag = DYNAMIC
 epc.gs_vpd_min |growing season minimum vapor pressure deficit | | 900|important when epc.phenology_flag = DYNAMIC
