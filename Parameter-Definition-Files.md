@@ -274,9 +274,9 @@ epc.frootlitr_fcel | | |
 epc.frootlitr_flig | | | 0.36
 epc.deadwood_fcel | | |
 epc.deadwood_flig | | | 0.48 
-epc.alloc_frootc_crootc | | | 1.0
-epc.alloc_frootc_leafc | | | 1.325
-epc.alloc_crootc_stemc | | | 0.3
+epc.alloc_frootc_crootc |New fine root to coarse root C allocation| | 1.0
+epc.alloc_frootc_leafc |New fine root to new leaf C allocation| | 1.325
+epc.alloc_crootc_stemc |New coarse root to new stem C allocation | | 0.3
 epc.alloc_stemc_leafc | | | 1.62
 epc.<br>alloc_livewoodc_woodc | | | 0.073
 epc.maxlgf | | | 0.05
