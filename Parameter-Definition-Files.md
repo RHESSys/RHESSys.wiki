@@ -318,8 +318,8 @@ epc.<br>resprout_leaf_carbon | | | 0.001
 epc.litter_gsurf_slope | | | 0.0
 epc.<br>litter_gsurf_<br>intercept | | | 100000000
 epc.coef_CO2 | | | 1.0
-epc.<br>max_storage_percent | | | 0.2
-epc.<br>min_percent_leafg |Minimum % of total biomass stored to become leaf carbon | | =epc.<br>leaf_turnover|this should be less than 0.01 but prob closer to 0.001; controls when depletion of NSC storage to maintain leaf growth is triggerd (as threshold percent of leaves of total biomass - if leaf biomass percent falls below this threshold the NSC pool is accessed)    
+epc.<br>max_storage_percent |Maximum NSC storage percent| | 0.2|Max % of plant total structural C that NSC pool is allowed - once reached additional carbon not allocated to NSC pool; should be greater than 0.1 (some where between 0.2 and 0.3 is probably right)
+epc.<br>min_percent_leafg |Minimum % of total biomass stored for leaf growth | | =epc.<br>leaf_turnover|this should be less than 0.01 but prob closer to 0.001; controls when depletion of NSC storage to maintain leaf growth is triggered (as threshold percent of leaves of total biomass - if leaf biomass percent falls below this threshold the NSC pool is accessed)    
 epc.dickenson_pa | | | 0.25
 epc.waring_pa | | | 0.8
 epc.waring_pb | | | 2.5
