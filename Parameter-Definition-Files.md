@@ -310,7 +310,7 @@ epc.branch_turnover | | | 0.0
 epc.crown_ratio | | | 0.6
 epc.max_daily_mortality | | | 0.005
 epc.min_daily_mortality | | | 0.005
-epc.<br>daily_mortality_<br>threshold | | | 0.0
+epc.<br>daily_mortality_<br>threshold | | | 0.0|tree age above which mortality rates begin to linearly decline from epc.max_daily_mortality to long term epc.daily_mortality_threshold - if epc.daily_mortality_threshold = epc.max_daily_mortality - this threshold this doesn't matter; this is used to "pretend" self thinning    
 epc.<br>dyn_alloc_prop_<br>day_growth | | | 0
 epc.min_leaf_carbon | | | 0.0005
 epc.max_years_resprout | | | 100
