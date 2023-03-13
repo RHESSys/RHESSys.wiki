@@ -242,7 +242,7 @@ epc.gl_smax_shade | | | 9999
 epc.gl_c|	Leaf-scale cuticular conductance|	metres/ s | 0.00006
 gsurf_slope|	Slope of nonvascular conductance vs storage curve - use 0 for vascular strata|	dimensionless | 0.0
 gsurf_intercept|	Intercept for nonvascular conductance vs storage curve -|	dimensionless | 1000000.0
-epc.phenology_flag|	Phenology flag | STATIC, DYNAMIC, [DROUGHT](https://github.com/RHESSys/RHESSys/wiki/The-Mediterranean-Grassland-Phenology-Model) | STATIC | grasses should be set to DYNAMIC; shrubs should be set to STATIC
+epc.phenology_flag|	Phenology flag | STATIC, [DYNAMIC](https://github.com/RHESSys/RHESSys/wiki/Dynamic-Phenology), [DROUGHT](https://github.com/RHESSys/RHESSys/wiki/The-Mediterranean-Grassland-Phenology-Model) | STATIC | grasses should be set to DYNAMIC; shrubs should be set to STATIC
 epc.phenology.type|	Phenology type|	EVERGREEN or DECIDUOUS | EVERGREEN
 epc.max_lai ([Use code default value](https://github.com/RHESSys/RHESSys/wiki/Information#canopy-strata-definition-file-parameter-epcmax_lai))|	Maximum leaf area|	meters2 / kg C | 30.0|[Additional Info](https://github.com/RHESSys/RHESSys/wiki/Information#canopy-strata-definition-file-parameter-epcmax_lai)       
 epc.proj_sla|	Specific leaf area|	meters2 / kg C | 9.0
@@ -284,12 +284,12 @@ epc.<br>alloc_prop_day_growth | | | 0.5
 epc.<br>daily_fire_turnover | | | 0.0
 epc.<br>height_to_stem_exp |Height to stem carbon relation exponent|m Kg C | 0.57
 epc.<br>height_to_stem_coef |Height to stem carbon relation coefficient |m Kg C | 4.5510415
-epc.gs_tmin |growing season minimum temperature  | | -2.0|important when epc.phenology_flag = DYNAMIC
-epc.gs_tmax |growing season maximum temperature | | 5.0|important when epc.phenology_flag = DYNAMIC
-epc.gs_vpd_min |growing season minimum vapor pressure deficit | | 900|important when epc.phenology_flag = DYNAMIC
-epc.gs_vpd_max |growing season maximum vapor pressure deficit | | 4100|important when epc.phenology_flag = DYNAMIC
-epc.gs_dayl_min |growing season day length minimum | | 36000|This with gs_dayl_max, gs_psi_min/max together determine the Growing Season Index (GSI), or when green-up and senescence occur. These thresholds constrain the GSI - if any of these variables are above or below the min or max, it could set the GSI to be below the threshold for growth, or zero, causing senescence; important when epc.phenology_flag = DYNAMIC
-epc.gs_dayl_max | | | 39600|see epc.gs_dayl_min
+epc.gs_tmin |growing season minimum temperature  |degrees C | -2.0|important when epc.phenology_flag = DYNAMIC
+epc.gs_tmax |growing season maximum temperature |degrees C | 5.0|important when epc.phenology_flag = DYNAMIC
+epc.gs_vpd_min |growing season minimum vapor pressure deficit |Pa | 900|important when epc.phenology_flag = DYNAMIC
+epc.gs_vpd_max |growing season maximum vapor pressure deficit |Pa | 4100|important when epc.phenology_flag = DYNAMIC
+epc.gs_dayl_min |growing season day length minimum |seconds | 36000|This with gs_dayl_max, gs_psi_min/max together determine the Growing Season Index (GSI), or when green-up and senescence occur. These thresholds constrain the GSI - if any of these variables are above or below the min or max, it could set the GSI to be below the threshold for growth, or zero, causing senescence; important when epc.phenology_flag = DYNAMIC
+epc.gs_dayl_max | |seconds | 39600|see epc.gs_dayl_min
 epc.gs_psi_min | | | -15.0|see epc.gs_dayl_min
 epc.gs_psi_max | | | -14.0|see epc.gs_dayl_min
 epc.gs_ravg_days | | | 6
