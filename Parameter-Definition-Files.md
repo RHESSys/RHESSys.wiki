@@ -261,7 +261,7 @@ epc.allocation_flag|	Carbon Allocation strategy|	Constant, Dickenson, Waring, Co
 epc.<br>storage_transfer_prop|	Amount of this year's annual allocation to be used - value < 1.0 will maintain a carbon store for use in bad years	|range (0-1) | 0.7
 epc.cpool_mort_fract | NSC pool mortality fraction| | 0.001|Fraction of total plant C in NSC pool below which drought stress mortality occurs- can be interpreted as the fraction of the stand biomass that died
 epc.froot_turnover|	Annual fine root turnover fraction (percent carbon per year)|	range (0-1) | 0.27
-epc.deadleaf_turnover | Dead leaf turnover| | 1.0|Proportion of standing, but dead grass to move into litter pool; important with grass understory
+epc.deadleaf_turnover | Dead leaf turnover| | 1.0|Only used for grasses; Proportion of standing (but dead) grass to move into litter pool; important with grass understory; default value of 1.0 turns off use of deadleaf - value other than 1.0 should be used for grasses
 epc.livewood_turnover | | | 0.7
 epc.kfrag_base | | | 0.01
 epc.froot_cn | | | 139.7
