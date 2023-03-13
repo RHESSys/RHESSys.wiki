@@ -242,7 +242,7 @@ epc.gl_smax_shade | | | 9999
 epc.gl_c|	Leaf-scale cuticular conductance|	metres/ s | 0.00006
 gsurf_slope|	Slope of nonvascular conductance vs storage curve - use 0 for vascular strata|	dimensionless | 0.0
 gsurf_intercept|	Intercept for nonvascular conductance vs storage curve -|	dimensionless | 1000000.0
-epc.phenology_flag|	Phenology flag | STATIC or DYNAMIC | STATIC | (grasses should be set to DYNAMIC)
+epc.phenology_flag|	Phenology flag | STATIC, DYNAMIC, DROUGHT | STATIC | grasses should be set to DYNAMIC; shrubs should be set to STATIC
 epc.phenology.type|	Phenology type|	EVERGREEN or DECIDUOUS | EVERGREEN
 epc.max_lai ([Use code default value](https://github.com/RHESSys/RHESSys/wiki/Information#canopy-strata-definition-file-parameter-epcmax_lai))|	Maximum leaf area|	meters2 / kg C | 30.0|[Additional Info](https://github.com/RHESSys/RHESSys/wiki/Information#canopy-strata-definition-file-parameter-epcmax_lai)       
 epc.proj_sla|	Specific leaf area|	meters2 / kg C | 9.0
