@@ -3,8 +3,8 @@
 
 ### Compiling RHESSys-WMFire    
 1. If it does not already exist - add a directory named _**lib**_ to your RHESSys code files. It should be added at the same level as _**rhessys**_ and _**util**_.    
-1. (i.e. if you [cloned the RHESSys code files](https://github.com/RHESSys/RHESSys/wiki/How-to-get-RHESSys#clone-via-github-client) to create the rhessys_git directory on your local computer - then the RHESSys code files are within the rhessys_git directory. Navigate to the rhessys_git directory and create the new subdirectory _**lib**_ within rhessys_git.)    
-1. Instructions for generating the WMFire library are included with the RHESSys code download, in the rhessy_git/FIRE directory: [readme_boost_install_directions.txt](https://github.com/RHESSys/RHESSys/blob/develop/FIRE/readme_boost_install_directions.txt). Or see instructions for generating the WMFire library (libwmfire.dylib or libwmfire.so) [here](https://github.com/RHESSys/RHESSys/blob/develop/FIRE/readme_boost_install_directions.txt)   
+(i.e. if you [cloned the RHESSys code files](https://github.com/RHESSys/RHESSys/wiki/How-to-get-RHESSys#clone-via-github-client) to create the rhessys_git directory on your local computer - then the RHESSys code files are within the rhessys_git directory. Navigate to the rhessys_git directory and create the new subdirectory _**lib**_ within rhessys_git.)    
+2. Instructions for generating the WMFire library are included with the RHESSys code download, in the rhessy_git/FIRE directory: [readme_boost_install_directions.txt](https://github.com/RHESSys/RHESSys/blob/develop/FIRE/readme_boost_install_directions.txt). Or see instructions for generating the WMFire library (libwmfire.dylib or libwmfire.so) [here](https://github.com/RHESSys/RHESSys/blob/develop/FIRE/readme_boost_install_directions.txt)   
 
 ```diff
 - IMPORTANT: you must generate the WMFire library (libwmfire.dylib) specific to the branch you are working on.    
@@ -23,9 +23,9 @@ NOTE - To run bootstrap.sh in a terminal window, at the terminal command prompt 
 
 (NOTE - if using a more recent version of boost - after running bootstrap.sh you may not have the 'bjam' executable in your boost folder - use the 'b2' executable instead to generate the libwmfire.dylib file.)         
    
-4. Once **libwmfire.dylib** is generated, copy it to the **lib** directory described above.    
-1. Also, in order to run RHESSys-WMFire, copy libwmfire.dylib to the directory where you call the rhessys command line (if following our standard directory structure, copy it to the scripts directory. The libwmfire.dylib library must reside in the directory where you call the RHESSys command line when running with fire spread).        
-1. When you compile RHESSys-WMfire with the _make wmfire='T'_ command, the resulting RHESSys executable will be given the same name as if it was compiled without WMFire (i.e. rhessys7.1.1). You may want to rename the rhessys executable compiled with WMFire to distinguish it from versions compiled without fire, i.e. rhessys7.1.1fire.    
+3. Once **libwmfire.dylib** is generated, copy it to the **lib** directory described above.    
+4. Also, in order to run RHESSys-WMFire, copy libwmfire.dylib to the directory where you call the rhessys command line (if following our standard directory structure, copy it to the scripts directory. The libwmfire.dylib library must reside in the directory where you call the RHESSys command line when running with fire spread).        
+5. When you compile RHESSys-WMfire with the _make wmfire='T'_ command, the resulting RHESSys executable will be given the same name as if it was compiled without WMFire (i.e. rhessys7.1.1). You may want to rename the rhessys executable compiled with WMFire to distinguish it from versions compiled without fire, i.e. rhessys7.1.1fire.    
 
 ```diff
 - NOTE: On Linux - if you try to compile and get an error that random.hpp cannot be found,    
