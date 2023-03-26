@@ -38,14 +38,14 @@ Overall (RZ & UN) change in water for patch p: Δ_p = patch family mean(RZ stor 
 General outline: Water moves between patches, with each patch moving towards the patch family average, mediated by the sharing coefficient.
 
 	Gaining Water (Δ_p > 0)	Losing Water (Δ_p < 0)    
-Root Zone	Δ_pRZ =    
-min(Δ_p * sh_g_p * z_pct_pRZ, FCRZ)	Δ_pRZ =    
-min(Δ_p * sh_l_p, WPRZ)    
-Unsaturated Zone	Δ_pUN =    
-Δ_p * sh_g_p * z_pct_pUN +      
-max(Δ_pRZ – FCRZ, 0)	Δ_pUN =    
-max(Δ_p * sh_l_p – Δ _pRZ, 0)    
-Saturated Zone	Δ_pSA = (patch family mean(SA_storage) – SA_storage_p) * k    
+        Root Zone	Δ_pRZ =    
+        min(Δ_p * sh_g_p * z_pct_pRZ, FCRZ)	Δ_pRZ =    
+        min(Δ_p * sh_l_p, WPRZ)    
+        Unsaturated Zone	Δ_pUN =    
+        Δ_p * sh_g_p * z_pct_pUN +      
+        max(Δ_pRZ – FCRZ, 0)	Δ_pUN =    
+        max(Δ_p * sh_l_p – Δ _pRZ, 0)    
+        Saturated Zone	Δ_pSA = (patch family mean(SA_storage) – SA_storage_p) * k    
 
 
  
