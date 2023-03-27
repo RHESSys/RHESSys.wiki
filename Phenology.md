@@ -42,6 +42,8 @@ NOTE: epc.ndays_expand and epc.ndays_litfall in the vegetation default file are 
 ***
 
 
-## Drought Phenology    
+## Drought Phenology        
 Primarily used in a Mediterranean type ecosystem    
 Leaf out/green up responds to precipitation events rather than seasonality/time of year    
+More Info on [The Mediterranean Grassland Phenology Model](https://github.com/RHESSys/RHESSys/wiki/The-Mediterranean-Grassland-Phenology-Model)    
+
