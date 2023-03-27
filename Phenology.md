@@ -2,7 +2,7 @@
 **Standard phenology model**   
 (Jolly, W.M., Nemani, R. and Running, S.W. (2005), A generalized, bioclimatic index to predict foliar phenology in response to climate. Global Change Biology, 11: 619-632. https://doi.org/10.1111/j.1365-2486.2005.00930.x)   
 
-With static phenology, the growing season parameters need to be set for the start of the growing season and the beginning of leaf drop:
+With static phenology, the growing season parameters need to be set in the vegetation definition/default file for the start of the growing season and the beginning of leaf drop:
 * epc.day_leafon = start of the growing season, the day of the year that 'leaf out' occurs for the vegetation type (day 1-365)   
 (epc.day_leafon is the first day - then epc.ndays_expand indicates the number of days that the leaf out period lasts)    
 * epc.day_leafoff = beginning of leaf drop, the day that signifies the end of the growing season, when leaves begin to fall (day 1 - 365)    
