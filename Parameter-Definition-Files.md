@@ -155,7 +155,7 @@ nitrif_parm_smax |parameters to reduce sensitivity to water stress from NGAS mod
 sand|	Fraction of the soil that is sand, where sand + clay + silt must equal 1|	range (0 - 1) | 0.7
 clay|	Fraction of the soil that is clay, where sand + clay + silt must equal 1|	range (0 - 1) | 0.1
 silt|	Fraction of the soil that is silt, where sand + clay + silt must equal 1|	range (0 - 1) | 0.2
-sat_to_gw_coeff| the amount of water moving from the saturated store to the groundwater store; bypasses roots|% | 1
+sat_to_gw_coeff| the amount of water moving from the saturated store to the groundwater store; bypasses roots|% | 0.0
 snow_albedo_flag| | | age
 bats_b | | | 2
 bats_r3 | | | 0.3
