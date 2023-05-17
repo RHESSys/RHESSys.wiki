@@ -5,7 +5,7 @@
 
 
 ## Reproject DEM in GRASS GIS    
-(Watch a [youtube video](https://www.youtube.com/watch?v=Yv5XjSYUtBs) demonstrating the instructions below for reprojecting & patching 2 maps together)    
+(You can watch a [youtube video](https://www.youtube.com/watch?v=Yv5XjSYUtBs) demonstrating the instructions below for reprojecting & patching 2 maps together)    
 
 
 1.  Set up new GRASS dataset    
