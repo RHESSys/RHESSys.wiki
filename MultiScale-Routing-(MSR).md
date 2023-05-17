@@ -1,7 +1,7 @@
 By William Burke & Naomi Tague
 
 ### How It Works    
-Multiscale routing allows for interactions between, notably the routing of water and shading between, model units – patches, and their associated vegetation types, that are typically at scales too small (<30m) to characterize (spatially) explicitly. Hypothetically, this allows for the transfer of water between neighboring thinned and unthinned trees, or from a sidewalk to a lawn – none of which would typically be represented/accounted for when modeling at a 30m grid cell.     
+Multiscale routing allows for interactions between (notably the routing of water and shading between) model units – patches, and their associated vegetation types, that are typically at scales too small (<30m) to characterize (spatially) explicitly. Hypothetically, this allows for the transfer of water between neighboring thinned and unthinned trees, or from a sidewalk to a lawn – none of which would typically be represented/accounted for when modeling at a 30m grid cell.     
 Example: patch family, containing patches A, B, and C    
 “Real” (hypothetical) arrangement	         Internal model conceptualization	         
         
