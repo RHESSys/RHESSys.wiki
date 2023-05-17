@@ -1,6 +1,7 @@
 <a name="top"></a>
 1. [How to set up a GRASS data set](#set-up-the-grass-data-set)      
 1. [Import DEM](#import-the-dem)    
+      [Reprojecting the DEM](#import-the-dem)    
 1. [Setting the region](#set-the-region)    
 1. [Import Point Data](#import-ascii-vector-map-files-point-data)    
 1. [Slope and Aspect](#generate-slope-and-aspect-maps)    
@@ -82,7 +83,7 @@ Only one method (A, B, C) is necessary to complete each task below – but try e
 ### Create input maps for RHESSys spatial requirements    
 
 #### Import the DEM    
-(provided as an ascii raster file):    
+[Instruction for reprojecting DEM if necessary](https://github.com/RHESSys/RHESSys/wiki/Troubleshooting#reproject-dem-in-grass-gis)        
 (Choose one of the methods below – A, B, or C)    
 **A. Menu** – click File/Import Raster Data/Ascii grid import, (this will bring up the r.in.ascii window)    
 Required Tab: Name for output raster map=hjadem30m    
