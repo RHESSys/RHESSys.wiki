@@ -14,7 +14,17 @@ Example: ONE patch family, containing THREE patches: patch1 (tree & grass), patc
 Or see “MultiscaleRoutingSetup.docx” in the main RHESSys repository at /util/Multiscale
 
 ### Characterization in RHESSys
-RHESSys uses patches as the smallest spatial unit. Multiscale routing leverages the existing spatial units in RHESSys by placing multiple patches in the exact same location.  These co-located patches together are a patch family, and the routing of multiscale routing, termed “local routing” occurs between these patches, in addition to the normal topographic hillslope routing present in RHESSys which functions as normal. 
+RHESSys uses patches as the smallest spatial unit. Multiscale routing leverages the existing spatial units in RHESSys by placing multiple patches in the exact same location.  These co-located patches together are a patch family, and the routing of multiscale routing, termed “local routing” occurs between these patches, in addition to the normal topographic hillslope routing present in RHESSys which functions as normal.    
+
+* Patches reflect distributions of land cover (species, open-space gaps)    
+* Assumes that these land covers are well mixed  within a patch family     
+* Exchanges based on rules (e.g., root accessibility) and moisture gradients    
+* Multiple aspatial patches within a family allow for within patch heterogeneity    
+* Aspatial patches can differ by:    
+    * vegetation type (biomass, height, root depth)    
+    * Surface coverage (open areas, thinned areas, remaining trees)    
+    * surface properties (litter)    
+* Exchanges of water between trees, between trees and open space (root-based access to neighboring tree stores)    
 
 ### Multiscale Routing Logic in RHESSys
 Multiscale routing can hypothetically simulate any number of water transferring processes that occur at scales smaller than RHESSys models.  The first demonstration though will simulate the access/lack of access that trees and other vegetation has due to their roots. New uses of multiscale routing will require rethinking the logic behind how water is routed within a patch family.
