@@ -4,6 +4,8 @@ By William Burke & Naomi Tague
 Multiscale routing (MSR) allows for interactions between (notably the routing of water and shading between) **model units** – multiple patches within a single **_patch family_** - and their associated vegetation types that are typically at scales too small (<30m) to characterize (spatially) explicitly. Hypothetically, this allows for the (within patch) transfer of water between neighboring thinned and unthinned trees, or from a sidewalk to a lawn – none of which would typically be represented/accounted for when modeling at a 30m grid cell.     
 Example: ONE patch family, containing THREE patches: patch1 (tree & grass), patch2 (shrub & grass), and patch3 (grass only)    
 
+![PatchFamilyConcept](https://github.com/RHESSys/RHESSys/assets/3721146/6c4c5fcc-928c-4d08-92e7-74f735c7322a)
+
 ![PatchFamilyDetail](https://github.com/RHESSys/RHESSys/assets/3721146/c0924e91-a6ad-495c-8f99-a2a62842adb2)
 
         
