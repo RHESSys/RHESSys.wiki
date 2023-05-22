@@ -1,5 +1,10 @@
 By William Burke & Naomi Tague
 
+### RHESSys-Multiscale (RHESSys-MSR)    
+* New aspatial approach is superimposed on the original spatially explicit routing within RHESSys    
+* Allows the model to better account for forest density reduction, species interactions, and urban eco-hydrology    
+* Allows for finer scale lateral water and nutrient transport often driven by land cover heterogeneity rather than topographic gradients (i.e., redistribution of water between open space and vegetated patches, or between roofs and lawns in the urban context).   
+
 ### How It Works    
 Multiscale routing (MSR) allows for interactions between (notably the routing of water and shading between) model units – multiple **_patches_** within a single **_patch family_** - and their associated vegetation types that are typically at scales too small (<30m) to characterize (spatially) explicitly. Hypothetically, this allows for the (within patch family) transfer of water between neighboring patches of thinned and unthinned trees, or from a sidewalk to a lawn – none of which would typically be represented/accounted for when modeling at a 30m grid (patch) cell.     
 Example: ONE patch family, containing THREE patches: patch1 (tree & grass), patch2 (shrub & grass), and patch3 (grass only)    
@@ -8,9 +13,8 @@ Example: ONE patch family, containing THREE patches: patch1 (tree & grass), patc
 
 ![PatchFamilyDetail](https://github.com/RHESSys/RHESSys/assets/3721146/c0924e91-a6ad-495c-8f99-a2a62842adb2)
 
-        
- 
-[Instructions for use](https://github.com/RHESSys/RHESSys/wiki/MSR-application)    
+
+ [Instructions for use](https://github.com/RHESSys/RHESSys/wiki/MSR-application)    
 Or see “MultiscaleRoutingSetup.docx” in the main RHESSys repository at /util/Multiscale
 
 ### Characterization in RHESSys
