@@ -31,7 +31,7 @@ RHESSys uses patches as the smallest spatial unit. Multiscale routing leverages 
 * Exchanges of water between trees, between trees and open space (root-based access to neighboring tree stores)    
 
 ### Multiscale Routing Logic in RHESSys
-Multiscale routing can hypothetically simulate any number of water transferring processes that occur at scales smaller than RHESSys models at the hillslope level.  The first demonstration though will simulate the access/lack of access that trees and other vegetation have due to their roots. New uses of multiscale routing will require rethinking the logic behind how water is routed within a patch family.
+Multiscale routing can hypothetically simulate any number of water transferring processes that occur at scales smaller than RHESSys models topographically.  The first demonstration though will simulate the access/lack of access that trees and other vegetation have due to their roots. New uses of multiscale routing will require rethinking the logic behind how water is routed within a patch family.
 
 ### Multiscale Routing in RHESSys – Root Access
 The terms, equations, and graphics here describe how we simulate the transferring of water between neighboring vegetation due to root access (or lack thereof). 
