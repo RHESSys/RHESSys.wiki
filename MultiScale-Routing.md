@@ -2,13 +2,14 @@ By William Burke & Naomi Tague
 
 1. [About](#rhessys-multiscale-rhessys-msr)    
 2. [How It Works](#how-it-works)    
-3. [Characterization in RHESSys](#characterization-in-rhessys)    
-4. [Multiscale Routing Logic](#multiscale-routing-logic-in-rhessys)    
-5. [Multiscale Routing - Root Access](#multiscale-routing-in-rhessys--root-access)    
+3. [How to use](#how-to-use)    
+4. [Characterization in RHESSys](#characterization-in-rhessys)    
+5. [Logic](#multiscale-routing-logic-in-rhessys)    
+6. [Root Access](#multiscale-routing-in-rhessys--root-access)    
     [Equations](#terms)    
     [Internal Loop Mechanics (RZ &amp; UNSAT)](#internal-loop-mechanics-rz--unsat)    
-6. [Multiscale Routing – Shading](#multiscale-routing-in-rhessys--shading)    
-7. [Multiscale Routing – Thinning and Fire](#multiscale-routing-in-rhessys--thinning-and-fire)        
+7. [Shading](#multiscale-routing-in-rhessys--shading)    
+8. [Thinning and Fire](#multiscale-routing-in-rhessys--thinning-and-fire)        
 
 ### RHESSys-Multiscale (RHESSys-MSR)    
 * New aspatial approach is superimposed on the original spatially explicit routing within RHESSys    
@@ -23,7 +24,7 @@ Example: ONE patch family, containing THREE patches: patch1 (tree & grass), patc
 
 ![PatchFamilyDetail](https://github.com/RHESSys/RHESSys/assets/3721146/c0924e91-a6ad-495c-8f99-a2a62842adb2)
 
-
+### How to use    
  [Instructions for use](https://github.com/RHESSys/RHESSys/wiki/MSR-application)    
 Or see “MultiscaleRoutingSetup.docx” in the main RHESSys repository at /util/Multiscale
 
