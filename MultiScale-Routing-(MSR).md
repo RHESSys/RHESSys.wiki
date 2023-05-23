@@ -37,21 +37,24 @@ Multiscale routing can hypothetically simulate any number of water transferring 
 The terms, equations, and graphics here describe how we simulate the transferring of water between neighboring vegetation due to root access (or lack thereof). 
 
 ### Terms
-For patch X (A, B, C, etc.) = _p    
-Storage = stor    
-Change in storage = Δ    
-Root zone = RZ    
-Unsaturated zone = UN    
-Saturated zone store = SA    
-Field capacity = FC    
-Sharing coefficient (losing) = sh_l    
-Sharing coefficient (gaining) = sh_g    
-Max stomatal closure = max_sc    
-Wilting point = WP    
-Conductivity = k    
-Proportion of RZ+UN depth that’s root zone = z_pct_pRZ      
-Proportion of RZ+UN depth that’s unsaturated zone = z_pct_pUN    
-Overall (RZ & UN) change in water for patch p: Δ_p = patch family mean(RZ stor + UN stor) - (RZ stor p + UN stor p)    
+
+|Variable|Representation|
+|--------|--------------|
+For patch X (A, B, C, etc.)| _p    
+Storage| stor    
+Change in storage| Δ    
+Root zone| RZ    
+Unsaturated zone| UN    
+Saturated zone store| SA    
+Field capacity| FC    
+Sharing coefficient (losing)| sh_l    
+Sharing coefficient (gaining)| sh_g    
+Max stomatal closure| max_sc    
+Wilting point| WP    
+Conductivity| k    
+Proportion of RZ+UN depth that’s root zone| z_pct_pRZ      
+Proportion of RZ+UN depth that’s unsaturated zone| z_pct_pUN    
+Overall (RZ & UN) change in water for patch p: Δ_p| patch family mean(RZ stor + UN stor) - (RZ stor p + UN stor p)    
 
 General outline: Water moves between patches, with each patch moving towards the patch family average, mediated by the sharing coefficient.    
 
