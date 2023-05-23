@@ -69,7 +69,7 @@ E.g. delta_loss = (rz_stor + unsat_stor) * patch_area * loss_sharing_coef
 3)	For patches > mean wetness, find delta for each patch, accounting for both the gaining sharing coefficient, and the amount of water made available when losing (via sum_actual_losses/sum_potential_losses)    
 4)	For patches < mean, adjust amount lost, for cases where less than the allocated loss was taken by gaining patches (eg if gaining coeff is >1)    
 
-#### Multiscale Routing in RHESSys – Shading    
+### Multiscale Routing in RHESSys – Shading    
 Shading can occur when the vegetation of other patches within a patch family creates a higher angle to the horizon than the horizon angle map input to RHESSys. Equations below show derivation of angle. Adjustment of kdown (direct and difuse) occurs:     
 1)	IF (patch family angle - base horizon angle) > 1hr of base horizon angle based on current day length (e.g. if day is 12 hrs and horizon covers 180 degrees, 1hr is 15 degrees)    
 2)	Adjust      
@@ -78,7 +78,7 @@ Shading can occur when the vegetation of other patches within a patch family cre
 
   
 
-#### Multiscale Routing in RHESSys – Thinning and Fire
+### Multiscale Routing in RHESSys – Thinning and Fire
 **Thinning works**    
 -	Area can’t change    
 -	Dealing with percent cover
@@ -87,12 +87,12 @@ Shading can occur when the vegetation of other patches within a patch family cre
 -	Understory removal happens everywhere
 -	Selection thinning on specific aspatial patches
 
-Fire Spread
+**Fire Spread**
 -	Slope and wind are the same across patch family
 -	Litter load and 1-AET/PET calculated at patch level, turned into probabilities, spatially averaged across patch family
 
 
-Fire Effects
+**Fire Effects**
 -	Done per patch
 
 
