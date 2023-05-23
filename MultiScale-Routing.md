@@ -1,5 +1,14 @@
 By William Burke & Naomi Tague
 
+1. [About](#rhessys-multiscale-rhessys-msr)    
+2. [How It Works](#how-it-works)    
+3. [Characterization in RHESSys](#characterization-in-rhessys)    
+4. [Multiscale Routing Logic](#multiscale-routing-logic-in-rhessys)    
+5. [Multiscale Routing - Root Access](#multiscale-routing-in-rhessys--root-access)    
+    [Equations](#terms)    
+    [Internal Loop Mechanics (RZ &amp; UNSAT)](#internal-loop-mechanics-rz--unsat)    
+6. [Multiscale Routing – Shading](#multiscale-routing-in-rhessys--shading)    
+7. [Multiscale Routing – Thinning and Fire](#multiscale-routing-in-rhessys--thinning-and-fire)        
 
 ### RHESSys-Multiscale (RHESSys-MSR)    
 * New aspatial approach is superimposed on the original spatially explicit routing within RHESSys    
