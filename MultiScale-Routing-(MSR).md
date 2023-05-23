@@ -1,5 +1,6 @@
 By William Burke & Naomi Tague
 
+
 ### RHESSys-Multiscale (RHESSys-MSR)    
 * New aspatial approach is superimposed on the original spatially explicit routing within RHESSys    
 * Allows the model to better account for forest density reduction, species interactions, and urban eco-hydrology    
