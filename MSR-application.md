@@ -2,7 +2,12 @@ Multi-Scale Routing Setup
 Author: Will Burke    
 Date: Fall 2019    
 
-[How it works](https://github.com/RHESSys/RHESSys/wiki/MultiScale-Routing)
+1. [How it works](https://github.com/RHESSys/RHESSys/wiki/MultiScale-Routing)    
+1. [Set Up](#set-up)    
+1. [Generate MSR input files](#generate-msr-input-files)    
+1. [Running RHESSys-MSR](#running-rhessys-msr)    
+1. [Output](#output)    
+1. [ASP rules file contents](#asp-rules-file-contents)    
 
 ### Set Up    
 -	Download and use the [RHESSysPreprocessing R package](https://github.com/RHESSys/RHESSysPreprocessing) to setup the [_worldfile_](https://github.com/RHESSys/RHESSys/wiki/Worldfile) and [_flowtable_](https://github.com/RHESSys/RHESSys/wiki/Flowtable) input files.    
