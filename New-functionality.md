@@ -1,3 +1,7 @@
+## RHESSys-MSR    
+[MultiScale Routing](https://github.com/RHESSys/RHESSys/wiki/MultiScale-Routing)    
+Allows for finer scale lateral water and nutrient transport driven by land cover heterogeneity rather than topographic gradients    
+
 ## RHESSys7.0 new functionality
 
 [State Variables](#worldfile-contents)
