@@ -1,4 +1,5 @@
 By William Burke & Naomi Tague
+edited by and contributed to by Janet Choate
 
 1. [About](#rhessys-multiscale-rhessys-msr)    
 2. [How It Works](#how-it-works)    
