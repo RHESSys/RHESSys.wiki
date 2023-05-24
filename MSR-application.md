@@ -49,6 +49,21 @@ Include the asprules command option in the RHESSysPreprocess command:
 
 ### ASP rules file    
 
+* An asp_rules file can contain one or multiple Rules    
+* Each Rule must have a unique ID        
+* Each Rule can have a unique combination of patch counts and vegetation types    
+* Patches can be identical or different
+* The patch family can be divided into any number of patches       
+* The percent area allotted can differ per patch, but all patches within a Patch Family must sum to 100%, i.e.: 2 patches=60/40%, 6 patches=35/25/20/10/5/5%    
+* Values for percent family area, canopy strata, and vegetation parameter ID must be delimited by the pipe symbol "|" (vertical line bar) to differentiate each aspatial patch     
+* The pct_family_area, canopy_strata, and veg_parm_ID variables must have values for each subpatch_count (i.e. if the subpatch_count is 3, then there must be 3 values included for pct_family_area separated by "|", 3 values for canopy_strata separated by "|", 3 values (or combination of value in the case of multiple strata in a patch) for veg_parm_ID separated by "|"    
+* Each patch within a patch family can have one or multiple strata; parameter ID's for multiple strata in the same patch only need to be separated by a space    
+* Empty lines, indentation, and white spaces are okay; anything preceded by # will be ignored (so comments can be included)    
+
+
+
+
+
 |Variable|Definition|
 |--------|----------|
 ID| rule identification number    
