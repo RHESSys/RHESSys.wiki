@@ -299,7 +299,7 @@ A generic template file would be layed out like so:
     
 ***
 
-### State Variables for each level of the hierarchy    
+### State Variables for each level of the hierarchy in the template    
 (use scroll bar at bottom of table to see Stratum variables)    
     
 Basin Vars|	Hillslope Vars|	Zone Vars|	Patch Vars|	Stratum Vars|
