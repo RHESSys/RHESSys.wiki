@@ -51,7 +51,7 @@ Include the asprules command option in the RHESSysPreprocess command:
 ID| rule identification number    
 subpatch_count| the number of patches in the patch family, must occur in the rules doc above the patch level    
 _patch| delineates where patch (family) level state variables begin    
-pct_family_area| portion of the patch family area made up by each constituent patch    
+pct_family_area| percent of the patch family area made up by each constituent patch; include a value for each patch separated by | (pipe character), all values must sum to 1     
 _canopy_strata| delineates where canopy strata level variables begin    
 veg_parm_ID| default ID for each vegetation type in each patch
 
