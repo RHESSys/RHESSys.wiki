@@ -7,7 +7,7 @@ Date: Fall 2019
 1. [Generate MSR input files](#generate-msr-input-files)    
 1. [Running RHESSys-MSR](#running-rhessys-msr)    
 1. [Output](#output)    
-1. [ASP rules file contents](#asp-rules-file-contents)    
+1. [ASP rules file](#asp-rules-file)    
 
 ### Set Up    
 -	Download and use the [RHESSysPreprocessing R package](https://github.com/RHESSys/RHESSysPreprocessing) to setup the [_worldfile_](https://github.com/RHESSys/RHESSys/wiki/Worldfile) and [_flowtable_](https://github.com/RHESSys/RHESSys/wiki/Flowtable) input files.    
@@ -44,7 +44,7 @@ Include the asprules command option in the RHESSysPreprocess command:
 -	In addition to existing patchIDs - familyIDs will indicate the overarching families that individual patches belong to.
 -	Rz_transfer, unsat_transfer, and sat_transfer are new outputs at the patch level that capture the amount being laterally transferred to other patches within the patch family (positive values of gains, negative for loses).
 
-### ASP rules file contents    
+### ASP rules file    
 
 |Variable|Definition|
 |--------|----------|
@@ -53,7 +53,19 @@ subpatch_count| the number of patches in the patch family, must occur in the rul
 _patch| delineates where patch (family) level state variables begin    
 pct_family_area| percent of the patch family area made up by EACH constituent patch; include a value for each patch separated by the pipe character, all values must sum to 1     
 _canopy_strata| delineates where canopy strata level variables begin    
-veg_parm_ID| default ID for each vegetation type in each patch
+veg_parm_ID| default ID for each vegetation type in each patch    
 
+#### Example asp_rules file explained    
+This is an asp_rules file with 2 rules:    
+  * Rule 1 is for Patch Family's that contain 3 patches: 40% of the patch family consists of conifers & grass, another 40% consists of just shrubs, and 20% is just grass    
+  * Rule 2 is for Patch Family's that contain 2 patches: 50% of the patch family consists of shrubs & grass, and 50% consists of just grass    
+  * Because there are 2 rules, a map is needed to delineate what areas are defined by the make up of rule 1, and what areas are defined by the make up of rule2    
+  * In the case where all patch family's have the same make up - only 1 rule is needed and no map is required    
+
+![asp_rules_figure8](https://github.com/RHESSys/RHESSys/assets/3721146/f0cfa1fc-cb69-4d36-bf54-0ad79d64f5d1)    
+
+As an asp_rules text file:
+
+![asp_rules_text_file](https://github.com/RHESSys/RHESSys/assets/3721146/ca5de569-f3b7-44be-9328-b5d219c155f2)
 
 
