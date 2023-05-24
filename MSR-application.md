@@ -54,3 +54,6 @@ _patch| delineates where patch (family) level state variables begin
 pct_family_area| portion of the patch family area made up by each constituent patch    
 _canopy_strata| delineates where canopy strata level variables begin    
 
+
+
+
