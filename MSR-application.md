@@ -1,6 +1,7 @@
 Multi-Scale Routing Setup    
 Author: Will Burke    
-Date: Fall 2019    
+Date: Fall 2019     
+(edited by and contributed to by Janet Choate)       
 
 1. [How it works](https://github.com/RHESSys/RHESSys/wiki/MultiScale-Routing)    
 1. [Set Up](#set-up)    
