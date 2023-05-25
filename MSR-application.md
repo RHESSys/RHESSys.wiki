@@ -50,7 +50,7 @@ Include the asprules command option in the RHESSysPreprocess command:
 
 ### ASP rules file    
 
-* An asp_rules file can contain one or multiple Rules    
+* An asp_rules file can contain just one or multiple Rules    
 * Each Rule must have a unique ID        
 * Each Rule can have a unique combination of patch counts and vegetation types    
 * Patches can be identical or different
