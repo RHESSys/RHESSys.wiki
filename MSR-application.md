@@ -50,7 +50,17 @@ Include the asprules command option in the RHESSysPreprocess command:
 
 ### ASP rules file    
 
-* An asp_rules file can contain just one or multiple Rules    
+|Variable|Definition|
+|--------|----------|
+ID| rule identification number    
+subpatch_count| the number of patches in the patch family, must occur in the rules doc above the patch level    
+_patch| delineates where patch (family) level state variables begin    
+pct_family_area| percent of the patch family area made up by EACH constituent patch;    include a value for each patch separated by the pipe character, all values must sum to 1     
+_canopy_strata| delineates where canopy strata level variables begin    
+veg_parm_ID| default ID for each vegetation type in each patch    
+
+
+* An asp_rules file can contain just one rule or multiple Rules    
 * Each Rule must have a unique ID        
 * Each Rule can have a unique combination of patch counts and vegetation types    
 * Patches can be identical or different
@@ -61,18 +71,13 @@ Include the asprules command option in the RHESSysPreprocess command:
 * Each patch within a patch family can have one or multiple strata; parameter ID's for multiple strata in the same patch only need to be separated by a space    
 * Empty lines, indentation, and white spaces are okay; anything preceded by # will be ignored (so comments can be included)    
 
+![asp_rules_text_file_diagramed](https://github.com/RHESSys/RHESSys/assets/3721146/ab5cd234-3c1f-40de-ba36-43a41137ecb3)
 
 
 
 
-|Variable|Definition|
-|--------|----------|
-ID| rule identification number    
-subpatch_count| the number of patches in the patch family, must occur in the rules doc above the patch level    
-_patch| delineates where patch (family) level state variables begin    
-pct_family_area| percent of the patch family area made up by EACH constituent patch; include a value for each patch separated by the pipe character, all values must sum to 1     
-_canopy_strata| delineates where canopy strata level variables begin    
-veg_parm_ID| default ID for each vegetation type in each patch    
+
+
 
 #### Example asp_rules file explained    
 This is an asp_rules file with 2 rules:    
@@ -83,9 +88,6 @@ This is an asp_rules file with 2 rules:
 
 ![asp_rules_figure8](https://github.com/RHESSys/RHESSys/assets/3721146/f0cfa1fc-cb69-4d36-bf54-0ad79d64f5d1)    
 
-#### A text file of asp_rules diagramed:
-
-![asp_rules_text_file_diagramed](https://github.com/RHESSys/RHESSys/assets/3721146/ab5cd234-3c1f-40de-ba36-43a41137ecb3)    
 
 #### Simple asp_rules text file as it would appear for use:    
 
