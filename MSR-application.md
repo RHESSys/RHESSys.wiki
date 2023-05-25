@@ -83,7 +83,11 @@ This is an asp_rules file with 2 rules:
 
 ![asp_rules_figure8](https://github.com/RHESSys/RHESSys/assets/3721146/f0cfa1fc-cb69-4d36-bf54-0ad79d64f5d1)    
 
-As an asp_rules text file:
+#### A text file of asp_rules diagramed:
+
+![asp_rules_text_file_diagramed](https://github.com/RHESSys/RHESSys/assets/3721146/ab5cd234-3c1f-40de-ba36-43a41137ecb3)    
+
+#### Simple asp_rules text file as it would appear for use:    
 
 ![asp_rules_text_file](https://github.com/RHESSys/RHESSys/assets/3721146/ca5de569-f3b7-44be-9328-b5d219c155f2)
 
