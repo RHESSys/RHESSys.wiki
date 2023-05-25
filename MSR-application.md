@@ -78,7 +78,7 @@ veg_parm_ID| default ID for each vegetation type in each patch
 This is an asp_rules file with 2 rules:    
   * Rule 1 is for Patch Family's that contain 3 patches: 40% of the patch family consists of conifers & grass, another 40% consists of just shrubs, and 20% is just grass    
   * Rule 2 is for Patch Family's that contain 2 patches: 50% of the patch family consists of shrubs & grass, and 50% consists of just grass    
-  * Because there are 2 rules, a map is needed to delineate what areas are defined by the make up of rule 1, and what areas are defined by the make up of rule2    
+  * Because there are 2 rules, a map is needed to delineate what areas are defined by the make up of rule 1, and what areas are defined by the make up of rule2 (Simply a watershed map with areas assigned either 1 or 2, to which the respective rule will be applied)       
   * In the case where all patch family's have the same make up - only 1 rule is needed and no map is required    
 
 ![asp_rules_figure8](https://github.com/RHESSys/RHESSys/assets/3721146/f0cfa1fc-cb69-4d36-bf54-0ad79d64f5d1)    
