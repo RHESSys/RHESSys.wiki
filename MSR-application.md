@@ -13,7 +13,7 @@ Date: Fall 2019
 ### Set Up    
 -	Download and use the [RHESSysPreprocessing R package](https://github.com/RHESSys/RHESSysPreprocessing) to setup the [_worldfile_](https://github.com/RHESSys/RHESSys/wiki/Worldfile) and [_flowtable_](https://github.com/RHESSys/RHESSys/wiki/Flowtable) input files.    
 -	Begin setup normally with a [template](https://github.com/RHESSys/RHESSys/wiki/Template) and associated input maps. Example templates are included with the RHESSys develop branch code download, in the util/templates/Standard directory, for both [standard](https://github.com/RHESSys/RHESSys/blob/develop/util/templates/Standard/template.new_tags) and [MSR](https://github.com/RHESSys/RHESSys/blob/develop/util/templates/Standard/template.msr) setups (the MSR example is set up for an overstory and an understory, i.e. two stratum, and uses an asp_rule map). 
--	Setup/modify/write your rules file. The “rules file” is needed for multiscale routing, and it defines the setups of patch families and patches within them. A rule ID will at minimum have the information on the number of patches in the patch family (subpatch_count), and the percent coverage of each of the constituent patches (pct_family_area). Additional information, to overwrite any information included in the template can be included specifically for each patch, and basics such as the cover type should probably be included with any use of multiscale routing. See [term definitions](https://github.com/RHESSys/RHESSys/wiki/MultiScale-Routing#terms) and [example rules file](https://github.com/RHESSys/RHESSys/blob/develop/util/Multiscale/Example.rules). Example rules file is included with the RHESSys develop code download in the util/Multiscale directory.
+-	Setup/modify/write your rules file ([see details](#asp-rules-file)). The “rules file” is needed for multiscale routing, and it defines the setups of patch families and the aspatial patches within them. A _rule ID_ will at minimum have the information on the number of patches in the patch family (_subpatch_count_), and the percent coverage of each of the constituent patches (_pct_family_area_). Additional information, to overwrite any information included in the template, can be included specifically for each patch, and basics such as the cover type should probably be included with any use of multiscale routing. See [term definitions](https://github.com/RHESSys/RHESSys/wiki/MultiScale-Routing#terms) and [example rules file](https://github.com/RHESSys/RHESSys/blob/develop/util/Multiscale/Example.rules). Example rules file is included with the RHESSys develop code download in the util/Multiscale directory.
 -	In the worldfile **template**, add a patch level state variable called “asp_rule” (insert before the state variable **lna**) and have it point to the input map or value being used to define your patch family rules. In this way either a single patch family rule, or multiple patch family rules for spatial variation can be used. Example use in template:     
 
 |State variable|Function|Constant value or Map|Use with|
@@ -55,7 +55,7 @@ Include the asprules command option in the RHESSysPreprocess command:
 ID| rule identification number    
 subpatch_count| the number of patches in the patch family, must occur in the rules doc above the patch level    
 _patch| delineates where patch (family) level state variables begin    
-pct_family_area| percent of the patch family area made up by EACH constituent patch;    include a value for each patch separated by the pipe character, all values must sum to 1     
+pct_family_area| percent of the patch family area made up by EACH constituent aspatial patch;    include a value for each patch separated by the pipe character, all values must sum to 1     
 _canopy_strata| delineates where canopy strata level variables begin    
 veg_parm_ID| default ID for each vegetation type in each patch    
 
@@ -73,11 +73,9 @@ veg_parm_ID| default ID for each vegetation type in each patch
 
 ![asp_rules_text_file_diagramed](https://github.com/RHESSys/RHESSys/assets/3721146/ab5cd234-3c1f-40de-ba36-43a41137ecb3)
 
+#### Text file of asp_rules as it would appear for use:    
 
-
-
-
-
+![asp_rules_text_file](https://github.com/RHESSys/RHESSys/assets/3721146/ca5de569-f3b7-44be-9328-b5d219c155f2)
 
 #### Example asp_rules file explained    
 This is an asp_rules file with 2 rules:    
@@ -89,8 +87,6 @@ This is an asp_rules file with 2 rules:
 ![asp_rules_figure8](https://github.com/RHESSys/RHESSys/assets/3721146/f0cfa1fc-cb69-4d36-bf54-0ad79d64f5d1)    
 
 
-#### Simple asp_rules text file as it would appear for use:    
 
-![asp_rules_text_file](https://github.com/RHESSys/RHESSys/assets/3721146/ca5de569-f3b7-44be-9328-b5d219c155f2)
 
 
