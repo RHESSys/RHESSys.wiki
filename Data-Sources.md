@@ -12,7 +12,7 @@ Additional spatial data (i.e. land cover/land use, soils), observational input d
 1. [Landcover](#landcover)    
 
 
-### DEM    
+## DEM    
 USGS - The National Map  
 [Download Data & Maps from The National Map](https://apps.nationalmap.gov/downloader/)    
 [The National Map Dataset Information](https://apps.nationalmap.gov/datasets/)        
@@ -20,7 +20,7 @@ USGS - The National Map
 * 30 meter (1 arc second)
 
 
-### Climate Data    
+## Climate Data    
 National Centers for Environmental Information - National Oceanic and Atmospheric Administration    
 [NOAA NCEI](https://www.ncei.noaa.gov/cdo-web/datasets)     
 
@@ -31,7 +31,7 @@ Discover and access climate data for California from the state's scientific and 
 
 
 
-### Soil Data    
+## Soil Data    
 
 #### _Polaris_
 Use the XPolaris R package to download soil data within the United States    
@@ -100,7 +100,7 @@ a) Focus is not on carbon cycling - simplify and use WA, lower and upper were th
 
 [Back to the top](#top)    
 
-### Landcover
+## Landcover
 
 #### USFS Forest Inventory and Analysis Database
 An R(Rstudio) package to more easily access & use USFS Forest Inventory & Analysis (FIA) database    
