@@ -18,7 +18,7 @@ At minimum, RHESSys requires the following maps to create the worldfile and flow
 * Stream network    
 
 If you are using the multi-scale routing setup and have more than one rule:   
-* [ASP rules](https://github.com/RHESSys/RHESSys/wiki/MultiScale-Routing-(MSR)) (aspatial patch rules map)    
+* [ASP rules](https://github.com/RHESSys/RHESSys/wiki/MSR-application) (aspatial patch rules map)    
 
 Highly recommended (worldfile can be generated without these, but they should be included for best performance):    
 * [East and West Horizons](https://github.com/RHESSys/RHESSys/wiki/East-and-West-Horizon-Maps)    
