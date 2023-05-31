@@ -17,25 +17,28 @@ Additional spatial data (i.e. land cover/land use, soils), observational input d
 USGS - The National Map  
 [Download Data & Maps from The National Map](https://apps.nationalmap.gov/downloader/)    
 [The National Map Dataset Information](https://apps.nationalmap.gov/datasets/)        
-* [10 meter (1/3 arc second)](https://catalog.data.gov/dataset/1-3rd-arc-second-digital-elevation-models-dems-usgs-national-map-3dep-downloadable-data-collect)    
-* [30 meter (1 arc second)](https://catalog.data.gov/dataset/1-arc-second-digital-elevation-models-dems-usgs-national-map-3dep-downloadable-data-collection)    
+* 10 meter (1/3 arc second)  
+* 30 meter (1 arc second)
 
 
 ### Climate Data    
 National Centers for Environmental Information - National Oceanic and Atmospheric Administration    
 [NOAA NCEI](https://www.ncei.noaa.gov/cdo-web/datasets)     
 
+Discover and access climate data for California from the state's scientific and research community hosted on Cal-Adapt    
+[Cal-Adapt](https://cal-adapt.org/)    
+
 [Back to the top](#top)    
 
-### USFS Forest Inventory and Analysis Database
-An R(Rstudio) package to more easily access & use USFS Forest Inventory & Analysis (FIA) database    
-[rFIA](https://rfia.netlify.app/)    
+
 
 ### Soil Data    
+
+#### _Polaris_
 Use the XPolaris R package to download soil data within the United States    
 [XPolaris](https://github.com/lhmrosso/XPolaris)    
 
-### STATSGO2-soil data
+#### _STATSGO2-soil data_
 
 Step 1: Get soil data    
 Download state data from here: [1]    
@@ -98,7 +101,13 @@ a) Focus is not on carbon cycling - simplify and use WA, lower and upper were th
 
 [Back to the top](#top)    
 
-### Incorporating LANDSAT data into GRASS    
+### Landcover
+
+#### USFS Forest Inventory and Analysis Database
+An R(Rstudio) package to more easily access & use USFS Forest Inventory & Analysis (FIA) database    
+[rFIA](https://rfia.netlify.app/)    
+
+#### Incorporating LANDSAT data into GRASS    
 Getting LANDSAT Data    
 Landsat imagery can be downloaded using the USGS Glovis website    
 From inside grass, use the r.in.gdal program to import the TIF files into your GRASS location.
