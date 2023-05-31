@@ -8,7 +8,6 @@ Additional spatial data (i.e. land cover/land use, soils), observational input d
 
 1. [DEM](#dem)    
 1. [Climate Data](#climate-data)    
-1. [USFS Forest Inventory](#usfs-forest-inventory-and-analysis-database)    
 1. [Soils](#soil-data)    
 1. [Landcover](#landcover)    
 
