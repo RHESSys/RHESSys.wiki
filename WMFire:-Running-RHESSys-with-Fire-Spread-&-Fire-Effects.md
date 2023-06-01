@@ -37,7 +37,7 @@ NOTE - To run bootstrap.sh in a terminal window, at the terminal command prompt 
 ```
 
 ### Running RHESSys-WMFire    
-At this time, the firespread model only works with the standard implementation of the model - not the Multiscale Routing implementation.    
+At this time, the firespread model works with the standard implementation of the model - as of 6/1/2023 the Multiscale Routing implementation is under testing and will be ready very soon.    
 
 1. Export the patch, DEM, hillslope, and zone maps (that were used to generate the worldfile that will be used to run RHESSys with WMFire) as _**ascii**_ files.    
 Null values MUST be exported as -9999; i.e. if exporting from GRASS gis:    
