@@ -19,7 +19,7 @@ Date: Fall 2019
 |State variable|Function|Constant value or Map|Use with|
 |--------------|--------|---------------------|--------|
 asp_rule       |value   | 1.0                 |Single rule, Rule ID 1 will apply to all patches/patch family's    
-asp_rule       |mode    |asprules_map         |Multiple rules, spatial heterogeneity in patch family's throughout watershed    
+asp_rule       |mode    |[asprules_map](https://github.com/RHESSys/RHESSys/wiki/asp-rules-map)         |Multiple rules, spatial heterogeneity in patch family's throughout watershed    
 
 
 
