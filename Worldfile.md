@@ -216,8 +216,7 @@ If maps were output from GIS, be sure template map names exactly match output ma
 #### 1) Method 1 (and most common when creating new input files): All-in-one: generates both worldfile and flowtable (and optional metadata file)    
 [Run_RHESSysPreprocess.pdf](https://github.com/RHESSys/RHESSys/blob/develop/Run_RHESSysPreprocess.pdf)    
 
-* Open the set-up/example run script ["Script_run_RHESSysPreprocess.R"](https://github.com/RHESSys/RHESSysPreprocessing/blob/main/Script_Run_RHESSysPreprocess.R)   
-(An R markdown file called run_RHESSysPreprocess.Rmd is included with the RHESSys code download (i.e. rhessys_git); copy this file into your working directory and open in Rstudio)    
+* An R markdown file called [run_RHESSysPreprocess.Rmd](https://github.com/RHESSys/RHESSys/blob/trunk/Run_RHESSysPreprocess.Rmd) is included with the RHESSys code; copy this file into your working directory and open in Rstudio         
 * Follow the instructions included in the script (or see instructions here)    
 * Load the RHESSysPreprocessing library and set you working directory to your project    
 * Edit the code chunk arguments to correspond to your project    
