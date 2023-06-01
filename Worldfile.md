@@ -216,13 +216,15 @@ If maps were output from GIS, be sure template map names exactly match output ma
 #### 1) Method 1 (and most common when creating new input files): All-in-one: generates both worldfile and flowtable (and optional metadata file)    
 [Run_RHESSysPreprocess.pdf](https://github.com/RHESSys/RHESSys/blob/develop/Run_RHESSysPreprocess.pdf)    
 
-* An R markdown file called [run_RHESSysPreprocess.Rmd](https://github.com/RHESSys/RHESSys/blob/trunk/Run_RHESSysPreprocess.Rmd) is included with the RHESSys code; copy this file into your working directory and open in Rstudio         
-* Follow the instructions included in the script (or see instructions here)    
-* Load the RHESSysPreprocessing library and set you working directory to your project    
-* Edit the code chunk arguments to correspond to your project    
+* An R markdown file called [run_RHESSysPreprocess.Rmd](https://github.com/RHESSys/RHESSys/blob/trunk/Run_RHESSysPreprocess.Rmd) is included with the RHESSys code; copy this file into an R markdown document in Rstudio, or copy it from the code download on your computer (i.e. rhessys_git) into your working directory and open in Rstudio         
+* Follow the instructions included in the markdown document    
+Note: This script uses relative filepaths - This means that it will look for folders and files relative to your current working directory, i.e. if the working directory is set to your main project directory (which contains the subdirectory _worldfiles_) and this script is in the main project directory, the _NAME.template_ file is in a subdirectory _templates_ within the directory _worldfiles_ - then set the Rmarkdown argument **template** to _worldfiles/templates/NAME.template_
+* Load the RHESSysPreprocessing library and set the working directory to your project space    
+* Edit the code chunk [arguments](https://github.com/RHESSys/RHESSys/wiki/RHESSysPreprocess-Arguments) to correspond to your project    
 * Run each of the code chunks to set each of the arguments    
 * Run the RHESSysPreprocess() command at the end of the script (executes the run_world_gen.R & run.CreateFlownet.R functions, which will produce a worldfile and flowtable)    
 * To also output a worldfile header, include the header=TRUE option    
+
 * NOTE: if you encounter an 'Error in RHESSysPreprocess' error - this may be due to an issue with the order of arguments when the function is called. In this event, run the command explicitly as follows:  
 
 `RHESSysPreprocess(name="directory & prefix to give to world/flowtable",type="raster",typepars="directory where spatial data is",template="directory & name of template",overwrite=FALSE,streams="name of streams map",header=TRUE)`    
