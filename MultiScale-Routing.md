@@ -3,7 +3,7 @@ edited by and contributed to by Janet Choate
 
 1. [About](#rhessys-multiscale-rhessys-msr)    
 2. [How It Works](#how-it-works)    
-3. [How to use](#how-to-use)    
+3. [How to use](https://github.com/RHESSys/RHESSys/wiki/MSR-application)    
 4. [Characterization in RHESSys](#characterization-in-rhessys)    
 5. [Logic](#multiscale-routing-logic-in-rhessys)    
 6. [Root Access](#multiscale-routing-in-rhessys--root-access)    
