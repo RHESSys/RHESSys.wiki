@@ -213,7 +213,7 @@ If maps were output from GIS, be sure template map names exactly match output ma
 * Additional map(s) for flowtable - stream map (required), and potentially roofs, roads, and impervious area (optional - only necessary if your project calls for these) must be generated as well.    
 * If setting up with aspatial patches/MultiScale Routing ([MSR](https://github.com/RHESSys/RHESSys/wiki/MSR-application)), you will need a [rules file](https://github.com/RHESSys/RHESSys/blob/develop/util/Multiscale/Example.rules).    
 
-#### 1) Method 1 (and most common when creating new input files): All-in-one: generates both worldfile and flowtable (and optional metadata file)    
+#### A) Method 1 (and most common when creating new input files): All-in-one: generates both worldfile and flowtable        
 [Run_RHESSysPreprocess.pdf](https://github.com/RHESSys/RHESSys/blob/develop/Run_RHESSysPreprocess.pdf)    
 
 * Load the RHESSysPreprocessing library and set the working directory to your project space    
@@ -234,7 +234,7 @@ for example:
 
 This will create a worldfile (i.e. hja.world), header file (i.e. hja.hdr), flowtable (i.e. hja.flow).
 
-##### 2) Method 2: generate worldfile and flowtable separately    
+##### B) Method 2: generate worldfile and flowtable separately    
         2a) Create worldfile    
                 - Open the set-up/example script "run_world_gen.R"    
                 - Follow the commented directions to run world_gen.R    
