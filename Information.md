@@ -50,5 +50,9 @@ For example, in a watershed with 6062 patches, where a total of 548 patches burn
 FRI = (6062*100)/548
 ```    
 
+### Landuse definition file parameters sh_g & sh_l    
+For most applications, only one of these should be varied, while the other can be left at 1. Both only exist to allow for certain asymetric situations where a specific patch can only lose water (like a roof).    
 
+sh_g - Value, 0-1, that multiplies the amount of water that would be transferred when a patch is gaining water (ie is below the mean water content for the patch family). At 0 this prohibits gaining water, at 1 this allows unrestricited gains.    
 
+sh_l - Value, 0-1, that multiplies the amount of water that would be transferred when a patch is losing water (ie is above the mean water content for the patch family). At 0 this prohibits losing water, at 1 this allows unrestricited losses.    
