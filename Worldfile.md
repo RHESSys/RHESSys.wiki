@@ -165,14 +165,19 @@ Of note are:
 
 
 
-### _**Installation**_  
+## _**Installation**_  
 Installation/loading of this package can be done a few ways:    
 
-**Method 1**: (Recommended) You can install RHESSysPreprocessing directly from R    
+### **Method 1**: (Recommended) You can install RHESSysPreprocessing directly from R    
 
+You must have the R package devtools installed in R:    
 install.packages("devtools")    
+
+library(devtools)
 devtools::install_github("RHESSys/RHESSysPreprocessing")    
-    
+library(RHESSysPreprocessing)    
+
+### Other methods to install (however, method 1 above is preferable)            
 **Method 2**: Install package     
 * Open **RHESSysPreprocessing.Rproj** - obtain program from the [RHESSysPreprocessing repository](https://github.com/RHESSys/RHESSysPreprocessing).   
   click on RHESSysPreprocessing.Rproj, which will open it in RStudio)   
@@ -188,14 +193,18 @@ _Caution_: there may be incompatibility issues between a flowtable created from 
 Method 3: Source the functions    
 * For each function needed, use source() to load it. This will present problems if dependent functions are not loaded.  
   
-Method 3: Run from within the RHESSysPreprocessing project    
+Method 4: Run from within the RHESSysPreprocessing project    
 * Open RHESSysPreprocessing.Rproj    
 * Under the "Build" menu, select "Load All"    
 
+
+***
+
+
 ### Instructions for using RHESSysPreprocessing    
 Prerequisites:     
-* Input spatial data must be generated in a GIS prior to running the RHESSys Preprocessing program. This includes all the hierarchal level maps (world, basin, hillslope, zone, patch, canopy stratum) as well as maps of DEM, aspect, slope, east and west horizon, and any other maps used in the template.    
-The world_gen.R program requires raster data.    
+* Input spatial data must be generated in a GIS prior to running the RHESSys Preprocessing program. This includes all the hierarchal level maps (_world, _basin, _hillslope, _zone, _patch, _canopy stratum) as well as maps for the DEM, aspect, slope, east and west horizon, and any other maps used in the template (i.e. if a soil, vegetation, landuse map are used).    
+* The world_gen.R program (called by the RHESSysPreprocess function) requires raster data as input.    
 * Recommend that all necessary maps are exported from GIS program as GeoTIFF's, ascii's, or any raster format supported by R GDAL.    
 For example, to export raster as a GeoTiff file from GRASS GIS - use the **[r.out.gdal](https://grass.osgeo.org/grass64/manuals/r.out.gdal.html)** command    
  
@@ -204,19 +213,17 @@ If maps were output from GIS, be sure template map names exactly match output ma
 * Additional map(s) for flowtable - stream map (required), and potentially roofs, roads, and impervious area (optional - only necessary if your project calls for these) must be generated as well.    
 * If setting up with aspatial patches/MultiScale Routing ([MSR](https://github.com/RHESSys/RHESSys/wiki/MSR-application)), you will need a [rules file](https://github.com/RHESSys/RHESSys/blob/develop/util/Multiscale/Example.rules).    
 
-##### 1) Method 1: All-in-one (creates both worldfile and flowtable, as well as a metadata file)    
+#### 1) Method 1 (and most common when creating new input files): All-in-one: generates both worldfile and flowtable (and optional metadata file)    
 [Run_RHESSysPreprocess.pdf](https://github.com/RHESSys/RHESSys/blob/develop/Run_RHESSysPreprocess.pdf)    
 
-* Open the set-up/example run script ["Script_run_RHESSysPreprocess.R"](https://github.com/RHESSys/RHESSysPreprocessing/blob/master/Script_Run_RHESSysPreprocess.R)    
-(in the Rstudio tab pane 'Files/Plots/Packages/Help' located in the lower right corner by default, under the Files tab  navigate to the RHESSysPreprocessing directory, click on run_RHESSysPreprocess.R and the script will open in the Rstudio source editor pane located in the upper left corner by default)    
-* Follow the instructions included in the script    
-* Edit the necessary lines to correspond to your project    
-  (lines in the run_RHESSysPreprocess.R script that do not start with #    
-   Set Variables under #Load Package, #Filepaths, #Spatial Data (if using rasters exported from a GIS, only need to set the variables listed under Raster and not those listed under GRASS GIS), #Template, #Name, #Overwrite, #Streams    
-(note: as stated above, raster names used in the template must exactly match the actual raster names, including any extensions: i.e. if you exported a raster from your GIS as dem.asc, must use the name dem.asc in the template)    
-* Run each of the edited lines    
-* Run the command at the end of the script to execute the run_world_gen.R & run.CreateFlownet.R functions, which will produce a worldfile and flowtable.    
-* To also output a worldfile header, include the header=TRUE option.    
+* Open the set-up/example run script ["Script_run_RHESSysPreprocess.R"](https://github.com/RHESSys/RHESSysPreprocessing/blob/main/Script_Run_RHESSysPreprocess.R)   
+(An R markdown file called run_RHESSysPreprocess.Rmd is included with the RHESSys code download (i.e. rhessys_git); copy this file into your working directory and open in Rstudio)    
+* Follow the instructions included in the script (or see instructions here)    
+* Load the RHESSysPreprocessing library and set you working directory to your project    
+* Edit the code chunk arguments to correspond to your project    
+* Run each of the code chunks to set each of the arguments    
+* Run the RHESSysPreprocess() command at the end of the script (executes the run_world_gen.R & run.CreateFlownet.R functions, which will produce a worldfile and flowtable)    
+* To also output a worldfile header, include the header=TRUE option    
 * NOTE: if you encounter an 'Error in RHESSysPreprocess' error - this may be due to an issue with the order of arguments when the function is called. In this event, run the command explicitly as follows:  
 
 `RHESSysPreprocess(name="directory & prefix to give to world/flowtable",type="raster",typepars="directory where spatial data is",template="directory & name of template",overwrite=FALSE,streams="name of streams map",header=TRUE)`    
@@ -224,9 +231,9 @@ If maps were output from GIS, be sure template map names exactly match output ma
 for example:
 `RHESSysPreprocess(name="RHESSysFiles/hja",type="raster",typepars="SpatialData",template="worldfiles/templates/template.hja",overwrite=FALSE,streams="streams.asc",header=TRUE)`   
 
-This will create a worldfile (i.e. hja.world), header file (i.e. hja.hdr), flowtable (i.e. hja.flow), and a meta data file that contains the input used to create these files with the RHESSysPreprocessing program.
+This will create a worldfile (i.e. hja.world), header file (i.e. hja.hdr), flowtable (i.e. hja.flow).
 
-##### 2) Method 2: run separately    
+##### 2) Method 2: generate worldfile and flowtable separately    
         2a) Create worldfile    
                 - Open the set-up/example script "run_world_gen.R"    
                 - Follow the commented directions to run world_gen.R    
@@ -240,8 +247,11 @@ Additional information on each function can be found in the R documentation by u
 
 [Back to the top](#top)    
 ***
+***
 
 ## Grass2World    
+No longer supported    
+
 Create a worldfile with the grass2world (g2w) GRASS GIS interface program.    
 
 Be warned that the grass2world parser program is not flexible when it comes to file layout, so be careful when creating your template files. The template file is parsed based on the order in which variables occur, and all fields must be specified.
