@@ -203,66 +203,66 @@ sh_l | Sharing coefficient for (patches within a patch family) losing water ([us
 ## Canopy Strata Definition File Parameters    
 [[Parameterizing areas of rock or water]]    
 
-|Variable Name|                   Description|Units|Default<br>Value|Notes| 
+|Variable Name|Description|Units|Default<br>Value|Notes| 
 -----|----------------------------------------------|-|-|---------------------|
-|stratum_default_ID|	Identifier used by stratum objects to indicate their stratum default files|unique value for each default file |7| |
+|stratum_default_ID|	Identifier used by stratum objects to indicate their stratum default files|unique value for<br> each default file |7| |
 epc.veg.type|Vegetation type|	TREE or GRASS | TREE
-K_absorptance|	Direct radiation absorption coefficient|	range (0 - 1) | 0.8
-K_reflectance|	Direct radiation reflection coefficient i.e albedo|	range (0 - 1) | 0.1
-K_transmittance|	Direct radiation transmittance coefficient|	range (0 - 1) | 0.1
-PAR_absorptance|	PAR radiation absorption coefficient|	range (0 - 1) | 1.0
-PAR_reflectance|	PAR radiation reflection coefficient i.e albedo|	range (0 - 1) | 0.0
-PAR_transmittance|	PAR radiation transmittance coefficient|	range (0 - 1) | 0.0
-epc.ext_coef|	Canopy light extinction coefficient|	range (0-1) | 0.5
-specific_rain_capacity|	Intercepted rain storage capacity per LAI|	metres / LAI | 0.00024
-specific_snow_capacity|	Intercepted snow storage capacity per LAI|	metres / LAI | 0.00024
-wind_attenuation_coef|	Wind speed attenuation through canopy (exponential decay)|	1/metres | 0.4
-ustar_overu|	If u*/u ratio is available for aerodynamic conductance computation the use; otherwise set to -999.9|	(metres/s) / (metres/s) | -999.9
-mrc.q10|	Q10 for maintenance respiration (The proportional change in respiration per 10C rise in temperature)|	dimensionless | 1.5
-mrc.per_N|	Maintenance respiration per unit nitrogen|	Kg C / kg N / day | 0.21
-epc.gr_perc|	Percent of new carbon allocation that is lost to growth respiration|	range (0 - 1) | 0.2
-lai_stomatal_fraction|	Stomatal fraction|	range (0 - 1) | 1.0
+K_absorptance|	Direct radiation absorption coefficient|range 0-1| 0.8
+K_reflectance|	Direct radiation reflection coefficient i.e albedo|range 0-1| 0.1
+K_transmittance|	Direct radiation transmittance coefficient|range 0-1| 0.1
+PAR_absorptance|	PAR radiation absorption coefficient|range 0-1| 1.0
+PAR_reflectance|	PAR radiation reflection coefficient i.e albedo|range 0-1| 0.0
+PAR_transmittance|	PAR radiation transmittance coefficient|range 0-1| 0.0
+epc.ext_coef|	Canopy light extinction coefficient|range 0-1| 0.5
+specific_rain_capacity|	Intercepted rain storage capacity per LAI|metres/LAI | 0.00024
+specific_snow_capacity|	Intercepted snow storage capacity per LAI|metres/LAI | 0.00024
+wind_attenuation_coef|	Wind speed attenuation through canopy (exponential decay)|1/metres| 0.4
+ustar_overu|	If u*/u ratio is available for aerodynamic conductance computation the use; otherwise set to -999.9|(metres/s) /<br>(metres/s)| -999.9
+mrc.q10|	Q10 for maintenance respiration (The proportional change in respiration per 10C rise in temperature)|dimensionless| 1.5
+mrc.per_N|	Maintenance respiration per unit nitrogen|Kg C/kg N/day | 0.21
+epc.gr_perc|	Percent of new carbon allocation that is lost to growth respiration|range 0-1| 0.2
+lai_stomatal_fraction|	Stomatal fraction|range 0-1| 1.0
 epc.netpabs_age_mult |Net fPAR age multiplier |0-1 | 0.0|(percent) multiplier (added to 100%) on the sunlit and shaded netpabs (before used in compute_farq_psn), modifying only the leaf age < 1 year component (leafc_age1)
 epc.netpabs |Net fPAR effectively absorbed | | 0.7|f netpabs_sunlit or netpabs_shaded are not provided, they are intialized using netpabs
 epc.netpabs_sunlit |Net fPAR effectively absorbed for sunlit  | | 9999|Modified by leaf age and netpabs_age_mult, then used in compute_farq_psn (separate from shaded)    
 epc.netpabs_shaded|Net fPAR effectively absorbed for shaded| |9999|Modified by leaf age and netpabs_age_mult, then used in compute_farq_psn (separate from sunlit)
 epc.flnr_age_mult | | | 0.0|fraction of nitrogen in rubisco (higher values give you more efficient (carbon wide) leaves, higher for younger leaves
-epc.flnr|	Ratio Leaf nitrogen in Rubisco to leaf nitrogen|	Kg / kg | 0.1|fraction of nitrogen in rubisco in needles
+epc.flnr|	Ratio Leaf nitrogen in Rubisco to leaf nitrogen|Kg/kg| 0.1|fraction of nitrogen in rubisco in needles
 epc.flnr_sunlit | | | 9999|fraction of nitrogen in rubisco in needles for sunlit leaves
 epc.flnr_shade | | | 9999|fraction of nitrogen in rubisco in leaves for shaded
-epc.ppfd_coef|	Shape parameter for APAR / conductance hyperbola curve|	s/metres2/micromol | 0.03
-epc.topt|	Optimum air temperature for stomatal conductance|	º C | 15.0
-epc.tmax|	Maximum air temperature for stomatal conductance|	º C | 40.0
-epc.tcoef|	Coefficient of temperature curve for stomatal conductance|	dimensionless |0.2
-epc.psi_open|	Leaf water potential for full stomatal conductance|	Mpa | -0.65
-epc.psi_close|	Leaf water potential for complete stomatal closure|	Mpa | -2.5
-epc.vpd_open|	Vapour pressure deficit for full stomatal conductance|	Pa | 0.0
-epc.vpd_close|	Vapour pressure deficit for complete stomatal closure|	Pa | 3500.0
-epc.gl_smax|	Maximum stomatal conductance|	metres / s | 0.006
+epc.ppfd_coef|	Shape parameter for APAR / conductance hyperbola curve|s/metres2/<br>micromol| 0.03
+epc.topt|	Optimum air temperature for stomatal conductance|º C | 15.0
+epc.tmax|	Maximum air temperature for stomatal conductance|º C | 40.0
+epc.tcoef|	Coefficient of temperature curve for stomatal conductance|dimensionless |0.2
+epc.psi_open|	Leaf water potential for full stomatal conductance|Mpa | -0.65
+epc.psi_close|	Leaf water potential for complete stomatal closure|Mpa | -2.5
+epc.vpd_open|	Vapour pressure deficit for full stomatal conductance|Pa | 0.0
+epc.vpd_close|	Vapour pressure deficit for complete stomatal closure|Pa | 3500.0
+epc.gl_smax|	Maximum stomatal conductance|metres/s | 0.006
 epc.gl_smax_sunlit | | | 9999
 epc.gl_smax_shade | | | 9999
-epc.gl_c|	Leaf-scale cuticular conductance|	metres/ s | 0.00006
-gsurf_slope|	Slope of nonvascular conductance vs storage curve - use 0 for vascular strata|	dimensionless | 0.0
-gsurf_intercept|	Intercept for nonvascular conductance vs storage curve -|	dimensionless | 1000000.0
-epc.phenology_flag|	Phenology flag | [STATIC](https://github.com/RHESSys/RHESSys/wiki/Phenology#static-phenology), [DYNAMIC](https://github.com/RHESSys/RHESSys/wiki/Phenology#dynamic-phenology), [DROUGHT](https://github.com/RHESSys/RHESSys/wiki/The-Mediterranean-Grassland-Phenology-Model) | STATIC | grasses should be set to DYNAMIC; shrubs should be set to STATIC
-epc.phenology.type|	Phenology type|	EVERGREEN or DECIDUOUS | EVERGREEN
-epc.max_lai ([Use code default value](https://github.com/RHESSys/RHESSys/wiki/Information#canopy-strata-definition-file-parameter-epcmax_lai))|	Maximum leaf area|	meters2 / kg C | 30.0|[Additional Info](https://github.com/RHESSys/RHESSys/wiki/Information#canopy-strata-definition-file-parameter-epcmax_lai)       
-epc.proj_sla|	Specific leaf area|	meters2 / kg C | 9.0
+epc.gl_c|	Leaf-scale cuticular conductance|metres/s | 0.00006
+gsurf_slope|	Slope of nonvascular conductance vs storage curve - use 0 for vascular strata|dimensionless | 0.0
+gsurf_intercept|	Intercept for nonvascular conductance vs storage curve -|dimensionless | 1000000.0
+epc.phenology_flag|	Phenology flag | [STATIC](https://github.com/RHESSys/RHESSys/wiki/Phenology#static-phenology),<br> [DYNAMIC](https://github.com/RHESSys/RHESSys/wiki/Phenology#dynamic-phenology),<br> [DROUGHT](https://github.com/RHESSys/RHESSys/wiki/The-Mediterranean-Grassland-Phenology-Model) | STATIC | grasses should be set to DYNAMIC; shrubs should be set to STATIC
+epc.phenology.type|	Phenology type|	EVERGREEN or<br> DECIDUOUS | EVERGREEN
+epc.max_lai ([Use code default value](https://github.com/RHESSys/RHESSys/wiki/Information#canopy-strata-definition-file-parameter-epcmax_lai))|	Maximum leaf area|	meters2/kg C | 30.0|[Additional Info](https://github.com/RHESSys/RHESSys/wiki/Information#canopy-strata-definition-file-parameter-epcmax_lai)       
+epc.proj_sla|	Specific leaf area|	meters2/kg C | 9.0
 epc.lai_ratio|	All-sided LAI / one-sided LAI ratio|	dimensionless | 2.6
-epc.proj_swa|	Specific wood area (i.e pai per kg C of stem biomass)|	1/kg C | 1.4
-epc.leaf_turnover|	Annual leaf turnover fraction|	range (0-1) | 0.27
-epc.day_leafon|	Start of growing season|	range(1-365) | 91
-epc.day_leafoff|	Beginning of leaf drop|	range(1-365) | 260
+epc.proj_swa|	Specific wood area |	1/kg C | 1.4|(i.e pai per kg C of stem biomass)    
+epc.leaf_turnover|	Annual leaf turnover fraction|range 0-1 | 0.27
+epc.day_leafon|	Start of growing season|range 1-365 | 91
+epc.day_leafoff|	Beginning of leaf drop|	range 1-365| 260
 epc.ndays_expand|	Number of days for leaf out period|	# days | 30
 epc.ndays_litfall|	Number of days for litterfall period|	# days | 30
-epc.leaf_cn|	Carbon:nitrogen ratio of leaves|	Kg C / kg N | 45.0
-epc.leaflitr_cn|	Carbon:nitrogen ratio of leaf litter after translocation|	Kg C / kg N | 70.0 
+epc.leaf_cn|	Carbon:nitrogen ratio of leaves|Kg C/Kg N | 45.0
+epc.leaflitr_cn|	Carbon:nitrogen ratio of leaf litter after translocation|Kg C/Kg N | 70.0 
 min_heat_capacity|	Maximum stratum heat capacity - 0 will ignore heat flux model|	J/m3/ºK | 0.0
-max_heat_capacity|	Minimum stratum heat capacity - 0 will ignore heat flux model|	J/m3/ ºK | 0.0
-epc.allocation_flag|	Carbon Allocation strategy|	Constant, Dickenson, Waring, Combined | Waring |(grasses should be set to combined)
-epc.<br>storage_transfer_prop|	Amount of this year's annual allocation to be used - value < 1.0 will maintain a carbon store for use in bad years	|range (0-1) | 0.7
+max_heat_capacity|	Minimum stratum heat capacity - 0 will ignore heat flux model|	J/m3/ºK | 0.0
+epc.allocation_flag|	Carbon Allocation strategy|Constant,<br> Dickenson,<br> Waring,<br> Combined | Waring |(grasses should be set to combined)
+epc.<br>storage_transfer_prop|	Amount of this year's annual allocation to be used|range 0-1| 0.7|value < 1.0 will maintain a carbon store for use in bad years	
 epc.cpool_mort_fract | NSC pool mortality fraction| | 0.001|Fraction of total plant C in NSC pool below which drought stress mortality occurs- can be interpreted as the fraction of the stand biomass that died
-epc.froot_turnover|	Annual fine root turnover fraction (percent carbon per year)|	range (0-1) | 0.27
+epc.froot_turnover|	Annual fine root turnover fraction |range 0-1 | 0.27|(percent carbon per year)    
 epc.deadleaf_turnover | Dead leaf turnover| | 1.0|Only used for grasses; Proportion of standing (but dead) grass to move into litter pool; important with grass understory; default value of 1.0 turns off use of deadleaf - value other than 1.0 should be used for grasses
 epc.livewood_turnover | | | 0.7
 epc.kfrag_base | | | 0.01
@@ -345,7 +345,7 @@ epc.gxylem_csat | | | 4.08
 epc.gxylem_bsat | | | -3.47
 epc.shade_sla_mult |Shaded specific leaf area multiplier | | 1.0|Specific leaf area in shaded leaves (tends to be higher than sunlit leave s you can use that to multipy it (default to 1 ) so no difference; currently turned off because of instability
 epc.<br>alternative_ra_surface | | | 0 |
-epc.<br>zero_turnover_sprouts | suppress turnover of sprouting vegetation for the initial period of growth, number of years turnover suppressed based on value used for epc.leaf_turnover (i.e. if leaf turnover set to 0.25, then turnover of resprouting vegetation will be suppressed for the first 4 years, i.e. 1/.25); Plants with age less than 1/leaf_turnover will not have any turn over; account for change in rz_storage as roots grow|0 = off, 1 = on|1
+epc.<br>zero_turnover_sprouts | suppress turnover of sprouting vegetation for the initial period of growth |0 = off<br> 1 = on|1|number of years turnover suppressed based on value used for epc.leaf_turnover (i.e. if leaf turnover set to 0.25, then turnover of resprouting vegetation will be suppressed for the first 4 years, i.e. 1/.25); Plants with age less than 1/leaf_turnover will not have any turn over; account for change in rz_storage as roots grow
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)    
 
