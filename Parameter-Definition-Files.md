@@ -299,8 +299,8 @@ epc.gsi_thresh | | | 0.5
 epc.gs_npp_on | | | 1
 epc.gs_npp_slp | | | 187
 epc.gs_npp_intercpt | | | 197
-epc.<br>root_growth_<br>direction | | | 0.7
-epc.root_distrib_parm | | | 19
+epc.<br>root_growth_<br>direction |Root Growth Direction | | 0.7|Allometric shape parameter determining rate of change in rooting depth per unit C<br>Other params sensitive to this param: Root Distribution Parameter
+epc.root_distrib_parm |Root Distribution Parameter | | 19|Allometric coefficient determining vertical distribution of rooting depth<br>Other params sensitive to this param: Root Growth Direction
 epc.max_root_depth | | | 9999.0
 epc.max_stem_density | | | 1.5 
 epc.<br>resprout_stem_<br>density | | | 0.03
