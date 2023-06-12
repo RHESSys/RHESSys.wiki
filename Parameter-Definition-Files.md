@@ -203,7 +203,7 @@ sh_l | Sharing coefficient for (patches within a patch family) losing water ([us
 ## Canopy Strata Definition File Parameters    
 [[Parameterizing areas of rock or water]]    
 
-|Variable Name|Description|Units|Default<br>Value|Notes| 
+|Variable Name|Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|Units|Default<br>Value|Notes| 
 |-----|-----------|-|-|---------------------|
 |stratum_default_ID|	Identifier used by stratum objects to indicate their stratum default files|unique value for each default file |7| |
 epc.veg.type|Vegetation type|	TREE or GRASS | TREE
