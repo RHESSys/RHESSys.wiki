@@ -60,3 +60,42 @@
 </tr>
 </tbody>
 </table>
+<table style="width: 549px; height: 935px;" role="table">
+<tbody>
+<tr>
+<td style="width: 158.688px;">epc.allocation_flag</td>
+<td style="width: 81.2812px;">Carbon Allocation strategy</td>
+<td style="width: 77.2812px;">Constant,<br />Dickenson,<br />Waring,<br />Combined</td>
+<td style="width: 51.1875px;" align="right">Waring</td>
+<td style="width: 146.562px;">(grasses should be set to combined)</td>
+</tr>
+<tr>
+<td style="width: 158.688px;">epc.<br />storage_transfer_prop</td>
+<td style="width: 81.2812px;">Amount of this year's annual allocation to be used</td>
+<td style="width: 77.2812px;">range 0-1</td>
+<td style="width: 51.1875px;" align="right">0.7</td>
+<td style="width: 146.562px;">value &lt; 1.0 will maintain a carbon store for use in bad years</td>
+</tr>
+<tr>
+<td style="width: 158.688px;">epc.cpool_mort_fract</td>
+<td style="width: 81.2812px;">NSC pool mortality fraction</td>
+<td style="width: 77.2812px;">&nbsp;</td>
+<td style="width: 51.1875px;" align="right">0.001</td>
+<td style="width: 146.562px;">Fraction of total plant C in NSC pool below which drought stress mortality occurs- can be interpreted as the fraction of the stand biomass that died</td>
+</tr>
+<tr>
+<td style="width: 158.688px;">epc.froot_turnover</td>
+<td style="width: 81.2812px;">Annual fine root turnover fraction</td>
+<td style="width: 77.2812px;">range 0-1</td>
+<td style="width: 51.1875px;" align="right">0.27</td>
+<td style="width: 146.562px;">(percent carbon per year)</td>
+</tr>
+<tr>
+<td style="width: 158.688px;">epc.deadleaf_turnover</td>
+<td style="width: 81.2812px;">Dead leaf turnover</td>
+<td style="width: 77.2812px;">&nbsp;</td>
+<td style="width: 51.1875px;" align="right">1.0</td>
+<td style="width: 146.562px;">Only used for grasses; Proportion of standing (but dead) grass to move into litter pool; important with grass understory; default value of 1.0 turns off use of deadleaf - value other than 1.0 should be used for grasses</td>
+</tr>
+</tbody>
+</table>
