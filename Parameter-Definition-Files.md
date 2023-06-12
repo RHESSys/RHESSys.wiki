@@ -204,7 +204,7 @@ sh_l | Sharing coefficient for (patches within a patch family) losing water ([us
 [[Parameterizing areas of rock or water]]    
 
 |Variable Name|Description|Units|Default<br>Value|Notes| 
------|----------------------------------------------|-|-|---------------------|
+-----|----------------------------------------------|-|-:|---------------------|
 |stratum_default_ID|	Identifier used by stratum objects to indicate their stratum default files|unique value for<br> each default file |7| |
 epc.veg.type|Vegetation type|	TREE or GRASS | TREE
 K_absorptance|	Direct radiation absorption coefficient|range 0-1| 0.8
@@ -218,8 +218,8 @@ specific_rain_capacity|	Intercepted rain storage capacity per LAI|metres/LAI | 0
 specific_snow_capacity|	Intercepted snow storage capacity per LAI|metres/LAI | 0.00024
 wind_attenuation_coef|	Wind speed attenuation through canopy (exponential decay)|1/metres| 0.4
 ustar_overu|	If u*/u ratio is available for aerodynamic conductance computation the use; otherwise set to -999.9|(metres/s) /<br>(metres/s)| -999.9
-mrc.q10|	Q10 for maintenance respiration (The proportional change in respiration per 10C rise in temperature)|dimensionless| 1.5
-mrc.per_N|	Maintenance respiration per unit nitrogen|Kg C/kg N/day | 0.21
+mrc.q10|	Q10 for maintenance respiration (The proportional change in respiration per 10C rise in temperature)|dimension-<br>less| 1.5
+mrc.per_N|	Maintenance respiration per unit nitrogen|Kg C/<br>kg N/day | 0.21
 epc.gr_perc|	Percent of new carbon allocation that is lost to growth respiration|range 0-1| 0.2
 lai_stomatal_fraction|	Stomatal fraction|range 0-1| 1.0
 epc.netpabs_age_mult |Net fPAR age multiplier |0-1 | 0.0|(percent) multiplier (added to 100%) on the sunlit and shaded netpabs (before used in compute_farq_psn), modifying only the leaf age < 1 year component (leafc_age1)
@@ -231,34 +231,34 @@ epc.flnr|	Ratio Leaf nitrogen in Rubisco to leaf nitrogen|Kg/kg| 0.1|fraction of
 epc.flnr_sunlit | | | 9999|fraction of nitrogen in rubisco in needles for sunlit leaves
 epc.flnr_shade | | | 9999|fraction of nitrogen in rubisco in leaves for shaded
 epc.ppfd_coef|	Shape parameter for APAR / conductance hyperbola curve|s/metres2/<br>micromol| 0.03
-epc.topt|	Optimum air temperature for stomatal conductance|º C | 15.0
-epc.tmax|	Maximum air temperature for stomatal conductance|º C | 40.0
-epc.tcoef|	Coefficient of temperature curve for stomatal conductance|dimensionless |0.2
+epc.topt|	Optimum air temperature for stomatal conductance|º C | 15
+epc.tmax|	Maximum air temperature for stomatal conductance|º C | 40
+epc.tcoef|	Coefficient of temperature curve for stomatal conductance|dimension-<br>less |0.2
 epc.psi_open|	Leaf water potential for full stomatal conductance|Mpa | -0.65
 epc.psi_close|	Leaf water potential for complete stomatal closure|Mpa | -2.5
 epc.vpd_open|	Vapour pressure deficit for full stomatal conductance|Pa | 0.0
-epc.vpd_close|	Vapour pressure deficit for complete stomatal closure|Pa | 3500.0
+epc.vpd_close|	Vapour pressure deficit for complete stomatal closure|Pa | 3500
 epc.gl_smax|	Maximum stomatal conductance|metres/s | 0.006
 epc.gl_smax_sunlit | | | 9999
 epc.gl_smax_shade | | | 9999
 epc.gl_c|	Leaf-scale cuticular conductance|metres/s | 0.00006
-gsurf_slope|	Slope of nonvascular conductance vs storage curve - use 0 for vascular strata|dimensionless | 0.0
-gsurf_intercept|	Intercept for nonvascular conductance vs storage curve -|dimensionless | 1000000.0
+gsurf_slope|	Slope of nonvascular conductance vs storage curve - use 0 for vascular strata|dimension-<br>less | 0.0
+gsurf_intercept|	Intercept for nonvascular conductance vs storage curve|dimension-<br>less | 1<sup>6</sup>
 epc.phenology_flag|	Phenology flag | [STATIC](https://github.com/RHESSys/RHESSys/wiki/Phenology#static-phenology),<br> [DYNAMIC](https://github.com/RHESSys/RHESSys/wiki/Phenology#dynamic-phenology),<br> [DROUGHT](https://github.com/RHESSys/RHESSys/wiki/The-Mediterranean-Grassland-Phenology-Model) | STATIC | grasses should be set to DYNAMIC; shrubs should be set to STATIC
-epc.phenology.type|	Phenology type|	EVERGREEN or<br> DECIDUOUS | EVERGREEN
-epc.max_lai ([Use code default value](https://github.com/RHESSys/RHESSys/wiki/Information#canopy-strata-definition-file-parameter-epcmax_lai))|	Maximum leaf area|	meters2/kg C | 30.0|[Additional Info](https://github.com/RHESSys/RHESSys/wiki/Information#canopy-strata-definition-file-parameter-epcmax_lai)       
-epc.proj_sla|	Specific leaf area|	meters2/kg C | 9.0
-epc.lai_ratio|	All-sided LAI / one-sided LAI ratio|	dimensionless | 2.6
+epc.phenology.type|	Phenology type|	EVERGREEN or<br> DECIDUOUS | EVER-<br>GREEN
+epc.max_lai ([Use code default value](https://github.com/RHESSys/RHESSys/wiki/Information#canopy-strata-definition-file-parameter-epcmax_lai))|	Maximum leaf area|	meters2/kg C | 30|[Additional Info](https://github.com/RHESSys/RHESSys/wiki/Information#canopy-strata-definition-file-parameter-epcmax_lai)       
+epc.proj_sla|	Specific leaf area|	meters2/kg C | 9
+epc.lai_ratio|	All-sided LAI / one-sided LAI ratio|	dimension-<br>less | 2.6
 epc.proj_swa|	Specific wood area |	1/kg C | 1.4|(i.e pai per kg C of stem biomass)    
 epc.leaf_turnover|	Annual leaf turnover fraction|range 0-1 | 0.27
 epc.day_leafon|	Start of growing season|range 1-365 | 91
 epc.day_leafoff|	Beginning of leaf drop|	range 1-365| 260
 epc.ndays_expand|	Number of days for leaf out period|	# days | 30
 epc.ndays_litfall|	Number of days for litterfall period|	# days | 30
-epc.leaf_cn|	Carbon:nitrogen ratio of leaves|Kg C/Kg N | 45.0
-epc.leaflitr_cn|	Carbon:nitrogen ratio of leaf litter after translocation|Kg C/Kg N | 70.0 
-min_heat_capacity|	Maximum stratum heat capacity - 0 will ignore heat flux model|	J/m3/ºK | 0.0
-max_heat_capacity|	Minimum stratum heat capacity - 0 will ignore heat flux model|	J/m3/ºK | 0.0
+epc.leaf_cn|	Carbon:nitrogen ratio of leaves|Kg C/Kg N | 45
+epc.leaflitr_cn|	Carbon:nitrogen ratio of leaf litter after translocation|Kg C/Kg N | 70 
+min_heat_capacity|	Maximum stratum heat capacity - 0 will ignore heat flux model|	J/m3/ºK | 0
+max_heat_capacity|	Minimum stratum heat capacity - 0 will ignore heat flux model|	J/m3/ºK | 0
 epc.allocation_flag|	Carbon Allocation strategy|Constant,<br> Dickenson,<br> Waring,<br> Combined | Waring |(grasses should be set to combined)
 epc.<br>storage_transfer_prop|	Amount of this year's annual allocation to be used|range 0-1| 0.7|value < 1.0 will maintain a carbon store for use in bad years	
 epc.cpool_mort_fract | NSC pool mortality fraction| | 0.001|Fraction of total plant C in NSC pool below which drought stress mortality occurs- can be interpreted as the fraction of the stand biomass that died
@@ -267,7 +267,7 @@ epc.deadleaf_turnover | Dead leaf turnover| | 1.0|Only used for grasses; Proport
 epc.livewood_turnover | | | 0.7
 epc.kfrag_base | | | 0.01
 epc.froot_cn | | | 139.7
-epc.livewood_cn | | | 200.0
+epc.livewood_cn | | | 200
 epc.leaflitr_flab | | | 0.31
 epc.leaflitr_fcel | | |
 epc.leaflitr_flig | | | 0.24
@@ -276,7 +276,7 @@ epc.frootlitr_fcel | | |
 epc.frootlitr_flig | | | 0.36
 epc.deadwood_fcel | | |
 epc.deadwood_flig | | | 0.48 
-epc.alloc_frootc_crootc |New fine root to coarse root C allocation| | 1.0
+epc.alloc_frootc_crootc |New fine root to coarse root C allocation| | 1
 epc.alloc_frootc_leafc |New fine root to new leaf C allocation| | 1.325
 epc.alloc_crootc_stemc |New coarse root to new stem C allocation | | 0.3
 epc.alloc_stemc_leafc | | | 1.62
@@ -285,15 +285,15 @@ epc.maxlgf | | | 0.05
 epc.<br>alloc_prop_day_growth | | | 0.5
 epc.<br>daily_fire_turnover | | | 0.0
 epc.<br>height_to_stem_exp |Height to stem carbon relation exponent|m Kg C | 0.57
-epc.<br>height_to_stem_coef |Height to stem carbon relation coefficient |m Kg C | 4.5510415
-epc.gs_tmin |growing season minimum temperature  |degrees C | -2.0|important when epc.phenology_flag = DYNAMIC
-epc.gs_tmax |growing season maximum temperature |degrees C | 5.0|important when epc.phenology_flag = DYNAMIC
+epc.<br>height_to_stem_coef |Height to stem carbon relation coefficient |m Kg C | 4.55
+epc.gs_tmin |growing season minimum temperature  |degrees C | -2|important when epc.phenology_flag = DYNAMIC
+epc.gs_tmax |growing season maximum temperature |degrees C | 5|important when epc.phenology_flag = DYNAMIC
 epc.gs_vpd_min |growing season minimum vapor pressure deficit |Pa | 900|important when epc.phenology_flag = DYNAMIC
 epc.gs_vpd_max |growing season maximum vapor pressure deficit |Pa | 4100|important when epc.phenology_flag = DYNAMIC
 epc.gs_dayl_min |growing season day length minimum |seconds | 36000|This with gs_dayl_max, gs_psi_min/max together determine the Growing Season Index (GSI), or when green-up and senescence occur. These thresholds constrain the GSI - if any of these variables are above or below the min or max, it could set the GSI to be below the threshold for growth, or zero, causing senescence; important when epc.phenology_flag = DYNAMIC
 epc.gs_dayl_max | |seconds | 39600|see epc.gs_dayl_min
-epc.gs_psi_min | | | -15.0|see epc.gs_dayl_min
-epc.gs_psi_max | | | -14.0|see epc.gs_dayl_min
+epc.gs_psi_min | | | -15|see epc.gs_dayl_min
+epc.gs_psi_max | | | -14|see epc.gs_dayl_min
 epc.gs_ravg_days | | | 6
 epc.gsi_thresh | | | 0.5
 epc.gs_npp_on | | | 1
@@ -301,7 +301,7 @@ epc.gs_npp_slp | | | 187
 epc.gs_npp_intercpt | | | 197
 epc.<br>root_growth_<br>direction |Root Growth Direction | | 0.7|Allometric shape parameter determining rate of change in rooting depth per unit C<br>Other params sensitive to this param: Root Distribution Parameter
 epc.root_distrib_parm |Root Distribution Parameter | | 19|Allometric coefficient determining vertical distribution of rooting depth<br>Other params sensitive to this param: Root Growth Direction
-epc.max_root_depth | | | 9999.0
+epc.max_root_depth | | | 9999
 epc.max_stem_density | | | 1.5 
 epc.<br>resprout_stem_<br>density | | | 0.03
 understory_mort | | | 1
@@ -312,16 +312,16 @@ epc.branch_turnover | | | 0.0
 epc.crown_ratio | | | 0.6
 epc.max_daily_mortality | | | 0.005
 epc.min_daily_mortality | | | 0.005
-epc.<br>daily_mortality_<br>threshold | | | 0.0|tree age above which mortality rates begin to linearly decline from epc.max_daily_mortality to long term epc.daily_mortality_threshold - if the daily mortality threshold = the max daily mortality - this threshold doesn't matter; this is used to "pretend" self thinning    
+epc.<br>daily_mortality_<br>threshold | | | 0|tree age above which mortality rates begin to linearly decline from epc.max_daily_mortality to long term epc.daily_mortality_threshold - if the daily mortality threshold = the max daily mortality - this threshold doesn't matter; this is used to "pretend" self thinning    
 epc.<br>dyn_alloc_prop_<br>day_growth | | | 0
 epc.min_leaf_carbon | | | 0.0005
 epc.max_years_resprout | | | 100
 epc.<br>resprout_leaf_carbon | | | 0.001
 epc.litter_gsurf_slope | | | 0.0
-epc.<br>litter_gsurf_<br>intercept | | | 100000000
+epc.<br>litter_gsurf_<br>intercept | | | 1<sup>8</sup>
 epc.coef_CO2 | | | 1.0
 epc.<br>max_storage_percent |Maximum NSC storage percent| | 0.2|Max % of plant total structural C that NSC pool is allowed - once reached additional carbon not allocated to NSC pool; should be greater than 0.1 (some where between 0.2 and 0.3 is probably right)
-epc.<br>min_percent_leafg |Minimum % of total biomass stored for leaf growth | | =epc.<br>leaf_turnover|this should be less than 0.01 but prob closer to 0.001; controls when depletion of NSC storage to maintain leaf growth is triggered (as threshold percent of leaves of total biomass - if leaf biomass percent falls below this threshold the NSC pool is accessed)    
+epc.<br>min_percent_leafg |Minimum % of total biomass stored for leaf growth | | =|epc.leaf_turnover<br>(this should be less than 0.01 but prob closer to 0.001; controls when depletion of NSC storage to maintain leaf growth is triggered (as threshold percent of leaves of total biomass - if leaf biomass percent falls below this threshold the NSC pool is accessed))    
 epc.dickenson_pa | | | 0.25
 epc.waring_pa | | | 0.8
 epc.waring_pb | | | 2.5
@@ -329,18 +329,18 @@ epc.Tacclim | | | 0
 epc.Tacclim_intercpt | | | 3.22
 epc.Tacclim_slp | | | 0.046
 epc.Tacclim_days | | | 30
-epc.litter_moist_coef | | | 2.0/1000.0
-epc.litter_density | | | 100.0/2.0
+epc.litter_moist_coef | | | 2/1000
+epc.litter_density | | | 100/2
 epc.nfix | | | 0
 epc.edible | | | 1
 epc.psi_curve | | | 0
 epc.psi_threshold | | | -1
 epc.psi_slp | | | 0.2
 epc.psi_intercpt | | | 1.0
-epc.gxylem_min_gs | | | epc.gl_c*10
-epc.gxylem_max | | | epc.gl_smax
-epc.LWP_gxylem_min | | | -9999.0
-epc.<br>gxylem_recovery_rate | | | =epc.<br>gxylem_max<br>*0.1
+epc.gxylem_min_gs | | | =|epc.gl_c*10
+epc.gxylem_max | | | =|epc.gl_smax
+epc.LWP_gxylem_min | | | -9999
+epc.<br>gxylem_recovery_rate | | | =|epc.gxylem_max*0.1
 epc.gxylem_csat | | | 4.08
 epc.gxylem_bsat | | | -3.47
 epc.shade_sla_mult |Shaded specific leaf area multiplier | | 1.0|Specific leaf area in shaded leaves (tends to be higher than sunlit leave s you can use that to multipy it (default to 1 ) so no difference; currently turned off because of instability
