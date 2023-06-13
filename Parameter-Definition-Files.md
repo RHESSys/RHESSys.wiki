@@ -216,9 +216,8 @@ PAR_transmittance|	PAR radiation transmittance coefficient|range 0-1| 0.0
 epc.ext_coef|	Canopy light extinction coefficient|range 0-1| 0.5
 specific_rain_capacity|	Intercepted rain storage capacity per LAI|metres/LAI | 0.00024
 specific_snow_capacity|	Intercepted snow storage capacity per LAI|metres/LAI | 0.00024
-wind_attenuation_coef|	Wind speed attenuation through canopy (exponential decay)|1/metres| 0.4
-ustar_overu|	If u*/u ratio is available for aerodynamic conductance computation the use; otherwise set to -999.9|(metres/s) /<br>(metres/s)| -999.9
-mrc.q10|	Q10 for maintenance respiration (The proportional change in respiration per 10C rise in temperature)|dimension-<br>less| 1.5
+wind_attenuation_coef|	Wind speed attenuation through canopy |1/metres| 0.4|exponential decay    
+ustar_overu|Aerodynamic conductance computation parameter	|||If u*/u ratio is available for aerodynamic conductance computation the use; otherwise set to -999.9|(metres/s) /<br>(metres/s)| -999.9mrc.q10|	Q10 for maintenance respiration (The proportional change in respiration per 10C rise in temperature)|dimension-<br>less| 1.5
 mrc.per_N|	Maintenance respiration per unit nitrogen|Kg C/<br>kg N/day | 0.21
 epc.gr_perc|	Percent of new carbon allocation that is lost to growth respiration|range 0-1| 0.2
 lai_stomatal_fraction|	Stomatal fraction|range 0-1| 1.0
