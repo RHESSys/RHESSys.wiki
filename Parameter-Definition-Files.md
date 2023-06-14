@@ -59,17 +59,18 @@ Other than the required default_ID for each definition file type, all parameters
   
 Variable Name|	Description|	Units| Default Value    
 |-------|----------------------------|-----------|----------|    
-basin_default_ID|Unique identifier used by basin objects to indicate basin definition files|unique value for each definition file
+basin_default_ID|Unique identifier used by basin objects to indicate basin definition files|unique value for each definition file|1    
+wyday_start|Day of year marking start of the water year|Day of year|274 (Oct 1)    
 
 ## Hillslope Definition File Parameters    
   
-Variable Name|	Description|	Units| Default Value    
-|-------|----------------------------|-----------|----------|
+Variable Name|	Description|	Units| Default Value|Notes    
+|-------|----------------------------|-----------|----------|-----------------|
 hillslope_default_ID|Identifier used by hillslope objects to indicate hillslope definition files|unique value for each definition file| 1 
 gw_loss_coeff| Percent of groundwater store lost to stream |  | 1
 n_routing_timesteps|Number of routing timesteps  |  | 24
-gw_loss_fast_threshold|  |  | -1
-gw_loss_fast_coeff|  |  | 3.0*gw_loss_coeff
+gw_loss_fast_threshold|Fast groundwater loss threshold  |  | -1|Any amount of groundwater storage over the threshold is routed at the faster loss coefficient 
+gw_loss_fast_coeff|Fast groundwater loss coefficient  |  | 3.0*gw_loss_coeff|Controls the proportion of "fast" groundwater that contributes to baseflow, defaulted to 3x gw_loss_coeff; Other params sensitive to this param: gw_loss_coeff, sat_to_gw_coef (in soil def file);<br>This param matters when gw_loss_fast_threshold is > 0 
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)
 
@@ -77,40 +78,43 @@ gw_loss_fast_coeff|  |  | 3.0*gw_loss_coeff
 
 Variable Name|	Description|	Units| Default Value    
 |-------|----------------------------|-----------|----------|
-zone_default_ID| Identifier used by zone objects to indicate their zone definition files| unique value for each default file | 1    
+zone_default_ID| Identifier used by zone objects to indicate their zone definition files| unique value for<br> each default file | 1    
 atm_trans_lapse_rate|	Lapse rate of atmospheric transmissivity with elevation|	1/metre   | 0.000029
 dewpoint_lapse_rate|	Lapse rate of dewpoint with elevation|	º C /metre | 0.0015
 max_effective_lai |Maximum effective lai to be used with lai temperature adjustment|	metres/metres | 10
 lapse_rate|	Temperature lapse rate with elevation|	º C /metre | 0.0064
 pptmin|	Minimum precipitation to intiate cloud cover|	metres | 0.0254
-sea_level_clear_sky_trans|	Sea level clear sky transmissivity|	range (0 - 1) | 0.75
-temcf|	Daylight average temperature coefficient|	dimensionless (0.212 if sine from assumed) | 0.4
-wind| Wind speed | metres/s | 1 
+sea_level_clear_sky_trans|	Sea level clear sky transmissivity|	range 0-1 | 0.75
+temcf|	Daylight average temperature coefficient|	dimensionless<br> (0.212 if sine from assumed) | 0.4
+trans_coeff1|  Coefficient on atmospheric transmissivity calculation|  |  -999
+trans_coeff2|  Coefficient on atmospheric transmissivity calculation |  | 2.2
+trans_coeff1_sum| Coefficient on atmospheric transmissivity calculation in summer |  |  -999
+trans_coeff2_sum|  |  |  -999wind| Wind speed | metres/s | 1 
+trans_startmonth_sum|  |  |  5
+trans_coeff1_win|  |  |  -999
+trans_coeff2_win|  |  |  -999
+trans_startmonth_win|  What month do you switch to using winter transmissivity coefficients|  |  11
+wind|Wind Direction  |  |  180
 max_snow_temp|	Maximum temperature at which precip falls as snow|	º C | 1
 min_rain_temp|	Minimum temperature at which precip falls as rain|	º C | -1
 n_deposition|  Nitrogen Deposition |  | 0.001/365.0
+lapse_rate_tmax| Maximum temperature lapse rate with elevation (defaults to lapse rate)|	º C/meter | lapse_rate
+lapse_rate_tmin| Minimum temperature lapse rate with elevation (defaults to lapse rate)|	º C/meter | lapse_rate
+lapse_rate_tavg | | | lapse_rate    
 wet_lapse_rate| Temperature lapse rate with elevation when its raining  |  |  0.0049
+lapse_rate_precip_default| Change in precipitation with elevation |  |  -999
+psen.pthresh|  |  |  0
 psen.ptypelow|  |  |  1
 psen.p1low|  |  |  0
 psen.p2low|  |  |  0
 psen.ptypehigh|  |  |  1
 psen.p1high|  |  |  0
 psen.p2high|  |  |  0
-lapse_rate_precip_default| Increase in precipitation with elevation |  |  -999
-trans_coeff1|  Coefficient on atmospheric transmissivity calculation|  |  -999
-trans_coeff2|  Coefficient on atmospheric transmissivity calculation |  | 2.2
-trans_coeff1_sum| Coefficient on atmospheric transmissivity calculation in summer |  |  -999
-trans_coeff2_sum|  |  |  -999
-trans_startmonth_sum|  |  |  5
-trans_coeff1_win|  |  |  -999
-trans_coeff2_win|  |  |  -999
-trans_startmonth_win|  What month do you switch to using winter transmissivity coefficients|  |  11
-wind_direction|  |  |  1
-lapse_rate_tmax| Maximum temperature lapse rate with elevation (defaults to lapse rate)|	º C/meter | lapse_rate
-lapse_rate_tmin| Minimum temperature lapse rate with elevation (defaults to lapse rate)|	º C/meter | lapse_rate
-lapse_rate_tavg | | | lapse_rate
-psen.pthresh|  |  |  0
 ravg_days|  |  |  6
+search_x| | |3376<br>the default value is for DayMet data which has grid around 4km by 4km
+search_y| | |4638
+res_patch| | |100
+grid_interpolation| | |0<br>change the default to not do interpolation NREN 2019/1019
 atm_C02| Atmospheric CO2 concentration |  | 322 
      
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)
@@ -217,7 +221,7 @@ epc.ext_coef|	Canopy light extinction coefficient|range 0-1| 0.5
 specific_rain_capacity|	Intercepted rain storage capacity per LAI|metres/LAI | 0.00024
 specific_snow_capacity|	Intercepted snow storage capacity per LAI|metres/LAI | 0.00024
 wind_attenuation_coef|	Wind speed attenuation through canopy |1/metres| 0.4|exponential decay    
-ustar_overu|Average friction velocity (a function of the Reynold's shear stress or average covariance between upward and horizontal instantaneous wind speeds)	|||IF u*/u ratio is available for aerodynamic conductance computation then use it; otherwise set to -999.9|(metres/s) /<br>(metres/s)| -999.9mrc.q10|	Q10 for maintenance respiration (The proportional change in respiration per 10C rise in temperature)|dimension-<br>less| 1.5
+ustar_overu|Average friction velocity 	|||(a function of the Reynold's shear stress or average covariance between upward and horizontal instantaneous wind speeds);<br> IF u*/u ratio is available for aerodynamic conductance computation then use it; otherwise set to -999.9|(metres/s) /<br>(metres/s)| -999.9mrc.q10|	Q10 for maintenance respiration (The proportional change in respiration per 10C rise in temperature)|dimension-<br>less| 1.5
 mrc.per_N|	Maintenance respiration per unit nitrogen|Kg C/<br>kg N/day | 0.21
 epc.gr_perc|	Percent of new carbon allocation that is lost to growth respiration|range 0-1| 0.2
 lai_stomatal_fraction|	Stomatal fraction|range 0-1| 1.0
