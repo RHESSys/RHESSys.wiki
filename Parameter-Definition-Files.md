@@ -76,8 +76,8 @@ gw_loss_fast_coeff|Fast groundwater loss coefficient  |  | 3.0*gw_loss_coeff|Con
 
 ## Zone Definition File Parameters   
 
-Variable Name|	Description|	Units| Default Value    
-|-------|----------------------------|-----------|----------|
+Variable Name|	Description|	Units| Default Value|Notes    
+|-------|----------------------------|-----------|----------|-----------------------------|
 zone_default_ID| Identifier used by zone objects to indicate their zone definition files| unique value for<br> each default file | 1    
 atm_trans_lapse_rate|	Lapse rate of atmospheric transmissivity with elevation|	1/metre   | 0.000029
 dewpoint_lapse_rate|	Lapse rate of dewpoint with elevation|	º C /metre | 0.0015
@@ -89,32 +89,33 @@ temcf|	Daylight average temperature coefficient|	dimensionless<br> (0.212 if sin
 trans_coeff1|  Coefficient on atmospheric transmissivity calculation|  |  -999
 trans_coeff2|  Coefficient on atmospheric transmissivity calculation |  | 2.2
 trans_coeff1_sum| Coefficient on atmospheric transmissivity calculation in summer |  |  -999
-trans_coeff2_sum|  |  |  -999wind| Wind speed | metres/s | 1 
-trans_startmonth_sum|  |  |  5
-trans_coeff1_win|  |  |  -999
-trans_coeff2_win|  |  |  -999
+trans_coeff2_sum|Summer transmissivity coefficient 2  |  |  -999|Atmospheric transmissivity coefficient
+trans_startmonth_sum|Transmissivity summer start month  |  |  5|Summer start month for zone atmospheric transmissivity
+trans_coeff1_win|Winter transmissivity coefficient 1  |  |  -999|Atmospheric transmissivity coefficient
+trans_coeff2_win|Winter transmissivity coefficient 2  |  |  -999|Atmospheric transmissivity coefficient
 trans_startmonth_win|  What month do you switch to using winter transmissivity coefficients|  |  11
-wind|Wind Direction  |  |  180
+wind| Wind speed | metres/s | 1
 max_snow_temp|	Maximum temperature at which precip falls as snow|	º C | 1
 min_rain_temp|	Minimum temperature at which precip falls as rain|	º C | -1
 n_deposition|  Nitrogen Deposition |  | 0.001/365.0
+wind_direction|Wind Direction| |180|Used to estimate fire spread in WMFire
 lapse_rate_tmax| Maximum temperature lapse rate with elevation (defaults to lapse rate)|	º C/meter | lapse_rate
 lapse_rate_tmin| Minimum temperature lapse rate with elevation (defaults to lapse rate)|	º C/meter | lapse_rate
-lapse_rate_tavg | | | lapse_rate    
+lapse_rate_tavg |Average temperature lapse rate | | lapse_rate |Distributes average temperature measured at base station across elevation of watershed   
 wet_lapse_rate| Temperature lapse rate with elevation when its raining  |  |  0.0049
 lapse_rate_precip_default| Change in precipitation with elevation |  |  -999
-psen.pthresh|  |  |  0
-psen.ptypelow|  |  |  1
-psen.p1low|  |  |  0
-psen.p2low|  |  |  0
-psen.ptypehigh|  |  |  1
-psen.p1high|  |  |  0
-psen.p2high|  |  |  0
-ravg_days|  |  |  6
-search_x| | |3376<br>the default value is for DayMet data which has grid around 4km by 4km
-search_y| | |4638
-res_patch| | |100
-grid_interpolation| | |0<br>change the default to not do interpolation NREN 2019/1019
+psen.pthresh|Precipitation scaling stochasticity threshold  |  |  0|Precipitation threshold amount to use low or high sensitivity parameters
+psen.ptypelow|Precipitation scaling stochasticity type flag for low rain amounts  |  |  1|If > 0, uses a normal distribution to generate random scaling factor - otherwise, uses uniform distribution; use psen params if looking at a particular storm - single year with a couple of storm events - otherwise too computationally intense
+psen.p1low|Precipitation scaling stochasticity parameter 1 for low rain amounts  |  |  0|If psen.ptypelow>0, this is the mean of a normal distribution. Otherwise, it is the minimum of a uniform distribution
+psen.p2low|Precipitation scaling stochasticity parameter 2 for low rain amounts  |  |  0|If psen.ptypelow>0, this is the standard deviation of a normal distribution. Otherwise, it is the maximum of a uniform distribution
+psen.ptypehigh|Precipitation scaling stochasticity type flag for high rain amounts  |  |  1|If > 0, uses a normal distribution to generate random scaling factor. Otherwise, uses uniform distribution.
+psen.p1high|Precipitation scaling stochasticity parameter 1 for high rain amounts  |  |  0|If psen.ptypelow>0, this is the mean of a normal distribution. Otherwise, it is the minimum of a uniform distribution
+psen.p2high|Precipitation scaling stochasticity parameter 2 for high rain amounts  |  |  0|If psen.ptypelow>0, this is the standard deviation of a normal distribution. Otherwise, it is the maximum of a uniform distribution
+ravg_days|Running average days  |  |  6|Number of days over which to compute a running average of daily temperature
+search_x|Search x grid direction | |3376<br>the default value is for DayMet data which has grid around 4km by 4km|Resolution of climate grid in x direction used to search for base stations
+search_y|Search y grid direction | |4638|Resolution of climate grid in y direction used to search for base stations
+res_patch|Patch resolution | |100|Patch resolution for climate grid interpolation, used to calculate inverse distance weighting method
+grid_interpolation|Climate grid interpolation flag | |0<br>change the default to not do interpolation NREN 2019/1019|Interpolate gridded netcdf data from multiple base stations to individual patches
 atm_C02| Atmospheric CO2 concentration |  | 322 
      
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)
