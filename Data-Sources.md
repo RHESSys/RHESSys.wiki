@@ -7,6 +7,7 @@ Additional spatial data (i.e. land cover/land use, soils), observational input d
 1. [Climate Data](#climate-data)    
 1. [Soils](#soil-data)    
 1. [Landcover](#landcover)    
+1. [Water (Streamflow)](#water-streamflow-data)
 
 
 ## DEM    
@@ -60,5 +61,9 @@ The Global Visualization Viewer (GloVis) is an online tool developed by the Unit
 Landsat imagery can be downloaded using the USGS GloVis website    
 (If using GRASS GIS, to incorporate LANDSAT data into GRASS - use the r.in.gdal program in GRASS to import the TIF files into your GRASS location.)
 
-Generating LAI maps from LANDSAT DATA - coming soon.....
+Generating LAI maps from LANDSAT DATA - coming soon.....    
 
+## Water (Streamflow Data)    
+**_National Water Information System_** [USGS NWIS](https://waterdata.usgs.gov/nwis)    
+The USGS NWIS (National Water Information System) is a comprehensive database and web portal maintained by the United States Geological Survey (USGS) that provides access to a wide range of water-related data for rivers, streams, lakes, groundwater, and water quality across the United States.    
+The USGS NWIS database contains information on various aspects of water resources, including: Streamflow data, Groundwater data, Water quality data, Water use data, Water well data    
