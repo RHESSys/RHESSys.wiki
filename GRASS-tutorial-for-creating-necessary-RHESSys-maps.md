@@ -1,7 +1,7 @@
 <a name="top"></a>
 1. [How to set up a GRASS data set](#set-up-the-grass-data-set)      
 1. [Import DEM](#import-the-dem)    
-      [Reprojecting the DEM](#https://github.com/RHESSys/RHESSys/wiki/Troubleshooting#reproject-dem-in-grass-gis)    
+      [Reprojecting the DEM](https://github.com/RHESSys/RHESSys/wiki/Troubleshooting#reproject-dem-in-grass-gis)    
 1. [Setting the region](#set-the-region)    
 1. [Import Point Data](#import-ascii-vector-map-files-point-data)    
 1. [Slope and Aspect](#generate-slope-and-aspect-maps)    
