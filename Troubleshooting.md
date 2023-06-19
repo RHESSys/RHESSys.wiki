@@ -45,6 +45,8 @@ v.in.region output=vector_name
 5. Exit that GRASS dataset    
 
 6. Restart GRASS and create a new location, go thru step 1 again, give it a new LOCATION name, i.e. GRASShja_UTM, and give it all the projection info that matches the projection you want, i.e. UTM, nad27 or nad83, etc..... answer all the questions, no changes at the define default region page, enter thru it, enter GRASS    
+For example, on the 'Choose method for creating a new location' screen under Simple, choose 'Select EPSG code of spatial reference system',    
+i.e. to set up the new location as NAD83/UTM zone 11N (Santa Barbara), the EPSG code is 26911.    
 
 7. First thing you do in this new GRASS data set: v.proj    
 Just type in the command and the interface will come up. For the following items, input as follows:    
