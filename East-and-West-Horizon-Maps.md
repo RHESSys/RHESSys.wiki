@@ -1,18 +1,16 @@
-For use with GRASS 6.4 - r.horizon has been changed in GRASS 7.0 (if you work out the correct inputs to use with r.horizon in GRASS7.0, please advise for other users).    
-    
-
 To make the East and West horizon maps in GRASS:   
  
-For GRASS 6.4    
+**For GRASS 6.4**    
 grass> r.horizon ‐d elevin=your_dem_map direction=0 horizon=east    
 grass> r.horizon ‐d elevin=your_dem_map direction=180 horizon=west    
 (these commands will produce 2 maps called east_0 and west_0)    
-For GRASS 7.0+  
+
+**For GRASS 7.0+ ** 
 grass> r.horizon ‐d elevation=your_dem_map direction=0 output=east    
 grass> r.horizon ‐d elevation=your_dem_map direction=180 output=west    
 (these commands will produce 2 maps called east_000 and west_180)  
 
-RHESSys will need the sine of each of these maps:    
+RHESSys will need the sine of each of these maps (use applicable name for map generated from GRASS version):    
 grass> r.mapcalc 'east_horizon = sin(east_0 or east_000)'    
 grass> r.mapcalc 'west_horizon = sin(west_0 or west_180)'    
 
