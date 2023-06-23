@@ -222,14 +222,15 @@ epc.ext_coef|	Canopy light extinction coefficient|range 0-1| 0.5
 specific_rain_capacity|	Intercepted rain storage capacity per LAI|metres/LAI | 0.00024
 specific_snow_capacity|	Intercepted snow storage capacity per LAI|metres/LAI | 0.00024
 wind_attenuation_coef|	Wind speed attenuation through canopy |1/metres| 0.4|exponential decay    
-ustar_overu|Average friction velocity 	|||(a function of the Reynold's shear stress or average covariance between upward and horizontal instantaneous wind speeds);<br> IF u*/u ratio is available for aerodynamic conductance computation then use it; otherwise set to -999.9|(metres/s) /<br>(metres/s)| -999.9mrc.q10|	Q10 for maintenance respiration (The proportional change in respiration per 10C rise in temperature)|dimension-<br>less| 1.5
+ustar_overu<br>(u*/u)|Average friction velocity 	|||(a function of the Reynold's shear stress or average covariance between upward and horizontal instantaneous wind speeds);<br> IF u*/u ratio is available for aerodynamic conductance computation then use it; otherwise set to -999.9|(metres/s) /<br>(metres/s)| -999.9    
+mrc.q10|Q10 for maintenance respiration (The proportional change in respiration per 10°C rise in temperature)|dimension-<br>less| 1.5    
 mrc.per_N|	Maintenance respiration per unit nitrogen|Kg C/<br>kg N/day | 0.21
 epc.gr_perc|	Percent of new carbon allocation that is lost to growth respiration|range 0-1| 0.2
 lai_stomatal_fraction|	Stomatal fraction|range 0-1| 1.0
 epc.netpabs_age_mult |Net fPAR age multiplier |0-1 | 0.0|(percent) multiplier (added to 100%) on the sunlit and shaded netpabs (before used in compute_farq_psn), modifying only the leaf age < 1 year component (leafc_age1)
 epc.netpabs |Net fPAR effectively absorbed | | 0.7|f netpabs_sunlit or netpabs_shaded are not provided, they are intialized using netpabs
 epc.netpabs_sunlit |Net fPAR effectively absorbed for sunlit  | | 9999|Modified by leaf age and netpabs_age_mult, then used in compute_farq_psn (separate from shaded)    
-epc.netpabs_shaded|Net fPAR effectively absorbed for shaded| |9999|Modified by leaf age and netpabs_age_mult, then used in compute_farq_psn (separate from sunlit)
+epc.netpabs_shade|Net fPAR effectively absorbed for shaded| |9999|Modified by leaf age and netpabs_age_mult, then used in compute_farq_psn (separate from sunlit)
 epc.flnr_age_mult | | | 0.0|fraction of nitrogen in rubisco (higher values give you more efficient (carbon wide) leaves, higher for younger leaves
 epc.flnr|	Ratio Leaf nitrogen in Rubisco to leaf nitrogen|Kg/kg| 0.1|fraction of nitrogen in rubisco in needles
 epc.flnr_sunlit | | | 9999|fraction of nitrogen in rubisco in needles for sunlit leaves
@@ -264,12 +265,14 @@ epc.leaflitr_cn|	Carbon:nitrogen ratio of leaf litter after translocation|Kg C/K
 min_heat_capacity|	Maximum stratum heat capacity - 0 will ignore heat flux model|	J/m3/ºK | 0
 max_heat_capacity|	Minimum stratum heat capacity - 0 will ignore heat flux model|	J/m3/ºK | 0
 epc.allocation_flag|	Carbon Allocation strategy|Constant,<br> Dickenson,<br> Waring,<br> Combined | Waring |(grasses should be set to combined)
-epc.<br>storage_transfer_prop|	Amount of this year's annual allocation to be used|range 0-1| 0.7|value < 1.0 will maintain a carbon store for use in bad years	
+frootc_density_scale|Fine root<br>density|  |-9999|Fine root density scale refers to a measurement or rating system used to assess the density or abundance of fine roots in a specific area of soil. The scale can range from low to high density, indicating the amount of fine roots present in the soil. A low density scale implies sparse distribution of fine roots, whereas a high density scale suggests a dense network of fine roots in the soil.
+epc.<br>storage_transfer_prop|	Amount of this year's annual allocation to be used|range 0-1| 0.7|value < 1.0 will maintain a carbon store for use in bad years    
 epc.cpool_mort_fract | NSC pool mortality fraction| | 0.001|Fraction of total plant C in NSC pool below which drought stress mortality occurs- can be interpreted as the fraction of the stand biomass that died
 epc.froot_turnover|	Annual fine root turnover fraction |range 0-1 | 0.27|(percent carbon per year)    
 epc.deadleaf_turnover | Dead leaf turnover| | 1.0|Only used for grasses; Proportion of standing (but dead) grass to move into litter pool; important with grass understory; default value of 1.0 turns off use of deadleaf - value other than 1.0 should be used for grasses
 epc.livewood_turnover | | | 0.7
 epc.kfrag_base | | | 0.01
+
 epc.froot_cn | | | 139.7
 epc.livewood_cn | | | 200
 epc.leaflitr_flab | | | 0.31
