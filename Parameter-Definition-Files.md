@@ -199,9 +199,12 @@ detention_store_size|	Detention pond storage size|
 PH|           |
 landuse.percent_impervious|this affects how much water can infiltrate at the surface. If doing urban and having a road or sidewalk type patch, set to 1. |percent impervious (0-1) 
 grazing_Closs      |
-routing_threshold| When the patches within a patch family compare their individual moisture contents against the mean, this is the threshold a patch in a patch family must exceed to move water between patches of that family. If the difference from the mean (e.g. the deficit or excess) doesn't exceed this threshold, it's ignored. The default is 0.001 - and in most cases should be left at the default value.| mm per m depth    
 sh_g | Sharing coefficient for (patches within a patch family) gaining water ([usage info](https://github.com/RHESSys/RHESSys/wiki/Information#landuse-definition-file-parameters-sh_g--sh_l))| value 0-1
 sh_l | Sharing coefficient for (patches within a patch family) losing water ([usage info](https://github.com/RHESSys/RHESSys/wiki/Information#landuse-definition-file-parameters-sh_g--sh_l))| value 0-1
+msr_sat_transfer_flag |  |0
+shading_flag |  |1
+routing_threshold| When the patches within a patch family compare their individual moisture contents against the mean, this is the threshold a patch in a patch family must exceed to move water between patches of that family. If the difference from the mean (e.g. the deficit or excess) doesn't exceed this threshold, it's ignored. The default is 0.001 - and in most cases should be left at the default value.| mm per m depth  0.001  
+
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)
 
