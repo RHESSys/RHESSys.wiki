@@ -272,7 +272,9 @@ epc.froot_turnover|	Annual fine root turnover fraction |range 0-1 | 0.27|(percen
 epc.deadleaf_turnover | Dead leaf turnover| | 1.0|Only used for grasses; Proportion of standing (but dead) grass to move into litter pool; important with grass understory; default value of 1.0 turns off use of deadleaf - value other than 1.0 should be used for grasses
 epc.livewood_turnover | | | 0.7
 epc.kfrag_base | | | 0.01
-
+epc.max_daily_mortality | | | 0.005
+epc.min_daily_mortality | | | 0.005
+epc.<br>daily_mortality_<br>threshold | | | 0|tree age above which mortality rates begin to linearly decline from epc.max_daily_mortality to long term epc.daily_mortality_threshold - if the daily mortality threshold = the max daily mortality - this threshold doesn't matter; this is used to "pretend" self thinning  
 epc.froot_cn | | | 139.7
 epc.livewood_cn | | | 200
 epc.leaflitr_flab | | | 0.31
@@ -290,9 +292,26 @@ epc.alloc_stemc_leafc | | | 1.62
 epc.<br>alloc_livewoodc_woodc | | | 0.073
 epc.maxlgf | | | 0.05
 epc.<br>alloc_prop_day_growth | | | 0.5
+epc.<br>dyn_alloc_prop_<br>day_growth | | | 0
 epc.<br>daily_fire_turnover | | | 0.0
 epc.<br>height_to_stem_exp |Height to stem carbon relation exponent|m Kg C | 0.57
 epc.<br>height_to_stem_coef |Height to stem carbon relation coefficient |m Kg C | 4.55
+epc.min_leaf_carbon | | | 0.0005
+epc.max_years_resprout | | | 100
+epc.<br>resprout_leaf_carbon | | | 0.001
+epc.litter_gsurf_slope | | | 0.0
+epc.<br>litter_gsurf_<br>intercept | | | 1<sup>8</sup>
+epc.coef_CO2 | | | 1.0
+epc.<br>root_growth_<br>direction |Root Growth Direction | | 0.7|Allometric shape parameter determining rate of change in rooting depth per unit C<br>Other params sensitive to this param: Root Distribution Parameter
+epc.root_distrib_parm |Root Distribution Parameter | | 19|Allometric coefficient determining vertical distribution of rooting depth<br>Other params sensitive to this param: Root Growth Direction
+epc.max_root_depth | | | 9999
+epc.crown_ratio | | | 0.6
+epc.max_stem_density | | | 1.5 
+epc.<br>resprout_stem_<br>density | | | 0.03
+understory_mort | | | 1
+consumption | | | 1
+overstory_mort_k1 | | | -10
+overstory_mort_k2 | | | 1
 epc.gs_tmin |growing season minimum temperature  |degrees C | -2|important when epc.phenology_flag = DYNAMIC
 epc.gs_tmax |growing season maximum temperature |degrees C | 5|important when epc.phenology_flag = DYNAMIC
 epc.gs_vpd_min |growing season minimum vapor pressure deficit |Pa | 900|important when epc.phenology_flag = DYNAMIC
@@ -306,32 +325,12 @@ epc.gsi_thresh | | | 0.5
 epc.gs_npp_on | | | 1
 epc.gs_npp_slp | | | 187
 epc.gs_npp_intercpt | | | 197
-epc.<br>root_growth_<br>direction |Root Growth Direction | | 0.7|Allometric shape parameter determining rate of change in rooting depth per unit C<br>Other params sensitive to this param: Root Distribution Parameter
-epc.root_distrib_parm |Root Distribution Parameter | | 19|Allometric coefficient determining vertical distribution of rooting depth<br>Other params sensitive to this param: Root Growth Direction
-epc.max_root_depth | | | 9999
-epc.max_stem_density | | | 1.5 
-epc.<br>resprout_stem_<br>density | | | 0.03
-understory_mort | | | 1
-consumption | | | 1
-overstory_mort_k1 | | | -10
-overstory_mort_k2 | | | 1
-epc.branch_turnover | | | 0.0
-epc.crown_ratio | | | 0.6
-epc.max_daily_mortality | | | 0.005
-epc.min_daily_mortality | | | 0.005
-epc.<br>daily_mortality_<br>threshold | | | 0|tree age above which mortality rates begin to linearly decline from epc.max_daily_mortality to long term epc.daily_mortality_threshold - if the daily mortality threshold = the max daily mortality - this threshold doesn't matter; this is used to "pretend" self thinning    
-epc.<br>dyn_alloc_prop_<br>day_growth | | | 0
-epc.min_leaf_carbon | | | 0.0005
-epc.max_years_resprout | | | 100
-epc.<br>resprout_leaf_carbon | | | 0.001
-epc.litter_gsurf_slope | | | 0.0
-epc.<br>litter_gsurf_<br>intercept | | | 1<sup>8</sup>
-epc.coef_CO2 | | | 1.0
 epc.<br>max_storage_percent |Maximum NSC storage percent| | 0.2|Max % of plant total structural C that NSC pool is allowed - once reached additional carbon not allocated to NSC pool; should be greater than 0.1 (some where between 0.2 and 0.3 is probably right)
 epc.<br>min_percent_leafg |Minimum % of total biomass stored for leaf growth | | =|epc.leaf_turnover<br>(this should be less than 0.01 but prob closer to 0.001; controls when depletion of NSC storage to maintain leaf growth is triggered (as threshold percent of leaves of total biomass - if leaf biomass percent falls below this threshold the NSC pool is accessed))    
 epc.dickenson_pa | | | 0.25
 epc.waring_pa | | | 0.8
 epc.waring_pb | | | 2.5
+epc.branch_turnover | | | 0.0
 epc.Tacclim | | | 0
 epc.Tacclim_intercpt | | | 3.22
 epc.Tacclim_slp | | | 0.046
@@ -344,15 +343,20 @@ epc.psi_curve | | | 0
 epc.psi_threshold | | | -1
 epc.psi_slp | | | 0.2
 epc.psi_intercpt | | | 1.0
+epc.shade_sla_mult |Shaded specific leaf area multiplier | | 1.0|Specific leaf area in shaded leaves (tends to be higher than sunlit leave s you can use that to multipy it (default to 1 ) so no difference; currently turned off because of instability
 epc.gxylem_min_gs | | | =|epc.gl_c*10
 epc.gxylem_max | | | =|epc.gl_smax
 epc.LWP_gxylem_min | | | -9999
 epc.<br>gxylem_recovery_rate | | | =|epc.gxylem_max*0.1
 epc.gxylem_csat | | | 4.08
 epc.gxylem_bsat | | | -3.47
-epc.shade_sla_mult |Shaded specific leaf area multiplier | | 1.0|Specific leaf area in shaded leaves (tends to be higher than sunlit leave s you can use that to multipy it (default to 1 ) so no difference; currently turned off because of instability
 epc.<br>alternative_ra_surface | | | 0 |
 epc.<br>zero_turnover_sprouts | suppress turnover of sprouting vegetation for the initial period of growth |0 = off<br> 1 = on|1|number of years turnover suppressed based on value used for epc.leaf_turnover (i.e. if leaf turnover set to 0.25, then turnover of resprouting vegetation will be suppressed for the first 4 years, i.e. 1/.25); Plants with age less than 1/leaf_turnover will not have any turn over; account for change in rz_storage as roots grow
+
+
+
+
+
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)    
 
