@@ -6,4 +6,4 @@ Why have multiple patches in a patch family with identical vegetation but occupy
 This can be useful for thinning experiments, land cover change experiments, etc....    
 A 3 patch family divided into patches at 50%, 25%, 25% allows changes to just 25% of the patch family by applying changes to a 25% patch, change 50% by applying changes to a 50% patch, change 75% by applying changes to a 50% & 25% patch.    
 
-![MapRuleID](https://github.com/RHESSys/RHESSys/assets/3721146/c4cb3d71-ecb6-4329-b5ff-95108b78dd89)
+![MapRuleID](https://github.com/RHESSys/RHESSys/assets/3721146/03beed6f-a364-4489-8dc0-017ff14b76aa)
