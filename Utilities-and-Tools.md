@@ -255,9 +255,10 @@ TO RUN:
         
     rp=pwatbal(pd,sd)            
 This will add a number of fields to your patch output file, the last of which will be called "watbal". This is your water balance error. You should see a minor numerical error here even if your water balances (on the order of 10^-6). If your watbal values are negative then water inputs are less than water outputs, and vice versa.        
-(4) If you have multiple patches with only a single stratum per patch, you need to run a different script to loop through patches individually, call the water balance function, then write the output. For example, if your patch output is called "rp" and your canopy stratum output is called "rc", and you want the water balance output written to a table called "out", then you would type:     
+
+(4) If you have multiple patches with only a single stratum per patch, you need to run a different script to loop through patches individually, call the water balance function, then write the output. For example, if your patch output is called "pd" and your canopy stratum output is called "sd", and you want the water balance output written to a table called "out", then you would type:     
    
-    out=pwatbalmult(rp,rc)        
+    out=pwatbalmult(pd,sd)        
 This creates a new output table, called "out" in this example, that contains date fields and a single column for each patch with the water balance error for that patch (called "P345","P578","P900", etc. where the field label number matches the patch ID). You might see a minor numerical error here even if your water balances (on the order of 10^-6). If your watbal values are negative then water inputs are less than water outputs and vice versa.        
 Note that this may take a long time to run if you have many patches; better to run on a single patch or a single hillslope than a full basin.
 
