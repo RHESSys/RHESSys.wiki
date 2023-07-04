@@ -56,3 +56,7 @@ For most applications, only one of these should be varied, while the other can b
 sh_g - Value, 0-1, that multiplies the amount of water that would be transferred when a patch is gaining water (ie is below the mean water content for the patch family). At 0 this prohibits gaining water, at 1 this allows unrestricited gains.    
 
 sh_l - Value, 0-1, that multiplies the amount of water that would be transferred when a patch is losing water (ie is above the mean water content for the patch family). At 0 this prohibits losing water, at 1 this allows unrestricited losses.    
+
+### Landuse definition file parameter shading_flag    
+Adds shading by modification of the horizon for patches within the patch family, based on relative heights (assuming 3/4 of height is where the canopy actually effectively shades) of the patches, and their density, finding a rough angle that is compared to the exisitng horizon angle. Angles greater than the horizon modify direct PAR and kdown assuming a normal distribtion of over the day.    
+
