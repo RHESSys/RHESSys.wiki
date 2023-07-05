@@ -187,23 +187,23 @@ understory_height_thresh | | | 4
 
 ## Landuse Definition File Parameters  
 
-Variable Name| Description|Units    
-----------------|----------------------------------|--------------- 
-landuse_default_ID|	Identifier used by land use objects to indicate their land use default files|	unique value for each default file
-irrigation|	Irrigation application rate|	m/m2/year
-fertilizer_NO3|	Fertilizer input rate as NO3|	kg/m2/year
-fertilizer_NH4|	Fertilizer input rate as NH4|	kg/m2/year
-septic_NO3_load|	Septic tank NO3 load|	kg/m2/year
-septic_water_load|	Septic tank water load|	m/m2/year
-detention_store_size|	Detention pond storage size|
-PH|           |
-landuse.percent_impervious|this affects how much water can infiltrate at the surface. If doing urban and having a road or sidewalk type patch, set to 1. |percent impervious (0-1) 
-grazing_Closs      |
-sh_g | Sharing coefficient for (patches within a patch family) gaining water ([usage info](https://github.com/RHESSys/RHESSys/wiki/Information#landuse-definition-file-parameters-sh_g--sh_l))| value 0-1
-sh_l | Sharing coefficient for (patches within a patch family) losing water ([usage info](https://github.com/RHESSys/RHESSys/wiki/Information#landuse-definition-file-parameters-sh_g--sh_l))| value 0-1
-msr_sat_transfer_flag |  |0
-shading_flag |  |1
-routing_threshold| When the patches within a patch family compare their individual moisture contents against the mean, this is the threshold a patch in a patch family must exceed to move water between patches of that family. If the difference from the mean (e.g. the deficit or excess) doesn't exceed this threshold, it's ignored. The default is 0.001 - and in most cases should be left at the default value.| mm per m depth  0.001  
+Variable Name| Description|Units|Default Value| Notes   
+----------------|----------|------|---|----------------------------| 
+landuse_default_ID|	Identifier used by land use objects to indicate their land use default files|	unique value for each default file|1
+irrigation|	Irrigation application rate|	m/m2/year|0/365
+fertilizer_NO3|	Fertilizer input rate as NO3|	kg/m2/year|0/365
+fertilizer_NH4|	Fertilizer input rate as NH4|	kg/m2/year|0/365
+septic_NO3_load|	Septic tank NO3 load|	kg/m2/year|0/365
+septic_water_load|	Septic tank water load|	m/m2/year0/365
+detention_store_size|	Detention pond storage size| |0
+PH|acidity or alkalinity of the soil           | |7
+landuse.percent_impervious|this affects how much water can infiltrate at the surface. If modeling a patch that is a road or sidewalk, set to 1 |% impervious (0-1)<br>0=completely pervious, 1=completely impervious|0 
+grazing_Closs      |Carbon lost from grazing animals| |0/365 |constant or dated sequence - it computes potential C lost due to grazing per day 
+sh_g | Sharing coefficient for (patches within a patch family) gaining water ([usage info](https://github.com/RHESSys/RHESSys/wiki/Information#landuse-definition-file-parameters-sh_g--sh_l))| value 0-1|0
+sh_l | Sharing coefficient for (patches within a patch family) losing water ([usage info](https://github.com/RHESSys/RHESSys/wiki/Information#landuse-definition-file-parameters-sh_g--sh_l))| value 0-1|0
+msr_sat_transfer_flag |Flag to toggle patch family routing of saturated water  |0-1|0|Probably shouldn't be used as there really isn't a meaningful reason to route extra sat water for multiscale routing
+shading_flag |Flag to invoke shading of patches within the patch family<br>([more info](https://github.com/RHESSys/RHESSys/wiki/Information#landuse-definition-file-parameter-shading_flag))  |0-1|1|Effect is unlikely to be huge, and can typically be safely left on    
+routing_threshold| The threshold a patch within a family must exceed to move water between patches of that family| mm per m depth|  0.001  |When the patches within a patch family compare their individual moisture contents against the mean, this is the threshold a patch in a patch family must exceed to move water between patches of that family. If the difference from the mean (e.g. the deficit or excess) doesn't exceed this threshold, it's ignored. In most cases should be left at the default value.
 
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)
