@@ -325,9 +325,9 @@ epc.gs_psi_min | | | -15|see epc.gs_dayl_min
 epc.gs_psi_max | | | -14|see epc.gs_dayl_min
 epc.gs_ravg_days | | | 6
 epc.gsi_thresh | | | 0.5
-epc.gs_npp_on | | | 1
-epc.gs_npp_slp | | | 187
-epc.gs_npp_intercpt | | | 197
+epc.gs_npp_on |switch to turn on drought-deciduous senescence functionality| | 1|must also set the epc.phenology_flag to DROUGHT
+epc.gs_npp_slp | | | 187|important for senescence 
+epc.gs_npp_intercpt | | | 197|important for senescence 
 epc.<br>max_storage_percent |Maximum NSC storage percent| | 0.2|Max % of plant total structural C that NSC pool is allowed - once reached additional carbon not allocated to NSC pool; should be greater than 0.1 (some where between 0.2 and 0.3 is probably right)
 epc.<br>min_percent_leafg |Minimum % of total biomass stored for leaf growth | | =|epc.leaf_turnover<br>(this should be less than 0.01 but prob closer to 0.001; controls when depletion of NSC storage to maintain leaf growth is triggered (as threshold percent of leaves of total biomass - if leaf biomass percent falls below this threshold the NSC pool is accessed))    
 epc.dickenson_pa | | | 0.25
