@@ -298,7 +298,7 @@ epc.<br>alloc_prop_day_growth | | | 0.5
 epc.<br>dyn_alloc_prop_<br>day_growth | | | 0
 epc.<br>daily_fire_turnover | | | 0.0
 epc.<br>height_to_stem_exp |Height to stem carbon relation exponent|m Kg C | 0.57
-epc.<br>height_to_stem_coef |Height to stem carbon relation coefficient |m Kg C | 4.55
+epc.<br>height_to_stem_coef |Height to stem carbon relation coefficient |m Kg C | 4.55|[Setting a value](https://github.com/RHESSys/RHESSys/wiki/Information#epcheight_to_stem_coef)    
 epc.min_leaf_carbon | | | 0.0005
 epc.max_years_resprout | | | 100
 epc.<br>resprout_leaf_carbon | | | 0.001
