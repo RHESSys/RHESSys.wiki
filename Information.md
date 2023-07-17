@@ -1,7 +1,21 @@
-## Additional Information 
+## Additional Information on definition (default) file parameters    
+
+1. [Canopy Strata parameters](#canopy-strata-parameters)    
+2. [Fire parameters](#fire-parameters)    
+3. [Landuse parameters](#landuse-parameters)    
+
+## Canopy Strata parameters     
 
 ### Canopy Strata Definition File Parameter epc.max_lai    
 Recommend that this parameter not be set in the .def file, recommended to use the default value of 30. Allow the model to 'grow' the vegetation based on the other behavioral characteristics. This may only be used in cases where the LAI needs to be constrained for some reason.    
+
+### epc.height_to_stem_coef    
+Find data on the approximate height (in meters) and above ground biomass (in kg/m2) of the vegetation of interest.    
+Divide biomass by 2 to use in below equation    
+epc.height_to_stem_coef = height/biomass (i.e. biomass/2)    
+
+
+## Fire parameters    
 
 ### Fire Definition File Parameter fire_write    
 Internal WMFire output for debugging; should be 0 unless testing.   
@@ -49,6 +63,8 @@ For example, in a watershed with 6062 patches, where a total of 548 patches burn
 ```
 FRI = (6062*100)/548
 ```    
+
+## Landuse parameters    
 
 ### Landuse definition file parameters sh_g & sh_l    
 For most applications, only one of these should be varied, while the other can be left at 1. Both only exist to allow for certain asymetric situations where a specific patch can only lose water (like a roof).    
