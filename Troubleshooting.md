@@ -1,9 +1,15 @@
 <a name="top"></a>    
 ## Troubleshooting issue and challenges    
+1. [Compiling RHESSys after Mac OS X upgrade](#compiling-rhessys-after-upgrading-mac-operating-system)    
 1. [Reproject Dem](#reproject-dem-in-grass-gis)    
 1. [Combine two adjacent maps, i.e. two DEM grids](#make-a-composite-raster-map-layer-from-two-or-more-adjacent-maps)    
 1. [Understory/Overstory Modeling Issues](#modeling-with-an-overstory-and-understory)    
 
+
+## Compiling RHESSys after upgrading Mac operating system    
+Issues with compiling RHESSys after updating Mac operating system (i.e. to Ventura) - on most recent versions of Mac Osx:
+try reinstalling the command line tools, and you may need to reinstall _clang_, _llvm_, and _glib_ _(libglib2.0-dev)_
+(easiest method is with Homebrew)    
 
 ## Reproject DEM in GRASS GIS    
 (You can watch a [youtube video](https://www.youtube.com/watch?v=Yv5XjSYUtBs) demonstrating the instructions below for reprojecting & patching 2 maps together)    
