@@ -106,8 +106,9 @@
 </details>   
 
 <details>
-<summary>Troubleshooting</summary>    
+<summary>Help with Issues/Challenges</summary>    
 
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Troubleshooting">Troubleshooting</a>
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Troubleshooting#reproject-dem-in-grass-gis">Reproject DEM</a>   
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Troubleshooting#make-a-composite-raster-map-layer-from-two-or-more-adjacent-maps">"Stitch" multiple maps together</a>    
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Troubleshooting#modeling-with-an-overstory-and-understory">Understory vegetation not productive</a>    
