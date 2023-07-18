@@ -106,7 +106,7 @@
 </details>   
 
 <details>
-<summary>Help with Issues/Challenges</summary>    
+<summary>Troubleshooting Issues/Challenges</summary>    
 
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Troubleshooting">Troubleshooting</a>
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Troubleshooting#reproject-dem-in-grass-gis">Reproject DEM</a>   
