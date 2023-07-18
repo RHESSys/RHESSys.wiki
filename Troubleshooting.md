@@ -1,4 +1,5 @@
 <a name="top"></a>    
+## Troubleshooting issue and challenges    
 1. [Reproject Dem](#reproject-dem-in-grass-gis)    
 1. [Combine two adjacent maps, i.e. two DEM grids](#make-a-composite-raster-map-layer-from-two-or-more-adjacent-maps)    
 1. [Understory/Overstory Modeling Issues](#modeling-with-an-overstory-and-understory)    
