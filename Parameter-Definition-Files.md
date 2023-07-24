@@ -389,7 +389,7 @@ _**fire_write**_|Output generated: 0=no detailed fire output; 1=fire size in pix
 fire_verbose|for debugging, printf statements giving location in code and status of fire spread||0    
 _**n_rows**_|number of rows in the raster grids|||ascii raster files are necessary for the Patch/DEM/Hillslope/Zone maps
 _**n_cols**_|number of columns in the raster grids|||ascii raster files are necessary for the Patch/DEM/Hillslope/Zone maps    
-fire_in_buffer|Fire spread restricted/unrestricted to boundary|1=unrestricted<br>0=restricted<br> 0 or 1 only|0|If set to 1 can go out of boundary; if set to 0 stays in restricted in boundary   
+fire_in_buffer|Fire spread restricted/unrestricted to boundary|1=unrestricted<br>0=restricted<br> 0 or 1 only|0|If set to 1 can go out of boundary; if set to 0 stays restricted to boundary   
 spread_calc_type|Alternative calculations of p_spread and p_ign||1|Temporary for model development. This is for testing, leave default     
 _**mean_log_wind**_|mean of the log of windspeeds|m/s|1|This value relates to empirical wind distributions. Windspeed is modeled as a lognormal. [Calculate with EstimateWindDistExample.R script](https://github.com/RHESSys/RHESSys/tree/develop/FIRE)    
 _**sd_log_wind**_|standard deviation of the log of windspeeds||1|[Calculate with EstimateWindDistExample.R script](https://github.com/RHESSys/RHESSys/tree/develop/FIRE)    
