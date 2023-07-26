@@ -333,7 +333,7 @@ epc.<br>min_percent_leafg |Minimum % of total biomass stored for leaf growth | |
 epc.dickenson_pa | | | 0.25
 epc.waring_pa | | | 0.8
 epc.waring_pb | | | 2.5
-epc.branch_turnover | | | 0.0
+epc.branch_turnover |annual branch turnover|0-1 | 0.0|proportion of branches that turn over every year
 epc.Tacclim | | | 0
 epc.Tacclim_intercpt | | | 3.22
 epc.Tacclim_slp | | | 0.046
