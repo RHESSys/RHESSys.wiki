@@ -1,5 +1,13 @@
 [About RHESSys/Fire Spread/Fire Effects](https://github.com/RHESSys/RHESSys/wiki/RHESSys-with-Fire-Spread-and-Fire-Effects)    
 
+1. [Compile RHESSys-WMFire](#compiling-rhessys-wmfire)    
+1. [Calculate Fire Return Interval](https://github.com/RHESSys/RHESSys/wiki/Information#fire-definition-file-parameter-mean_ign)    
+1. [Set parameter values in Fire definition file](https://github.com/RHESSys/RHESSys/blob/develop/FIRE/EstimateWindDistrExample.R)    
+     [Fire parameters](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files#fire-definition-file-parameters) 
+1. [Run RHESSys-WMFire](#running-rhessys-wmfire)    
+
+
+
 
 ### Compiling RHESSys-WMFire    
 1. If it does not already exist - add a directory named _**lib**_ to your RHESSys code files. It should be added at the same level as _**rhessys**_ and _**util**_.    
