@@ -373,10 +373,10 @@ Variable Name| Description|Units|Default Value|Notes
 -------------|------------|-----|-------------|-----|        
 fire_parm_ID|||1|   
 ndays_average|how many days to include in the averaging of patch moisture and load status||30|Probably not worth tweaking     
-load_k1|k1 for the fuel load sigmoid function||3.9    
-moisture_k1|k1 for the fuel moisture sigmoid function||3.8    
-load_k2|k2 for the fuel load sigmoid function||0.07    
-moisture_k2|k2 for the fuel moisture sigmoid function||0.27    
+load_k1|k1 for the fuel load sigmoid function||3.9|related to how fuel load and fuel moisture are related to fire spread
+moisture_k1|k1 for the fuel moisture sigmoid function||3.8|related to how fuel load and fuel moisture are related to fire spread
+load_k2|k2 for the fuel load sigmoid function||0.07|related to how fuel load and fuel moisture are related to fire spread    
+moisture_k2|k2 for the fuel moisture sigmoid function||0.27|related to how fuel load and fuel moisture are related to fire spread    
 winddir_k1|the modifying constant for wind direction, depending on windspeed||0.87    
 winddir_k2|intercept for wind direction, giving the probability of backing fire||0.48    
 windmax|maximum wind speed to calculate relative windspeed||1    
@@ -403,8 +403,8 @@ veg_k1|for ignition use veg fuel, this is a temporary parameter used in developm
 veg_k2|for ignition use veg fuel, this is a temporary parameter used in development, not likely to be retained in final model||10|not necessary for spread_calc_type=7 or =9    
 _**mean_ign**_|mean number of ignitions tested per month, for a monthly poisson draw; should be scaled to use size; will affect fire return intervals (FRI)||1|Defaults to 1 if not user specified based on FRI. [Additional info for calculating FRI](https://github.com/RHESSys/RHESSys/wiki/Information#fire-definition-file-parameter-mean_ign)    
 _**ran_seed**_|0 for true random seed, > 0 integer for fixed random seed--meaning deterministic and repeatable outputs; other than 0 means fixed - get the same sequence of fires occurring in same patches; use 0 for all||0    
-moisture_ign_k1|Alternative model for ignition probability (under development). For spread_calc_type = 8 or 9 (check! might only be 9). If there is no understory, then overall Et and PET is used for ignition moisture. Possibly replace with an AET with a fixed rooting depth, bec def in understory with shallow roots might overrepresent deficit (an imaginary understory) to represent moisture condition down there||3.8    
-moisture_ign_k2|alternative model for ignition probability under development. for spread_calc_type = 8 or 9 (check! might only be 9)||0.27   
+moisture_ign_k1|Alternative model for ignition probability (under development). For spread_calc_type = 8 or 9 (check! might only be 9). If there is no understory, then overall Et and PET is used for ignition moisture. Possibly replace with an AET with a fixed rooting depth, bec def in understory with shallow roots might overrepresent deficit (an imaginary understory) to represent moisture condition down there||3.8|related to how fuel load and fuel moisture are related to fire spread    
+moisture_ign_k2|alternative model for ignition probability under development. for spread_calc_type = 8 or 9 (check! might only be 9)||0.27|related to how fuel load and fuel moisture are related to fire spread   
 load_ign_k1|alternative model for ignition probability (under development)|||Currently not implemented pending evaluation of moisture ignition model    
 load_ign_k2|alternative model for ignition probability (under development)|||Currently not implemented pending evaluation of moisture ignition model    
 _**calc_fire_effects**_|**0=not coupled with fire effects, 1=calculate fire effects (should be standard)**. If set to 0 - fires spread, but do not change RHESSys variables||1    
