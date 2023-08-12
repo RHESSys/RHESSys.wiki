@@ -74,7 +74,8 @@ Example<a name="example"> output filter text file containing two filters, one fo
             ids: 1:162:135119:135119:135119, 1:162:136790:136790:136790    
             variables: epv.height, epv.proj_lai 
 
-This filter will produce two output files in csv format: XXX_basin.csv, XXX_stratum.csv
+This filter will produce two output files in csv format: XXX_basin.csv, XXX_stratum.csv.    
+XXX_stratum.csv will contain height and lai for 2 stratum, ID 135119 & ID 136790.    
 
 
 [Back to top](#output-filtering)
