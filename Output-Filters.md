@@ -1024,7 +1024,7 @@ ndf.livecrootn_to_retransn	        | (kgN/m2/d) |
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
 cs.num_resprout	  | (num years) | running index of years of resprouting 
-cs. age	  | (num years) | 
+cs.age	  | (num years) | 
 cs.mortality_fract	    |   |percentage lost to carbonhydrate storage mortality this year 
 cs.preday_totalc	    | (kgC/m2) | previous days plant carbon total 
 cs.totalc	           | (kgC/m2) | total vegetation biomass as carbon (including roots) 
