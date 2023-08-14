@@ -3,12 +3,12 @@ If you have just one type of veg, use format_init.awk, if you have different veg
 
 ## If you have just one veg (or soil) type:    
 
-1. From your spun up worldfile (i.e. a single patch worldfile), extract the lines for all the values of interest:    
+1. From your spun up worldfile (i.e. a single patch worldfile), extract the lines for all the state variables and associated values of interest and save them as a text file:    
 veg  = C&N stores (cs.cpool through ns.retransn)    
 soil = soil_cs.soil1c through soil_cs.soil4c (note, zero out any values for soil_ns.sminn & soil_ns.nitrate before transferring to full worldfile)    
 litter = litter_cs.litr1c through litter_cs.litr4c    
 
-Use a text editor – or you can do this in the terminal with vi by:    
+For example, use a text editor – or you can do this in the terminal with vi by:    
 vi the spun up worldfile and set numbers on the lines by typing:    
 :set number    
 (that is the colon : followed by the words set number)    
@@ -17,7 +17,7 @@ extract appropriate lines and write to a text file, i.e.
 then quit out of vi.    
 this will have written a new text file to your directory called veg_vals.txt that will just consist of the state variable names and the values.    
  
-2. Run format_init.awk using the veg_vals.txt file as input:    
+2. Run the _format_init.awk_ script, using the text file containing the extracted lines (i.e. veg_vals.txt) as input:    
 awk -f format_init.awk < veg_vals.txt > init_veg.awk    
 
 3. Edit init_veg.awk.    
