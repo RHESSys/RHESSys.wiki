@@ -42,17 +42,20 @@ An output filter is a yaml, text file (or R object) which includes the output fi
     * Name reassignment and arithmetic expression can be combined at permitted levels. For example, to generate the variable Evapotranspiration (ET) for Daily Patch level output, add the appropriate state variables together in the filter and re-assign to the name ET in the Output Filter:   
 **ET**=evaporation+evaporation_surf+exfiltration_sat_zone+exfiltration_unsat_zone+transpiration_unsat_zone+transpiration_sat_zone    
 * Example combined/reassigned output variables:    
-**Patch ET**=evaporation+evaporation_surf+exfiltration_sat_zone+exfiltration_unsat_zone+transpiration_unsat_zone+transpiration_sat_zone 
-**Stratum plantC**=cs.frootc+cs.leafc+cs.live_stemc+cs.dead_stemc+cs.live_crootc+cs.dead_crootc    
-**streamflow_NO3**=streamflow_NO3+gw.NO3out    
-**streamflow_DON**=streamflow_DON+gw.DONout    
-**plant_resp**=cdf.total_mr+cdf.total_gr    
-**canopy_store**=canopy_rain_stored+canopy_snow_stored   
-**GPP**=cdf.psn_to_cpool    
-**Biomass**=cs.totalc    
-**NPP**=cdf.psn_to_cpool-cdf.total_mr-cdf.total_gr (subtract maintenance and growth from GPP)    
-**stemc**=cs.live_stemc+cs.dead_stemc    
-**AboveGroundBiomass**=cs.leafc+cs.live_stemc+cs.dead_stemc    
+
+|Level|Variable to create|Expression|Notes
+|-----|----------|------------------------------------------------------------------|------|
+Patch|ET|evaporation + evaporation_surf +<br>exfiltration_sat_zone + exfiltration_unsat_zone +<br>transpiration_unsat_zone + transpiration_sat_zone    
+Stratum|plantC|cs.frootc + cs.leaf c+ cs.live_stemc +<br>cs.dead_stemc + cs.live_crootc + cs.dead_crootc    
+Basin|streamflow_NO3|hill.streamflow_NO3 + hill.gw.NO3out|output each variable at basin level & combine post processing<br>Expression variables not available at Basin level, can only output named variables
+Basin|streamflow_DON|hill.streamflow_DON + hill.gw.DONout|output each at basin level & combine post processing    
+Stratum|plant_resp|cdf.total_mr + cdf.total_gr    
+Stratum|canopy_store|canopy_rain_stored + canopy_snow_stored   
+Stratum|GPP|cdf.psn_to_cpool|simple name reassignment    
+Stratum|Biomass|cs.totalc|simple name reassignment    
+Stratum|NPP|cdf.psn_to_cpool - cdf.total_mr - cdf.total_gr|subtract maintenance and growth from GPP    
+Stratum|stemc|cs.live_stemc + cs.dead_stemc    
+Stratum|AboveGroundBiomass|cs.leafc + cs.live_stemc + cs.dead_stemc    
 
 
  
