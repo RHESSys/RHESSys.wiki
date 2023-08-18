@@ -1,7 +1,7 @@
 ## Canopy Stratum output filter variables     
 (for output filter level name _stratum_)    
 
-Name reassignment can be used in the output filter at the stratum level in order to simply output names for user convenience, i.e.    
+Name reassignment can be used in the output filter at the stratum level in order to simplify output names for user convenience, i.e.    
 lai=epv.proj_lai    
 
 ### Monthly Stratum output variables    
