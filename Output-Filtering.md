@@ -56,6 +56,8 @@ Stratum|Biomass|cs.totalc|simple name reassignment
 Stratum|NPP|cdf.psn_to_cpool - cdf.total_mr - cdf.total_gr|subtract maintenance and growth from GPP    
 Stratum|stemc|cs.live_stemc + cs.dead_stemc    
 Stratum|AboveGroundBiomass|cs.leafc + cs.live_stemc + cs.dead_stemc    
+Patch|soil_evap|exfiltration_sat_zone +<br>exfiltration_unsat_zone|Soil evaporation    
+Patch|evap|evaporation+evaporation_surf|    
 
 
  
