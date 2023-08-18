@@ -67,9 +67,9 @@ canopy_drip|      |
 
 
  
-**Stratum Substructures**
+**Stratum Substructures**    
 The following variables require the substructure prefix as part of the variable name.
-For example, variables in the Ecophysiological substructure require the prefix epv. before the variable name, i.e. vegetation height = _epv.height_
+For example, variables in the Ecophysiological substructure require the prefix _epv._ before the variable name, i.e. vegetation height = _epv.height_
 
 #### Stratum: Rooting Zone Substructure
 
