@@ -8,7 +8,7 @@
 2. [Patch](#patch-output)    
    * [Daily](#daily-patch-output)    
    * [Daily Growth](#daily-patch-growth-output)    
-3. [[Canopy Stratum|Stratum Output Variables]]    
+3. [Canopy Stratum](https://github.com/RHESSys/RHESSys/wiki/Stratum-Output-Variables)
 
 # Hillslope Output    
 ## Daily Hillslope Output
