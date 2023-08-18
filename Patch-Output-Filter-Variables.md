@@ -53,13 +53,12 @@ littern | |
 
 
 # Daily Output    
-* [Daily](#daily-patch-output)    
-* [Daily Growth](#daily-patch-growth-output)    
-* [Rooting Zone](#rooting-zone)    
-* [Surface Hydrology](#surface-hydrology)    
+* [Daily](#daily-variables)    
+* [Surface Hydrology](#surface-hydrology)  
+* [Forest Floor](#forest-floor)  
+* [Rooting Zone](#rooting-zone)
 * [Snowpack](#snowpack)    
-* [Forest Floor](#forest-floor)    
-* [Soil/Litter Carbon/Nitrogen](#soil-litter-carbon-nitrogen)    
+* [Soil/Litter Carbon/Nitrogen](#soil-and-litter-carbon-and-nitrogen)    
 * [Soil Carbon](#soil-carbon)
 
 #### Daily variables
