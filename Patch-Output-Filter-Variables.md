@@ -321,8 +321,7 @@ satzone_nitrate	| kgN/m2 saturated zone |
 
 **Patch Substructures**    
 The following variables require the substructure prefix as part of the variable name.    
-Variables in the Soil Carbon Store substructure require the prefix _soil_cs._ before the variable name, i.e. total soil fine root carbon =    
-soil_cs.frootc
+For example, variables in the Soil Carbon Store substructure require the prefix _soil_cs._ before the variable name, i.e. total soil fine root carbon = _soil_cs.frootc_    
 
 #### Rooting Zone 
 
