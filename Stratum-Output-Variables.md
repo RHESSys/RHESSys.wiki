@@ -66,8 +66,7 @@ wind|                                             1/meters|
 canopy_drip|      |
 
 
-**Stratum Substructures - the following variables require the substructure prefix in the name,**    
-**i.e. Ecophysiological Variables require the prefix _epv._ before the variable name**    
+ 
 **Stratum Substructures**
 The following variables require the substructure prefix as part of the variable name.
 For example, variables in the Ecophysiological substructure require the prefix epv. before the variable name, i.e. vegetation height = _epv.height_
