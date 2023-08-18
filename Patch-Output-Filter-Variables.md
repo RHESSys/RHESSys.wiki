@@ -506,7 +506,7 @@ cdf.do_soil4c_loss	     |  (kgC/m2/day) 	       |recalcitrant DOC loss
 cdf.total_DOC_loss	      | (kgC/m2/day) 	|
 cdf.DOC_to_gw	       |(kgC/m2/day) 	|
 
-#### _Potential Decomp Fluxes_
+#### _Potential C Decomp Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -623,7 +623,7 @@ ndf.do_litr2n_loss_bg |kgN/m2/day| medium soil DON loss
 ndf.do_litr3n_loss_bg |kgN/m2/day| slow DON loss    
 ndf.do_litr4n_loss_bg |kgN/m2/day| recalcitrant DON loss    
 
-#### _Potential Decomp Fluxes_
+#### _Potential N Decomp Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
