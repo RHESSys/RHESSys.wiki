@@ -2,4 +2,651 @@
 (for output filter level name _patch_)    
 
 Name reassignment can be used in the output filter at the patch level in order to simplify output names for user convenience, i.e.    
-swe=snowpack.water_equivalent_depth
+swe=snowpack.water_equivalent_depth    
+
+# Patch Output    
+* [Daily](#daily-patch-output)    
+* [Daily Growth](#daily-patch-growth-output)    
+* [Rooting Zone](#rooting-zone-patch-substructure)    
+* [Surface Hydrology](#surface-hydrology)    
+* [Snowpack](#snowpack)    
+* [Forest Floor](#forest-floor)    
+* [Soil/Litter Carbon/Nitrogen](#soil-litter-carbon-nitrogen)    
+* [Soil Carbon](#soil-carbon)
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|          
+acc_year_trans|          m water|      
+base_flow|               m water |
+cap_rise|                m water / day |
+tmp|                     diagnostic variable - open units |
+daily_fire_litter_turnover|                      (DIM) 0-1 |
+delta_rain_stored|       m water|      
+delta_snow_stored|       m water|      
+detention_store|         m water|      
+effective_lai|           avg of strata m^2/m^2|        
+evaporation|             m  water|
+evaporation_surf|        m  water|
+family_horizon|          angle (theta) from flat to family horizon in radians| 
+family_pct_cover|        0 - 1| pct of patch family covered by patch 
+ga|                      m/s| 
+ga_final|                m/s| 
+gasnow|                  m/s| 
+gasnow_final|            m/s| 
+gw_drainage|             m/day| 
+gw_drainage_hourly|      m/day|  
+hourly_rz_drainage|      m water|  
+hourly_unsat_drainage|   m water|  
+hourly_subsur2stream_flow|       m water| 
+hourly_sur2stream_flow|   m water|  
+hourly_stream_flow|      m water| 
+interim_sat|             m|
+stream_gamma|            meters**2/day|        
+Kdown_direct|            Kj/(m^2*day)| 
+Kup_direct|              Kj/(m^2*day)| 
+Kdown_diffuse|           Kj/(m^2*day)| 
+Kup_diffuse|             Kj/(m^2*day)| 
+Kdown_direct_final|      Kj/(m^2*day)| 
+Kup_direct_final|        Kj/(m^2*day)| 
+Kdown_diffuse_final|     Kj/(m^2*day)| 
+Kup_diffuse_final|       Kj/(m^2*day)| 
+Ldown|   Kj/(m^2*day)| 
+Ldown_night| 	 Kj/(m^2*day)| 
+Ldown_day|		 Kj/(m^2*day)| 
+Ldown_final|     Kj/(m^2*day)| 
+Ldown_final_night|	 Kj/(m^2*day)| 
+Ldown_final_day|	 Kj/(m^2*day)| 
+Kdown_direct_ovund|      |
+Kup_direct_ovund|      |
+Kdown_diffuse_ovund|      |
+Kup_diffuse_ovund|      |
+Kdown_direct_und|      |
+Kup_direct_und|      |
+Kdown_diffuse_und|      |
+Kup_diffuse_und|      |
+Kdown_direct_bare|      |
+Kup_direct_bare|      |
+Kdown_diffuse_bare|      |
+Kup_diffuse_bare|      |
+Kstar_canopy|                    Kj/(m^2*day)| 
+Kstar_canopy_final|      Kj/(m^2*day)| 
+LE_canopy|   Kj/(m^2*day)|      
+LE_canopy_final|   Kj/(m^2*day)|        
+LE_soil|          Kj/(m^2*day)| 
+Kstar_soil|                      Kj/(m^2*day)| 
+Kdown_direct_subcanopy|          Kj/(m^2*day)| 
+Kdown_diffuse_subcanopy|                 Kj/(m^2*day)| 
+Ksat_vertical|           meters/day|   
+lna|                     unitless|     
+lai|                     unitless|     
+Lup_soil|                Kj/(m^2*day)| 
+Lup|            		 Kj/(m^2*day)|
+Lstar_canopy|            Kj/(m^2*day)| 
+Lstar_canopy_night|      Kj/(m^2*day)| 
+Lstar_canopy_day|        Kj/(m^2*day)| 
+Lstar_snow|              Kj/(m^2*day)| 
+Lstar_snow_night|        Kj/(m^2*day)| 
+Lstar_snow_day|          Kj/(m^2*day)| 
+Lstar_soil|              Kj/(m^2*day)| 
+Lstar_soil_night|        Kj/(m^2*day)| 
+Lstar_soil_day|          Kj/(m^2*day)| 
+Lstar_pond|              Kj/(m^2*day)| 
+Lstar_pond_night|        Kj/(m^2*day)| 
+Lstar_pond_day|          Kj/(m^2*day)| 
+Ldown_subcanopy|         Kj/(m^2*day)| 
+m|               m^-1| 
+m_z|             m^-1| 
+original_m|              m^-1| 
+PAR_direct|              umol/(m^2*day)|       
+PAR_diffuse|             umol/(m^2*day)|       
+PAR_direct_final|        umol/(m^2*day)|       
+PAR_diffuse_final|       umol(m^2*day)|        
+PH|                      DIM| 
+potential_cap_rise|      m water/ day| 
+potential_exfiltration|  m water/ day| 
+potential_evaporation|   m water/ day| 
+psi|                     MPa|          
+psi_max_veg|  MPa| 
+Qin_total|                       m /day|       
+Qout_total|                      m /day|       
+Qin|                     m /day|       
+Qout|                    m /day|       
+streamflow|              m /day|       
+streamflow_DOC|          kgC/m2/day|   
+streamflow_DON|          kgN/m2/day|   
+streamflow_NO3|          kg/m2/day|    
+streamflow_NH4|          kg/m2/day|    
+road_cut_depth|          m| 
+rain_throughfall|        m water|      
+recharge|        m water|      
+return_flow|             m water|      
+snow_throughfall|        m water|      
+rain_throughfall_24hours|        m water| used for 24 hours accumulated throughfall   
+rain_throughfall_final|  m water|      
+NO3_throughfall|         kg/m2 day| 
+NO3_throughfall_final|   kg/m2 day| 
+rain_stored|             m water|      
+total_water_in|		 m water| 
+slope|                   degrees|              
+S|                       m/m|          
+sat_zone_storage|        m water|      
+snow_redist_scale|       multiplier|   
+std|                     m water|      
+theta_std|                       m water|      
+surface_NO3|             kg/m2|        
+streamNO3_from_surface|  kg/m2|        
+streamNO3_from_sub|      kg/m2|       
+surface_NH4|             kg/m2|        
+grazing_Closs|           kgC/m2|       
+grazing_mean_nc|         ratio N:Co|   
+fertilizer_NO3_in|          kg/m2|        
+fertilizer_NH4_in|          kg/m2|        
+fertilizer_NO3|          kg/m2|        
+fertilizer_NH4|          kg/m2|        
+surface_DOC_Qin_total|   kgC/m2 day|   
+surface_DOC_Qout_total|  kgC/m2 day|   
+surface_DON_Qin_total|   kgN/m2 day|   
+surface_DON_Qout_total|  kgN/m2 day|   
+surface_DOC_Qin|         kgC/m2 day|   
+surface_DOC_Qout|        kgC/m2 day|   
+surface_DON_Qin|         kgN/m2 day|   
+surface_DON_Qout|        kgN/m2 day|   
+surface_NH4_Qin|         kg/m2 day|    
+surface_NH4_Qout|        kg/m2 day|    
+surface_NO3_Qin|         kg/m2 day|    
+surface_NO3_Qout|        kg/m2 day|    
+surface_ns_leach|        kg/m2 day|    
+surface_Qin|             m day|        
+surface_Qout|            m day|        
+surface_DON|             kgN/m2|       
+surface_DOC|             kgC/m2|       
+infiltration_excess|     m water|      
+snow_throughfall_final|  m water|      
+snow_melt|               m water|      
+snow_stored|             m water|      
+surface_flow|            m water|      
+surface_heat_flux|       kJ|           
+transpiration_sat_zone|  m water|      
+transpiration_unsat_zone|        m water|      
+exfiltration_sat_zone|   m water|      
+exfiltration_unsat_zone| m water|      
+unsat_drainage|          m water|      
+PET|             m water|      
+PE|              m water|      
+precip_with_assim|     m water| 
+rz_drainage|             m water|      
+wind|                    m/s|          
+wind_final|              m/s|          
+windsnow|                m/s|          
+windsnow_final|          m/s|          
+ustar|                   m/s|          
+ustar_final|             m/s|          
+wilting_point|           m| 
+overstory_fraction|      0-1| 
+trans_reduc_perc|        0-1|
+overland_flow|           m/s| 
+T_canopy|                deg C| 
+T_canopy_final|          deg C| 
+rz_transfer|             m water|      
+unsat_transfer|          m water|      
+sat_transfer|            m water|   
+
+[Back to top](#output-filters)
+
+#### Patch: Rooting Zone Patch Substructure
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|  
+rootzone.field_capacity	| |
+rootzone.potential_sat	| |
+rootzone.sat	| |
+rootzone.unsat	| |
+rootzone.depth	| |
+rootzone.preday_depth	| |
+rootzone.S	| | 
+rootzone.T |	decrees C | 
+
+#### Patch: Reservoir
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------| 
+month_max_storage	|  m3 | 
+min_storage	|  m3 |  
+min_outflow	|  m3/day | 
+initial_storage	| m3 |  
+
+#### Patch: Fire Water
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------| 
+fire.pet	| mm |
+fire.et	| mm |
+fire.understory_et	| mm |
+fire.understory_pet	| mm |
+
+#### Patch: Surface Hydrology
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------| 
+drainage_type	| unitless 1=stream, 0=land, 2=road |
+water_balance	| meters water | 
+delta_snowpack	| meters | 
+delta_canopy_storage	| meters water | 
+deltaS	| meters water |
+evap_potential	| Joules |
+field_capacity	| meters water |
+percent_soil_water_unfrozen	| 0-1 |
+preday_snow_stored	| meters water |
+preday_detention_store	| meters water |
+preday_rain_stored	| meters water |
+preday_snowpack	| meters water |
+preday_sat_deficit	| meters water |
+preday_sat_deficit_z	| meters |
+sat_deficit	| meters water |
+sat_deficit_z	| meters |
+*transmissivity_profile	| array (m/day) |
+preday_unsat_storage	| meters water |
+preday_rz_storage	| meters water |
+unsat_storage	| meters water |
+rz_storage	| meters water |
+unsat_zone_volume	| meters water |
+
+[Back to top](#output-filters)
+
+#### Patch: Snowpack
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+snowpack.APAR_direct	| umol/(m2*day) |
+snowpack.APAR_diffuse	| umol(m2*day) |
+snowpack.energy_deficit	| degree days |
+snowpack.evaporation	| m water |
+snowpack.ga	| m/s |
+snowpack.gap_fraction	| unitless |
+snowpack.height	| meters |
+snowpack.Kstar_direct	| Kj/(m2*day) |
+snowpack.Kstar_diffuse	| Kj/(m2*day) |
+snowpack.K_reflectance	| unitless 0-1 |
+snowpack.K_absorptance	| unitless 0-2 |
+snowpack.PAR_reflectance	| unitless 0-3 |
+snowpack.PAR_absorptance	| unitless 0-4 |
+snowpack.surface_age	| days |
+snowpack.sublimation	| m water |
+snowpack.T	| degrees C |
+snowpack.water_depth	| m water |
+snowpack.water_equivalent_depth	| m water |
+snowpack.overstory_fraction	| percent |
+snowpack.overstory_height	| m |
+snowpack.Rnet	| net SW+LW radiation in Kj/m2/d |
+snowpack.Q_LE	| latent heat exchange with atmos in KJ/m2/d |
+snowpack.Q_H	| sensible heat flux in KJ/m2/d |
+snowpack.Q_rain	| rain sdvective heat flux in KJ/m2/d |
+snowpack.Q_melt	| net input for melt in KJ/m2/d |
+
+#### Patch: Forest Floor
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+surface_Tday	| dec C |
+surface_Tnight	| dec C |
+soil_height	| m relative to surface |
+gsurf	| m/s |
+stability_correction	| Dimensionless |
+Tday_surface_offset	| deg C |
+Tday_surface_offset_final	| deg C |
+Tsoil	| deg C |
+
+#### Patch: Soil Litter Carbon Nitrogen
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+burn	| 0-1 % burned |
+net_plant_psn	| kgC/m2 net carbon flux into patch |
+preday_totalc	| kgC/m2 total carbon |
+totalc	| kgC/m2 total carbon |
+carbon_balance	| kgC/m2 |
+preday_totaln	| kgC/m2 total nitrogen |
+totaln	| kgC/m2 total nitrogen |
+nitrogen_balance	| kgC/m2 |
+satzone_nitrate	| kgN/m2 saturated zone |
+
+#### Patch: Soil Carbon
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+soil_cs.frootc |	 (kgC/m2)    | total soil fine root C
+soil_cs.DOC	| (kgC/m2)  | DOC
+soil_cs.DOC_Qin |	(kgC/m2/day)  | DON
+soil_cs.DOC_Qout |	(kgC/m2/day)  | DON
+soil_cs.DOC_Qin_total | (kgC/m2/day)  | DON
+soil_cs.DOC_Qout_total |	(kgC/m2/day)  | DON
+soil_cs.totalc	| (kgC/m2)  | total soil  C
+soil_cs.soil_cpool | (kgC/m2) | temporary soil carbon pool 
+soil_cs.soil1c	| (kgC/m2) | microbial recycling pool C (fast) 
+soil_cs.soil2c	| (kgC/m2) | microbial recycling pool C (medium) 
+soil_cs.soil3c	| (kgC/m2) | microbial recycling pool C (slow) 
+soil_cs.soil4c	| (kgC/m2) | recalcitrant SOM C (humus, slowest) 
+soil_cs.soil1c_hr_snk	| (kgC/m2) | SUM of fast microbial respiration 
+soil_cs.soil2c_hr_snk	| (kgC/m2) | SUM of medium microbial respiration 
+soil_cs.soil3c_hr_snk	| (kgC/m2) | SUM of slow microbial respiration 
+soil_cs.soil4c_hr_snk	| (kgC/m2) | SUM of recalcitrant SOM respiration 
+
+#### Patch: Soil Nitrogen
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+soil_ns.nlimit	                         |  DIM (0 or 1) |
+soil_ns.fract_potential_immob	                              | DIM (0-1) |
+soil_ns.fract_potential_uptake	                              | DIM (0-1) |
+soil_ns.totaln	         | (kgN/m2) total soil  N    |
+soil_ns.soil_npool	      | (kgN/m2) | temporary soil nitrogen pool    
+soil_ns.DON	            | (kgN/m2) | DON 
+soil_ns.DON_Qin	     | (kgM/m2/day) | DON 
+soil_ns.DON_Qout	    | (kgN/m2/day) | DON 
+soil_ns.DON_Qin_total	       | (kgN/m2/day) | DON 
+soil_ns.DON_Qout_total	      | (kgN/m2/day) | DON 
+soil_ns.soil1n	          | (kgN/m2) | microbial recycling pool N (fast) 
+soil_ns.soil2n	          | (kgN/m2) | microbial recycling pool N (medium) 
+soil_ns.soil3n	          | (kgN/m2) | microbial recycling pool N (slow) 
+soil_ns.soil4n	          | (kgN/m2) | recalcitrant SOM N (humus, slowest) 
+soil_ns.sminn	           | (kgN/m2) | soil mineral N 
+soil_ns.nitrate	          | (kgN/m2) | soil mineral N in nitrate form 
+soil_ns.NO3_Qin_total	             | (kgN/m2/day) | soil mineral N output 
+soil_ns.NO3_Qout_total	            | (kgN/m2/day) | soil mineral N input 
+soil_ns.NO3_Qin	             | (kgN/m2/day) | soil mineral N output 
+soil_ns.NO3_Qout	            | (kgN/m2/day) | soil mineral N input 
+soil_ns.NH4_Qin	             | (kgN/m2/day) | soil mineral N output 
+soil_ns.NH4_Qout	            | (kgN/m2/day) | soil mineral N input 
+soil_ns.NH4_Qin_total	             | (kgN/m2/day) | soil mineral N output 
+soil_ns.NH4_Qout_total	            | (kgN/m2/day) | soil mineral N input 
+soil_ns.leach	            | (kgN/m2) | soil mineral N input 
+soil_ns.nfix_src	        | (kgN/m2) | SUM of biological N fixation 
+soil_ns.ndep_src	        | (kgN/m2) | SUM of N deposition inputs 
+soil_ns.nleached_snk	    | (kgN/m2) | SUM of N leached 
+soil_ns.nvolatilized_snk	 | (kgN/m2) | SUM of N lost to volatilization 
+
+#### Patch: Litter
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+litter.cover_fraction	                  | 0-1 | 
+litter.depth	                   | m |
+litter.density	                 | m/kgC |
+litter.rain_stored	             | m |
+litter.NO3_stored	| kg/m2 |
+litter.gsurf	| | 
+litter.proj_pai	| |
+litter.rain_capacity	| |
+litter.gl_c	                                           | m/s | 
+litter.gsurf_slope	                                    | (DIM) |
+litter.gsurf_intercept	                                | m/s |
+litter.moist_coef	                                     | m/kg | 
+litter.T	               | degress C |
+
+#### Patch: Litter Carbon
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+litter_cs.totalc		| (kgC/m2) | total litter C
+litter_cs.litr1c	         | (kgC/m2) | litter labile C 
+litter_cs.litr2c	         | (kgC/m2) | litter unshielded cellulose C 
+litter_cs.litr3c	         | (kgC/m2) | litter shielded cellulose C 
+litter_cs.litr4c	         | (kgC/m2) | litter lignin C 
+litter_cs.litr1c_hr_snk	     | (kgC/m2) | SUM of labile litr microbial resp 
+litter_cs.litr2c_hr_snk	     | (kgC/m2) | SUM of cellulose litr microbial resp 
+litter_cs.litr4c_hr_snk	     | (kgC/m2) | SUM of lignin litr microbial resp 
+litter_cs.fire_snk	          | (kgC/m2) | SUM of losses due to fire 
+litter_cs.t_scalar	    | (DIM) | tempertaure scalar for decomposition 
+litter_cs.w_scalar	    | (DIM) | tempertaure scalar for decomposition 
+
+#### Patch: Litter Nitrogen
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+litter_ns.totaln	  | (kgN/m2) | total litter N 
+litter_ns.litr1n	          | (kgN/m2) | litter labile N 
+litter_ns.litr2n	          | (kgN/m2) | litter unshielded cellulose N 
+litter_ns.litr3n	          | (kgN/m2) | litter shielded cellulose N 
+litter_ns.litr4n	          | (kgN/m2) | litter lignin N 
+litter_ns.fire_snk	          | (kgC/m2) | SUM of losses due to fire 
+
+#### Patch Carbon Daily Fluxes
+#### _Patch:_ _Dissolved Organic Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cdf.do_litr1c_loss	|     (kgC/m2/day) 	|       labile DOC loss 
+cdf.do_litr2c_loss	 |    (kgC/m2/day) 	 |      cellulose DOC loss 
+cdf.do_litr3c_loss	 |   (kgC/m2/day) 	  |     shielded cellulose DOC loss 
+cdf.do_litr4c_loss	 |    (kgC/m2/day) 	   |    lignan DOC loss 
+cdf.do_soil1c_loss	  |     (kgC/m2/day) 	    |   fast soil carbon DOC loss 
+cdf.do_soil2c_loss	   |    (kgC/m2/day) 	     |  medium soil DOC loss 
+cdf.do_soil3c_loss	    |   (kgC/m2/day) 	      | slow DOC loss 
+cdf.do_soil4c_loss	     |  (kgC/m2/day) 	       |recalcitrant DOC loss 
+cdf.total_DOC_loss	      | (kgC/m2/day) 	|
+cdf.DOC_to_gw	       |(kgC/m2/day) 	|
+
+#### _Patch:_ _Potential Decomp Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cdf.plitr1c_loss	|         (kgC/m2/d) | microbial assim. of labile lit 	
+cdf.plitr2c_loss	|         (kgC/m2/d) | microbial assim. of cellulose lit 	
+cdf.plitr3c_loss	|         (kgC/m2/d) | microbial assim. of shielded cellulose lit 	
+cdf.plitr4c_loss	|         (kgC/m2/d) | microbial assim. of lignin lit 	
+cdf.psoil1c_loss	|          (kgC/m2/d) | fast microbial recycling 	
+cdf.psoil2c_loss	|         (kgC/m2/d) | slow microbial recycling 	
+cdf.psoil3c_loss	|         (kgC/m2/d) | release of shielded cellulose 	
+cdf.psoil4c_loss	|         (kgC/m2/d) | recalcitrant SOM formation 	
+cdf.kl4	                |  (1/day) | rate constant for lignin litter decomp 
+cdf.decomp_w_scalar	|  | (0-1) soil moisture scalar on decomp 
+cdf.decomp_t_scalar	|  | (0-1) temperature scalar on decomp 
+
+#### _Patch:_ _Daily Turnover Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cdf.leafc_to_litr1c	|   (kgC/m2/d) | leaf litfall (labile) 
+cdf.leafc_to_litr2c	|   (kgC/m2/d) | leaf litfall (cell., unshielded) 
+cdf.leafc_to_litr3c	|   (kgC/m2/d) | leaf litfall (cell., shielded) 
+cdf.leafc_to_litr4c	|   (kgC/m2/d) | leaf litfall (lignin) 
+cdf.frootc_to_litr1c	|  (kgC/m2/d) | froot litfall (labile) 
+cdf.frootc_to_litr2c	|  (kgC/m2/d) | froot litfall (cell., unshielded) 
+cdf.frootc_to_litr3c	|  (kgC/m2/d) | froot litfall (cell., shielded) 
+cdf.frootc_to_litr4c	|  (kgC/m2/d) | froot litfall (lignin) 
+cdf.litr1c_to_soil1c	|  (kgC/m2/d) | microbial assim. of labile lit 
+cdf.litr2c_to_soil2c	|  (kgC/m2/d) | microbial assim. of cellulose lit 
+cdf.litr3c_to_litr2c	|  (kgC/m2/d) | release of shielded cellulose 
+cdf.litr4c_to_soil3c	|  (kgC/m2/d) | microbial assim. of lignin lit 
+cdf.soil1c_to_soil2c	|  (kgC/m2/d) | fast microbial recycling 
+cdf.soil2c_to_soil3c	|  (kgC/m2/d) | slow microbial recycling 
+cdf.soil3c_to_soil4c	|  (kgC/m2/d) | recalcitrant SOM formation 
+cdf.cwdc_to_litr2c	|    (kgC/m2/d) | CWD to unshielded cellulose litter 
+cdf.cwdc_to_litr3c	|    (kgC/m2/d) | CWD to shielded cellulose litter 
+cdf.cwdc_to_litr4c	|    (kgC/m2/d) | CWD to lignin litter 
+
+#### _Patch:_ _Daily Heterotroph Respiration Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cdf.litr1c_hr	  |        (kgC/m2/d) | labile litter respiration 
+cdf.litr2c_hr	  |        (kgC/m2/d) | unshielded cellulose litter resp 
+cdf.litr3c_hr	  |        (kgC/m2/d) | cellulose litter resp 
+cdf.litr4c_hr	  |        (kgC/m2/d) | lignin litter respiration 
+cdf.soil1c_hr	  |        (kgC/m2/d) | fast microbial recycling resp 
+cdf.soil2c_hr	  |        (kgC/m2/d) | medium microbial recycling resp 
+cdf.soil3c_hr	  |        (kgC/m2/d) | slow microbial recycling resp 
+cdf.soil4c_hr	  |        (kgC/m2/d) | recalcitrant SOM respiration 
+
+#### _Patch:_ _Daily MORTALITY Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cdf.m_leafc_to_litr1c	  |      (kgC/m2/d) | leaf to labile c
+cdf.m_leafc_to_litr2c	  |      (kgC/m2/d) | leaf to unshielded cell. 
+cdf.m_leafc_to_litr3c	  |      (kgC/m2/d) | leaf to shielded cell. 
+cdf.m_leafc_to_litr4c	  |      (kgC/m2/d) | leaf to lignin 
+cdf.m_frootc_to_litr1c	  |     (kgC/m2/d) | froot to labile 
+cdf.m_frootc_to_litr2c	  |     (kgC/m2/d) | froot to un shielded cell. 
+cdf.m_frootc_to_litr3c	  |     (kgC/m2/d) | froot to shielded cell. 
+cdf.m_frootc_to_litr4c	  |     (kgC/m2/d) | froot to lignin 
+cdf.m_leafc_store_to_litr1c |	  (kgC/m2/d) | leaf store to labile 
+cdf.m_frootc_store_to_litr1c |	  (kgC/m2/d) | froot store to labile 
+cdf.m_livestemc_store_to_litr1c |	  (kgC/m2/d) | live stem store to labile 
+cdf.m_deadstemc_store_to_litr1c	|   (kgC/m2/d) |  dead stem store to labile
+cdf.m_livecrootc_store_to_litr1c |	  (kgC/m2/d) | live coarse root store to labile 
+cdf.m_deadcrootc_store_to_litr1c |	  (kgC/m2/d) | dead coarse root store to labile 
+cdf.m_leafc_transfer_to_litr1c	 | (kgC/m2/d) | leaf transfer to labile 
+cdf.m_frootc_transfer_to_litr1c	 | (kgC/m2/d) | froot transfer to labile 
+cdf.m_livestemc_transfer_to_litr1c |	  (kgC/m2/d) | live stem transfer to labile 
+cdf.m_deadstemc_transfer_to_litr1c |	  (kgC/m2/d) | dead stem transfer to labile 
+cdf.m_livecrootc_transfer_to_litr1c |	  (kgC/m2/d) | live coarse root transfer to labile 
+cdf.m_deadcrootc_transfer_to_litr1c |	  (kgC/m2/d) | dead coarse root transfer to labile 
+cdf.m_gresp_store_to_litr1c	    |   (kgC/m2/d) | 
+cdf.m_gresp_transfer_to_litr1c	    |  (kgC/m2/d) | 
+
+#### _Patch:_ _Fire Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+cdf.m_litr1c_to_atmos	  |      (kgC/m2) | labile to atmosphere 
+cdf.m_litr2c_to_atmos	  |      (kgC/m2) | unshielded cellulose to atmosphere 
+cdf.m_litr3c_to_atmos	  |      (kgC/m2) | shielded cellulose to atmosphere 
+cdf.m_litr4c_to_atmos	  |      (kgC/m2) | lignin to atmosphere 
+cdf.m_soil1c_to_atmos	  |      (kgC/m2) | microbial recycling pool to atmosphere 
+cdf.m_soil2c_to_atmos	  |      (kgC/m2) | microbial recycling pool to atmosphere 
+cdf.m_soil3c_to_atmos	  |      (kgC/m2) | microbial recycling pool to atmosphere 
+cdf.m_soil4c_to_atmos	  |      (kgC/m2) | microbial recycling pool to atmosphere 
+
+#### Patch Nitrogen Daily Fluxes
+#### _Patch:_ _Dissolved Organic Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.do_litr1n_loss	       | (kgN/m2/day) | labile DON loss 
+ndf.do_litr2n_loss	       | (kgN/m2/day) | cellulose DON loss 
+ndf.do_litr3n_loss	       | (kgN/m2/day) | shielded cellulose DON loss 
+ndf.do_litr4n_loss	       | (kgN/m2/day) | lignan DON loss 
+ndf.do_soil1n_loss	       | (kgN/m2/day) | fast soil DON loss 
+ndf.do_soil2n_loss	       | (kgN/m2/day) | medium soil DON loss 
+ndf.do_soil3n_loss	       | (kgN/m2/day) | slow DON loss 
+ndf.do_soil4n_loss	       | (kgN/m2/day) | recalcitrant DON loss 
+ndf.total_DON_loss	       | (kgN/m2/day) | 
+ndf.DON_to_gw	    | (kgN/m2/day) | 
+
+#### _Patch:_ _Potential Decomp Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.mineralized	          | (kgN/m2/d) | total mineralized N 
+ndf.potential_immob	  | (kgN/m2/d) | potential immobilized N 
+ndf.net_mineralized	  | (kgN/m2/d) | net mineralization 
+
+#### _Patch:_ _Potential Mineralization_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.pmnf_l1s1	            | (kgN/m2/d) | microbial assim. of labile lit 
+ndf.pmnf_l2s2	            | (kgN/m2/d) | microbial assim. of cellulose lit 
+ndf.pmnf_l3l2	            | (kgN/m2/d) | microbial assim. of cellulose lit 
+ndf.pmnf_l4s3	            | (kgN/m2/d) | microbial assim. of lignin lit 
+ndf.pmnf_s1s2	            | (kgN/m2/d) | fast microbial recycling 
+ndf.pmnf_s2s3	            | (kgN/m2/d) | slow microbial recycling 
+ndf.pmnf_s3s4	            | (kgN/m2/d) | recalcitrant SOM formation 
+ndf.pmnf_s4	            | (kgN/m2/d) | recalcitrant SOM decay 
+
+#### _Patch:_ _Daily Turnover Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.leafn_to_litr1n	   | (kgN/m2/d) | leaf litfall labile 
+ndf.leafn_to_litr2n	   | (kgN/m2/d) | leaf litfall unshielded cellulose 
+ndf.leafn_to_litr3n	   | (kgN/m2/d) | leaf litfall shielded cellulose 
+ndf.leafn_to_litr4n	   | (kgN/m2/d) | leaf litfall lignin 
+ndf.frootn_to_litr1n	  | (kgN/m2/d) | froot litfall labile 
+ndf.frootn_to_litr2n	  | (kgN/m2/d) | froot litfall unshielded cellulose 
+ndf.frootn_to_litr3n	  | (kgN/m2/d) | froot litfall shielded cellulose 
+ndf.frootn_to_litr4n	  | (kgN/m2/d) |froot litfall lignin 
+ndf.litr1n_to_soil1n	  | (kgN/m2/d) | microbial assim. of labile N 
+ndf.litr2n_to_soil2n	  | (kgN/m2/d) | microbial assim. of cellulose N 
+ndf.litr4n_to_soil3n	  | (kgN/m2/d) | microbial assim. of lignin N 
+ndf.litr3n_to_litr2n	  | (kgN/m2/d) | release of shielded cellulose N 
+ndf.soil1n_to_soil2n	  | (kgN/m2/d) | fast microbial recycling 
+ndf.soil2n_to_soil3n	  | (kgN/m2/d) | slow microbial recycling 
+ndf.soil3n_to_soil4n	  | (kgN/m2/d) | formation of recalcitrant SOM N 
+ndf.cwdn_to_litr2n	  | (kgN/m2/d) | CWD to unshielded cellulose N 
+ndf.cwdn_to_litr3n	  |  (kgN/m2/d) | CWD to shielded cellulose N 
+ndf.cwdn_to_litr4n	  |  (kgN/m2/d) | CWD to lignin N 
+
+#### _Patch:_ _Daily N Immobilization & Mineralization Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.plant_potential_ndemand	  | (kgN/m2/d) | potential N demand from plants              
+ndf.plant_avail_uptake	  | (kgN/m2/d) | available N uptake from plants           
+ndf.sminn_to_soil1n_l1	  | (kgN/m2/d) | N immob. between litr1 and soil1 
+ndf.sminn_to_soil2n_l2	  | (kgN/m2/d) | N immob. between litr2 and soil2 
+ndf.sminn_to_soil2n_l3	  | (kgN/m2/d) | N immob. between litr3 and soil2 
+ndf.sminn_to_soil3n_l4	  | (kgN/m2/d) | N immob. between litr4 and soil3 
+ndf.sminn_to_soil2n_s1	  | (kgN/m2/d) | N immob. between soil1 and soil2 
+ndf.sminn_to_soil3n_s2	  | (kgN/m2/d) | N immob. between soil2 and soil3 
+ndf.sminn_to_soil4n_s3	  | (kgN/m2/d) | N immob. between soil3 and soil4 
+ndf.sminn_to_npool	      | (kgN/m2/d) | N mineralized to plant pool uptake 
+ndf.soil4n_to_sminn	     | (kgN/m2/d) | N from soil4 to mineral pool 
+ndf.sminn_to_nitrate	     |  (kgN/m2/d) | nitrification  
+
+#### _Patch:_ _Daily N Mortality Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.m_leafn_to_litr1n	        | (kgN/m2/d) | leaf to labile 
+ndf.m_leafn_to_litr2n	        | (kgN/m2/d) | leaf to unshielded cell. 
+ndf.m_leafn_to_litr3n	        | (kgN/m2/d) | leaf to shielded cell. 
+ndf.m_leafn_to_litr4n	        | (kgN/m2/d) | leaf to lignin 
+ndf.m_frootn_to_litr1n	       | (kgN/m2/d) | froot to labile 
+ndf.m_frootn_to_litr2n	       | (kgN/m2/d) | froot to un shielded cell. 
+ndf.m_frootn_to_litr3n	       | (kgN/m2/d) | froot to shielded cell. 
+ndf.m_frootn_to_litr4n	       | (kgN/m2/d) | froot to lignin 
+ndf.m_livestemn_to_litr1n	   | (kgN/m2/d) | live stem to labile 
+ndf.m_livecrootn_to_litr1n	   | (kgN/m2/d) | live coarse root to labile 
+ndf.m_leafn_store_to_litr1n	  | (kgN/m2/d) | leaf store to labile 
+ndf.m_frootn_store_to_litr1n	  | (kgN/m2/d) | froot store to labile 
+ndf.m_livestemn_store_to_litr1n	  | (kgN/m2/d) | live stem store to labile 
+ndf.m_deadstemn_store_to_litr1n	  | (kgN/m2/d) | dead stem store to labile 
+ndf.m_livecrootn_store_to_litr1n	  | (kgN/m2/d) | live noarse root store to labile 
+ndf.m_deadcrootn_store_to_litr1n	  | (kgN/m2/d) | dead noarse root store to labile 
+ndf.m_leafn_transfer_to_litr1n	  | (kgN/m2/d) | leaf transfer to labile 
+ndf.m_frootn_transfer_to_litr1n	  | (kgN/m2/d) | froot transfer to labile 
+ndf.m_livestemn_transfer_to_litr1n	  | (kgN/m2/d) | live stem transfer to labile 
+ndf.m_deadstemn_transfer_to_litr1n	  | (kgN/m2/d) | dead stem transfer to labile 
+ndf.m_livecrootn_transfer_to_litr1n	  | (kgN/m2/d) | live coarse root transfer to labile 
+ndf.m_deadcrootn_transfer_to_litr1n	  | (kgN/m2/d) | dead coarse root transfer to labile 
+ndf.m_retransn_to_litr1n	          |  (kgN/m2/d) |  
+
+#### _Patch:_ _Denitrification (volatilization)_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.sminn_to_nvol	            |     (kgN/ms/d)  | 
+ndf.denitrif	                    |     (kgN/m2/day)  | 
+
+#### _Patch:_ _Daily N Sources and Sinks_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.ndep_to_sminn	     | (kgN/m2/d) | deposition to soil min N pool 
+ndf.nfix_to_sminn	              | (kgN/m2/d) | biological n fixation 
+ndf.N_to_gw	         | (kgN/m2/day) | loss due to leaching to gw 
+
+#### _Patch:_ _Fire Fluxes_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+ndf.m_litr1n_to_atmos	        | (kgN/m2) | labile to atmosphere 
+ndf.m_litr2n_to_atmos	        | (kgN/m2) | unshielded cellulose to atmosphere 
+ndf.m_litr3n_to_atmos	        | (kgN/m2) | shielded cellulose to atmosphere 
+ndf.m_litr4n_to_atmos	        | (kgN/m2) | lignin to atmosphere 
+ndf.m_soil1n_to_atmos	        | (kgN/m2) | microbial recycling pool to atmosphere 
+ndf.m_soil2n_to_atmos	        | (kgN/m2) | microbial recycling pool to atmosphere 
+ndf.m_soil3n_to_atmos	        | (kgN/m2) | microbial recycling pool to atmosphere 
+ndf.m_soil4n_to_atmos	        | (kgN/m2) | microbial recycling pool to atmosphere 
