@@ -5,7 +5,8 @@
         * [Sub-Level Output](#sublevel-output)    
         * [Sub-Routine Output](#subroutine-output)     
 2. [Example Filters](https://github.com/RHESSys/RHESSys/tree/develop/util/OutputFilters)    
-3. [List of Output Variables](https://github.com/RHESSys/RHESSys/wiki/Output-Filters)
+3. [List of Output Variables](https://github.com/RHESSys/RHESSys/wiki/Output-Filters)    
+    * [Patch](https://github.com/RHESSys/RHESSys/wiki/Patch-Output-Filter-Variables)    
     * [Stratum](https://github.com/RHESSys/RHESSys/wiki/Stratum-Output-Variables)    
 4. [Command Line](#rhessys-command-line-when-using-an-output-filter)
 
