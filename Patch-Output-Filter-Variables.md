@@ -4,6 +4,10 @@
 Name reassignment can be used in the output filter at the patch level in order to simplify output names for user convenience, i.e.    
 swe=snowpack.water_equivalent_depth    
 
+* [Monthly Output](#monthly-output)    
+* [Daily Output](#daily-output)    
+
+
 # Monthly Output    
 
 Variable Name|Units|Description
@@ -51,15 +55,22 @@ littern | |
 # Daily Output    
 * [Daily](#daily-patch-output)    
 * [Daily Growth](#daily-patch-growth-output)    
-* [Rooting Zone](#rooting-zone-patch-substructure)    
+* [Rooting Zone](#rooting-zone)    
 * [Surface Hydrology](#surface-hydrology)    
 * [Snowpack](#snowpack)    
 * [Forest Floor](#forest-floor)    
 * [Soil/Litter Carbon/Nitrogen](#soil-litter-carbon-nitrogen)    
 * [Soil Carbon](#soil-carbon)
 
+#### Daily variables
+
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|          
+mpar | |
+x | |
+y | |
+z | |
+area| |
 acc_year_trans|          m water|      
 base_flow|               m water |
 cap_rise|                m water / day |
@@ -235,45 +246,7 @@ rz_transfer|             m water|
 unsat_transfer|          m water|      
 sat_transfer|            m water|   
 
-[Back to top](#patch-output-filter-variables)
-
-**Patch Substructures**    
-The following variables require the substructure prefix as part of the variable name.    
-Variables in the Soil Carbon Store substructure require the prefix _soil_cs._ before the variable name, i.e. total soil fine root carbon =    
-soil_cs.frootc
-
-#### Rooting Zone 
-
-Variable Name|Units|Description
-|--------------------|---------------------------|-----------------|  
-rootzone.field_capacity	| |
-rootzone.potential_sat	| |
-rootzone.sat	| |
-rootzone.unsat	| |
-rootzone.depth	| |
-rootzone.preday_depth	| |
-rootzone.S	| | 
-rootzone.T |	decrees C | 
-
-#### Reservoir
-
-Variable Name|Units|Description
-|--------------------|---------------------------|-----------------| 
-month_max_storage	|  m3 | 
-min_storage	|  m3 |  
-min_outflow	|  m3/day | 
-initial_storage	| m3 |  
-
-#### Fire Water
-
-Variable Name|Units|Description
-|--------------------|---------------------------|-----------------| 
-fire.pet	| mm |
-fire.et	| mm |
-fire.understory_et	| mm |
-fire.understory_pet	| mm |
-
-#### Surface Hydrology
+#### _Surface Hydrology_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------| 
@@ -299,6 +272,73 @@ preday_rz_storage	| meters water |
 unsat_storage	| meters water |
 rz_storage	| meters water |
 unsat_zone_volume	| meters water |
+
+#### _Forest Floor_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+surface_Tday	| dec C |
+surface_Tnight	| dec C |
+soil_height	| m relative to surface |
+gsurf	| m/s |
+stability_correction	| Dimensionless |
+Tday_surface_offset	| deg C |
+Tday_surface_offset_final	| deg C |
+Tsoil	| deg C |
+
+#### _Soil and Litter Carbon and Nitrogen_
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+burn	| 0-1 % burned |
+net_plant_psn	| kgC/m2 net carbon flux into patch |
+preday_totalc	| kgC/m2 total carbon |
+totalc	| kgC/m2 total carbon |
+carbon_balance	| kgC/m2 |
+preday_totaln	| kgC/m2 total nitrogen |
+totaln	| kgC/m2 total nitrogen |
+nitrogen_balance	| kgC/m2 |
+satzone_nitrate	| kgN/m2 saturated zone |
+
+
+[Back to top](#patch-output-filter-variables)
+
+**Patch Substructures**    
+The following variables require the substructure prefix as part of the variable name.    
+Variables in the Soil Carbon Store substructure require the prefix _soil_cs._ before the variable name, i.e. total soil fine root carbon =    
+soil_cs.frootc
+
+#### Rooting Zone 
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|  
+rootzone.field_capacity	| |
+rootzone.potential_sat	| |
+rootzone.sat	| |
+rootzone.unsat	| |
+rootzone.depth	| |
+rootzone.preday_depth	| |
+rootzone.S	| | 
+rootzone.T |	decrees C | 
+
+#### Reservoir ???
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------| 
+month_max_storage	|  m3 | 
+min_storage	|  m3 |  
+min_outflow	|  m3/day | 
+initial_storage	| m3 |  
+
+#### Fire Water
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------| 
+fire.pet	| mm |
+fire.et	| mm |
+fire.understory_et	| mm |
+fire.understory_pet	| mm |
+
 
 [Back to top](#output-filters)
 
@@ -332,32 +372,7 @@ snowpack.Q_H	| sensible heat flux in KJ/m2/d |
 snowpack.Q_rain	| rain sdvective heat flux in KJ/m2/d |
 snowpack.Q_melt	| net input for melt in KJ/m2/d |
 
-#### Forest Floor
 
-Variable Name|Units|Description
-|--------------------|---------------------------|-----------------|
-surface_Tday	| dec C |
-surface_Tnight	| dec C |
-soil_height	| m relative to surface |
-gsurf	| m/s |
-stability_correction	| Dimensionless |
-Tday_surface_offset	| deg C |
-Tday_surface_offset_final	| deg C |
-Tsoil	| deg C |
-
-#### Soil Litter Carbon Nitrogen
-
-Variable Name|Units|Description
-|--------------------|---------------------------|-----------------|
-burn	| 0-1 % burned |
-net_plant_psn	| kgC/m2 net carbon flux into patch |
-preday_totalc	| kgC/m2 total carbon |
-totalc	| kgC/m2 total carbon |
-carbon_balance	| kgC/m2 |
-preday_totaln	| kgC/m2 total nitrogen |
-totaln	| kgC/m2 total nitrogen |
-nitrogen_balance	| kgC/m2 |
-satzone_nitrate	| kgN/m2 saturated zone |
 
 #### Soil Carbon
 
@@ -698,4 +713,20 @@ ndf.m_litr4n_to_atmos	        | (kgN/m2) | lignin to atmosphere
 ndf.m_soil1n_to_atmos	        | (kgN/m2) | microbial recycling pool to atmosphere 
 ndf.m_soil2n_to_atmos	        | (kgN/m2) | microbial recycling pool to atmosphere 
 ndf.m_soil3n_to_atmos	        | (kgN/m2) | microbial recycling pool to atmosphere 
-ndf.m_soil4n_to_atmos	        | (kgN/m2) | microbial recycling pool to atmosphere 
+ndf.m_soil4n_to_atmos	        | (kgN/m2) | microbial recycling pool to atmosphere    
+
+#### _Target_    
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|    
+lai| |
+total_stemc| |
+height| |
+age| |
+
+
+
+
+
+
+
