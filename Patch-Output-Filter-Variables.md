@@ -68,13 +68,18 @@ littern | |
 * Carbon Daily Fluxes    
     * [Dissolved C Organic Fluxes](#dissolved-c-organic-fluxes)    
     * [Potential C Decomposition Fluxes](#potential-c-decomp-fluxes)    
-    * [Daily Turnover Fluxes](#daily-turnover-fluxes)    
-    * [Daily Heterotroph Respiration Fluxes](#daily-heterotroph-respiration-fluxes)    
-    * [Daily Mortality Fluxes](#daily-mortality-fluxes)    
+    * [C Turnover Fluxes](#c-turnover-fluxes)    
+    * [Heterotroph Respiration Fluxes](#heterotroph-respiration-fluxes)    
+    * [Carbon Mortality Fluxes](#c-mortality-fluxes)    
     * [Fire Fluxes](#fire-fluxes)    
 * Nitrogen Daily Fluxes    
     * [Dissolved N Organic Fluxes](#dissolved-n-organic-fluxes)    
     * [Potential N Decomposition Fluxes](#potential-n-decomp-fluxes)    
+    * [Potential Mineralization](#potential-mineralization)    
+    * [N turnover fluxes](#n-turnover-fluxes)    
+    * [N Immobilization & mineralization fluxes](#n-immobilization-and-mineralization-fluxes)    
+    
+
 
 
 
@@ -521,7 +526,7 @@ cdf.kl4	                |  (1/day) | rate constant for lignin litter decomp
 cdf.decomp_w_scalar	|  | (0-1) soil moisture scalar on decomp 
 cdf.decomp_t_scalar	|  | (0-1) temperature scalar on decomp 
 
-#### _Daily Turnover Fluxes_
+#### _C Turnover Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -544,7 +549,7 @@ cdf.cwdc_to_litr2c	|    (kgC/m2/d) | CWD to unshielded cellulose litter
 cdf.cwdc_to_litr3c	|    (kgC/m2/d) | CWD to shielded cellulose litter 
 cdf.cwdc_to_litr4c	|    (kgC/m2/d) | CWD to lignin litter 
 
-#### _Daily Heterotroph Respiration Fluxes_
+#### _Heterotroph Respiration Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -557,7 +562,7 @@ cdf.soil2c_hr	  |        (kgC/m2/d) | medium microbial recycling resp
 cdf.soil3c_hr	  |        (kgC/m2/d) | slow microbial recycling resp 
 cdf.soil4c_hr	  |        (kgC/m2/d) | recalcitrant SOM respiration 
 
-#### _Daily MORTALITY Fluxes_
+#### _MORTALITY Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -584,7 +589,7 @@ cdf.m_deadcrootc_transfer_to_litr1c |	  (kgC/m2/d) | dead coarse root transfer t
 cdf.m_gresp_store_to_litr1c	    |   (kgC/m2/d) | 
 cdf.m_gresp_transfer_to_litr1c	    |  (kgC/m2/d) | 
 
-#### _Fire Fluxes_
+#### _Carbon Fire Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -647,7 +652,7 @@ ndf.pmnf_s2s3	            | (kgN/m2/d) | slow microbial recycling
 ndf.pmnf_s3s4	            | (kgN/m2/d) | recalcitrant SOM formation 
 ndf.pmnf_s4	            | (kgN/m2/d) | recalcitrant SOM decay 
 
-#### _Daily Turnover Fluxes_
+#### _N Turnover Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -670,7 +675,7 @@ ndf.cwdn_to_litr2n	  | (kgN/m2/d) | CWD to unshielded cellulose N
 ndf.cwdn_to_litr3n	  |  (kgN/m2/d) | CWD to shielded cellulose N 
 ndf.cwdn_to_litr4n	  |  (kgN/m2/d) | CWD to lignin N 
 
-#### _Daily N Immobilization & Mineralization Fluxes_
+#### _N Immobilization and Mineralization Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -687,7 +692,7 @@ ndf.sminn_to_npool	      | (kgN/m2/d) | N mineralized to plant pool uptake
 ndf.soil4n_to_sminn	     | (kgN/m2/d) | N from soil4 to mineral pool 
 ndf.sminn_to_nitrate	     |  (kgN/m2/d) | nitrification  
 
-#### _Daily N Mortality Fluxes_
+#### _Nitrogen Mortality Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -722,7 +727,7 @@ Variable Name|Units|Description
 ndf.sminn_to_nvol	            |     (kgN/ms/d)  | 
 ndf.denitrif	                    |     (kgN/m2/day)  | 
 
-#### _Daily N Sources and Sinks_
+#### _N Sources and Sinks_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -730,7 +735,7 @@ ndf.ndep_to_sminn	     | (kgN/m2/d) | deposition to soil min N pool
 ndf.nfix_to_sminn	              | (kgN/m2/d) | biological n fixation 
 ndf.N_to_gw	         | (kgN/m2/day) | loss due to leaching to gw 
 
-#### _Fire Fluxes_
+#### _N Fire Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
