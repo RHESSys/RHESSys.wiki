@@ -54,12 +54,29 @@ littern | |
 
 # Daily Output    
 * [Daily](#daily-variables)    
-* [Surface Hydrology](#surface-hydrology)  
+* [Surface Hydrology](#surface-hydrology)   
 * [Forest Floor](#forest-floor)  
-* [Rooting Zone](#rooting-zone)
-* [Snowpack](#snowpack)    
 * [Soil/Litter Carbon/Nitrogen](#soil-and-litter-carbon-and-nitrogen)    
-* [Soil Carbon](#soil-carbon)
+* [Rooting Zone](#rooting-zone)    
+* [Fire Water](#fire-water)    
+* [Snowpack](#snowpack)    
+* [Soil Carbon](#soil-carbon)    
+* [Soil Nitrogen](#soil-nitrogen)    
+* [Litter](#litter)    
+    * [Litter Carbon](#litter-carbon)    
+    * [Litter Nitrogen](#litter-nitrogen)
+* Carbon Daily Fluxes    
+    * [Dissolved C Organic Fluxes](#dissolved-c-organic-fluxes)    
+    * [Potential C Decomposition Fluxes](#potential-c-decomp-fluxes)    
+    * [Daily Turnover Fluxes](#daily-turnover-fluxes)    
+    * [Daily Heterotroph Respiration Fluxes](#daily-heterotroph-respiration-fluxes)    
+    * [Daily Mortality Fluxes](#daily-mortality-fluxes)    
+    * [Fire Fluxes](#fire-fluxes)    
+* Nitrogen Daily Fluxes    
+    * [Dissolved N Organic Fluxes](#dissolved-n-organic-fluxes)    
+    * [Potential N Decomposition Fluxes](#potential-n-decomp-fluxes)    
+
+
 
 #### Daily variables
 
@@ -473,7 +490,7 @@ litter_ns.litr3n	          | (kgN/m2) | litter shielded cellulose N
 litter_ns.litr4n	          | (kgN/m2) | litter lignin N 
 litter_ns.fire_snk	          | (kgC/m2) | SUM of losses due to fire 
 
-#### Patch Carbon Daily Fluxes
+#### Carbon Daily Fluxes
 #### _Dissolved Organic Fluxes_
 
 Variable Name|Units|Description
@@ -595,15 +612,28 @@ ndf.do_soil2n_loss	       | (kgN/m2/day) | medium soil DON loss
 ndf.do_soil3n_loss	       | (kgN/m2/day) | slow DON loss 
 ndf.do_soil4n_loss	       | (kgN/m2/day) | recalcitrant DON loss 
 ndf.total_DON_loss	       | (kgN/m2/day) | 
-ndf.DON_to_gw	    | (kgN/m2/day) | 
+ndf.DON_to_gw	    | (kgN/m2/day) |    
+
+#### _Dissovled organic fluxes for underground_    
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|    
+ndf.do_litr1n_loss_bg |kgN/m2/day| labile DON loss    
+ndf.do_litr2n_loss_bg |kgN/m2/day| medium soil DON loss    
+ndf.do_litr3n_loss_bg |kgN/m2/day| slow DON loss    
+ndf.do_litr4n_loss_bg |kgN/m2/day| recalcitrant DON loss    
 
 #### _Potential Decomp Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
 ndf.mineralized	          | (kgN/m2/d) | total mineralized N 
-ndf.potential_immob	  | (kgN/m2/d) | potential immobilized N 
-ndf.net_mineralized	  | (kgN/m2/d) | net mineralization 
+ndf.potential_immob	  | (kgN/m2/d) | potential immobilized N     
+ndf.mineralized_bg        | kgN/m2/d   | total mineralized below ground
+ndf.potential_immob_bg    | kgN/m2/d   | potential immobilized below ground    
+ndf.net_mineralized	  | (kgN/m2/d) | net mineralization    
+ndf.net_mineralized_bg    | kgN/m2/d   | net mineralization below ground    
+
 
 #### _Potential Mineralization_
 
