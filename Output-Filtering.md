@@ -58,6 +58,8 @@ Stratum|stemc|cs.live_stemc + cs.dead_stemc
 Stratum|AboveGroundBiomass|cs.leafc + cs.live_stemc + cs.dead_stemc    
 Patch|soil_evap|exfiltration_sat_zone +<br>exfiltration_unsat_zone|Soil evaporation    
 Patch|evap|evaporation+evaporation_surf|    
+Patch|trans|transpiration_unsat_zone +<br>transpiration_sat_zone|multiply by 1000:<br>1000*(transpiration_unsat_zone + transpiration_sat_zone)
+
 
 
  
