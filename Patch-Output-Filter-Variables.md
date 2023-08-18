@@ -491,7 +491,7 @@ litter_ns.litr4n	          | (kgN/m2) | litter lignin N
 litter_ns.fire_snk	          | (kgC/m2) | SUM of losses due to fire 
 
 #### Carbon Daily Fluxes
-#### _Dissolved Organic Fluxes_
+#### _Dissolved C Organic Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -599,7 +599,7 @@ cdf.m_soil3c_to_atmos	  |      (kgC/m2) | microbial recycling pool to atmosphere
 cdf.m_soil4c_to_atmos	  |      (kgC/m2) | microbial recycling pool to atmosphere 
 
 #### Patch Nitrogen Daily Fluxes
-#### _Dissolved Organic Fluxes_
+#### _Dissolved N Organic Fluxes_
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
