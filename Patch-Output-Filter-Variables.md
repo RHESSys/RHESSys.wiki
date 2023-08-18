@@ -4,7 +4,51 @@
 Name reassignment can be used in the output filter at the patch level in order to simplify output names for user convenience, i.e.    
 swe=snowpack.water_equivalent_depth    
 
-# Patch Output    
+# Monthly Output    
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|  
+burn| |
+et| |
+trans| |
+day7trans| |
+day7pet| |
+maxtrans| |
+maxpet | |
+PET| | 
+lai| |
+snowpack| |
+sm_deficit| |
+stream_DOC| |
+stream_DON| |
+stream_NO3| |
+stream_NH4| |
+streamflow| |
+leach| |
+denitrif | |
+nitrif | |
+psn | |
+DOC_loss | |
+DON_loss | |
+theta | |
+uptake | |
+mineralized| |
+pcp | |
+potential_recharge| |
+potential_recharge_wyd| |
+recharge| |
+recharge_wyd| |
+snowin | |
+Qin_total| |
+Qout_total | |
+soilc | |
+litterc | |
+soiln | |
+littern | |
+
+
+
+# Daily Output    
 * [Daily](#daily-patch-output)    
 * [Daily Growth](#daily-patch-growth-output)    
 * [Rooting Zone](#rooting-zone-patch-substructure)    
