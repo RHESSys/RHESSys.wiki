@@ -1,7 +1,8 @@
 ## Canopy Stratum output filter variables     
 (for output filter level name _stratum_)    
 
-
+Name reassignment can be used in the output filter at the stratum level in order to simply output names for user convenience, i.e.    
+lai=epv.proj_lai    
 
 ### Monthly Stratum output variables    
 Variable Name|Units|Description
@@ -63,6 +64,11 @@ transpiration_unsat_zone|                         m water/day|
 transpiration_sat_zone|                           m water/day| 
 wind|                                             1/meters|     
 canopy_drip|      |
+
+
+**Stratum Substructures - the following variables require the substructure prefix in the name,**    
+**i.e. Ecophysiological Variables require the prefix _epv._ before the variable name**    
+
 
 #### Stratum: Rooting Zone Substructure
 
