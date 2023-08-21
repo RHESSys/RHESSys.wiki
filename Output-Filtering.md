@@ -47,10 +47,9 @@ An output filter is a yaml, text file (or R object) which includes the output fi
 
 |Level|Variable to create|Expression|Notes
 |-----|----------|------------------------------------------------------------------|------|
-Stratum|plantC|cs.frootc + cs.leaf c+ cs.live_stemc +<br>cs.dead_stemc + cs.live_crootc + cs.dead_crootc    
-Basin|streamflow_NO3|hill.streamflow_NO3 + hill.gw.NO3out|output each variable at basin level & combine post processing<br>Expression variables not available at Basin level, can only output named variables
+Basin|streamflow_NO3|hill.streamflow_NO3 + hill.gw.NO3out|output each hillslope variable at basin level & combine post processing<br>Expression variables not available at Basin level, can only output named variables - and Hillslope variables can only be output at the Basin level
 Basin|streamflow_DON|hill.streamflow_DON + hill.gw.DONout|output each at basin level & combine post processing    
-Stratum|plant_resp|cdf.total_mr + cdf.total_gr    
+Stratum|plantC|cs.frootc + cs.leaf c+ cs.live_stemc +<br>cs.dead_stemc + cs.live_crootc + cs.dead_crootc  Stratum|plant_resp|cdf.total_mr + cdf.total_gr    
 Stratum|canopy_store|canopy_rain_stored + canopy_snow_stored   
 Stratum|GPP|cdf.psn_to_cpool|simple name reassignment    
 Stratum|Biomass|cs.totalc|simple name reassignment    
