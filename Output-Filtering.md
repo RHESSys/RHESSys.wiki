@@ -47,6 +47,7 @@ An output filter is a yaml, text file (or R object) which includes the output fi
 
 |Level|Variable to create|Expression|Notes
 |-----|----------|------------------------------------------------------------------|------|
+Basin|streamflow|_**under construction**_
 Basin|streamflow_NO3|hill.streamflow_NO3 + hill.gw.NO3out|output each hillslope variable at basin level & combine post processing<br>Expression variables not available at Basin level, can only output named variables - and Hillslope variables can only be output at the Basin level
 Basin|streamflow_DON|hill.streamflow_DON + hill.gw.DONout|output each at basin level & combine post processing    
 Stratum|plantC|cs.frootc + cs.leaf c+ cs.live_stemc +<br>cs.dead_stemc + cs.live_crootc + cs.dead_crootc  Stratum|plant_resp|cdf.total_mr + cdf.total_gr    
@@ -57,8 +58,8 @@ Stratum|NPP|cdf.psn_to_cpool - cdf.total_mr - cdf.total_gr|subtract maintenance 
 Stratum|stemc|cs.live_stemc + cs.dead_stemc    
 Stratum|AboveGroundBiomass|cs.leafc + cs.live_stemc + cs.dead_stemc    
 Patch|soil_evap|exfiltration_sat_zone +<br>exfiltration_unsat_zone|Soil evaporation    
-Patch|evap|evaporation+evaporation_surf|    
 Patch|trans|transpiration_unsat_zone +<br>transpiration_sat_zone|multiply by 1000:<br>1000*(transpiration_unsat_zone + transpiration_sat_zone)    
+Patch|evap|evaporation+evaporation_surf +<br>exfiltration_sat_zone+exfiltration_unsat_zone| multiply by 1000
 Patch|ET|evaporation + evaporation_surf +<br>exfiltration_sat_zone + exfiltration_unsat_zone +<br>transpiration_unsat_zone + transpiration_sat_zone
 
 
