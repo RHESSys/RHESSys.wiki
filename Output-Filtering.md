@@ -41,27 +41,29 @@ An output filter is a yaml, text file (or R object) which includes the output fi
 * Patch and stratum level variables can be defined as arithmetic expressions
     * operators include addition, subtraction, multiplication, division: *, /, +, -, parentheses for groups, and negation.
     * Variables at basin level can only be named variables, not expression variables
-    * Name reassignment and arithmetic expression can be combined at permitted levels. For example, to generate the variable Evapotranspiration (ET) for Daily Patch level output, add the appropriate state variables together in the filter and re-assign to the name ET in the Output Filter:   
-**ET**=evaporation+evaporation_surf+exfiltration_sat_zone+exfiltration_unsat_zone+transpiration_unsat_zone+transpiration_sat_zone    
+    * Name reassignment and arithmetic expression can be combined at permitted levels. For example, to generate the variable _Transpiration_ for Daily Patch level output, add the appropriate state variables together in the filter and re-assign to the name _trans_ in the Output Filter (include in the filter variables list as):   
+trans=transpiration_unsat_zone + transpiration_sat_zone
 * Example combined/reassigned output variables:    
+output is in meters of water, multiply by 1000 to get millimeters, i.e. _trans=(transpiration_unsat_zone+transpiration_sat_zone)*1000_    
 
 |Level|Variable to create|Expression|Notes
 |-----|----------|------------------------------------------------------------------|------|
-Basin|streamflow|patch.streamflow + hill.gw.Qout|output is in meters, multiply by 1000 to get millimeters
-Basin|streamflow_NO3|hill.streamflow_NO3 + hill.gw.NO3out|output each hillslope variable at basin level & combine post processing<br>Expression variables not available at Basin level, can only output named variables - and Hillslope variables can only be output at the Basin level
+Basin|streamflow|patch.streamflow + hill.gw.Qout|• Expression variables not available at Basin level<br>• Can only output named variables at Basin level<br>• Hillslope variables can only be output at the Basin level<br>• Output each variable at basin level & combine post processing 
+Basin|streamflow_NO3|hill.streamflow_NO3 + hill.gw.NO3out|output each hillslope variable at basin level & combine post processing<br>
 Basin|streamflow_DON|hill.streamflow_DON + hill.gw.DONout|output each at basin level & combine post processing    
-Stratum|plantC|cs.frootc + cs.leaf c+ cs.live_stemc +<br>cs.dead_stemc + cs.live_crootc + cs.dead_crootc  Stratum|plant_resp|cdf.total_mr + cdf.total_gr    
-Stratum|canopy_store|canopy_rain_stored + canopy_snow_stored   
-Stratum|GPP|cdf.psn_to_cpool|simple name reassignment    
+Stratum|plantC|cs.frootc + cs.leaf c+ cs.live_stemc +<br>cs.dead_stemc + cs.live_crootc + cs.dead_crootc |Plant Carbon   
 Stratum|Biomass|cs.totalc|simple name reassignment    
-Stratum|NPP|cdf.psn_to_cpool - cdf.total_mr - cdf.total_gr|subtract maintenance and growth from GPP    
+Stratum|plant_resp|cdf.total_mr + cdf.total_gr   |Plant respiration     
+Stratum|canopy_store|canopy_rain_stored + canopy_snow_stored   
+Stratum|Gpsn|cdf.psn_to_cpool|Gross Photosynthesis   
+Stratum|Npsn|cdf.psn_to_cpool - cdf.total_mr - cdf.total_gr|Net Photosynthesis  
 Stratum|stemc|cs.live_stemc + cs.dead_stemc    
-Stratum|AboveGroundBiomass|cs.leafc + cs.live_stemc + cs.dead_stemc    
+Stratum|agb|cs.leafc + cs.live_stemc + cs.dead_stemc|Above Ground Biomass
 Patch|soil_evap|exfiltration_sat_zone +<br>exfiltration_unsat_zone|Soil evaporation    
-Patch|trans|transpiration_unsat_zone +<br>transpiration_sat_zone|multiply by 1000:<br>1000*(transpiration_unsat_zone + transpiration_sat_zone)    
-Patch|evap|evaporation+evaporation_surf +<br>exfiltration_sat_zone+exfiltration_unsat_zone| multiply by 1000
-Patch|ET|evaporation + evaporation_surf +<br>exfiltration_sat_zone + exfiltration_unsat_zone +<br>transpiration_unsat_zone + transpiration_sat_zone
-
+Patch|trans|transpiration_unsat_zone +<br>transpiration_sat_zone|Transpiration
+Patch|evap|evaporation+evaporation_surf +<br>exfiltration_sat_zone+exfiltration_unsat_zone|Evaporation
+Patch|ET|evaporation + evaporation_surf +<br>exfiltration_sat_zone + exfiltration_unsat_zone +<br>transpiration_unsat_zone + transpiration_sat_zone|Evapotranspiration
+Patch|precip|total_water_in|Precipitation
 
  
 
