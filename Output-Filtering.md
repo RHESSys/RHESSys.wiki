@@ -144,7 +144,6 @@ These state variables can be found listed [here](https://github.com/RHESSys/RHES
     * When using RHESSysIOinR tools, set the _run_rhessys_ function argument _output_filter_ to the path/name of the output filter file    
 * **DO NOT** include the command line option for spatial level of output, i.e.<br>-b, -h, -z, -p, -c<br>as the spatial level of output is now designated in the output filter.    
 * **DO** continue to include the growth command line output option (-g) if you want growth       
-* Continue to include the standard **tecfile** to indicate the timing for output (i.e. when to start printing output).    
-* (The standard tecfile is also need to control other events as well, i.e. redefining the world)    
+* **DO** continue to include the standard **TecFile** to indicate the timing for output (i.e. when to start printing output).<br>(The standard tecfile is also needed to control other events as well, i.e. redefining the world)    
 
 [Back to top](#output-filtering)
