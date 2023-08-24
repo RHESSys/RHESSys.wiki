@@ -8,7 +8,7 @@
 3. [List of Output Variables](https://github.com/RHESSys/RHESSys/wiki/Output-Filters)    
     * [Patch](https://github.com/RHESSys/RHESSys/wiki/Patch-Output-Filter-Variables)    
     * [Stratum](https://github.com/RHESSys/RHESSys/wiki/Stratum-Output-Variables)    
-4. [Command Line](#rhessys-command-line-when-using-an-output-filter)
+4. [Run RHESSys with an Output Filter](#run-rhessys-with-an-output-filter)
 
 
 ### Construct the Output Filter 
@@ -127,10 +127,10 @@ If the variable is being output is at the level it is also processed at, then yo
 for patch level output of the patch level processed variable _streamflow_, the variable name to list when setting _level_=_patch_ is just list the variable name _streamflow_.   
 
 ##### SubRoutine output    
-_nitrification_ (variable name sminn_to_nitrate) is a subroutine (called ndf) processed at the **PATCH** level:    
-For **BASIN** level output, include the prefix of both the sub-level name it is processed at (patch) and the subroutine prefix of the processing level (ndf) = patch.ndf.sminn_to_nitrate    
-For patch level output (the level this sub-routine is processed at), include just the subroutine prefix = ndf.sminn_to_nitrate    
-(ndf is the abbreviation for the Nitrogen daily flux subroutine)    
+_nitrification_ (variable name sminn_to_nitrate) is a Nitrogen Daily Flux subroutine (abbreviated as ndf) processed at the **PATCH** level:    
+For **BASIN** level output, include the prefix of both the sub-level name it is processed at (patch) and the subroutine prefix of the processing level (ndf): patch.ndf.sminn_to_nitrate    
+For **PATCH** level output (the level this sub-routine is processed at), include just the subroutine prefix: ndf.sminn_to_nitrate    
+  
 
 Examples of filter text files can be seen [here](https://github.com/RHESSys/RHESSys/tree/master/util/OutputFilters).  
 
@@ -138,13 +138,13 @@ These state variables can be found listed [here](https://github.com/RHESSys/RHES
 
 [Back to top](#output-filtering)
 
-### RHESSys command line when using an output filter    
-Include the -of command line option followed by the name of the output filter textfile to invoke the use of an output filter, i.e.:    
--of ../tecfiles/filter.yml    
-Continue to include the standard tecfile as well to indicate the timing for output (i.e. when to start printing output).    
-(The standard tecfile is also need to control other events as well, i.e. redefining the world).    
-**DO NOT** include the command line option for spatial level of output, i.e. -b, -h, -z, -p, -c    
-as the spatial level of output is now designated in the output filter.    
-**DO** continue to include the growth command line output option (-g) if you want growth.       
+### Run RHESSys with an output filter    
+* Tell RHESSys to use an output filter by:    
+    * When constructing a command line, include the -of command line option followed by the name of the output filter file i.e.:<br>-of ../tecfiles/filter.yml    
+    * When using RHESSysIOinR tools, set the _run_rhessys_ function argument _output_filter_ to the path/name of the output filter file    
+* **DO NOT** include the command line option for spatial level of output, i.e.<br>-b, -h, -z, -p, -c<br>as the spatial level of output is now designated in the output filter.    
+* **DO** continue to include the growth command line output option (-g) if you want growth       
+* Continue to include the standard **tecfile** to indicate the timing for output (i.e. when to start printing output).    
+* (The standard tecfile is also need to control other events as well, i.e. redefining the world)    
 
 [Back to top](#output-filtering)
