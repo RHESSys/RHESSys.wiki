@@ -62,7 +62,7 @@ Stratum|agb|cs.leafc + cs.live_stemc + cs.dead_stemc|Above Ground Biomass
 Patch|soil_evap|exfiltration_sat_zone +<br>exfiltration_unsat_zone|Soil evaporation    
 Patch|trans|transpiration_unsat_zone +<br>transpiration_sat_zone|Transpiration
 Patch|evap|evaporation+evaporation_surf +<br>exfiltration_sat_zone+exfiltration_unsat_zone|Evaporation
-Patch|ET|evaporation + evaporation_surf +<br>exfiltration_sat_zone + exfiltration_unsat_zone +<br>transpiration_unsat_zone + transpiration_sat_zone|Evapotranspiration
+Patch|ET|evaporation + evaporation_surf +<br>exfiltration_sat_zone +<br> exfiltration_unsat_zone +<br>transpiration_unsat_zone + transpiration_sat_zone|Evapotranspiration
 Patch|precip|total_water_in|Precipitation
 
  
