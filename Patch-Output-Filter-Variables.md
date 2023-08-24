@@ -7,6 +7,9 @@ swe=snowpack.water_equivalent_depth
 * [Monthly Output](#monthly-output)    
 * [Daily Output](#daily-output)    
 
+Output from a filter is in meters of water    
+(Traditional standard output without using a filter (i.e. XXX_basin.daily) is in millimeters of water, as the calculation is done internally before it is written to the standard output file)    
+
 
 # Monthly Output    
 
