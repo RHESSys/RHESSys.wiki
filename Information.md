@@ -67,7 +67,7 @@ FRI = (6062*100)/548
 # Landuse parameters    
 
 ### Landuse definition file parameters sh_g & sh_l    
-For all patch families in a zone, routes water between patches in each patch family. Routing is based on pseudo-root access, and has distinct rules for root, unsaturated, and saturated zones, and transfers between patches are modified by sh_l and sh_g coefficients.    
+For all **Patch Families** in a _zone_, water is routed between patches within each patch family. Routing is based on pseudo-root access, and has distinct rules for root, unsaturated, and saturated zones, and transfers between patches are modified by **sh_l** and **sh_g** coefficients (found in the Landuse definition file).    
 For most applications, only one of these should be varied, while the other can be left at 1. Both only exist to allow for certain asymmetric situations where a specific patch can only lose water (like a roof).    
 
 sh_g - Value, 0-1, that multiplies the amount of water that would be transferred when a patch is gaining water (ie is below the mean water content for the patch family). At 0 this prohibits gaining water, at 1 this allows unrestricited gains.    
