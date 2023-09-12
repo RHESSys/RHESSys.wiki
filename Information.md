@@ -50,18 +50,18 @@ Use in conjunction with fire_write parameter when it is set to 1
 Set this value to produce the fire occurrence reflective of the natural fire rotation (fire return interval (FRI)) for the area being modeled.    
 The natural fire rotation (or FRI) for the area of interest can be determined with data from [LANDFIRE](https://www.landfire.gov/). ([Notes on downloading the data](https://github.com/RHESSys/RHESSys/wiki/Landfire-Data)).      
 The mean_ign parameter value can be calibrated for by running the model multiple times with a potential value. The model must be run many times with a potential mean_ign value as each instance of ignition is random, and may or may not produce a fire. An average over many attempts is necessary to determine if a mean_ign value actually produces a particular FRI. For example:        
-Run the model 100 times with the same **mean_ign** value (i.e. 2.5), output the FireSizes.txt file (by setting fire_write parameter to 1).    
-Calculate the average Size variable from the FireSizes.txt output file across all 100 runs (i.e. the average number of patches that burn over 100 years),    
-then sum the Size output variable to determine the total patches burned.   
-To find the modeled FRI - you need the total number of pixels burned, the number of years simulated, and the number of patches in the watershed:    
+Run the model for 100 years, repeat the simulation 100 times with the same **mean_ign** value (i.e. 2.5), output the FireSizes.txt file (by setting fire_write parameter to 1).    
+Calculate the average number of patches burned over 100 years (from the _Size_ variable in the _FireSizes.txt_ output file) across all 100 runs (i.e. the average number of total patches that burn over 100 years: in run 1 - 8160 patches burned over 100 years, in run 2 - 10450 patches burned over 100 years, etc... (8160+10450)/2 = 9305 average number of total patches burned over 100 years).   
+To find the modeled FRI - you need the total number of patches burned over the simulation period, the number of years simulated, and the number of patches in the watershed:    
 
 ```
 FRI = (Patches in watershed * years simulated) / total patches burned     
 ```    
-For example, in a watershed with 6062 patches, where a total of 548 patches burned over a 100 year simulation:
+For example, in a watershed with 6062 patches, where the total number of patches burned over a 100 year simulation is 9305:
 
 ```
-FRI = (6062*100)/548
+FRI = (6062*100)/9305    
+65 year Fire Return Interval (produced by the mean_ign parameter value used in the fire definition file)
 ```    
 
 # Landuse parameters    
