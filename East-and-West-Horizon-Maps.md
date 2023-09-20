@@ -1,3 +1,5 @@
+RHESSys assumes horizon input is in radians - so slope and aspect must be converted from degrees    
+
 To make the East and West horizon maps in GRASS:   
  
 **For GRASS 6.4**    
