@@ -45,7 +45,8 @@ asp_rule       |mode    |[asprules_map](https://github.com/RHESSys/RHESSys/wiki/
       skip_hillslope_check = T)    
 
 ### Running RHESSys-MSR    
--	Multiscale routing is automatically triggered when the structure of the worldfile & flowtable are formatted for MSR/aspatial patches  (which is generated when the _**asprules**_ command is included when creating the worldfile/flowtable) 
+-	Multiscale routing is automatically triggered when the structure of the worldfile & flowtable are formatted for MSR/aspatial patches  (which is generated when the _**asprules**_ command is included when creating the worldfile/flowtable)    
+(Note: the -msr command line option is no longer needed to invoke Multi-scale-routing, RHESSys recognizes the MSR worldfile/flowtable structure)     
 
 ### Output
 -	In addition to existing patchIDs - familyIDs will indicate the overarching families that individual patches belong to.
