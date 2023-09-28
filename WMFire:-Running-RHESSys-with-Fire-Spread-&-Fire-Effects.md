@@ -14,18 +14,15 @@
 (i.e. if you [cloned the RHESSys code files](https://github.com/RHESSys/RHESSys/wiki/How-to-get-RHESSys#clone-via-github-client) to create the rhessys_git directory on your local computer - then the RHESSys code files are within the rhessys_git directory. Navigate to the rhessys_git directory and create the new subdirectory _**lib**_ within rhessys_git.)    
 2. Instructions for generating the WMFire library are included with the RHESSys code download, in the rhessy_git/FIRE directory: [readme_boost_install_directions.txt](https://github.com/RHESSys/RHESSys/blob/develop/FIRE/readme_boost_install_directions.txt). Or see instructions for generating the WMFire library (libwmfire.dylib or libwmfire.so) [here](https://github.com/RHESSys/RHESSys/blob/develop/FIRE/readme_boost_install_directions.txt)   
 
-```diff
-- IMPORTANT: you must generate the WMFire library (libwmfire.dylib) specific to the branch you are working on.    
-- i.e. if you are running the develop version of RHESSys-WMFire you must generate libwmfire.dylib for that branch of code,    
-- then if you switch to a different branch of the RHESSys-WMFire code you must re-generate libwmfire.dylib for that branch of the code.
-- Repeat/Redo the 'b2, b2 clean, and b2 release' commands whenever you switch to a new branch or update the branch you are using    
-- (if changes were made to WMFire).    
-- Make sure you have the associated libwmfire.dylib within the directory where RHESSys-WMFire is being called (i.e. the scripts directory).    
-- (if running the develop version of RHESSys-WMFire in the scripts directory, then make sure the libwmfire.dylib    
-- within the scripts directory was generated for that branch of the code)    
-```
 
-NOTE - To run bootstrap.sh in a terminal window, at the terminal command prompt type    
+> ⚠️ **IMPORTANT: you must generate the WMFire library (libwmfire.dylib) specific to the branch you are working on.    
+i.e. if you are running the develop version of RHESSys-WMFire you must generate libwmfire.dylib for that branch of code, then if you switch to a different branch of the RHESSys-WMFire code you must re-generate libwmfire.dylib for that branch of the code.
+Repeat/Redo the 'b2, b2 clean, and b2 release' commands whenever you switch to a new branch or update the branch you are using (if changes were made to WMFire).    
+Make sure you have the associated libwmfire.dylib within the directory where RHESSys-WMFire is being called (i.e. the scripts directory). (if running the develop version of RHESSys-WMFire in the scripts directory, then make sure the libwmfire.dylib within the scripts directory was generated for that branch of the code).**    
+
+
+
+ℹ️  NOTE - To run bootstrap.sh in a terminal window, at the terminal command prompt type    
 
         > ./bootstrap.sh.    
 
@@ -35,14 +32,12 @@ NOTE - To run bootstrap.sh in a terminal window, at the terminal command prompt 
 4. Also, in order to run RHESSys-WMFire, copy libwmfire.dylib to the directory where you call the rhessys command line (if following our standard directory structure, copy it to the scripts directory. The libwmfire.dylib library must reside in the directory where you call the RHESSys command line when running with fire spread).        
 5. When you compile RHESSys-WMfire with the _make wmfire='T'_ command, the resulting RHESSys executable will be given the same name as if it was compiled without WMFire (i.e. rhessys7.1.1). You may want to rename the rhessys executable compiled with WMFire to distinguish it from versions compiled without fire, i.e. rhessys7.1.1fire.    
 
-```diff
-- NOTE: On Linux - if you try to compile and get an error that random.hpp cannot be found,    
-- then add this as a new line under the <warnings-as-errors>off line in the jamfile.jam file:
 
-- <include>/glade/u/apps/ch/opt/boost/1.74.0/include
+>⚠️ NOTE: On Linux - if you try to compile and get an error that random.hpp cannot be found, then add this as a new line under the **< warnings-as-error > off** line in the jamfile.jam file:
+>- < include >/glade/u/apps/ch/opt/boost/1.74.0/include    
+>- After the < include > is a global path to the boost libraries on the local machine and should be edited for your machine. 
 
-- After the <include> is a global path to the boost libraries on the local machine and should be edited for your machine.    
-```
+
 
 ### Running RHESSys-WMFire    
 At this time, the firespread model works with the standard implementation of the model - as of 6/1/2023 the Multiscale Routing implementation is under testing and will be ready very soon.    
