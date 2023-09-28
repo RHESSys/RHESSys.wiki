@@ -29,7 +29,7 @@ NOTE - To run bootstrap.sh in a terminal window, at the terminal command prompt 
 
         > ./bootstrap.sh.    
 
-(NOTE - if using a more recent version of boost - after running bootstrap.sh you may not have the 'bjam' executable in your boost folder - use the 'b2' executable instead to generate the libwmfire.dylib file.)         
+(👉  if using a more recent version of boost - after running bootstrap.sh you may not have the 'bjam' executable in your boost folder - use the 'b2' executable instead to generate the libwmfire.dylib file.)         
    
 3. Once **libwmfire.dylib** is generated, copy it to the **lib** directory described above.    
 4. Also, in order to run RHESSys-WMFire, copy libwmfire.dylib to the directory where you call the rhessys command line (if following our standard directory structure, copy it to the scripts directory. The libwmfire.dylib library must reside in the directory where you call the RHESSys command line when running with fire spread).        
