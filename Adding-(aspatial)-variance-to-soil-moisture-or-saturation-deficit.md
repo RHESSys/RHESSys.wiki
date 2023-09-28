@@ -2,6 +2,7 @@
 
 **Purpose:** Used to account for the effect of sub-patch scale variance in soil moisture on decomposition, denitrification and nitrification estimates. (eg. hot-spots). See (and cite) Tague 2009, Biogeochemistry for an application    
 
+
 **Approach:** Denitrification, nitrification and decomposition flux estimation routines all use a moisture scalar, that adjusts estimates by available soil water. When an estimate of soil moisture standard deviation is available, estimates of these fluxes are computed by integrating over a normal distribution of soil moisture given the current mean soil moisture and standard deviation. Standard deviation is computed as a function of mean soil moisture (theta) using a second order polynomial (consistent with many observed measure of fine-scale moisture mean-variance relationships - see Tague et al (), WRR).    
 We use two optional soil type parameters (added to the bottom of the soil definition file) to define this relationship and compute soil moisture standard deviation as    
 std = theta_mean_std_p1 * theta + theta_mean_std_p2 * theta **2    
