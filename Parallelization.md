@@ -42,10 +42,12 @@ Add usrlocalinclude to bash profile (EXPORT …) or fish profile (SETX …)
 
 In regard to the hillslope parallelized version of RHESSys, we use _hillslope_ below in reference to the **_hillslope** level of the spatial hierarchy.    
 
->In the past, standard practice was to use a GIS generated _hillslope_ map (which is just the two side of each sub-basin) to define the **_hillslope** level in the template/worldfile. However, with recent _flowtable_ developments, standard practice will be to use a _sub-basin_ map to define the **_hillslope** level of the spatial hierarchy - in order to solve issues in creating the drainage network within the flowable - and ultimately lead to better hydrologic estimates - and you won't as easily run in to pit filling issues.    
->(For example: our standard practice in GRASS GIS has been to create both a sub-basin map and hillslope map with r.watershed, i.e.    
->r.watershed elevation=dem_map threshold=100 basin=b.t100 half_basin=h.t100    
->where b.t100 is the sub-basin map and h.t100 is the hillslope map)  
+>⚠️ In the past, standard practice was to use a GIS generated _hillslope_ map (which is just the two side of each sub-basin) to define the **_hillslope** level in the template/worldfile. However, with recent _flowtable_ developments, standard practice will be to use a _sub-basin_ map to define the **_hillslope** level of the spatial hierarchy - in order to solve issues in creating the drainage network within the flowable - and ultimately lead to better hydrologic estimates - and you won't as easily run in to pit filling issues.    
+For example: our standard practice in GRASS GIS has been to create both a sub-basin map and hillslope map with r.watershed, i.e.    
+grass_gis >r.watershed elevation=dem_map threshold=100 basin=b.t100 half_basin=h.t100    
+where basin=b.t100 generates the sub-basin map and half_basin=h.t100 generates the hillslope map.    
+We would now use the sub-basin map b.t100 rather than the hillslope map h.t100 to define the _hillslope level.  
+
 
 To run the hillslope parallelized version of RHESSys (as of the Dec, 2018 Develop branch), you must have a hillslope parallelized flowtable.    
 This can be done either by re-generating the flowtable from original inputs (preferred), or converting an existing flowtable with [convert_flowtable.R](https://github.com/RHESSys/RHESSys/wiki/Worldfile#these-functions-convert-the-flowtable).     
