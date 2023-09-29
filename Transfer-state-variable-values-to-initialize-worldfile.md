@@ -62,13 +62,13 @@ You can do this by reading firstline2.txt  into each of the initialize_X.awk fil
 vi initialize_X.awk, leave cursor at the top and type:    
 :r firstline2.txt    
 
-NOTE: CHANGE THE ID TO MATCH THE APPROPRIATE VEG TYPE ID FOR THAT FILE (i.e. if you are working on the initialize_conifer.awk file and the definition ID for conifer is 7, make sure you edit $1==XX to $1==7)    
+❗ CHANGE THE ID TO MATCH THE APPROPRIATE VEG TYPE ID FOR THAT FILE (i.e. if you are working on the initialize_conifer.awk file and the definition ID for conifer is 7, make sure you edit $1==XX to $1==7)    
 
-IMPORTANT: on the last line of the file, which should be ns.retransn, at the end of the line add h=0;    
+❗ On the last line of the file, at the end of the line add h=0;    
 so it looks like this:    
- ($2 == "ns_retransn") && (h==1) {printf("%f %s\n",$1=0.00124073,$2); a=1; h=0;}    
+ ($2 == "ns_retransn") && (h==1) {printf("%f %s\n",$1=0.00124073,$2); **a=1; h=0;**}    
 
-add this as the last line of the file:    
+❗ Add this as the last line of the file:    
 (a == 0) {printf("%s %s\n",$1,$2);}    
 
 4. Run each of the initialize awk files on your full worldfile to get the values into it for the applicable veg types.    
