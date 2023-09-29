@@ -36,7 +36,7 @@ should not be vegetation type specific.  However, these may need to be calibrate
 * epc.gs_dayl_min    
 * epc.gs.dayl_max     
 
-NOTE: epc.ndays_expand and epc.ndays_litfall in the vegetation default file are still used - the phenology model only determines the timing of leaf out and leaf drop, not the number of days it takes to happen    
+ℹ️ The parameters _**epc.ndays_expand**_ and **_epc.ndays_litfall_** in the vegetation default file are still used - the phenology model only determines the timing of leaf out and leaf drop, not the number of days it takes to happen    
 
 
 ***
