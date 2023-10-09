@@ -221,6 +221,13 @@ If maps were output from GIS, be sure template map names exactly match output ma
 * Follow the instructions included in the markdown document    
 Note: This script uses relative filepaths - This means that it will look for folders and files relative to your current working directory, i.e. if the working directory is set to your main project directory (which contains the subdirectory _worldfiles_) and this script is in the main project directory, the _NAME.template_ file is in a subdirectory _templates_ within the directory _worldfiles_ - then set the Rmarkdown argument **template** to _worldfiles/templates/NAME.template_
  * Edit the code chunk [arguments](https://github.com/RHESSys/RHESSys/wiki/RHESSysPreprocess-Arguments) to correspond to your project    
+>⚠️ By default, RHESSys expects aspect map input to be in GRASS GIS format.    
+**If aspect/horizon maps are created in a GIS other than GRASS, must include the convert_aspect=FALSE option in the RHESSysPreprocess command.**    
+GRASS GIS computes aspect counterclockwise from East: east=0/360 degrees, north=90 degrees, west=180 degrees, south=270 degrees.    
+By default, the RHESSysPreprocess/world_gen.R function adjusts the orientation to clockwise from North, with North=0, East=90, etc. If aspect map generated in standard GRASS GIS fashion, convert_aspect is defaulted to TRUE and not necessary to include option in the RHESSysPreprocess/world_gen.R function(s).    
+(The world_gen.R function - called by the RHESSysPreprocess function - includes a convert_aspect option which defaults to TRUE to tell Preprocessing that the input aspect map data should be converted from the expected GRASS GIS format (CCW EAST==0) to the 'normal' format needed for RHESSys (CW Noth==0).)    
+ 
+   
 * Run each of the code chunks to set each of the arguments    
 * Run the RHESSysPreprocess() command at the end of the script (executes the run_world_gen.R & run.CreateFlownet.R functions, which will produce a worldfile and flowtable)    
 * To also output a worldfile header, include the header=TRUE option    
