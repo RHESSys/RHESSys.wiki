@@ -4,14 +4,15 @@
 
 1. [Hillslope](#hillslope-output)    
    * [Daily](#daily-hillslope-output)   
-   * [Daily Growth](#daily-hillslope-growth-output)    
-2. [Patch](#patch-output)    
+2. [Zone](#zone-output)    
+   * [Meterological variables](#meterological-variables)
+3. [Patch](#patch-output)    
    * [Daily](#daily-patch-output)    
    * [Daily Growth](#daily-patch-growth-output)    
 
 
 # Hillslope Output    
-## Daily Hillslope Output
+## Daily Hillslope Output    
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|         
@@ -32,36 +33,40 @@ hourly_streamflow_NH4|   kgN/m2/day|
 hourly_streamflow_DON|   kgN/m2/day|           
 hourly_streamflow_DOC|   kgN/m2/day| 
 
-## Daily Hillslope Growth Output
+
+# Zone Output
+## Meterological variables    
+
+These variables must all be preceeded with the prefix metv (i.e. metv.prcp)    
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
-abshd|           (kg/m3)| absolute humidity deficit 
-dayl|            (s)|     daylength 
-dayl_ravg|       (s)| 21 day running average of daylength 
-pa|              (Pa)|    atmospheric pressure 
-ppfd|            (umol/m2/s)| PAR photon flux density 
-prcp|            (m)| precipitation                     
-rootup_temp|        |   temperature multiplier for root N uptake 
-swavgfd|         (W/m2)|  daylight average shortwave flux 
-swabs|           (W/m2)|  canopy absorbed shortwave flux 
-swtrans|         (W/m2)|  transmitted shortwave flux 
-temp_mult|       (DIM)| runningsavg temperature for decomp (NEW) 
-tmax|            (deg C)| daily maximum air temperature 
-tmin|            (deg C)| daily minimum air temperature 
-tmin_ravg|       (def C)| 21 day running avg of daily min air temperature 
-tavg|            (deg C)| daily average air temperature 
-tday|            (deg C)| daylight average air temperature 
-tnight|          (deg C)| nightime average air temperature 
-tnightmax|       (deg C)| nighttime maximum air temperature 
-tsoil|           (deg C)| daily soil temperature, avg, top 10 cm 
-tsoil_avg|       |        avg soil temp over the branching period 
-tsoil_sum|       (deg C)| daily summation of soil temp     (NEW) 
-tnight_max|      (deg C)| nighttime max average air temperature 
-vpd|             (Pa)|    vapor pressure deficit 
-vpd_ravg|        (Pa)| 21 day running average of vpd 
-vpd_day|	(Pa)|    vapor pressure deficit during day time hours 
-vpd_night|	(Pa)|    vapor pressure deficit during night time hours
+metv.abshd|           (kg/m3)| absolute humidity deficit 
+metv.dayl|            (s)|     daylength 
+metv.dayl_ravg|       (s)| 21 day running average of daylength 
+metv.pa|              (Pa)|    atmospheric pressure 
+metv.ppfd|            (umol/m2/s)| PAR photon flux density 
+metv.prcp|            (m)| precipitation                     
+metv.rootup_temp|        |   temperature multiplier for root N uptake 
+metv.swavgfd|         (W/m2)|  daylight average shortwave flux 
+metv.swabs|           (W/m2)|  canopy absorbed shortwave flux 
+metv.swtrans|         (W/m2)|  transmitted shortwave flux 
+metv.temp_mult|       (DIM)| runningsavg temperature for decomp (NEW) 
+metv.tmax|            (deg C)| daily maximum air temperature 
+metv.tmin|            (deg C)| daily minimum air temperature 
+metv.tmin_ravg|       (def C)| 21 day running avg of daily min air temperature 
+metv.tavg|            (deg C)| daily average air temperature 
+metv.tday|            (deg C)| daylight average air temperature 
+metv.tnight|          (deg C)| nightime average air temperature 
+metv.tnightmax|       (deg C)| nighttime maximum air temperature 
+metv.tsoil|           (deg C)| daily soil temperature, avg, top 10 cm 
+metv.tsoil_avg|       |        avg soil temp over the branching period 
+metv.tsoil_sum|       (deg C)| daily summation of soil temp     (NEW) 
+metv.tnight_max|      (deg C)| nighttime max average air temperature 
+metv.vpd|             (Pa)|    vapor pressure deficit 
+metv.vpd_ravg|        (Pa)| 21 day running average of vpd 
+metv.vpd_day|	(Pa)|    vapor pressure deficit during day time hours 
+metv.vpd_night|	(Pa)|    vapor pressure deficit during night time hours
 
 ***
 
