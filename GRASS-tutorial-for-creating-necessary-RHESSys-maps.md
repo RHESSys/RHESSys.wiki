@@ -214,6 +214,11 @@ Fill in as above
 
         G> r.slope.aspect el=hjadem30m slope=slope aspect=aspect    
 
+>⚠️  The aspect output raster map indicates the direction that slopes are facing - GRASS GIS computes this counterclockwise from East: east=0/360 degrees, north=90 degrees, west=180 degrees, south=270 degrees.     
+By default, RHESSys expects aspect map input to be in this GRASS GIS format.    
+Therefore, by default, the RHESSysPreprocess/world_gen.R function adjusts the orientation to clockwise from North, with North=0, East=90, etc.    
+(The world_gen.R function - called by the RHESSysPreprocess function - includes a _convert_aspect_ option which defaults to TRUE to tell Preprocessing that the input aspect map data should be converted from the expected GRASS GIS format (CCW EAST==0) to the 'normal' format needed for RHESSys (CW Noth==0).)    
+
 [Back to the top](#top)
 
 ### Generate east and west horizon maps (several steps):    
