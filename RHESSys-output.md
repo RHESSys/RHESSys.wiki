@@ -96,17 +96,22 @@ In the RHESSys command line script file, include commands to automatically delet
     rm ../out/*monthly    
     rm ../out/*yearly  
 
-Output files are also constructed for each parameter definition file used as input. So - if you have:          
+Output files are also constructed for each _**Parameter Definition**_ file used as input. So - if your worldfile uses:          
 &nbsp;&nbsp; 1 basin.def file     
 \+ 1 hillslope.def file    
 \+ 1 zone.def file    
-\+ 2 landuse.def files    
+\+ 2 different landuse.def files    
 \+ 3 different soil.def files      
 \+ 7 different vegetation.def files as input, then -    
-\= 15 different output parameter files will be constructed.    
-Each of these will output the parameter values that were used in the simulation, which is wonderful for documentation/records - but can over populate the output directory.    
+\= 15 different output parameter files will be constructed.   
+(these will appears as .params files - the name will include the prefix given to the simulation output (name specified in the -pre command line option), the name of the input parameter def file, then the type of parameter file (hillslope, zone, soil, landuse, stratum), appended by .params    
+(for example, if you have input soil def files _soil_sandyloam.def_, _soil_loam.def_, _soil_clay.def_, the output params files will be    
 
-One way to manage these files is to include commands in the RHESSys command line script file that automatically write all of this data to just one file rather than fifteen separate files.    
+    SimPrefix_soil_sandyloam_soil.params, SimPrefix_soil_loam_soil.params, SimPrefix_soil_clay_soil.params)    
+
+ℹ️ Each of these files will contain the parameter values that were used in the simulation, which is wonderful for documentation/records - but can over populate the output directory.    
+
+ℹ️ One way to manage these files is to include commands in the RHESSys command line script file that automatically write all of this data to just one file rather than fifteen separate files.    
 To write all parameter data to one text file, include the following commands:    
 
     pr -F ../out/output_prefix*params > ../out/output_prefix.ParsUsed    
