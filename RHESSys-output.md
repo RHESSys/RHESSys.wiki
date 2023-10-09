@@ -1,6 +1,8 @@
 # Output Options    
-This refers to **STANDARD** RHESSys output - output variables that are automatically included in the Name_SpatialLevel.TemporalPeriod output files, i.e.    
-example_basin.daily, example_grow_basin.daily, example_patch.monthly, etc....   
+This refers to **STANDARD** RHESSys output - output variables that are automatically included in the **_Name_SpatialLevel.TemporalPeriod_** output files, i.e.     
+
+    example_basin.daily, example_grow_basin.daily, example_patch.monthly, etc....   
+
 This list does not refer to output when using an [Output Filter](https://github.com/RHESSys/RHESSys/wiki/Output-Filtering) and selected [Output Filter Variables](https://github.com/RHESSys/RHESSys/wiki/Output-Filters)
 
 ## Standard RHESSys Output (when not using Output Filters)    
