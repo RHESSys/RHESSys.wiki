@@ -78,3 +78,15 @@ sh_l : Value, 0-1, that multiplies the amount of water that would be transferred
 ### Landuse definition file parameter shading_flag    
 Adds shading by modification of the horizon for patches within the patch family, based on relative heights (assuming 3/4 of height is where the canopy actually effectively shades) of the patches, and their density, finding a rough angle that is compared to the exisitng horizon angle. Angles greater than the horizon modify direct PAR and kdown assuming a normal distribtion of over the day.    
 
+
+
+***
+
+
+# Additional information regarding RHESSysPreprocess arguments    
+By default, RHESSys expects aspect map input to be in GRASS GIS format.    
+If aspect/horizon maps are created in a GIS other than GRASS, must include the convert_aspect=FALSE option in the RHESSysPreprocess command.    
+GRASS GIS computes aspect counterclockwise from East: east=0/360 degrees, north=90 degrees, west=180 degrees, south=270 degrees.    
+By default, the RHESSysPreprocess/world_gen.R function adjusts the orientation to clockwise from North, with North=0, East=90, etc.    
+If aspect map generated in standard GRASS GIS fashion, convert_aspect is defaulted to TRUE and not necessary to include option in the RHESSysPreprocess/world_gen.R function(s).    
+(The world_gen.R function - called by the RHESSysPreprocess function - includes a convert_aspect option which defaults to TRUE to tell Preprocessing that the input aspect map data should be converted from the expected GRASS GIS format (CCW EAST==0) to the 'normal' format needed for RHESSys (CW Noth==0).)
