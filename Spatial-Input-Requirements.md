@@ -12,6 +12,12 @@ At minimum, RHESSys requires the following maps to create the worldfile and flow
 * DEM    
 * Slope    
 * Aspect    
+>⚠️ By default, RHESSys expects aspect map input to be in GRASS GIS format.
+GRASS GIS computes aspect counterclockwise from East: east=0/360 degrees, north=90 degrees, west=180 degrees, south=270 degrees.
+By default, the RHESSysPreprocess/world_gen.R function adjusts the orientation to clockwise from North, with North=0, East=90, etc.
+(The world_gen.R function - called by the RHESSysPreprocess function - includes a convert_aspect option which defaults to TRUE to tell Preprocessing that the input aspect map data should be converted from the expected GRASS GIS format (CCW EAST==0) to the 'normal' format needed for RHESSys (CW Noth==0).)    
+**If aspect/horizon maps are created in a GIS other than GRASS, must include the convert_aspect=FALSE option in the RHESSysPreprocess command.** 
+   
 * Watershed basin area    
 * Sub-basins within the watershed    
 * Patches    
