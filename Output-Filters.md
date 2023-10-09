@@ -14,6 +14,10 @@
 # Hillslope Output    
 ## Daily Hillslope Output    
 
+⚠️ Hillslope variables can only be aggregated FROM the hillslope level to Basin level - but can not be output AT the Hillslope level.    
+If hillslope associated output variables are desired for a specific hillslope - you may want to run just the specific hillslope as a single basin.    
+Filter must be run for basin output and variables must be preceeded by hill. (i.e. hill.streamflow_NO3)        
+
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|         
 x|                            meters|  
