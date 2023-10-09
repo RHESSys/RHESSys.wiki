@@ -3,7 +3,7 @@ This refers to **STANDARD** RHESSys output - output variables that are automatic
 
     example_basin.daily, example_grow_basin.daily, example_patch.monthly, etc....   
 
-This list does not refer to output when using an [Output Filter](https://github.com/RHESSys/RHESSys/wiki/Output-Filtering) and selected [Output Filter Variables](https://github.com/RHESSys/RHESSys/wiki/Output-Filters)
+This list does not refer to output when using an [Output Filter](https://github.com/RHESSys/RHESSys/wiki/Output-Filtering) and **selected** [Output Filter Variables](https://github.com/RHESSys/RHESSys/wiki/Output-Filters)
 
 ## Standard RHESSys Output (when not using Output Filters)    
 1. [Generating RHESSys Output](#generating-rhessys-output)
