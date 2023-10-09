@@ -1,8 +1,17 @@
+>⚠️ **By default, RHESSys expects horizon map input to be in GRASS GIS format.**    
+ℹ️ GRASS gis command **r.horizon** computes raster maps measured counterclockwise with east=0, north=90 etc.    
+
+>⚠️ **By default, the RHESSysPreprocess/world_gen.R function adjusts the orientation to clockwise with North=0, East=90, etc.**    
+ℹ️ The world_gen.R function - called by the RHESSysPreprocess function - includes a _convert_aspect_ option which defaults to TRUE to tell Preprocessing if the input aspect map data should be converted from GRASS GIS format (CCW EAST==0) to the 'normal' format needed for RHESSys (CW Noth==0).
+
+>⚠️ **If aspect/horizon maps are created in a GIS other than GRASS, must include the _convert_aspect=FALSE_ option in the RHESSysPreprocess command.**  
+
+     
 
 
-ℹ️ RHESSys assumes horizon input is in radians - so slope and aspect must be converted from degrees    
 
-To make the East and West horizon maps in GRASS:   
+
+To make the East and West horizon maps (in degrees) in GRASS:   
  
 **For GRASS 6.4**    
 grass> r.horizon ‐d elevin=your_dem_map direction=0 horizon=east    
@@ -12,7 +21,9 @@ grass> r.horizon ‐d elevin=your_dem_map direction=180 horizon=west
 **For GRASS 7.0+**    
 grass> r.horizon ‐d elevation=your_dem_map direction=0 output=east    
 grass> r.horizon ‐d elevation=your_dem_map direction=180 output=west    
-(these commands will produce 2 maps called **east_000 and west_180**)  
+(these commands will produce 2 maps called **east_000 and west_180**)    
+
+ℹ️ RHESSys assumes horizon input is in radians - so must be converted from degrees    
 
 RHESSys will need the sine of each of these maps (use applicable name for map generated from GRASS version used):    
 grass> r.mapcalc 'east_horizon = sin(east_0 or east_000)'    
