@@ -4,7 +4,9 @@
 >⚠️ **By default, the RHESSysPreprocess/world_gen.R function adjusts the orientation to clockwise with North=0, East=90, etc.**    
 ℹ️ The world_gen.R function - called by the RHESSysPreprocess function - includes a _convert_aspect_ option which defaults to TRUE to tell Preprocessing if the input aspect map data should be converted from GRASS GIS format (CCW EAST==0) to the 'normal' format needed for RHESSys (CW Noth==0).
 
->⚠️ **If aspect/horizon maps are created in a GIS other than GRASS, must include the _convert_aspect=FALSE_ option in the RHESSysPreprocess command.**  
+>⚠️ **If aspect/horizon maps are created in a GIS other than GRASS, must include the _convert_aspect=FALSE_ option in the RHESSysPreprocess command.**    
+
+ℹ️ If the horizon maps contain negative values - RHESSys will interpret these as zero.
 
      
 
