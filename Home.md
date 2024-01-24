@@ -1,7 +1,7 @@
 [RHESSys Conference 2024
 ](https://rhessys.github.io/conferences/conference_2024)    
 1-2 May 2024    
-Beginner to advance are welcome and encouraged to attend! Please see conference website for details and abstract submission information.
+Beginner to advanced are welcome and encouraged to attend! Please see conference website for details and abstract submission information.
 
 ## Welcome to the RHESSys wiki!        
 
