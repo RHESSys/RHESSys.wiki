@@ -123,8 +123,8 @@ atm_C02| Atmospheric CO2 concentration | ppm | 322|Default based on preindustria
 ## Soil Definition File Parameters    
 [[Parameterizing areas of rock or water]]  
 
-Variable Name| Description|Units|Default Value    
-----------------|----------------------------------|---------------|-------------|    
+Variable Name| Description|Units|Default Value |Notes   
+----------------|----------------------------------|---------------|-------------|----------|    
 patch_default_ID | Identifier used by patch objects to indicate their patch default files |	unique value for each default file | 3
 theta_psi_curve|	Choice of theta-psi curve|	1 or 2| 1
 Ksat_0|	Saturated hydraulic conductivity at surface|	metres/day | 3
@@ -138,7 +138,7 @@ P3|	Van.G. parameter - should be renamed - only used if theta_psi_curve is 2;|	d
 pore_size_index|	Soil pore size index|	dimensionless | 0.204
 psi_air_entry|	Soil air entry pressure|	metres of water | 0.218
 psi_max|	Maximum soil water tension, psi, >psi_air_entry|	metres of water | 0.001
-soil_depth|	Maximum soil depth - **this is actually depth to bedrock**|	metres | 200
+soil_depth|	Maximum soil depth|	metres | 200|**This is actually depth to bedrock**
 m_z|	Decay of saturated conductivity with actual soil depth. If porosity does not scale with depth then m_z should be m/porosity_0|	1/metres | m/porosity_0
 mz_v | | | m_v/porosity_0
 soil_water_cap | | |formula
