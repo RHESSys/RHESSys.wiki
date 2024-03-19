@@ -3,7 +3,7 @@ Definition files (also referred to as default files) can be thought of as parame
 1. [Basin Definition File Parameters](#basin-definition-file-parameters)  
 2. [Hillslope Definition File Parameters](#hillslope-definition-file-parameters)    
 3. [Zone Definition File Parameters](#zone-definition-file-parameters) 
-4. [Soil Definition File Parameters](#soil-definition-file-parameters)
+4. [Soil Definition File Parameters](#soil-definition-file-parameters) (aka Patch def file params)
 5. [Landuse Definition File Parameters](#landuse-definition-file-parameters)
 6. [Canopy Strata Definition File Parameters](#canopy-strata-definition-file-parameters)    
 7. [Fire Definition File Parameters](#fire-definition-file-parameters)
