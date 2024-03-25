@@ -49,7 +49,8 @@ output is in meters of water, multiply by 1000 to get millimeters, i.e. _trans=(
 
 |Level|Variable to create|Expression|Notes
 |-----|----------|------------------------------------------------------------------|------|
-Basin|streamflow|patch.streamflow + hill.gw.Qout|• Expression variables not available at Basin level<br>• Can only output named variables at Basin level<br>• Hillslope variables can only be output at the Basin level<br>• Output each variable at basin level & combine post processing 
+Basin|streamflow|patch.streamflow + hill.gw.Qout|• Expression variables not available at Basin level<br>• Can only output (code) named variables at Basin level<br>• Hillslope variables can only be output at the Basin level<br>• Output each variable necessary at basin level & combine post processing 
+Basin|precipitation|hill.grow.prcp
 Basin|streamflow_NO3|hill.streamflow_NO3 + hill.gw.NO3out|output each hillslope variable at basin level & combine post processing<br>
 Basin|streamflow_DON|hill.streamflow_DON + hill.gw.DONout|output each at basin level & combine post processing    
 Stratum|plantC|cs.frootc + cs.leaf c+ cs.live_stemc +<br>cs.dead_stemc + cs.live_crootc + cs.dead_crootc |Plant Carbon   
