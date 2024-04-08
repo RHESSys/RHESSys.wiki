@@ -615,7 +615,7 @@ year
 basinID 
 hillID 
 zoneID 
-precip | Precipitation | mm
+precip | Precipitation | m
 K_direct | Direct Radiation | KJ/m2
 K_diffuse | Diffuse Radiation | KJ/m2
 tmax | Average Maximum Daily Temperature | &deg;C
