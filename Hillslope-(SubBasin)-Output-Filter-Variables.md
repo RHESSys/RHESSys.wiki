@@ -1,4 +1,4 @@
-# SubBasin (Hillslope) Output (available at basin level aggregation)   
+## SubBasin (Hillslope) Output (available at basin level aggregation)   
 ## Hillslope output filter variables
    
 :information_source:  The legacy name for this partition of the landscape hierarchy is called _hillslope_ ( **_hillslope** in the worldfile). As of RHESSys version 7.0 a sub-basin map - rather than a hillslope map - must be used to define the _hillslope level in the template/worldfile. See [New Fuctionality](https://github.com/RHESSys/RHESSys/wiki/Flowtable#new-functionality) regarding Flowtables for more information.
@@ -44,21 +44,21 @@ preday_hillslope_detention_store|meters|
 #### Hillslope: Ground Water    
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|         
-storage|m (water)|  
-NO3|kgN/m2| 
-NH4|kgN/mw| 
-DOC|kgC/m2| 
-DON|kgN/m2|
-Qout|m/m2/day| 
-NO3out|kgN/m2/day| 
-NH4out|kgN/m2/day| 
-DONout|kgN/m2/day| 
-DOCout|kgC/m2/day| 
-hourly_Qout|m/m2/day| 
-hourly_NO3out|m/m2/day|
-hourly_NH4out|kgN/m2/day| 
-hourly_DONout|kgN/m2/day| 
-hourly_DOCout|kgC/m2/day| 
+gw.storage|m (water)|  
+gw.NO3|kgN/m2| 
+gw.NH4|kgN/mw| 
+gw.DOC|kgC/m2| 
+gw.DON|kgN/m2|
+gw.Qout|m/m2/day| 
+gw.NO3out|kgN/m2/day| 
+gw.NH4out|kgN/m2/day| 
+gw.DONout|kgN/m2/day| 
+gw.DOCout|kgC/m2/day| 
+gw.hourly_Qout|m/m2/day| 
+gw.hourly_NO3out|m/m2/day|
+gw.hourly_NH4out|kgN/m2/day| 
+gw.hourly_DONout|kgN/m2/day| 
+gw.hourly_DOCout|kgC/m2/day| 
 
 
 
