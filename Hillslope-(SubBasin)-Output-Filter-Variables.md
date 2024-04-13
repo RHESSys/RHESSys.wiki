@@ -1,5 +1,5 @@
 # SubBasin (Hillslope) Output (available at basin level aggregation)   
-## Daily Hillslope Output    
+## Hillslope output filter variables
    
 :information_source:  The legacy name for this partition of the landscape hierarchy is called _hillslope_ ( **_hillslope** in the worldfile). As of RHESSys version 7.0 a sub-basin map - rather than a hillslope map - must be used to define the _hillslope level in the template/worldfile. See [New Fuctionality](https://github.com/RHESSys/RHESSys/wiki/Flowtable#new-functionality) regarding Flowtables for more information.
 
@@ -39,7 +39,7 @@ preday_sat_deficit|meters|
 preday_hillslope_return_flow|meters|  
 preday_hillslope_detention_store|meters|      
 
-[Back to top](#daily-hillslope-output)     
+[Back to top](#hillslope-output-filter-variables)     
 
 #### Hillslope: Ground Water    
 Variable Name|Units|Description
