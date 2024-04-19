@@ -235,7 +235,7 @@ epc.netpabs |Net fPAR effectively absorbed | | 0.7|f netpabs_sunlit or netpabs_s
 epc.netpabs_sunlit |Net fPAR effectively absorbed for sunlit  | | 9999|Modified by leaf age and netpabs_age_mult, then used in compute_farq_psn (separate from shaded)    
 epc.netpabs_shade|Net fPAR effectively absorbed for shaded| |9999|Modified by leaf age and netpabs_age_mult, then used in compute_farq_psn (separate from sunlit)
 epc.flnr_age_mult | | | 0.0|fraction of nitrogen in rubisco (higher values give you more efficient (carbon wide) leaves, higher for younger leaves
-epc.flnr|	Ratio Leaf nitrogen in Rubisco to leaf nitrogen|Kg/kg| 0.1|fraction of nitrogen in rubisco in needles
+epc.flnr|	Ratio Leaf nitrogen in Rubisco to leaf nitrogen|Kg/kg| 0.1|fraction of nitrogen in rubisco in needles; a higher flnr value means leaf is more efficient at processing CO2, efficient at using photosynthate
 epc.flnr_sunlit | | | 9999|fraction of nitrogen in rubisco in needles for sunlit leaves
 epc.flnr_shade | | | 9999|fraction of nitrogen in rubisco in leaves for shaded
 epc.ppfd_coef|	Shape parameter for APAR / conductance hyperbola curve|s/metres2/<br>micromol| 0.03
@@ -246,7 +246,7 @@ epc.psi_open|	Leaf water potential for full stomatal conductance|Mpa | -0.65
 epc.psi_close|	Leaf water potential for complete stomatal closure|Mpa | -2.5
 epc.vpd_open|	Vapour pressure deficit for full stomatal conductance|Pa | 0.0
 epc.vpd_close|	Vapour pressure deficit for complete stomatal closure|Pa | 3500
-epc.gl_smax|	Maximum stomatal conductance|metres/s | 0.006
+epc.gl_smax|	Maximum stomatal conductance|metres/s | 0.006 | Jarvis
 epc.gl_smax_sunlit | | | 9999
 epc.gl_smax_shade | | | 9999
 epc.gl_c|	Leaf-scale cuticular conductance|metres/s | 0.00006
@@ -258,7 +258,7 @@ epc.max_lai ([Use code default value](https://github.com/RHESSys/RHESSys/wiki/In
 epc.proj_sla|	Specific leaf area|	meters2/kg C | 9
 epc.lai_ratio|	All-sided LAI / one-sided LAI ratio|	dimension-<br>less | 2.6
 epc.proj_swa|	Specific wood area |	1/kg C | 1.4|(i.e pai per kg C of stem biomass)    
-epc.leaf_turnover|	Annual leaf turnover fraction|range 0-1 | 0.27
+epc.leaf_turnover|	Annual leaf turnover fraction|range 0-1 | 0.27 | percent of leaves that die annually
 epc.day_leafon|	Start of growing season|range 1-365 | 91
 epc.day_leafoff|	Beginning of leaf drop|	range 1-365| 260
 epc.ndays_expand|	Number of days for leaf out period|	# days | 30
@@ -297,8 +297,8 @@ epc.maxlgf | | | 0.05
 epc.<br>alloc_prop_day_growth | | | 0.5|proportion of NPP allocated to daily growth
 epc.<br>dyn_alloc_prop_<br>day_growth | | | 0
 epc.<br>daily_fire_turnover | | | 0.0
-epc.<br>height_to_stem_exp |Height to stem carbon relation exponent|m Kg C | 0.57
-epc.<br>height_to_stem_coef |Height to stem carbon relation coefficient |m Kg C | 4.55|[Setting a value](https://github.com/RHESSys/RHESSys/wiki/Information#epcheight_to_stem_coef)    
+epc.<br>height_to_stem_exp |Height to stem carbon relation exponent|m Kg C | 0.57 | set value
+epc.<br>height_to_stem_coef |Height to stem carbon relation coefficient |m Kg C | 4.55|Scaled by stem density; [Setting a value](https://github.com/RHESSys/RHESSys/wiki/Information#epcheight_to_stem_coef)    
 epc.min_leaf_carbon | | | 0.0005
 epc.max_years_resprout | | | 100
 epc.<br>resprout_leaf_carbon | | | 0.001
