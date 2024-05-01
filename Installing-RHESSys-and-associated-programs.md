@@ -4,6 +4,7 @@
     * After Mac OS X update    
 * [R/Rstudio](#r-statistical-program)
 * [RHESSys Install on Linux](#linux)    
+* [RHESSys on Windows](https://github.com/RHESSys/RHESSys/wiki/RHESSys-on-Windows)    
 
 Old Methods
 * [GRASS](#installing-grass-gis)
