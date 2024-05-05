@@ -343,7 +343,13 @@ ndf.livestemn_to_retransn	          | (kgN/m2/d) |
 ndf.livecrootn_to_deadcrootn	       | (kgN/m2/d) |
 ndf.livecrootn_to_retransn	        | (kgN/m2/d) | 
 
-#### Stratum: Carbon State Variables (including sums for sources and sinks)
+#### Stratum: Carbon State Variables (including sums for sources and sinks)    
+Plant carbon is not a direct output, the following variables must be combined to compute plantc:    
+cs.frootc + cs.leafc + cs.live_stemc + cs.dead_stemc + cs.live_crootc + cs.dead_crootc    
+Stratum level output can be defined as an arithmetic expression in an output filter:    
+plantc = cs.frootc + cs.leafc + cs.live_stemc + cs.dead_stemc + cs.live_crootc + cs.dead_crootc    
+so that plantc is the resultant output variable rather than each component.    
+However, arithmetic expression is not available at the basin level - so for basin level plantc, each component must be output and combined in post processing        
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
