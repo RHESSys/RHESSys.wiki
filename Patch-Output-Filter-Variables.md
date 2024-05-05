@@ -317,7 +317,7 @@ Variable Name|Units|Description
 burn	| 0-1 % burned |
 net_plant_psn	| kgC/m2 net carbon flux into patch |
 preday_totalc	| kgC/m2 total carbon |
-totalc	| kgC/m2 total carbon |
+totalc	| kgC/m2 total carbon |total amount of carbon stored in the ecosystem, including both live vegetation components (represented by plantc) and non-living organic matter such as litter and woody debris    
 carbon_balance	| kgC/m2 |
 preday_totaln	| kgC/m2 total nitrogen |
 totaln	| kgC/m2 total nitrogen |
