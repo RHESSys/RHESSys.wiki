@@ -15,7 +15,7 @@ minNSC |  | minimum Non Structural Carbohydrate
 stemc |  | stem carbon
 rootc |  | root carbon
 leafc |  | leaf carbon
-totalc |  | total carbon
+totalc |  | total amount of carbon stored in the ecosystem, including both live vegetation components (plantc) and non-living organic matter such as litter and woody debris    
 totaln |  | total nitrogen
 height |  | height
 
@@ -351,7 +351,7 @@ cs.num_resprout	  | (num years) | running index of years of resprouting
 cs. age	  | (num years) | 
 cs.mortality_fract	    |   |percentage lost to carbonhydrate storage mortality this year 
 cs.preday_totalc	    | (kgC/m2) | previous days plant carbon total 
-cs.totalc	           | (kgC/m2) | total vegetation biomass as carbon (including roots) 
+cs.totalc	           | (kgC/m2) |  total amount of carbon stored in the ecosystem, including both live vegetation components (plantc) and non-living organic matter such as litter and woody debris    
 cs.net_psn	          | (kgC/m2)  | net photosynthesis (psn-respiration) 
 cs.nppcum	          | (kgC/m2) | cumulative daily npp (net_psn) 
 cs.cpool	          | (kgC/m2) | temporary plant C pool 
