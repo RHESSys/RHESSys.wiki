@@ -6,9 +6,8 @@
    * [Daily](#daily-hillslope-output)   
 2. [Zone](#zone-output)    
    * [Meterological variables](#meterological-variables)
-3. [Patch](#patch-output)    
-   * [Daily](#daily-patch-output)    
-   * [Daily Growth](#daily-patch-growth-output)    
+3. [Patch](https://github.com/RHESSys/RHESSys/wiki/Patch-Output-Filter-Variables)    
+      
 
 
 # Hillslope Output    
