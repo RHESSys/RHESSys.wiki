@@ -7,6 +7,7 @@
 2. [Zone](#zone-output)    
    * [Meterological variables](#meterological-variables)
 3. [Patch](https://github.com/RHESSys/RHESSys/wiki/Patch-Output-Filter-Variables)    
+4. [Canopy Stratum](https://github.com/RHESSys/RHESSys/wiki/Stratum-Output-Variables)    
       
 
 
