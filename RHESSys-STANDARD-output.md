@@ -1,5 +1,5 @@
 # Output Options    
-This refers to **STANDARD** RHESSys output - output variables that are automatically included in the **_Name_SpatialLevel.TemporalPeriod_** output files, i.e.     
+This refers to (legacy) **STANDARD** RHESSys output - output variables that are automatically included in the **_Name_SpatialLevel.TemporalPeriod_** output files, i.e.     
 
     example_basin.daily, example_grow_basin.daily, example_patch.monthly, etc....   
 
