@@ -1,5 +1,10 @@
-## Canopy Stratum output filter variables     
+## Canopy Stratum **OUTPUT FILTER** variables     
 (for output filter level name _stratum_)    
+
+These are output variables available with an _OUTPUT FILTER_: when **-of OutputFilterFileName.yml** is used on the command line.    
+Limited predetermined (historical) _STANDARD_ output variables are generated when the -c command line option is used - in lieu of the -of command line option.    
+Only one output option can be used in a RHESSys run - either historical Standard output OR Output Filter output.
+   
 
 Name reassignment can be used in the output filter at the stratum level in order to simplify output names for user convenience, i.e.    
 lai=epv.proj_lai    
