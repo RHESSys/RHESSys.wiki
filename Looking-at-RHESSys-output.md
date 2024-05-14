@@ -1,4 +1,6 @@
-## These instructions apply to working with RHESSys output in the program R
+**These instructions apply to working with RHESSys output in the program R**    
+**This is for use with Legacy (standard) output** 
+
 ## Read in RHESSys Output R function    
 [Requirements & Installation](#requirements-and-installation)      
 [About the readin_rhessys_output function](#about)    
