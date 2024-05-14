@@ -7,6 +7,8 @@ Because RHESSys simulations can produce large amounts of data (as with patch or 
 
 Output filters allow users to extract data for specific time intervals (e.g., daily, monthly, yearly), spatial levels within the watershed (basin, zone, patch, stratum), and particular model components (e.g., only streamflow data, or only data related to vegetation dynamics). This flexibility enables users to tailor model outputs to the specific output variables that are of interest.
 
+### Using an Output Filter - How To
+
 1. [Output Filter Content](#construct-the-output-filter)     
     * [Filter Parts](#there-are-3-parts-to-a-filter)     
     * [Level and Variable composition](#level-and-variable-composition)    
