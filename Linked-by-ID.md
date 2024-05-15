@@ -9,7 +9,7 @@ Canopy_strata level: veg_parm_ID
 These parameter ID state variables are defined by an ID which corresponds to the associated ID in a definition (default) file, as well as a base station ID that references climate files. The definition files contain parameters describing typical behavioral characteristics.    
 
 ### Climate    
-The **_zone** spatial level includes a state variable called _zone_basestation_ID_ - typically defined by a number representing a single base station ID (multiple base stations can be used when data from multiple stations exists within a watershed - in which case a map of ID's would be necessary defining areas to which each base station input will be applied). This same ID is assigned to both the _zone_basestation_ID_ state variable in the worldfile and the _base_station_ID_ in the climate Base Station file.    
+The **_zone** spatial level includes a state variable called _zone_basestation_ID_ - typically defined by a number representing a single base station ID (multiple base stations can be used when data from multiple stations exists within a watershed - in which case a [map of ID's](https://github.com/RHESSys/RHESSys/wiki/GRASS-tutorial-for-creating-necessary-RHESSys-maps#multiple-base-station-map) would be necessary defining areas to which each base station input will be applied). This same ID is assigned to both the _zone_basestation_ID_ state variable in the worldfile and the _base_station_ID_ in the climate Base Station file.    
 
 
 ### Vegetation    
