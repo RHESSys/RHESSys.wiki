@@ -510,5 +510,14 @@ b) in the template:
 
 Note: make sure the numbers assigned to the spatial areas match the default_ID numbers in your base_station_files (i.e. if your areas are categorized as 101, 102, and 103, make sure these are the corresponding ID’s used in the base_station files).    
 
+Note: each base_station must be listed in the header, i.e. if you have 3 base station files (with default ID's that correspond to the ID's used in the raster):    
+
+3    
+../clim/station101_base    
+../clim/station102_base    
+../clim/station103_base    
+
+
+
 
 
