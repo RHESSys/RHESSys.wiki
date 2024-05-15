@@ -472,4 +472,42 @@ To set the null value to 0:
 
 It may be useful to set no data areas to NULL (*) for visual purposes, useful for overlaying maps, so you can see the underlying map.
 
-        G> r.null map=hjabain setnull=0
+        G> r.null map=hjabain setnull=0    
+
+
+### Multiple base station map
+To create a base station map with thiessen polygons:    
+
+1) You must have a vector map of the base station points in GRASS.     
+You can create this vector as follows:     
+Create a text file (i.e. basetations.txt) that contains an assigned ID (category), the coordinates of each base station (in this example - the easting and northing are listed), and the name of each base station (each item separated by the ( | ) pipe character, i.e.:     
+101|576756|4904089|Belnap     
+102|584123|4920733|Santiam     
+103|560023|4895998|CS2met     
+
+2) Then read the text file into GRASS as follows:     
+
+        G> cat basetations.txt | v.in.ascii out=BaseStations x=2 y=3 cat=1  columns='cat int, x double precision, y double precision, name  varchar(15)'     
+
+3) Use the GRASS command v.voronoi to create the thiessen polygons:     
+
+        G> v.voronoi input=BaseStations output=BaseStationAreas     
+
+4) Convert the vector to a raster:     
+
+        G> v.to.rast input=BaseStationAreas output=base.stations use=cat     
+
+5) Then use the base.stations raster as the map to define the state variable **base_station_ID** under the  _zone level_ in the template/worldfile i.e.:     
+
+a) export the base.station raster as a geotiff with r.out.gdal:    
+
+        r.out.gdal input=base.stations output=base_stations.tif    
+
+b) in the template:    
+
+        base_station_ID  mode  base_stations.tif     
+
+Note: make sure the numbers assigned to the spatial areas match the default_ID numbers in your base_station_files (i.e. if your areas are categorized as 101, 102, and 103, make sure these are the corresponding ID’s used in the base_station files).    
+
+
+
