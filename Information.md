@@ -89,4 +89,14 @@ If aspect/horizon maps are created in a GIS other than GRASS, must include the c
 GRASS GIS computes aspect counterclockwise from East: east=0/360 degrees, north=90 degrees, west=180 degrees, south=270 degrees.    
 By default, the RHESSysPreprocess/world_gen.R function adjusts the orientation to clockwise from North, with North=0, East=90, etc.    
 If aspect map generated in standard GRASS GIS fashion, convert_aspect is defaulted to TRUE and not necessary to include option in the RHESSysPreprocess/world_gen.R function(s).    
-(The world_gen.R function - called by the RHESSysPreprocess function - includes a convert_aspect option which defaults to TRUE to tell Preprocessing that the input aspect map data should be converted from the expected GRASS GIS format (CCW EAST==0) to the 'normal' format needed for RHESSys (CW Noth==0).)
+(The world_gen.R function - called by the RHESSysPreprocess function - includes a convert_aspect option which defaults to TRUE to tell Preprocessing that the input aspect map data should be converted from the expected GRASS GIS format (CCW EAST==0) to the 'normal' format needed for RHESSys (CW Noth==0).)    
+
+
+***
+
+# Additional information regarding command line arguments     
+
+-climrepeat : If this flag is set and end date goes beyond the end date of input clim sequence, RHESSys will
+repeat the sequence - RHESSys will find the next "day" in original sequence that is consecutive in terms of month and day (after the end date of the original sequence). RHESSys uses this as the start date for the repeat.     
+For example - if the input climate files end date is on July 25, 2016 and the end date of the RHESSys simulation is beyond that day, for example Dec 25, 2100, RHESSys will find the first occurrence of July 26 in the original climate sequence and use that to add as the place to start in order to extend the climate sequence to Dec 25, 2100.
+If RHESSys can't find a July 26th in original climate sequence - the simulation will end with an error message.    
