@@ -294,7 +294,7 @@ epc.alloc_crootc_stemc |New coarse root to new stem C allocation | | 0.3
 epc.alloc_stemc_leafc | | | 1.62
 epc.<br>alloc_livewoodc_woodc | | | 0.073
 epc.maxlgf | | | 0.05
-epc.<br>alloc_prop_day_growth | | | 0.5|proportion of NPP allocated to daily growth
+epc.<br>alloc_prop_day_growth | | | 0.5|controls the proportion of NPP that is allocated to growth rather than NSC storage    
 epc.<br>dyn_alloc_prop_<br>day_growth | | | 0
 epc.<br>daily_fire_turnover | | | 0.0
 epc.<br>height_to_stem_exp |Height to stem carbon relation exponent|m Kg C | 0.57 | set value
