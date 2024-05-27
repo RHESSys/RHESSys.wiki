@@ -1,14 +1,17 @@
 ## Template    
 Three things need to be initialized in the template (download the [Annotated_Template](https://github.com/RHESSys/RHESSys/files/2790415/Annotated_Template.pdf) or see at the end of this page):    
 
+1. [World Spatial Objects](#definition-of-the-spatial-objects)    
+2. [State Variables ](#initialization-of-state-variables)    
+3. [Worldfile Header](#assigning-default_ID's-and-base_stations)    
 
-### 1. Definition of the spatial layers    
+### 1. Definition of the spatial objects    
 (in blue text in annotated template)        
 Spatial definition of each _spatial world object_ (ie. basin, hillslope, zone, patch, and stratum) is identified by the lines that begin with an underscore (ie. **_basin**).  Each level in the spatial hierarchy is defined using a raster map. A specific format must be used to define the various partitions as follows:    
 
 		spatial_level   map_name   extent    
 
-_Spatial level_ indicates the level of the spatial heirarchy (i.e. _basin, _hillslope, etc...), and _map_name_ identifies the raster map that defines that spatial partition (**Note** that the exact map name must be used in the template, including any extension such as .tif or .asc - so if the map was exported from a GIS as a tif file and the name of the map is basin.tif - the full name basin.tif must be used to define the _basin spatial level). _Extent_ specifies the number of vertical layers defined at that particular level of the spatial hierarchy. The extent parameter allows for non-spatial partitioning at a given level in the spatial hierarchy. The current version of RHESSys only allows for non-spatial partitioning to occur at the stratum level (if including an understory/overstory). Thus, for all levels other than _canopy stratum_, extent should always be equal to 1, and set to 1 for stratum as well if not including an understory.    
+_Spatial object_ indicates the **_level_** of the spatial heirarchy (i.e. _basin, _hillslope, etc...), and _map_name_ identifies the raster map that defines that spatial partition (**Note** that the exact map name must be used in the template, including any extension such as .tif or .asc - so if the map was exported from a GIS as a tif file and the name of the map is basin.tif - the full name basin.tif must be used to define the _basin spatial level). _Extent_ specifies the number of vertical layers defined at that particular level of the spatial hierarchy. The extent parameter allows for non-spatial partitioning at a given level in the spatial hierarchy. The current version of RHESSys only allows for non-spatial partitioning to occur at the stratum level (if including an understory/overstory). Thus, for all levels other than _canopy stratum_, extent should always be equal to 1, and set to 1 for stratum as well if not including an understory.    
 
 ### 2. Initialization of state variables    
 (in orange text in annotated template)    
