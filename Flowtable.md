@@ -95,7 +95,7 @@ After all patches are listed for the first hillslope, the next hillslope ID is l
 1 = stream    
 2 = road    
 
-##### Single MSR patch family flowtable    
+##### Single patch/patch family flowtable    
 Note: If running a SINGLE patch/patch family worldfile/flowtable - then the patch (or each patch in the **patch family**) should be treated as a stream patch in the flowtable. In this case, set the land type to 1 and the # of adjacent patches to 0 in the single patch/patch family flowtable.     
 As an example (Format for a MSR flowtable, 1 SINGLE PATCH FAMILY containing 2 patches:    
 
