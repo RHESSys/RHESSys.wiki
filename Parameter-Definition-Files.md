@@ -383,8 +383,8 @@ windmax|maximum wind speed to calculate relative windspeed||1
 slope_k1|k1 for the concave up slope function (k1*exp(k2*slope^2)), where sign(k2) is sign(slope)||0.91    
 slope_k2|k2 for the concave up slope function (k1*exp(k2*slope^2)), where sign(k2) is sign(slope)||1.0    
 ignition_tmin|the minimum temperature for a possible ignition|°C|10 
-ignition_col|allows for ignition x and y coordinates; -1 if random, or give the index for the ignition column if fixed ignition||-1|Random ignitions only, fixed ignitions not yet implemented    
-ignition_row|allows for ignition x and y coordinates; -1 if random, or give the index for the ignition row if fixed ignition||-1|Random ignitions only, fixed ignitions not yet implemented    
+ignition_col|allows for ignition x and y coordinates; -1 if random, or give the index for the ignition column if fixed ignition||-1|    
+ignition_row|allows for ignition x and y coordinates; -1 if random, or give the index for the ignition row if fixed ignition||-1|    
 _**fire_write**_|Output generated: 0=no detailed fire output; 1=fire size in pixels [(please see more info)](https://github.com/RHESSys/RHESSys/wiki/Information#fire-definition-file-parameter-fire_write); 2=three grids burn/grid iteration; 3=all grids that RHESSys fed into WMFire, generates most detailed fire output--this is additional WMFire output, not RHESSys||0|Internal WMFire output for debugging; should be 0 unless testing - or calculating FRI/Probability         
 fire_verbose|for debugging, printf statements giving location in code and status of fire spread||0    
 _**n_rows**_|number of rows in the raster grids||-1|ascii raster files are necessary for the Patch/DEM/Hillslope/Zone maps
