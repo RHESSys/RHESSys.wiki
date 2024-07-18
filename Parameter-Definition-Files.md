@@ -293,7 +293,7 @@ epc.alloc_frootc_leafc |New fine root to new leaf C allocation| | 1.325
 epc.alloc_crootc_stemc |New coarse root to new stem C allocation | | 0.3
 epc.alloc_stemc_leafc | | | 1.62
 epc.<br>alloc_livewoodc_woodc | | | 0.073
-epc.maxlgf | | | 0.05
+epc.maxlgf |Maximum leaf growth factor | | 0.05|controls the upper limit on the potential growth rate of leaves, impacting the rate at which leaf area can expand, can influence overall plant productivity and evapotranspiration rates by affecting the leaf area available for transpiration
 epc.<br>alloc_prop_day_growth | | | 0.5|controls the proportion of NPP that is allocated to growth rather than NSC storage    
 epc.<br>dyn_alloc_prop_<br>day_growth | | | 0
 epc.<br>daily_fire_turnover | | | 0.0
