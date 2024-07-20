@@ -286,7 +286,7 @@ epc.leaflitr_flig | | | 0.24
 epc.frootlitr_flab | | | 0.23
 epc.frootlitr_fcel | | |
 epc.frootlitr_flig | | | 0.36
-epc.deadwood_fcel | | |
+epc.deadwood_fcel |fraction of deadwood carbon that is allocated to fast-cycling ecosystem carbon pools | | | influences decomposition rate of deadwood and how quickly its carbon is recycled back into ecosystem, impacting nutrient cycling & carbon dynamics. Adjusting this parameter can affect the overall carbon balance and the availability of nutrients for plant growth
 epc.deadwood_flig | | | 0.48 
 epc.alloc_frootc_crootc |New fine root to coarse root C allocation| | 1
 epc.alloc_frootc_leafc |New fine root to new leaf C allocation| | 1.325
