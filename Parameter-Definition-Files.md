@@ -342,7 +342,7 @@ epc.litter_moist_coef | | | 2/1000
 epc.litter_density | | | 100/2
 epc.nfix | | | 0
 epc.edible | | | 1
-epc.psi_curve | | | 0
+epc.psi_curve |soil water retention curve | | 0| describes the relationship between soil water potential (ψ) and stomatal conductance; curve characterizes how soil retains and releases water at different soil moisture potentials, and determine how changes in soil moisture influence plant water uptake and transpiration rates
 epc.psi_threshold | | | -1
 epc.psi_slp | | | 0.2
 epc.psi_intercpt | | | 1.0
