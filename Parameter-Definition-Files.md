@@ -324,7 +324,7 @@ epc.gs_dayl_max | |seconds | 39600|see epc.gs_dayl_min
 epc.gs_psi_min | | | -15|see epc.gs_dayl_min
 epc.gs_psi_max | | | -14|see epc.gs_dayl_min
 epc.gs_ravg_days | | | 6| # of days over which stomatal conductance (gs) is averaged; helps smooth out daily fluctuations in stomatal conductance, providing a more stable value that reflects the plant's response to environmental conditions over a specified period. Averaging period can influence transpiration & overall water use; can affect how sensitive the model is to short-term variations in environmental factors.
-epc.gsi_thresh | | | 0.5
+epc.gsi_thresh |threshold value for the growing season index (GSI) | | 0.5| sets the value above which the conditions are deemed suitable for plant growth, triggering processes like leaf-out and active photosynthesis. Adjusting this threshold can impact the model's representation of phenological events and growing season length
 epc.gs_npp_on |switch to turn on drought-deciduous senescence functionality| | 1|must also set the epc.phenology_flag to DROUGHT
 epc.gs_npp_slp | | | 187|important for senescence 
 epc.gs_npp_intercpt | | | 197|important for senescence 
