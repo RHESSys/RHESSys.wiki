@@ -323,7 +323,7 @@ epc.gs_dayl_min |growing season day length minimum |seconds | 36000|This with gs
 epc.gs_dayl_max | |seconds | 39600|see epc.gs_dayl_min
 epc.gs_psi_min | | | -15|see epc.gs_dayl_min
 epc.gs_psi_max | | | -14|see epc.gs_dayl_min
-epc.gs_ravg_days | | | 6
+epc.gs_ravg_days | | | 6| # of days over which stomatal conductance (gs) is averaged; helps smooth out daily fluctuations in stomatal conductance, providing a more stable value that reflects the plant's response to environmental conditions over a specified period. Averaging period can influence transpiration & overall water use; can affect how sensitive the model is to short-term variations in environmental factors.
 epc.gsi_thresh | | | 0.5
 epc.gs_npp_on |switch to turn on drought-deciduous senescence functionality| | 1|must also set the epc.phenology_flag to DROUGHT
 epc.gs_npp_slp | | | 187|important for senescence 
