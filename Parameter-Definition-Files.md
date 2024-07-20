@@ -308,7 +308,7 @@ epc.coef_CO2 | | | 1.0
 epc.<br>root_growth_<br>direction |Root Growth Direction | | 0.7|Allometric shape parameter determining rate of change in rooting depth per unit C<br>Other params sensitive to this param: Root Distribution Parameter
 epc.root_distrib_parm |Root Distribution Parameter | | 19|Allometric coefficient determining vertical distribution of rooting depth; depth and lateral extent of plant roots;<br>Other params sensitive to this param: Root Growth Direction
 epc.max_root_depth | | | 9999
-epc.crown_ratio | | | 0.6
+epc.crown_ratio | | | 0.6| Ratio of crown length (length of tree from base of live crown to top) to total height of tree; proportion of the tree's height that contributes to photosynthesis and transpiration; affects overall productivity & energy balance. Influences light interception, growth, & evapotranspiration processes.    
 epc.max_stem_density | | | 1.5 
 epc.<br>resprout_stem_<br>density | | | 0.03
 understory_mort | | | 1
