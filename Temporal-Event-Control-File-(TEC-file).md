@@ -38,7 +38,7 @@ Tecfile formatting:
 
 By convention, all tecfiles should begin with the prefix tec followed by a user defined by name (i.e. pertaining to your project or task), for example: tec.spinup, tec.redef.    
 
-The Tecfile can be generated in a regular text editor by hand, or [Tecfile building tools](https://github.com/RHESSys/RHESSysIOinR/tree/main/R) in the [RHESSysIOinR](https://github.com/RHESSys/RHESSysIOinR) package can be used.    
+The Tecfile can be generated in a regular text editor by hand, or [Tecfile building tools](https://github.com/RHESSys/RHESSysIOinR/wiki/Input-Files#tecfile) in the [RHESSysIOinR](https://github.com/RHESSys/RHESSysIOinR) package can be used.    
 
 
 ### TEC Event Options    
