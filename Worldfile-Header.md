@@ -6,7 +6,7 @@ This will produce a header input text file reflecting what is set up in the head
 ([annotated template](https://github.com/RHESSys/RHESSys/wiki/Template#annotated-template))     
 Edit the template to include the relevant information prior to running RHESSysPreprocess, or the text file can be edited afterward.    
 2. Create it manually - edit an existing header text file (copy the example below and edit).    
-3. Including the [IOin_hdr](https://github.com/RHESSys/RHESSysIOinR/wiki/Input-Files#worldfle) -header command in a RHESSysIOinR script.    
+3. Including the [IOin_hdr](https://github.com/RHESSys/RHESSysIOinR/wiki/Input-Files#worldfle) header command in a RHESSysIOinR script.    
 
     example_header = IOin_hdr(    
       basin = "../defs/basin.def",    
