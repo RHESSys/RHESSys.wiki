@@ -70,7 +70,8 @@
         + <a href="https://github.com/RHESSys/RHESSys/wiki/New-functionality#worldfile-contents">State Variables</a>    
         + <a href="https://github.com/RHESSys/RHESSys/wiki/New-functionality#redefine-world-events-with-new-rhessys-version-60-and-above"> Generate a Redefine Worldfile</a>    
         + <a href="https://github.com/RHESSys/RHESSys/wiki/Redefining-the-worldfile#apply-the-redefinition-worldfile"> Use the redefine worldfile to apply changes to existing worldfile</a>    
-        + <a href="https://github.com/RHESSys/RHESSys/wiki/New-functionality#redefine-template"> Redefine template format/structure</a>    
+        + <a href="https://github.com/RHESSys/RHESSys/wiki/New-functionality#redefine-template"> Redefine template format/structure</a>  
+    + <a href="https://github.com/RHESSys/RHESSys/wiki/Worldfile-Header"> Worldfile Header</a>    
     + <a href="https://github.com/RHESSys/RHESSys/wiki/Flowtable"> Flowtable</a>    
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Climate-Inputs"> Climate</a>    
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files"> Definition (Default) Files</a>    
