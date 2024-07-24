@@ -21,16 +21,15 @@ The _tecfile_ tells RHESSys when certain events occur. An event may be: A) when 
 TEC events are used to specify printing at an hourly, daily, monthly, or yearly timestep. The tecfile does not specify the level of processing or spatial aggregation for the output (i.e. average basin conditions, or the condition of a single hillslope, patch, or stratum). Spatial outputs are addressed with options on the RHESSys command line when you run a simulation. Rather, the tecfile tells RHESSys when something should occur (i.e. date to start printing out results or redefine the structure of something), and how often it should occur (i.e. daily or monthly).   
 
 
-The TEC file is simply a text file of events created in a text editor. Events in the TEC file must be listed in order of execution. Only one event per line is allowed. The format for events in the TEC file is as follows: 
+The TEC file is simply a text file of events. Events in the TEC file must be listed in order of execution. Only one event per line is allowed. The format for events in the TEC file is as follows: 
 
 Tecfile formatting:
-1. The TEC file is created in a text editor 
-2. Events must be listed in order of execution
-3. Only one event per line is allowed, no blank lines are allowed
-4. The format for events in the TEC file is as follows:
+1. Events must be listed in order of execution
+2. Only one event per line is allowed, no blank lines are allowed
+3. The format for events in the TEC file is as follows:
 		Year Month Day Hour Printing_event
 
-When executing several printing events that start on the same day, the events must be sequential. Two events cannot be scheduled to happen at the same time. Therefore, if you have two printing events scheduled on the same day, make the first printing event start on hour 1, the second on hour 2, etc..., for example:
+4. When executing several printing events that start on the same day, the events must be sequential. Two events cannot be scheduled to happen at the same time. Therefore, if you have two printing events scheduled on the same day, make the first printing event start on hour 1, the second on hour 2, etc..., for example:
 
 	1979 10 1 1 print_daily_on
 	1979 10 1 2 print_daily_growth_on
@@ -38,6 +37,8 @@ When executing several printing events that start on the same day, the events mu
 	2005 9 30 1 output_current_state
 
 By convention, all tecfiles should begin with the prefix tec followed by a user defined by name (i.e. pertaining to your project or task), for example: tec.spinup, tec.redef.    
+
+The Tecfile can be generated in a regular text editor by hand, or [Tecfile building tools](https://github.com/RHESSys/RHESSysIOinR/tree/main/R) in the [RHESSysIOinR](https://github.com/RHESSys/RHESSysIOinR) package can be used.    
 
 
 ### TEC Event Options    
