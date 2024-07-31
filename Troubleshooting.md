@@ -1,5 +1,6 @@
 <a name="top"></a>    
 ## Troubleshooting issue and challenges    
+
 1. [Compiling RHESSys after Mac OS X upgrade](#compiling-rhessys-after-upgrading-mac-operating-system)    
 1. [Reproject Dem](#reproject-dem-in-grass-gis)    
 1. [Combine two adjacent maps, i.e. two DEM grids](#make-a-composite-raster-map-layer-from-two-or-more-adjacent-maps)    
@@ -7,8 +8,30 @@
 
 
 ## Compiling RHESSys after upgrading Mac operating system    
-Issues with compiling RHESSys after updating Mac operating system (i.e. to Ventura) - on most recent versions of Mac Osx:
-try reinstalling the command line tools, and you may need to reinstall _clang_, _llvm_, and _glib_ _(libglib2.0-dev)_
+#### Compiling RHESSys on Mac mini M1:    
+1) Update: (if necessary)    
+    a. Mac OS (if necessary)    
+    b. xcode command line tools
+  
+1) Check if xcode is installed: `xcode-select -p`, error means no tools, if a path is returned it means it is installed    
+    If needed, install xcode with:    
+    `xcode-select --install`    
+3) Install homebrew (if not already installed)    
+    on terminal command line: `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`    
+    👉   IF on apple silicon, may need an extra step for adding homebrew to PATH:    
+    `echo ‘eval "$(/opt/homebrew/bin/brew shellenv)"‘ >> /Users/[your_username]/.zprofile`    
+    `eval "$(/opt/homebrew/bin/brew shellenv)"`    
+    `brew --version `    
+    `brew update`
+4) Using homebrew, install packages: llvm (clang), bison, flex, pkg-config, libbsd, glib, netcdf, libxml2    
+    `brew install llvm bison flex pkg-config libbsd glib netcdf libxml2`
+
+
+#### Issues with compiling RHESSys after updating Mac operating system (i.e. to Ventura)    
+on most recent versions of Mac Osx:    
+* try reinstalling the command line tools `xcode-select --install`    
+* you may also need to reinstall    
+_clang_, _llvm_, and _glib_ _(libglib2.0-dev)_
 (easiest method is with Homebrew)    
 
 ## Reproject DEM in GRASS GIS    
