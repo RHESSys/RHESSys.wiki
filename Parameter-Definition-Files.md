@@ -229,7 +229,7 @@ ustar_overu<br>(u*/u)|Average friction velocity 	|||(a function of the Reynold's
 mrc.q10|Q10 for maintenance respiration (The proportional change in respiration per 10°C rise in temperature)|dimension-<br>less| 1.5    
 mrc.per_N|	Maintenance respiration per unit nitrogen|Kg C/<br>kg N/day | 0.21
 epc.gr_perc|	Percent of new carbon allocation that is lost to growth respiration|range 0-1| 0.2
-lai_stomatal_fraction|	Stomatal fraction|range 0-1| 1.0
+lai_stomatal_fraction|	Stomatal fraction|range 0-1| 1.0|the fraction of the total Leaf Area Index (LAI) that is effective for stomatal conductance
 epc.netpabs_age_mult |Net fPAR age multiplier |0-1 | 0.0|(percent) multiplier (added to 100%) on the sunlit and shaded netpabs (before used in compute_farq_psn), modifying only the leaf age < 1 year component (leafc_age1)
 epc.netpabs |Net fPAR effectively absorbed | | 0.7|f netpabs_sunlit or netpabs_shaded are not provided, they are intialized using netpabs
 epc.netpabs_sunlit |photon efficiency sunlit leaves|mol/mol | 9999|Net fPAR effectively absorbed for sunlit; Modified by leaf age and netpabs_age_mult, then used in compute_farq_psn (separate from shaded)    
