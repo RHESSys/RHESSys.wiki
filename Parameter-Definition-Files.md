@@ -305,9 +305,9 @@ epc.<br>resprout_leaf_carbon | | | 0.001
 epc.litter_gsurf_slope | | | 0.0
 epc.<br>litter_gsurf_<br>intercept | | | 1<sup>8</sup>
 epc.coef_CO2 | | | 1.0
-epc.<br>root_growth_<br>direction |root C to depth curve |per kg root C | 0.7|Allometric shape parameter determining rate of change in rooting depth per unit C<br>increasing value will increase depth    
-epc.root_distrib_parm |root C to depth curve |per kg root C | 19|Allometric coefficient determining vertical distribution of rooting depth; depth and lateral extent of plant roots;<br>decreasing value with increase depth  
-epc.max_root_depth | | | 9999
+epc.<br>root_growth_<br>direction |root C to depth curve |per kg root C | 0.7|Allometric shape parameter determining rate of change in rooting depth per unit C;<br>increasing value will increase depth    
+epc.root_distrib_parm |root C to depth curve |per kg root C | 19|Allometric coefficient determining vertical distribution of rooting depth; depth and lateral extent of plant roots;<br>decreasing value will increase depth  
+epc.max_root_depth | | | 9999|recommend not setting & let model determine    
 epc.crown_ratio |Ratio of crown length to total height of tree | | 0.6|(length of tree from base of live crown to top); proportion of the tree's height that contributes to photosynthesis and transpiration; affects overall productivity & energy balance. Influences light interception, growth, & evapotranspiration processes.    
 epc.max_stem_density | | | 1.5 
 epc.<br>resprout_stem_<br>density | | | 0.03
