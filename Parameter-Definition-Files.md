@@ -169,7 +169,7 @@ fs_percolation | | | 1
 fs_threshold | | | 0.2
 theta_mean_std_p1 | relationship between mean soil moisture and its variance () | | 0
 theta_mean_std_p2 | relationship between mean soil moisture and its variance () | | 0
-gl_c | | | 0.0062
+gl_c |cuticular conductance|m/s | 0.0062
 gsurf_slope | slope of soil moisture vs soil moisture conductance (to evaporation) curve | | 0.01
 gsurf_intercept | intercept of soil moisture vs soil moisture conductance (to evaporation) curve | | 0.001
 p4 | | | -1.5
@@ -215,13 +215,13 @@ routing_threshold| The threshold a patch within a family must exceed to move wat
 -----|----------------------------------------------|-|-:|---------------------|
 |stratum_default_ID|	Identifier used by stratum objects to indicate their stratum default files|unique value for<br> each default file |7| |
 epc.veg.type|Vegetation type|	TREE or GRASS | TREE
-K_absorptance|	Direct radiation absorption coefficient|range 0-1| 0.8
-K_reflectance|	Direct radiation reflection coefficient i.e albedo|range 0-1| 0.1
-K_transmittance|	Direct radiation transmittance coefficient|range 0-1| 0.1
-PAR_absorptance|	PAR radiation absorption coefficient|range 0-1| 1.0
-PAR_reflectance|	PAR radiation reflection coefficient i.e albedo|range 0-1| 0.0
-PAR_transmittance|	PAR radiation transmittance coefficient|range 0-1| 0.0
-epc.ext_coef|	Canopy light extinction coefficient|range 0-1| 0.5
+K_absorptance|	incomingDirect radiation absorption coefficient|range 0-1| 0.8
+K_reflectance|	incoming Direct radiation reflection coefficient i.e albedo|range 0-1| 0.1
+K_transmittance|Direct radiation transmittance coefficient|range 0-1| 0.1
+PAR_absorptance|incoming PAR radiation absorption coefficient|range 0-1| 1.0
+PAR_reflectance|incoming PAR radiation reflection coefficient i.e albedo|range 0-1| 0.0
+PAR_transmittance|PAR radiation transmittance coefficient|range 0-1| 0.0
+epc.ext_coef|	Canopy light extinction coefficient|range 0-1| 0.5|Beer’s Law extinction coefficient
 specific_rain_capacity|	Intercepted rain storage capacity per LAI|metres/LAI | 0.00024
 specific_snow_capacity|	Intercepted snow storage capacity per LAI|metres/LAI | 0.00024
 wind_attenuation_coef|	Wind speed attenuation through canopy |1/metres| 0.4|exponential decay    
@@ -232,12 +232,12 @@ epc.gr_perc|	Percent of new carbon allocation that is lost to growth respiration
 lai_stomatal_fraction|	Stomatal fraction|range 0-1| 1.0
 epc.netpabs_age_mult |Net fPAR age multiplier |0-1 | 0.0|(percent) multiplier (added to 100%) on the sunlit and shaded netpabs (before used in compute_farq_psn), modifying only the leaf age < 1 year component (leafc_age1)
 epc.netpabs |Net fPAR effectively absorbed | | 0.7|f netpabs_sunlit or netpabs_shaded are not provided, they are intialized using netpabs
-epc.netpabs_sunlit |Net fPAR effectively absorbed for sunlit  | | 9999|Modified by leaf age and netpabs_age_mult, then used in compute_farq_psn (separate from shaded)    
-epc.netpabs_shade|Net fPAR effectively absorbed for shaded| |9999|Modified by leaf age and netpabs_age_mult, then used in compute_farq_psn (separate from sunlit)
-epc.flnr_age_mult | | | 0.0|fraction of nitrogen in rubisco (higher values give you more efficient (carbon wide) leaves, higher for younger leaves
+epc.netpabs_sunlit |photon efficiency sunlit leaves|mol/mol | 9999|Net fPAR effectively absorbed for sunlit; Modified by leaf age and netpabs_age_mult, then used in compute_farq_psn (separate from shaded)    
+epc.netpabs_shade|photon efficiency shaded leaves|mol/mol |9999|Net fPAR effectively absorbed for shaded; Modified by leaf age and netpabs_age_mult, then used in compute_farq_psn (separate from sunlit)
+epc.flnr_age_mult |ratio of first year/older leaf flnr|ratio | 0.0|fraction of nitrogen in rubisco (higher values give you more efficient (carbon wide) leaves, higher for younger leaves
 epc.flnr|	Ratio Leaf nitrogen in Rubisco to leaf nitrogen|Kg/kg| 0.1|fraction of nitrogen in rubisco in needles; a higher flnr value means leaf is more efficient at processing CO2, efficient at using photosynthate
-epc.flnr_sunlit | | | 9999|fraction of nitrogen in rubisco in needles for sunlit leaves
-epc.flnr_shade | | | 9999|fraction of nitrogen in rubisco in leaves for shaded
+epc.flnr_sunlit |fraction of leaf N in rubisco for sunlit leaves|0-1 | 9999|
+epc.flnr_shade |fraction leaf N in rubisco forshaded leaves|0-1 | 9999|
 epc.ppfd_coef|	Shape parameter for APAR / conductance hyperbola curve|s/metres2/<br>micromol| 0.03
 epc.topt|	Optimum air temperature for stomatal conductance|º C | 15
 epc.tmax|	Maximum air temperature for stomatal conductance|º C | 40
@@ -257,7 +257,7 @@ epc.phenology.type|	Phenology type|	EVERGREEN or<br> DECIDUOUS | EVER-<br>GREEN
 epc.max_lai ([Use code default value](https://github.com/RHESSys/RHESSys/wiki/Information#canopy-strata-definition-file-parameter-epcmax_lai))|	Maximum leaf area|	meters2/kg C | 30|[Additional Info](https://github.com/RHESSys/RHESSys/wiki/Information#canopy-strata-definition-file-parameter-epcmax_lai)       
 epc.proj_sla|	Specific leaf area|	meters2/kg C | 9
 epc.lai_ratio|	All-sided LAI / one-sided LAI ratio|	dimension-<br>less | 2.6
-epc.proj_swa|	Specific wood area |	1/kg C | 1.4|(i.e pai per kg C of stem biomass)    
+epc.proj_swa|	Specific wood area |m/m <br>1/kg C | 1.4|(i.e pai per kg C of stem biomass)    
 epc.leaf_turnover|	Annual leaf turnover fraction|range 0-1 | 0.27 | percent of leaves that die annually
 epc.day_leafon|	Start of growing season|range 1-365 | 91
 epc.day_leafoff|	Beginning of leaf drop|	range 1-365| 260
@@ -269,17 +269,17 @@ min_heat_capacity|	Maximum stratum heat capacity - 0 will ignore heat flux model
 max_heat_capacity|	Minimum stratum heat capacity - 0 will ignore heat flux model|	J/m3/ºK | 0
 epc.allocation_flag|	Carbon Allocation strategy|Constant,<br> Dickenson,<br> Waring,<br> Combined | Waring |(grasses should be set to combined)
 frootc_density_scale|Fine root<br>density|  |-9999|Fine root density scale refers to a measurement or rating system used to assess the density or abundance of fine roots in a specific area of soil. The scale can range from low to high density, indicating the amount of fine roots present in the soil. A low density scale implies sparse distribution of fine roots, whereas a high density scale suggests a dense network of fine roots in the soil.
-epc.<br>storage_transfer_prop|	Amount of this year's annual allocation to be used|range 0-1| 0.7|value < 1.0 will maintain a carbon store for use in bad years    
+epc.<br>storage_transfer_prop|max proportion net assimilation allocated to growth|range 0-1| 0.7|Amount of this year's annual allocation to be used <br>value < 1.0 will maintain a carbon store for use in bad years    
 epc.cpool_mort_fract | NSC pool mortality fraction| | 0.001|Fraction of total plant C in NSC pool below which drought stress mortality occurs- can be interpreted as the fraction of the stand biomass that died
 epc.froot_turnover|	Annual fine root turnover fraction |range 0-1 | 0.27|(percent carbon per year)    
 epc.deadleaf_turnover | Dead leaf turnover| | 1.0|Only used for grasses; Proportion of standing (but dead) grass to move into litter pool; important with grass understory; default value of 1.0 turns off use of deadleaf - value other than 1.0 should be used for grasses
-epc.livewood_turnover | | | 0.7
+epc.livewood_turnover |annual sapwood turnover |0-1 | 0.7
 epc.kfrag_base | | | 0.01
-epc.max_daily_mortality | | | 0.005
-epc.min_daily_mortality | | | 0.005
+epc.max_daily_mortality |background mortality rate (max) |0-1 | 0.005
+epc.min_daily_mortality |background mortality rate (min)|0-1 | 0.005
 epc.<br>daily_mortality_<br>threshold | | | 0|tree age above which mortality rates begin to linearly decline from epc.max_daily_mortality to long term epc.daily_mortality_threshold - if the daily mortality threshold = the max daily mortality - this threshold doesn't matter; this is used to "pretend" self thinning  
-epc.froot_cn | | | 139.7
-epc.livewood_cn | | | 200
+epc.froot_cn |fine root carbon to nitroge ratio |kgC/kgN | 139.7
+epc.livewood_cn |sapwood carbon to nitrogen ratio|kgC/kgN | 200
 epc.leaflitr_flab | | | 0.31
 epc.leaflitr_fcel | | |
 epc.leaflitr_flig | | | 0.24
@@ -305,8 +305,8 @@ epc.<br>resprout_leaf_carbon | | | 0.001
 epc.litter_gsurf_slope | | | 0.0
 epc.<br>litter_gsurf_<br>intercept | | | 1<sup>8</sup>
 epc.coef_CO2 | | | 1.0
-epc.<br>root_growth_<br>direction |Root Growth Direction | | 0.7|Allometric shape parameter determining rate of change in rooting depth per unit C<br>higher value = faster rates of increase in root depth    
-epc.root_distrib_parm |Root Distribution Parameter | | 19|Allometric coefficient determining vertical distribution of rooting depth; depth and lateral extent of plant roots;<br>higher value reduces root depth per carbon    
+epc.<br>root_growth_<br>direction |root C to depth curve |per kg root C | 0.7|Allometric shape parameter determining rate of change in rooting depth per unit C<br>higher value = faster rates of increase in root depth    
+epc.root_distrib_parm |root C to depth curve |per kg root C | 19|Allometric coefficient determining vertical distribution of rooting depth; depth and lateral extent of plant roots;<br>higher value reduces root depth per carbon    
 epc.max_root_depth | | | 9999
 epc.crown_ratio |Ratio of crown length to total height of tree | | 0.6|(length of tree from base of live crown to top); proportion of the tree's height that contributes to photosynthesis and transpiration; affects overall productivity & energy balance. Influences light interception, growth, & evapotranspiration processes.    
 epc.max_stem_density | | | 1.5 
@@ -330,7 +330,7 @@ epc.gs_npp_slp | | | 187|important for senescence
 epc.gs_npp_intercpt | | | 197|important for senescence 
 epc.<br>max_storage_percent |Maximum NSC storage percent| | 0.2|Max % of plant total structural C that NSC pool is allowed - once reached additional carbon not allocated to NSC pool; should be greater than 0.1 (some where between 0.2 and 0.3 is probably right)
 epc.<br>min_percent_leafg |Minimum % of total biomass stored for leaf growth | | =|epc.leaf_turnover<br>(this should be less than 0.01 but prob closer to 0.001; controls when depletion of NSC storage to maintain leaf growth is triggered (as threshold percent of leaves of total biomass - if leaf biomass percent falls below this threshold the NSC pool is accessed))    
-epc.dickenson_pa | | | 0.25
+epc.dickenson_pa |leaf to root allocation parameter |per LAI | 0.25
 epc.waring_pa | | | 0.8
 epc.waring_pb | | | 2.5
 epc.branch_turnover |annual branch turnover|0-1 | 0.0|proportion of branches that turn over every year
@@ -346,7 +346,7 @@ epc.psi_curve |soil water retention curve | | 0| describes the relationship betw
 epc.psi_threshold | | | -1
 epc.psi_slp | | | 0.2
 epc.psi_intercpt | | | 1.0
-epc.shade_sla_mult |Shaded specific leaf area multiplier | | 1.0|Specific leaf area in shaded leaves (tends to be higher than sunlit leave s you can use that to multipy it (default to 1 ) so no difference; currently turned off because of instability
+epc.shade_sla_mult |Shaded specific leaf area multiplier |ratio | 1.0|Specific leaf area in shaded leaves (tends to be higher than sunlit leave s you can use that to multipy it (default to 1 ) so no difference; currently turned off because of instability
 epc.gxylem_min_gs | | | =|epc.gl_c*10
 epc.gxylem_max | | | =|epc.gl_smax
 epc.LWP_gxylem_min | | | -9999
