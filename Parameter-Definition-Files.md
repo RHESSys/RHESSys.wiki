@@ -338,7 +338,7 @@ epc.Tacclim | | | 0
 epc.Tacclim_intercpt | | | 3.22
 epc.Tacclim_slp | | | 0.046
 epc.Tacclim_days | | | 30
-epc.litter_moist_coef | | | 2/1000
+epc.litter_moist_coef |litter interception capacity|m water/litter carbon (kg) | 2/1000
 epc.litter_density | | | 100/2
 epc.nfix | | | 0
 epc.edible | | | 1
