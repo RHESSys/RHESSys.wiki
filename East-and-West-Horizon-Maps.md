@@ -25,7 +25,9 @@ grass> r.horizon ‐d elevation=your_dem_map direction=0 output=east
 grass> r.horizon ‐d elevation=your_dem_map direction=180 output=west    
 (these commands will produce 2 maps called **east_000 and west_180**)    
 
-ℹ️ RHESSys assumes horizon input is in radians - so must be converted from degrees    
+ℹ️ The above outputs the maps in degrees (-d option).    
+RHESSys assumes horizon input is in radians - so must be converted from degrees.   
+(later versions of GRASS, default output is in radians, you may want to adjust accordingly)         
 
 RHESSys will need the sine of each of these maps (use applicable name for map generated from GRASS version used):    
 grass> r.mapcalc 'east_horizon = sin(east_0 or east_000)'    
