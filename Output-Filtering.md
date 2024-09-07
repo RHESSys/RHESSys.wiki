@@ -90,7 +90,9 @@ Patch|precip|total_water_in|Precipitation
 Most processing inside RHESSys is done at the sub-levels to basin, i.e. in the patch or stratum levels.
 To have output variables aggregated to basin level, variables must be designated by the spatial level the processing is done at followed by a dot (.) then the exact variable name. For example - streamflow is processed at the patch level, so if you want streamflow aggregated to basin level output - list basin for level, then the variable must be written as patch.streamflow. If requesting patch level streamflow output (rather than basin), then you just list the name of the variable and don't need the prefix (since streamflow is processed within that spatial level already).   
 
-Example output filter text file containing two filters, one for monthly basin output & one for daily stratum output for two specific stratum (note the basinID:hillslopeID:zoneID:patchID:stratumID are listed for 2 specific stratum):
+Example output filter text file containing two filters:    
+Filter 1: Monthly Basin output (patch, stratum, and hillslope variables aggregated to Basin level spatial output)    
+Filter 2: Daily Stratum output of variables in the Stratum Ecophysiological subroutine for two specific stratum (note the basinID:hillslopeID:zoneID:patchID:stratumID are listed for 2 specific stratum):
 
 
     filter:     
@@ -113,34 +115,37 @@ Example output filter text file containing two filters, one for monthly basin ou
             ids: 1:162:135119:135119:135119, 1:162:136790:136790:136790    
             variables: epv.height, epv.proj_lai 
 
-This filter will produce two output files in csv format: XXX_basin.csv, XXX_stratum.csv.    
+These filters will produce two output files in csv format, written to the out directory: XXX_basin.csv, XXX_stratum.csv.    
 XXX_stratum.csv will contain height and lai for 2 stratum, ID 135119 & ID 136790.    
 
 
 [Back to top](#output-filtering)
 
 #### Level and Variable composition    
-You need to know where your variables of choice are processed (or if the output you are eventually after is comprised of several variables that can be combined in the filter before output, i.e. evaporation+transporation=ET).  
-When output is needed at a spatial level different than the level that variable is processed at - the processing level must be included as a prefix to that variable name. i.e. to get Basin level output for a Patch level processed variable:   
+You need to know where your variables of choice are actually processed within RHESSys (i.e. Photosynthesis is processed at the Stratum level), or if the output you are eventually after is actually comprised of several variables (i.e. Patch level ET is actually the combination of six separate variables - see table above).    
+You may be able to combine those variables in the output filter so that only the actual variable you want is output to the results file, i.e. Soil Evaporation is the combination of Patch level variables _exfiltration_sat_zone_ & _exfiltration_unsat_zone_ (rather than outputting each variable, these can be combined in the output filter as **soil_evap=exfiltration_sat_zone+exfiltration_unsat_zone** so that only the variable **soil_evap** is written to the results file - this can help cut down on the size of the output file, and/or reduce the need for post processing actions).   
+(👉 unlike the zone, patch, and stratum levels, variables can not be combined or renamed when aggregated to the Basin level)
+
+When output is needed at a spatial level other than the level that variable is internally processed at - the processing level must be included as a prefix to that variable name (the level name + the variable name):   
 
     processing_level_name.variable_name    
 
-Some variables are subroutines of a variable - so 2 prefixes may need to be included:    
+Some variables are subroutines of a level - so 2 prefixes may need to be included (the level name + that levels' subroutine abbreviation + the variable name):    
 
     processing_level_name.subroutine_name.variable_name     
 
 
 ##### SubLevel output
-For example, _streamflow_ is processed at the **PATCH** level.    
+FOR EXAMPLE, _streamflow_ is processed at the **PATCH** level.    
 To get **BASIN** level output for this **patch** level variable, include the sub-level name that the variable is processed at as a prefix to the variable name, i.e.     
-for **Basin** level output of the **Patch** level variable **streamflow**, the _variable_ name to list when setting _level_=_basin_ is _patch.streamflow_    
-If the variable is being output is at the level it is also processed at, then you just need to include the variable name, i.e.    
-for patch level output of the patch level processed variable _streamflow_, the variable name to list when setting _level_=_patch_ is just list the variable name _streamflow_.   
+for **Basin** level output of the **Patch** level variable **streamflow**, the output _variable_ name to list when setting the output filter _level_ to _basin_ is _patch.streamflow_    
+However, if outputting a variable at the level it is actually being processed at, then you only need to include the variable name itself, i.e.    
+for patch level output of a variable like _streamflow_ that is processed at the patch level, the variable name to list when setting the output filter _level_ to _patch_ is just the variable name _streamflow_.   
 
 ##### SubRoutine output    
-_nitrification_ (variable name sminn_to_nitrate) is a Nitrogen Daily Flux subroutine (abbreviated as ndf) processed at the **PATCH** level:    
-For **BASIN** level output, include the prefix of both the sub-level name it is processed at (patch) and the subroutine prefix of the processing level (ndf): patch.ndf.sminn_to_nitrate    
-For **PATCH** level output (the level this sub-routine is processed at), include just the subroutine prefix: ndf.sminn_to_nitrate    
+FOR EXAMPLE: _nitrification_ (code variable name sminn_to_nitrate) is processed at the **PATCH** level, in the **N**itrogen **D**aily **F**lux (abbreviated as ndf) subroutine.    
+Therefore, for **BASIN** level output, include the prefix of both the sub-level name it is processed at (patch) and the subroutine prefix (ndf) of the processing level - so to output nitrification at the BASIN level, the variable would be listed as: **patch.ndf.sminn_to_nitrate**    
+For **PATCH** level output (the level this sub-routine is processed at), include just the subroutine prefix before the variable name: **ndf.sminn_to_nitrate**    
   
 
 Examples of filter text files can be seen [here](https://github.com/RHESSys/RHESSys/tree/master/util/OutputFilters).  
