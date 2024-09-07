@@ -58,7 +58,7 @@ trans=transpiration_unsat_zone + transpiration_sat_zone
 output is in meters of water, if you wanted output in millimeters instead - multiply by 1000 to get millimeters, i.e.    
 trans_mm=(transpiration_unsat_zone+transpiration_sat_zone)*1000    
 
-|Level|Variable to create|Expression|Notes
+|Level|Variable to create|Expression and/or name reassignment|Notes
 |-----|----------|------------------------------------------------------------------|------|
 Basin|streamflow|patch.streamflow <br> hill.gw.Qout <br> _(output both variables and add together post processing)_|• Expression variables NOT available at Basin level (no arithmetic)<br>• Basin level output must use exact names of code variables, NO name reassignment<br>• Hillslope variables can only be output at the Basin level<br>• Output each variable necessary at basin level & combine post processing 
 Basin|streamflow_NO3|hill.streamflow_NO3 <br> hill.gw.NO3out|output each hillslope variable at basin level & combine post processing<br>
