@@ -47,7 +47,7 @@ An output filter is a yaml, text file (or R object) which includes the output fi
 * Any defined state variable in the code can be output (at the associated level or aggregated to basin level) - however, not every state variable is available at every temporal level (i.e. there are variables that can only be output at a daily timestep, and others than can only be output at a monthly timestep).    
 * Output Variables:
     * Exact state variable names as defined in the code must be used for the filter variable names.
-    * Name re-assignment is possible so that a user specified name is used in the output file instead of the actual code variable name (i.e. the state variable name that must be used in the filter for Stratum Gross Photosynthesis is cdf.psn_to_cpool - but the output filter allows that name to be reassigned to _gpsn_ for output purposes by using **gpsn=cdf.psn_to_cpool** in the filter variable list).
+    * Name re-assignment is possible so that a user specified name is written to the output file instead of the actual code variable name (i.e. the state variable name that must be used in the filter for Stratum Gross Photosynthesis is cdf.psn_to_cpool - but the output filter allows that name to be reassigned to _gpsn_ for output purposes by using **gpsn=cdf.psn_to_cpool** in the filter variable list).
     * ℹ️ The reassigned name can not contain some special characters: period is not allowed, but underscore is allowed in the name, i.e. rz.S=rootzone.S  is not allowed, rz_S=rootzone.S is allowed    
 * Patch and stratum level variables can be defined as arithmetic expressions
     * operators include addition, subtraction, multiplication, division: *, /, +, -, parentheses for groups, and negation.
