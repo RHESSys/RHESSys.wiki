@@ -60,22 +60,22 @@ trans_mm=(transpiration_unsat_zone+transpiration_sat_zone)*1000
 
 |Level|Variable to create|Expression and/or name reassignment|Notes
 |-----|----------|------------------------------------------------------------------|------|
-Basin|streamflow|patch.streamflow <br> hill.gw.Qout <br> _(output both variables and add together post processing)_|• Expression variables NOT available at Basin level (no arithmetic)<br>• Basin level output must use exact names of code variables, NO name reassignment<br>• Hillslope variables can only be output at the Basin level<br>• Output each variable necessary at basin level & combine post processing 
-Basin|streamflow_NO3|hill.streamflow_NO3 <br> hill.gw.NO3out|output each hillslope variable at basin level & combine post processing<br>
-Basin|streamflow_DON|hill.streamflow_DON <br> hill.gw.DONout|output each at basin level & combine post processing    
-Stratum|plantC|cs.frootc + cs.leafc+ cs.live_stemc +<br>cs.dead_stemc + cs.live_crootc + cs.dead_crootc |Plant Carbon   
-Stratum|Biomass|cs.totalc|simple name reassignment of the output variable    
-Stratum|plant_resp|cdf.total_mr + cdf.total_gr   |Plant respiration     
-Stratum|canopy_store|rain_stored + snow_stored | Precipitation interception   
-Stratum|Gpsn|cdf.psn_to_cpool|Gross Photosynthesis   
-Stratum|Npsn|cdf.psn_to_cpool - cdf.total_mr - cdf.total_gr|Net Photosynthesis  
-Stratum|stemc|cs.live_stemc + cs.dead_stemc | Stem carbon    
-Stratum|agb|cs.leafc + cs.live_stemc + cs.dead_stemc|Above Ground Biomass
-Patch|soil_evap|exfiltration_sat_zone +<br>exfiltration_unsat_zone|Soil evaporation    
-Patch|trans|transpiration_unsat_zone +<br>transpiration_sat_zone|Transpiration
-Patch|evap|evaporation+evaporation_surf +<br>exfiltration_sat_zone+exfiltration_unsat_zone|Evaporation
-Patch|ET|evaporation + evaporation_surf +<br>exfiltration_sat_zone +<br> exfiltration_unsat_zone +<br>transpiration_unsat_zone + transpiration_sat_zone|Evapotranspiration
-Patch|precip|total_water_in|Precipitation
+Basin|streamflow is|patch.streamflow with <br> hill.gw.Qout <br> _(output both variables and add together post processing)_|• Expression variables NOT available at Basin level (no arithmetic)<br>• Basin level output must use exact names of code variables, NO name reassignment<br>• Hillslope variables can only be output at the Basin level<br>• Output each variable necessary at basin level & combine post processing 
+Basin|streamflow_NO3|hill.streamflow_NO3 with <br> hill.gw.NO3out|output each hillslope variable at basin level & combine post processing<br>
+Basin|streamflow_DON|hill.streamflow_DON with <br> hill.gw.DONout|output each at basin level & combine post processing    
+Stratum|plantC=|cs.frootc + cs.leafc+ cs.live_stemc +<br>cs.dead_stemc + cs.live_crootc + cs.dead_crootc |Plant Carbon   
+Stratum|Biomass=|cs.totalc|simple name reassignment of the output variable    
+Stratum|plant_resp=|cdf.total_mr + cdf.total_gr   |Plant respiration     
+Stratum|canopy_store=|rain_stored + snow_stored | Precipitation interception   
+Stratum|Gpsn=|cdf.psn_to_cpool|Gross Photosynthesis   
+Stratum|Npsn=|cdf.psn_to_cpool - cdf.total_mr - cdf.total_gr|Net Photosynthesis  
+Stratum|stemc=|cs.live_stemc + cs.dead_stemc | Stem carbon    
+Stratum|agb=|cs.leafc + cs.live_stemc + cs.dead_stemc|Above Ground Biomass
+Patch|soil_evap=|exfiltration_sat_zone +<br>exfiltration_unsat_zone|Soil evaporation    
+Patch|trans=|transpiration_unsat_zone +<br>transpiration_sat_zone|Transpiration
+Patch|evap=|evaporation+evaporation_surf +<br>exfiltration_sat_zone+exfiltration_unsat_zone|Evaporation
+Patch|ET=|evaporation + evaporation_surf +<br>exfiltration_sat_zone +<br> exfiltration_unsat_zone +<br>transpiration_unsat_zone + transpiration_sat_zone|Evapotranspiration
+Patch|precip=|total_water_in|Precipitation
 
  
 
