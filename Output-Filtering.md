@@ -80,7 +80,7 @@ Patch|precip=|total_water_in|Precipitation
  
 
 #### There are 3 parts to a filter:
-1. **[timestep](#example)**:<a name="timestep"> specify daily or monthly, etc...
+1. **timestep** specify daily or monthly, etc...
 2. **output**:     
    a. **_format_**: specify the output format wanted (i.e. csv, netcdf),     
    b. **_path_**: specify the path where to write the output to (i.e. the _out_ directory),     
