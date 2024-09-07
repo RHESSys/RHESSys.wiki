@@ -60,9 +60,9 @@ trans_mm=(transpiration_unsat_zone+transpiration_sat_zone)*1000
 
 |Level|Variable to create|Expression and/or name reassignment|Notes
 |-----|----------|------------------------------------------------------------------|------|
-Basin|streamflow is|patch.streamflow with <br> hill.gw.Qout <br> _(output both variables and add together post processing)_|• Expression variables NOT available at Basin level (no arithmetic)<br>• Basin level output must use exact names of code variables, NO name reassignment<br>• Hillslope variables can only be output at the Basin level<br>• Output each variable necessary at basin level & combine post processing 
-Basin|streamflow_NO3|hill.streamflow_NO3 with <br> hill.gw.NO3out|output each hillslope variable at basin level & combine post processing<br>
-Basin|streamflow_DON|hill.streamflow_DON with <br> hill.gw.DONout|output each at basin level & combine post processing    
+Basin|if you want <br>streamflow:|output both <br> patch.streamflow and <br> hill.gw.Qout <br> _(output both variables and add together post processing)_|• Expression variables NOT available at Basin level (no arithmetic)<br>• Basin level output must use exact names of code variables, NO name reassignment<br>• Hillslope variables can only be output at the Basin level<br>• Output each variable necessary at basin level & combine post processing 
+Basin|if you want <br>Stream Nitrate|output both <br>hill.streamflow_NO3 and <br> hill.gw.NO3out|output each hillslope variable at basin level & combine post processing<br>
+Basin|if you want <br>Stream Dissolved Organic Nitrate|output both <br> hill.streamflow_DON <br> hill.gw.DONout|output each at basin level & combine post processing    
 Stratum|plantC=|cs.frootc + cs.leafc+ cs.live_stemc +<br>cs.dead_stemc + cs.live_crootc + cs.dead_crootc |Plant Carbon   
 Stratum|Biomass=|cs.totalc|simple name reassignment of the output variable    
 Stratum|plant_resp=|cdf.total_mr + cdf.total_gr   |Plant respiration     
