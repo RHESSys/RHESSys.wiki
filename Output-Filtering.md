@@ -55,7 +55,8 @@ An output filter is a yaml, text file (or R object) which includes the output fi
     * Name reassignment and arithmetic expression can be combined at permitted levels. For example, to generate the variable _Transpiration_ for Daily Patch level output, add the appropriate state variables together in the filter and re-assign to the name _trans_ in the Output Filter (include in the filter variables list as):   
 trans=transpiration_unsat_zone + transpiration_sat_zone
 * Example combined/reassigned output variables:    
-output is in meters of water, multiply by 1000 to get millimeters, i.e. _trans_mm=(transpiration_unsat_zone+transpiration_sat_zone)*1000_    
+output is in meters of water, if you wanted output in millimeters instead - multiply by 1000 to get millimeters, i.e.    
+trans_mm=(transpiration_unsat_zone+transpiration_sat_zone)*1000    
 
 |Level|Variable to create|Expression|Notes
 |-----|----------|------------------------------------------------------------------|------|
