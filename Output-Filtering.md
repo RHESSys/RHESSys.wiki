@@ -65,7 +65,7 @@ Basin|streamflow_DON|hill.streamflow_DON + hill.gw.DONout|output each at basin l
 Stratum|plantC|cs.frootc + cs.leaf c+ cs.live_stemc +<br>cs.dead_stemc + cs.live_crootc + cs.dead_crootc |Plant Carbon   
 Stratum|Biomass|cs.totalc|simple name reassignment    
 Stratum|plant_resp|cdf.total_mr + cdf.total_gr   |Plant respiration     
-Stratum|canopy_store|rain_stored + snow_stored   
+Stratum|canopy_store|rain_stored + snow_stored | Precipitation interception   
 Stratum|Gpsn|cdf.psn_to_cpool|Gross Photosynthesis   
 Stratum|Npsn|cdf.psn_to_cpool - cdf.total_mr - cdf.total_gr|Net Photosynthesis  
 Stratum|stemc|cs.live_stemc + cs.dead_stemc    
