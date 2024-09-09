@@ -110,7 +110,7 @@ Patch|precip=|total_water_in|Precipitation
 
 Example output filter text file containing two filters:    
 Filter 1: Daily Basin output (hillslope, patch, & stratum variables aggregated to Basin level spatial output)    
-Filter 2: Daily Stratum output of variables in the Stratum Ecophysiological subroutine for two specific stratum (note the basinID:hillslopeID:zoneID:patchID:stratumID are listed for 2 specific stratum):
+Filter 2: Daily Stratum output of variables in the Stratum Ecophysiological (epv) subroutine for two specific stratum (note the basinID:hillslopeID:zoneID:patchID:stratumID are listed for 2 specific stratum):
 
 
     filter:     
