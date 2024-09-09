@@ -83,31 +83,45 @@ Patch|precip=|total_water_in|Precipitation
  
 
 #### There are three parts to a filter:
-1. **timestep** specify daily or monthly, etc...
-2. **output**:     
-   a. **_format_**: specify the output format wanted (i.e. csv, netcdf),     
-   b. **_path_**: specify the path where to write the output to (i.e. the _out_ directory),     
-   c. **_filename_**: specify the prefix to give to the output filename (if _csv_ format with a filename prefix of _W8_basin_daily_ is designated, a file titled _W8_basin_daily.csv_ will be produced in the directory specified for path)    
-3. **level**:simply list the spatial level wanted: _basin_, _zone_, _patch_, _stratum_ (don't write the word _level_ - just specify the name of the spatial level of output wanted)   
-   a. **_ids_**: indicate what spatial ID's (ids) to output (if you are requesting basin output, the _ids:_ option would just be 1 since there is only 1 basin, if you want zone/patch/stratum output and you want ALL patches or stratum, _ids:_ would be 1 - BUT if you only wanted specific patches you would list the 'address' of those patches: the basinID, hillslopeID, zoneID, and patchID for each patch you want output for - so if you wanted output for patch 123 that lives in zone 123, that lives in hillslope 12, that lives in basin 1 - you would define the ids: options as: 1:12:123:123). Multiple ID's can be included (i.e. you can list 3 patches, 10 stratum, 2 zones etc...).    
-   b. **_variables_**: list the variables you want to output    
-Most processing inside RHESSys is done at the sub-levels to basin, i.e. in the patch or stratum levels.
-To have output variables aggregated to basin level, variables must be designated by the spatial level the processing is done at followed by a dot (.) then the exact variable name. For example - streamflow is processed at the patch level, so if you want streamflow aggregated to basin level output - list basin for level, then the variable must be written as patch.streamflow. If requesting patch level streamflow output (rather than basin), then you just list the name of the variable and don't need the prefix (since streamflow is processed within that spatial level already).   
+1️⃣ **timestep**: specify daily, monthly, yearly    
+2️⃣ **output**:     
+   * **_format_**: specify the output format wanted (i.e. csv, netcdf),     
+   * **_path_**: specify the path where to write the output to (i.e. the _out_ directory),     
+   * **_filename_**: specify the prefix to give to the output filename (if _csv_ format with a filename prefix of _W8_basin_daily_ is designated, a file titled _W8_basin_daily.csv_ will be produced in the directory specified for path)    
+
+3️⃣ **level**: simply list the spatial level wanted: _basin_, _zone_, _patch_, _stratum_ (don't write the word _level_ - just specify the name of the spatial level of output wanted)   
+   * **_ids_**: indicate what spatial ID's (ids) to output    
+       * to output all ID's for a spatial level, use 1    
+       * to output only specific locations (i.e. specific patches or stratum), give the ID of the patch/stratum, preceded by the ID's of each of it's parent containers (i.e. to output a particular patch, give the basin/hillslope/zone that it lives in - the patch 'address'      
+       * separate spatial container ID's by a colon (BasinID:HillslopeID:ZoneID:PatchID:StratumID)
+       * each 'address' of a specific patch or stratum must be separated by a comma    
+        (BasinID:HillslopeID:ZoneID:PatchID:StratumID, BasinID:HillslopeID:ZoneID:PatchID:StratumID)    
+       * ℹ️  A worldfile typically has one basin, with multiple hillslopes and numerous zones/patches/stratum. If you are requesting Basin output, the **_ids:_** option would just be 1 since there is only 1 basin; if you want zone/patch/stratum output and you want ALL patches or stratum, _ids:_ would be 1 - **BUT** if you only wanted output for specific patches you would list the 'address' of those patches: the basinID, hillslopeID, zoneID, and patchID for each patch you want output for - so if you wanted output for patch 123 that lives in zone 123, that lives in hillslope 12, that lives in basin 1 - you would define the **_ids:_** options as: 1:12:123:123 . Multiple ID's can be included (i.e. you can list 3 patches, 10 stratum, 2 zones etc...) by separating 'addresses' by a comma.    
+       * to output all ID's of a level that occur in that levels parent container, only list the address of that levels parent containers, i.e. if you want output for all patches in a particular hillslope, for a patch level filter, list the the BasinID:HillslopeID on the ids: line. For example, a worldfile with aspatial patches (MSR) where each _Patch Family_ contains 3 patches, in a patch level filter:    
+            * 1:12 will print results for all patches in hillslope 12    
+            * 1:12:123 will print results for all patches in zone 123 (results for all 3 patches)    
+            * 1:12:123:12301 will print results only for patch 12301 (no results for the other two patches - 12302 or 12303)         
+       
+   * **_variables_**: list the variables you want to output    
+       * Most processing inside RHESSys is done at the sub-levels to basin, i.e. in the patch or stratum levels.    
+       * Must use the variable names associated with the temporal/spatial level of output    
+       * Some variables are parts of subroutines - so the variable name may require the subroutine abbreviation & the variable name    
+       * Spatial aggregation: To have output variables aggregated to basin level, variables must be designated by the spatial level the processing is done at followed by a dot (.) then the exact variable name. For example - streamflow is processed at the patch level, so if you want streamflow aggregated to basin level output - list _**basin**_ for **_level_**, then the _**variable**_ must be written as _**patch.streamflow**_. If requesting _**patch**_ level _**streamflow**_ output (rather than basin), then you just list the name of the variable and don't need the prefix (since streamflow is processed within that spatial level already).   
 
 Example output filter text file containing two filters:    
-Filter 1: Monthly Basin output (patch, stratum, and hillslope variables aggregated to Basin level spatial output)    
+Filter 1: Daily Basin output (hillslope, patch, & stratum variables aggregated to Basin level spatial output)    
 Filter 2: Daily Stratum output of variables in the Stratum Ecophysiological subroutine for two specific stratum (note the basinID:hillslopeID:zoneID:patchID:stratumID are listed for 2 specific stratum):
 
 
     filter:     
-      timestep: monthly    
+      timestep: daily    
       output:    
         format: csv    
         path: "../out"    
         filename: "XXX_basin"    
       basin:    
         ids: 1    
-        variables: patch.streamflow, stratum.lai, hill.pcp     
+        variables: hill.gw_Qout, patch.streamflow, stratum.epv.proj_lai    
 
     filter:     
           timestep: daily    
@@ -116,11 +130,11 @@ Filter 2: Daily Stratum output of variables in the Stratum Ecophysiological subr
             path: "../out"    
             filename: "XXX_stratum"    
           stratum:    
-            ids: 1:162:135119:135119:135119, 1:162:136790:136790:136790    
+            ids: 1:162:135119:13511901:135119011, 1:162:136790:13679001:136790021    
             variables: epv.height, epv.proj_lai 
 
 These filters will produce two output files in csv format, written to the out directory: XXX_basin.csv, XXX_stratum.csv.    
-XXX_stratum.csv will contain height and lai for 2 stratum, ID 135119 & ID 136790.    
+XXX_stratum.csv will contain height and lai for 2 stratum, ID 135119011 & ID 136790021 (the first stratum in patch 13511901 and the first stratum in patch 13679002).    
 
 
 [Back to top](#output-filtering)
