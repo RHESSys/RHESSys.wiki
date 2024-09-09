@@ -29,8 +29,8 @@ An output filter is a yaml, text file (or R object) which includes the [output f
 
 * Select variables are associated with each timestep and each spatial level. (Not all _Daily_ variables are available at a _Monthly_ or _Yearly_ timestep)    
 * Each filter can only designate one **temporal** level (timestep: Daily, Monthly, Yearly) and one **spatial** level (basin, zone, patch, stratum)
-    * Hillslope variables can only be aggregated FROM the hillslope level to Basin level - but can not be output AT the Hillslope level.
-        * If hillslope associated output variable are desired for a specific hillslope - you may want to run just that hillslope as a single basin
+    * Hillslope variables can only be aggregated FROM the hillslope level TO the Basin level - but can not be output AT the Hillslope level.
+        * If hillslope associated output variables are desired for a specific hillslope - you may want to run just that hillslope as a single basin
     * Must have a separate filter for each instance, i.e.: 1. **Monthly Basin** output, 2. **Daily Patch** output, 3. **Yearly Stratum** output, etc....    
     * To produce two different temporal outputs for the same spatial level, write a separate filter for each (i.e. separate filters for Daily Patch and Monthly Patch outputs)    
 * Multiple filters can be included in an Output Filter file, i.e.
