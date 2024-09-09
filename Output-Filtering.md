@@ -89,7 +89,7 @@ Patch|precip=|total_water_in|Precipitation
    * **_path_**: specify the path where to write the output to (i.e. the _out_ directory),     
    * **_filename_**: specify the prefix to give to the output filename (if _csv_ format with a filename prefix of _W8_basin_daily_ is designated, a file titled _W8_basin_daily.csv_ will be produced in the directory specified for path)    
 
-3️⃣ **level**: simply list the spatial level wanted: _basin_, _zone_, _patch_, _stratum_ (don't write the word _level_ - just specify the name of the spatial level of output wanted)   
+3️⃣ **[level_name]**: ℹ️ simply list the spatial level wanted: _basin_, _zone_, _patch_, _stratum_ (don't write the word _level_ - just specify the name of the spatial level of output wanted)   
    * **_ids_**: indicate what spatial ID's (ids) to output    
        * to output all ID's for a spatial level, use 1    
        * to output only specific locations (i.e. specific patches or stratum), give the ID of the patch/stratum, preceded by the ID's of each of it's parent containers (i.e. to output a particular patch, give the basin/hillslope/zone that it lives in - the patch 'address'      
