@@ -22,8 +22,10 @@ Output filters allow users to extract data for specific time intervals (e.g., da
 
 
 ### Construct the Output Filter 
+
+An output filter is a yaml, text file (or R object) which includes the [output filter conditions](#there-are-three-parts-to-a-filter).    
 #### Rules for using Output Filters
-An output filter is a yaml, text file (or R object) which includes the output filter options.    
+  
 
 * Select variables are associated with each timestep and each spatial level. (Not all _Daily_ variables are available at a _Monthly_ or _Yearly_ timestep)    
 * Each filter can only designate one [temporal level](#timestep) (timestep: Daily, Monthly, Yearly) and one [spatial level](#level) (basin, zone, patch, stratum)
@@ -79,7 +81,7 @@ Patch|precip=|total_water_in|Precipitation
 
  
 
-#### There are 3 parts to a filter:
+#### There are three parts to a filter:
 1. **timestep** specify daily or monthly, etc...
 2. **output**:     
    a. **_format_**: specify the output format wanted (i.e. csv, netcdf),     
