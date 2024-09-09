@@ -39,7 +39,7 @@ An output filter is a yaml, text file (or R object) which includes the [output f
     * Filter 3: Monthly Stratum output for just 3 particular stratum    
 * **Output Filters and TecFiles work together.** An Output Filter indicates **WHAT** to output (i.e. which variables and the temporal period they are associated with, and the spatial level of interest) - but does not indicate **WHEN** for output to occur (i.e. the timing to start printing to the output file).
    * Continue to include the standard [[TecFile|Temporal Event Control File (TEC file)]] to include printing event dates.
-   * The TecFile must include a temporal print event for each time period of output requested in the Output Filter, i.e. - if **daily basin output** as well as **monthly patch output** are requested in the Output Filters, then the TecFile must include a **_print_daily_on_** and a **_print_monthly_on_** event.    
+   * ℹ️ The TecFile must include a temporal print event for each time period of output requested in the Output Filter, i.e. - if **daily basin output** as well as **monthly patch output** are requested in the Output Filters, then the TecFile must include a **_print_daily_on_** and a **_print_monthly_on_** event.    
 * Each filter will produce a separate output file
     * Five filters in an Output Filter file will produce five separate output files
     * Be sure to give each filter a unique output filename so they do not overwrite one another (or direct output to different directories).    
