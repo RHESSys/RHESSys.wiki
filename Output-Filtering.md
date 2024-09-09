@@ -49,22 +49,23 @@ An output filter is a yaml, text file (or R object) which includes the [output f
 * Any defined state variable in the code can be output (at the associated level or aggregated to basin level) - however, not every state variable is available at every temporal level (i.e. there are variables that can only be output at a daily timestep, and others than can only be output at a monthly timestep).    
 * Output Variables:
     * Exact state variable names as defined in the code must be used for the filter variable names.
-    * Name re-assignment is possible (at the zone, Patch, & Stratum levels - but not at the Basin level) so that a user specified name is written to the output file instead of the actual code variable name (i.e. the state variable name that must be used in the filter for Stratum Gross Photosynthesis is cdf.psn_to_cpool - but the output filter allows that name to be reassigned to _gpsn_ for output purposes by using **gpsn=cdf.psn_to_cpool** in the filter variable list).
+    * Name re-assignment is possible (at the zone, Patch, & Stratum levels - but not at the Basin level) so that a user specified name is written to the output file instead of the actual code variable name (i.e. the state variable name that must be used in the filter for Stratum Gross Photosynthesis is cdf.psn_to_cpool - but the output filter allows that name to be reassigned as _gpsn_ in the results file by using **gpsn=cdf.psn_to_cpool** in the filter variable list).
     * ℹ️ The reassigned name can not contain some special characters: period is not allowed, but underscore is allowed in the name, i.e. 👎  **rz.S**=rootzone.S  is NOT allowed, but 👍 **rz_S**=rootzone.S IS allowed    
 * Patch and stratum level variables can be defined as arithmetic expressions
     * operators include addition, subtraction, multiplication, division: *, /, +, -, parentheses for groups, and negation.
     * Variables at basin level can only be named variables, not expression variables
     * Name reassignment and arithmetic expression can be combined at permitted levels. For example, to generate the variable _Transpiration_ for Daily Patch level output, add the appropriate state variables together in the filter and re-assign to the name _trans_ in the Output Filter (include in the filter variables list as):   
-trans=transpiration_unsat_zone + transpiration_sat_zone
+trans=transpiration_unsat_zone + transpiration_sat_zone    
+    * output is in meters of water, if you wanted output in millimeters instead - multiply by 1000 to get millimeters, i.e.    
+trans_mm=(transpiration_unsat_zone+transpiration_sat_zone)*1000 
 * Example combined/reassigned output variables:    
-output is in meters of water, if you wanted output in millimeters instead - multiply by 1000 to get millimeters, i.e.    
-trans_mm=(transpiration_unsat_zone+transpiration_sat_zone)*1000    
+   
 
 |Level|Variable to create|Expression and/or name reassignment|Notes
 |-----|----------|------------------------------------------------------------------|------|
-Basin|if you want <br>streamflow:|output both <br> patch.streamflow and <br> hill.gw.Qout <br> _(output both variables and add together post processing)_|• Expression variables NOT available at Basin level (no arithmetic)<br>• Basin level output must use exact names of code variables, NO name reassignment<br>• Hillslope variables can only be output at the Basin level<br>• Output each variable necessary at basin level & combine post processing 
-Basin|if you want <br>Stream Nitrate|output both <br>hill.streamflow_NO3 and <br> hill.gw.NO3out|output each hillslope variable at basin level & combine post processing<br>
-Basin|if you want <br>Stream Dissolved Organic Nitrate|output both <br> hill.streamflow_DON <br> hill.gw.DONout|output each at basin level & combine post processing    
+Basin|if you want <br>streamflow:|output both & add <br> patch.streamflow and <br> hill.gw.Qout <br> _(output both variables and add together post processing)_|• Expression variables NOT available at Basin level (no arithmetic)<br>• Basin level output must use exact names of code variables, NO name reassignment<br>• Hillslope variables can only be output at the Basin level<br>• Output each variable necessary at basin level & combine post processing 
+Basin|if you want <br>Stream Nitrate|output both & add <br>hill.streamflow_NO3 and <br> hill.gw.NO3out|output each hillslope variable at basin level & combine post processing<br>
+Basin|if you want <br>Stream Dissolved Organic Nitrogen|output both & add <br> hill.streamflow_DON and <br> hill.gw.DONout|output each at basin level & combine post processing    
 Stratum|plantC=|cs.frootc + cs.leafc+ cs.live_stemc +<br>cs.dead_stemc + cs.live_crootc + cs.dead_crootc |Plant Carbon   
 Stratum|Biomass=|cs.totalc|simple name reassignment of the output variable    
 Stratum|plant_resp=|cdf.total_mr + cdf.total_gr   |Plant respiration     
