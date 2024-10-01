@@ -47,7 +47,7 @@ Use in conjunction with fire_write parameter when it is set to 1
 * When running multiple simulations at the same time, create a unique fire.def file for each simulation, assign a different number to the fire_size_name parameter in each fire.def file - also generate a header file for each instance referring to the associated fire.def file    
 
 ### Fire Definition File Parameter mean_ign    
-Set this value to produce the fire occurrence reflective of the natural fire rotation (fire return interval (FRI)) for the area being modeled.    
+Set this value to simulate the historic fire frequency (fire return interval - FRI) for the area being modeled.    
 The natural fire rotation (or FRI) for the area of interest can be determined with data from [LANDFIRE](https://www.landfire.gov/). ([Notes on downloading the data](https://github.com/RHESSys/RHESSys/wiki/Landfire-Data)).      
 The mean_ign parameter value can be calibrated for by running the model multiple times with a potential value. The model must be run many times with a potential mean_ign value as each instance of ignition is random, and may or may not produce a fire. An average over many attempts is necessary to determine if a mean_ign value actually produces a particular FRI. For example:        
 Run the model for 100 years, repeat the simulation 100 times with the same **mean_ign** value (i.e. 2.5), output the FireSizes.txt file (by setting fire_write parameter to 1).    
