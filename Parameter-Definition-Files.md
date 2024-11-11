@@ -124,7 +124,7 @@ atm_C02| Atmospheric CO2 concentration | ppm | 322|Default based on preindustria
 [[Parameterizing areas of rock or water]]  
 
 Variable Name| Description|Units|Default Value |Notes   
-----------------|----------------------------------|---------------|-------------|----------|    
+|-------|----------------------------|-----------|----------|-----------------------------|
 patch_default_ID | Identifier used by patch objects to indicate their patch default files |	unique value for each default file | 3
 theta_psi_curve|	Choice of theta-psi curve|	1 or 2| 1
 Ksat_0|	Saturated hydraulic conductivity at surface|	metres/day | 3
