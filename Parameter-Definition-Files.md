@@ -145,7 +145,7 @@ soil_water_cap | | |formula
 detention_store_size|	Surface detention storage capacity|	metres of water | 0
 deltaZ|	Soil depth over which soil heat flux is computed - use 0 to ignore heat flux model|	metres | 1
 active_zone_z|	Active zone for potential exfiltration calculations - a large number will cause saturation deficit to be used|	metres | 5
-maximum_snow_energy_deficit|	Maximum degree day energy deficit accumulation for snowpack|	º C days | -10
+maximum_snow_energy_deficit|	Maximum degree day energy deficit accumulation for snowpack|	º C days | -10 |Delayed Onset of Snowmelt: Increasing the maximum energy deficit (from -10 to -20) means the snowpack can accumulate more cold content (negative energy) before it starts melting. This change allows the snowpack to "hold" onto more cold energy, delaying the point at which it begins to melt, especially after winter when temperatures begin to rise.    
 snow_water_capacity|	Snowpack water holding capacity|	metres of water | 0
 snow_light_ext_coef|	Radiation extinction coefficient through the snowpack - a high value will assume complete radiation absorption by snowpack|	dimensionless | 10000
 snow_melt_Tcoef|	Temperature melt coefficient|	metres of water / º C | 0.05
