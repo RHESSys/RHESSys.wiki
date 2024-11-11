@@ -134,32 +134,32 @@ m|	Decay of saturated hydraulic conductivity with saturation deficit|	1/ (metre 
 m_v | | | 0.12
 porosity_0|	Porosity at soil surface|	range (0 - 1) | 0.435
 porosity_decay|	Porosity scaling parameter with depth - porosity decays as|	1/metre | 4000
-P3|	Van.G. parameter - should be renamed - only used if theta_psi_curve is 2;|	dimensionless | 0
+P3|	Van.G. parameter - should be renamed - only used if theta_psi_curve is 2;|	dimension<br>less | 0
 pore_size_index|	Soil pore size index|	dimensionless | 0.204
 psi_air_entry|	Soil air entry pressure|	metres of water | 0.218
-psi_max|	Maximum soil water tension, psi, >psi_air_entry|	metres of water | 0.001
+psi_max|	Maximum soil water tension, psi, >psi_air_entry|	metres of<br> water | 0.001
 soil_depth|	Maximum soil depth|	metres | 200|**This is actually depth to bedrock**
-m_z|	Decay of saturated conductivity with actual soil depth. If porosity does not scale with depth then m_z should be m/porosity_0|	1/metres | m/porosity_0
-mz_v | | | m_v/porosity_0
+m_z|	Decay of saturated conductivity with actual soil depth. If porosity does not scale with depth then m_z should be m/porosity_0|	1/metres | m/<br>porosity_0
+mz_v | | | m_v/<br>porosity_0
 soil_water_cap | | |formula
-detention_store_size|	Surface detention storage capacity|	metres of water | 0
+detention_store_size|	Surface detention storage capacity|	metres of<br> water | 0
 deltaZ|	Soil depth over which soil heat flux is computed - use 0 to ignore heat flux model|	metres | 1
 active_zone_z|	Active zone for potential exfiltration calculations - a large number will cause saturation deficit to be used|	metres | 5
 maximum_snow_<br>energy_deficit|	Maximum degree day energy deficit accumulation for snowpack|	º C days | -10 |Delayed Onset of Snowmelt: Increasing the maximum energy deficit (from -10 to -20) means the snowpack can accumulate more cold content (negative energy) before it starts melting. This change allows the snowpack to "hold" onto more cold energy, delaying the point at which it begins to melt, especially after winter when temperatures begin to rise.    
-snow_water_capacity|	Snowpack water holding capacity|	metres of water | 0
-snow_light_ext_coef|	Radiation extinction coefficient through the snowpack - a high value will assume complete radiation absorption by snowpack|	dimensionless | 10000
-snow_melt_Tcoef|	Temperature melt coefficient|	metres of water / º C | 0.05
+snow_water_capacity|	Snowpack water holding capacity|	metres of<br> water | 0
+snow_light_ext_coef|	Radiation extinction coefficient through the snowpack - a high value will assume complete radiation absorption by snowpack|	dimension<br>less | 10000
+snow_melt_Tcoef|	Temperature melt coefficient|	metres of<br> water / º C | 0.05
 max_heat_capacity|	Maximum soil heat capacity - 0 will ignore heat flux model|	J/m3/º K | 0
 min_heat_capacity|	Minimum soil heat capacity - 0 will ignore heat flux model|	J/m3/º K | 0
 albedo|	Soil albedo|	range (0 - 1) |0.28
-N03_adsorption_rate|	Maximum nitrate absorbed per kilogram of soil_The proportion of available N that can be leached i.e. % nitrate N that is temorary and should be replaced_|	range (0 - 1) | 0 
+N03_adsorption_rate|	Maximum nitrate absorbed per kilogram of soil_The proportion of available N that can be leached i.e. % nitrate N that is temorary and should be replaced_|	range<br>(0 - 1) | 0 
 N_decay|	The decay rate of nitrogen throughout the profile|	kg N/m | 0.12
 fixed_t_mult | | | -999
 fixed_w_mult | | | -999
 nitrif_parm_smax |parameters to reduce sensitivity to water stress from NGAS model (Parton et al, 1996 Global Biogeochemical cycles, 10:3, 401-412)| | 0.68
-sand|	Fraction of the soil that is sand, where sand + clay + silt must equal 1|	range (0 - 1) | 0.7
-clay|	Fraction of the soil that is clay, where sand + clay + silt must equal 1|	range (0 - 1) | 0.1
-silt|	Fraction of the soil that is silt, where sand + clay + silt must equal 1|	range (0 - 1) | 0.2
+sand|	Fraction of the soil that is sand, where sand + clay + silt must equal 1|	range<br> (0 - 1) | 0.7
+clay|	Fraction of the soil that is clay, where sand + clay + silt must equal 1|	range<br>(0 - 1) | 0.1
+silt|	Fraction of the soil that is silt, where sand + clay + silt must equal 1|	range<br>(0 - 1) | 0.2
 sat_to_gw_coeff| the amount of water moving from the saturated store to the groundwater store; bypasses roots|% | 0.0
 snow_albedo_flag| | | age
 bats_b | | | 2
