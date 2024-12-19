@@ -66,13 +66,14 @@ trans_mm=(transpiration_unsat_zone+transpiration_sat_zone)*1000
 Basin|if you want <br>streamflow:|output both & add <br> patch.streamflow and <br> hill.gw.Qout <br> _(output both variables and add together post processing)_|• Expression variables NOT available at Basin level (no arithmetic)<br>• Basin level output must use exact names of code variables, NO name reassignment<br>• Hillslope variables can only be output at the Basin level<br>• Output each variable necessary at basin level & combine post processing 
 Basin|if you want <br>Stream Nitrate|output both & add <br>hill.streamflow_NO3 and <br> hill.gw.NO3out|output each hillslope variable at basin level & combine post processing<br>
 Basin|if you want <br>Stream Dissolved Organic Nitrogen|output both & add <br> hill.streamflow_DON and <br> hill.gw.DONout|output each at basin level & combine post processing    
+Basin|if you want<br>TOTAL Carbon|output & add stratum.cs.totalc, patch.totalc|output both at basin level & combine post processing    
 Stratum|Biomass=|cs.totalc|simple name reassignment of the output variable    
 Stratum|plant_resp=|cdf.total_mr + cdf.total_gr   |Plant respiration     
 Stratum|canopy_store=|rain_stored + snow_stored | Precipitation interception   
 Stratum|Gpsn=|cdf.psn_to_cpool|Gross Photosynthesis   
 Stratum|Npsn=|cdf.psn_to_cpool - cdf.total_mr - cdf.total_gr|Net Photosynthesis  
 Stratum|stemc=|cs.live_stemc + cs.dead_stemc | Stem carbon    
-Stratum|agb=|cs.total_plantc - cs.frootc - cs.frootc_store - cs.frootc_transfer - cs.live_crootc - cs.livecrootc_store - cs.livecrootc_transfer - cs.dead_crootc - cs.deadcrootc_store - cs.deadcrootc_transfer|Above Ground Biomass
+Stratum|agb=|cs.total_plantc - cs.frootc - cs.frootc_store - cs.frootc_transfer - cs.live_crootc - cs.livecrootc_store - cs.livecrootc_transfer - cs.dead_crootc - cs.deadcrootc_store - cs.deadcrootc_transfer|Above Ground Biomass<br>AGB is total plant Carbon minus all below ground (root) Carbon    
 Patch|soil_evap=|exfiltration_sat_zone +<br>exfiltration_unsat_zone|Soil evaporation    
 Patch|trans=|transpiration_unsat_zone +<br>transpiration_sat_zone|Transpiration
 Patch|evap=|evaporation+evaporation_surf +<br>exfiltration_sat_zone+exfiltration_unsat_zone|Evaporation
