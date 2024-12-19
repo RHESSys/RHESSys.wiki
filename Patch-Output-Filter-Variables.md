@@ -320,7 +320,7 @@ Variable Name|Units|Description
 burn	| 0-1 % burned |
 net_plant_psn	| kgC/m2 net carbon flux into patch |
 preday_totalc	| kgC/m2 total carbon |
-totalc	| kgC/m2 total carbon |total amount of carbon stored in the ecosystem, including both live vegetation components (represented by plantc) and non-living organic matter such as litter and woody debris    
+totalc	| kgC/m2 total carbon |total soil and litter carbon (soil_cs.totalc + both above and below ground litter carbon pools)        
 carbon_balance	| kgC/m2 |
 preday_totaln	| kgC/m2 total nitrogen |
 totaln	| kgC/m2 total nitrogen |
@@ -411,7 +411,7 @@ soil_cs.DOC_Qin |	(kgC/m2/day)  | DON
 soil_cs.DOC_Qout |	(kgC/m2/day)  | DON
 soil_cs.DOC_Qin_total | (kgC/m2/day)  | DON
 soil_cs.DOC_Qout_total |	(kgC/m2/day)  | DON
-soil_cs.totalc	| (kgC/m2)  | total soil  C
+soil_cs.totalc	| (kgC/m2)  | total soil  C (soil1c+soil2c+soil3c+soil4c)    
 soil_cs.soil_cpool | (kgC/m2) | temporary soil carbon pool 
 soil_cs.soil1c	| (kgC/m2) | microbial recycling pool C (fast) 
 soil_cs.soil2c	| (kgC/m2) | microbial recycling pool C (medium) 
@@ -481,11 +481,15 @@ litter.T	               | degress C |
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
-litter_cs.totalc		| (kgC/m2) | total litter C
-litter_cs.litr1c	         | (kgC/m2) | litter labile C 
-litter_cs.litr2c	         | (kgC/m2) | litter unshielded cellulose C 
-litter_cs.litr3c	         | (kgC/m2) | litter shielded cellulose C 
-litter_cs.litr4c	         | (kgC/m2) | litter lignin C 
+litter_cs.totalc		| (kgC/m2) | total aboveground litter C 
+litter_cs.litr1c	         | (kgC/m2) | aboveground litter labile C 
+litter_cs.litr2c	         | (kgC/m2) | aboveground unshielded cellulose C 
+litter_cs.litr3c	         | (kgC/m2) | aboveground shielded cellulose C 
+litter_cs.litr4c	         | (kgC/m2) | aboveground lignin C    
+litter_cs.litr1c_bg	         | (kgC/m2) | belowground litter labile C 
+litter_cs.litr2c_bg	         | (kgC/m2) | belowground unshielded cellulose C 
+litter_cs.litr3c_bg	         | (kgC/m2) | belowground shielded cellulose C 
+litter_cs.litr4c_bg	         | (kgC/m2) | belowground lignin C    
 litter_cs.litr1c_hr_snk	     | (kgC/m2) | SUM of labile litr microbial resp 
 litter_cs.litr2c_hr_snk	     | (kgC/m2) | SUM of cellulose litr microbial resp 
 litter_cs.litr4c_hr_snk	     | (kgC/m2) | SUM of lignin litr microbial resp 
