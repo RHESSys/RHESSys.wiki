@@ -16,8 +16,9 @@ However, if you want Above Ground Biomass at the **BASIN** level, you would have
 ***
         
      
-
-Total _Plant_ Carbon at the **Stratum** level: _**cs.total_plantc**_ (this variable combines all of the aboveground and belowground variables listed below, so a user doesn't have to type out all 22 variables that make up total plant carbon & add them together)   
+#### Total Plant Carbon
+Total _Plant_ Carbon at the **Stratum** level: _**cs.total_plantc**_     
+This variable combines all of the aboveground and belowground variables listed below, so a user doesn't have to type out all 22 variables that make up total plant carbon & add them together)   
 
 Aboveground Variables +|Belowground Variables
 |---------------------------|---------------------------|
@@ -37,7 +38,8 @@ cs.deadstemc_transfer
 
 <br>
 
-Total Carbon at the **Stratum** level: **_cs.totalc_**:    
+#### Total Stratum Carbon    
+Total Carbon at the **Stratum** level: **_cs.totalc_**    
 Note this is Plant Carbon (above) added to Above & Below ground Coarse Woody Debris Carbon    
 
 Variables +|Variables +|Variables
@@ -45,8 +47,9 @@ Variables +|Variables +|Variables
 cs.total_plantc | cwdc | cwdc_bg
 
 ***
+<br>
 
-
+#### Total Patch Carbon    
 Total Carbon at the **Patch** level: _**totalc**_    
 (Soil Total C + Aboveground Litter Total C + Belowground Litter Total C)    
 Note that soil_cs.totalc and litter.cs.totalc are themselves combinations of other variables - see tables below    
@@ -59,6 +62,7 @@ litter_cs.litr3c_bg |litter_cs.litr4c_bg
 
 <br> 
 
+#### Total Soil Carbon    
 **Patch** level _**soil_cs.totalc**_ 
 
 Variables +|Variables
@@ -68,7 +72,8 @@ soil_cs.soil3c |soil_cs.soil4c
 
 <br>
 
-**Patch** level _**little_cs.totalc**_     
+#### Total Litter Carbon
+**Patch** level _**litter_cs.totalc**_     
 
 Variables +|Variables
 |---------------|---------------|
