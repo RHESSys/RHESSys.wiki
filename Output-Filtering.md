@@ -58,7 +58,7 @@ An output filter is a yaml, text file (or R object) which includes the [output f
 trans=transpiration_unsat_zone + transpiration_sat_zone    
     * output is in meters of water, if you wanted output in millimeters instead - multiply by 1000 to get millimeters, i.e.    
 trans_mm=(transpiration_unsat_zone+transpiration_sat_zone)*1000 
-* Example combined/reassigned output variables:    
+* Example combined/reassigned output variables ([for more information on output variable combinations](https://github.com/RHESSys/RHESSys/wiki/Output-Variable-Information):    
    
 
 |Level|Variable to create|Expression and/or name reassignment|Notes
