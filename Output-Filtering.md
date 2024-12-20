@@ -82,7 +82,7 @@ Patch|precip=|total_water_in|Precipitation
 
  
 #### Output Filter Conditions    
-There are three parts to a filter:
+There are three parts to a filter:    
 1️⃣ **timestep**: specify daily, monthly, yearly    
 2️⃣ **output**:     
    * **_format_**: specify the output format wanted (i.e. csv, netcdf),     
