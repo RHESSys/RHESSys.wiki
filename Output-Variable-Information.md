@@ -14,6 +14,15 @@ So to get Above Ground Biomass at the **STRATUM** level (this would be agb for e
 in the Output Filter variable line, so that only the variable agb would be written to the output file.    
 However, if you want Above Ground Biomass at the **BASIN** level, you would have to output each of those variables and compute agb post processing.
 ***
+
+
+#### Total Stratum Carbon    
+Total Carbon at the **Stratum** level: **_cs.totalc_**    
+Note this is Above & Below ground Coarse Woody Debris Carbon added to Total Plant Carbon (see below)         
+
+Variables +|Variables +|Variables
+|-------------|--------------|-------------|
+cs.total_plantc | cwdc | cwdc_bg
         
      
 #### Total Plant Carbon
@@ -38,13 +47,7 @@ cs.deadstemc_transfer
 
 <br>
 
-#### Total Stratum Carbon    
-Total Carbon at the **Stratum** level: **_cs.totalc_**    
-Note this is Plant Carbon (above) added to Above & Below ground Coarse Woody Debris Carbon    
 
-Variables +|Variables +|Variables
-|-------------|--------------|-------------|
-cs.total_plantc | cwdc | cwdc_bg
 
 ***
 <br>
