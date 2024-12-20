@@ -23,7 +23,7 @@ Output filters allow users to extract data for specific time intervals (e.g., da
 
 ### Construct the Output Filter 
 
-An output filter is a yaml, text file (or R object) which includes the [output filter conditions](#there-are-three-parts-to-a-filter).    
+An output filter is a yaml, text file (or R object) which includes the [output filter conditions](https://github.com/RHESSys/RHESSys/wiki/Output-Filtering#output-filter-conditions).    
 #### Rules for using Output Filters
   
 
