@@ -81,8 +81,8 @@ Patch|ET=|evaporation + evaporation_surf +<br>exfiltration_sat_zone +<br> exfilt
 Patch|precip=|total_water_in|Precipitation
 
  
-
-#### There are three parts to a filter:
+#### Output Filter Conditions    
+There are three parts to a filter:
 1️⃣ **timestep**: specify daily, monthly, yearly    
 2️⃣ **output**:     
    * **_format_**: specify the output format wanted (i.e. csv, netcdf),     
