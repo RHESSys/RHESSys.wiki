@@ -55,6 +55,7 @@ By convention, TECfiles generally begin with the prefix tec followed by a user d
 
 The TECfile can be generated in a regular text editor by hand, or [Tecfile building tools](https://github.com/RHESSys/RHESSysIOinR/wiki/Input-Files#tecfile) in the [RHESSysIOinR](https://github.com/RHESSys/RHESSysIOinR) package can be used.    
 
+[Back to top](#tec-file-instructions-and-Format)    
 
 ### TEC Event Options    
 
@@ -84,6 +85,7 @@ redefine_world_thin_snags|[Redefine strata for thinning/mortality](https://githu
 redefine_strata	|Redefinition of strata (e.g. needed logging event)
 [output_current_state](#output-current-state-event)|	Outputs a new worldfile of the current state of the world,<br>appended by the date of this event and the identifier <em>.state</em><br>(i.e. hja30m.world.Y2015M9D30H1.state)
 
+[Back to top](#tec-file-instructions-and-Format)    
 
 #### Important Notes    
 The TECfile should not contain any blank lines. This will interfere with the parsing of the file and a run-time error may occur. Please make sure there are no blank lines, especially those at the end of the file.    
@@ -102,4 +104,6 @@ The algorithms used for routing associated with a road network is described in .
 The events redefine_world and redefine_strata implement a user-controlled change to the landscape. This does not change the spatial containment hierarchy, it merely redefines strata types and the state of the world. That is, a land-use change such as logging is implemented in this way. **redefine_strata** and **redefine_world** assume input of a stratum or worldstate definition file. For redefining the stratum, this file must be named by the worldfile name appended with str. Both files can also be generated using the RHESSysPreProcessing package.
 
 ##### Output current state event
-The _output_current_state_ event outputs the current state of the simulation as a new worldfile and reflects the state of the world at the particular point in time it is output (i.e. if RHESSys is run for 100 years and there is an output_current_state event at the end of the 100 years, then the resulting worldfile will reflect the state variable values attained after 100 years of processing). The resulting worldfile may then be used as input to another RHESSys simulation, so that the new simulation starts from that point of processing that has already occured. When outputting the current state of the world, RHESSys will output the new worldfile using same name as the input worldfile specified in the simulation  - but include the output_current_state event date specified in the TECfile as an extension to the new worldfile, along with the word state, i.e. if the original worldfile used in the simulation is HJA30m.world and there is an output_current_state event in the TECfile for Sept. 30, 1980, then the new resulting worldfile will be "HJA30m.world.**Y**1980**M**9**D**30**H**1.state. The new worldfile will be printed to the same directory from which it read in the original worldfile for the simulation. You may want to change the name to HJA30m.world.su
+The _output_current_state_ event outputs the current state of the simulation as a new worldfile and reflects the state of the world at the particular point in time it is output (i.e. if RHESSys is run for 100 years and there is an output_current_state event at the end of the 100 years, then the resulting worldfile will reflect the state variable values attained after 100 years of processing). The resulting worldfile may then be used as input to another RHESSys simulation, so that the new simulation starts from that point of processing that has already occured. When outputting the current state of the world, RHESSys will output the new worldfile using same name as the input worldfile specified in the simulation  - but include the output_current_state event date specified in the TECfile as an extension to the new worldfile, along with the word state, i.e. if the original worldfile used in the simulation is HJA30m.world and there is an output_current_state event in the TECfile for Sept. 30, 1980, then the new resulting worldfile will be "HJA30m.world.**Y**1980**M**9**D**30**H**1.state. The new worldfile will be printed to the same directory from which it read in the original worldfile for the simulation. You may want to change the name to HJA30m.world.su    
+
+[Back to top](#tec-file-instructions-and-Format)    
