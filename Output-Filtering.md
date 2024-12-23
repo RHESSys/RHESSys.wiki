@@ -4,7 +4,7 @@
 1.  [About](#about)    
 2. [Output Filter Content](#construct-the-output-filter)     
     * [Filter Rules](#rules-for-using-output-filters)    
-    * [Filter Parts](#there-are-3-parts-to-a-filter)     
+    * [Filter Parts](#output-filter-conditions)     
     * [Level and Variable composition](#level-and-variable-composition)    
         * [Sub-Level Output](#sublevel-output)    
         * [Sub-Routine Output](#subroutine-output)     
