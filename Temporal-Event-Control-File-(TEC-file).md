@@ -20,6 +20,8 @@ RHESSys simulation begins on the command line start date and runs on a daily or 
 #### Use with Output Filter    
 ℹ️ Note: when using an Output Filter, the temporal timestep specified in the Output Filter MUST be accompanied by the corresponding temporal TEC event, i.e. if monthly is the specified temporal timestep in the Output Filter, the TECfile must include a print_monthly_on event.
 
+[Back to top](#tec-file-instructions-and-Format)    
+
 #### Events    
 Simulation of a particular set of routines (i.e. start of the day, hourly, and end of the day routines) is hierarchical. All world execution routines (e.g. _world_daily_I_ - start of the day) call subroutines in their child containers (e.g. _world_daily_I_ calls _basin_daily_I_ which calls _hillslope_daily_I_,...,etc.). Temporal events refer to events which initiate a change or new processes in the simulation sequence. Events currently implemented are shown in the table below. Numerous options can be specified and all options must be preceded by the date (year month day hour) on which the event needs to occur.
 
@@ -32,7 +34,7 @@ The _tecfile_ tells RHESSys when certain events occur. An event may be: A) when 
 * Used to output conditions of all state variables at any given point of the simulation (used to spin model up for use in subsequent simulations)    
 * Can be used to redefine the flowtable: changing drainage topology, use to simulate road, sewer network construction 
 
-TEC events are used to specify printing at an hourly, daily, monthly, or yearly timestep. The tecfile does NOT specify the level of spatial processing or spatial aggregation for the output (i.e. average basin conditions, or the condition of a single hillslope, patch, or stratum). Spatial outputs are determined with options on the RHESSys command line or in an Output Filter (one or the other) when you run a simulation. Rather, the _TECfile_ tells RHESSys when something should occur (i.e. date to start printing out results or redefine the structure of something), and how often it should occur (i.e. daily or monthly).   
+TEC events are used to specify printing at an hourly, daily, monthly, or yearly timestep. The tecfile does **NOT** specify the level of **spatial** processing or spatial aggregation for the output (i.e. average basin conditions, or the condition of a single hillslope, patch, or stratum). **Spatial** outputs are determined with options on the RHESSys command line or in an Output Filter (one or the other) when you run a simulation. Rather, the _TECfile_ tells RHESSys when: (a) something should occur (i.e. date to start printing out results or redefine the structure of something), and (b) the level of aggregation it should occur at (i.e. daily or monthly).   
 
 The TECfile is simply a text file of temporal events. Events in the TECfile must be listed in order of execution. Only one event per line is allowed. The format for events in the TECfile is as follows: 
 
