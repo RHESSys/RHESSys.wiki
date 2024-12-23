@@ -2,16 +2,25 @@
 
 # Tecfile (Temporal Event Control File)    
 
+1. [About](#about)    
+    [Events](#events)
+2. [Using the TECfile in conjunction with an Output Filter](#use-with-output-filter)    
+3. [TECfile Rules](#tecfile-rules)    
+4. [TECfile Event Options](#tec-event-options)    
+5. [Additional Information](#important-notes)    
+
+
 #### About
-RHESSys is structured as an event driven simulation, where most of the process modeling occurs between events. RHESSys event execution is based on a _Temporal Event Control_ or TEC file which must be specified on the command line as an input file. TEC events are used to specify printing _hourly, daily, monthly, yearly_ and _state-of-the-world output_ options, _redefinition of state variables_, and _redefinition of water flow routing_. The TEC file, as its name may imply, is not used to specify the modeling of certain processes as events.
+RHESSys is structured as an event driven simulation, where most of the process modeling occurs between events. RHESSys event execution is based on a _Temporal Event Control_ or **TEC** file which must be specified on the command line as an input file. TEC events are used to specify printing _hourly, daily, monthly, yearly_ and _state-of-the-world output_ options, _redefinition of state variables_, and _redefinition of water flow routing_. The TEC file, as its name may imply, is not used to specify the modeling of certain processes, but is used to specify when certain types of events happen.
 
 Simulation Timing - RHESSys continues to simulate daily and hourly routines between the events specified in the TEC file. At present, RHESSys performs most of its processes at a daily time step with the exception of climate simulation. Radiation estimation routines execute at an hourly timestep and then are summed to give daily radiation values. All other routines execute at a daily time step. The structure exists, however, for other hourly, monthly or yearly routines to be incorporated in the future. At present, there is a set of routines which execute at the beginning of the day, a set of routines which execute hourly and another set which execute at the end of the day.
 
 RHESSys simulation begins on the command line start date and runs on a daily or hourly timestep (depending on the process being simulated) through the end date on the command line - and the TEC file events determine when something happens during the simulation (i.e. print out results). The simulation continues until the next TEC event (e.g. print daily output) and then executes the TEC command. Once finished with the TEC command, RHESSys simulation continues until reaching either another TEC event or the end date. If there are no events specified in the TEC file, the simulation simply proceeds from the start date to the end date specified on the command line, without printing any results. No events in the TEC file is not normal operation - if no print events are included in the TECfile, then results will not be printed to an output file. Also, a TEC event must be included for each temporal level of results desired, i.e. if monthly and/or yearly results are desired, then the print_monthly_on and print_yearly_on TEC events must be included.    
 
-##### Use with Output Filter    
+#### Use with Output Filter    
 ℹ️ Note: when using an Output Filter, the temporal timestep specified in the Output Filter MUST be accompanied by the corresponding temporal TEC event, i.e. if monthly is the specified temporal timestep in the Output Filter, the TECfile must include a print_monthly_on event.
 
+#### Events    
 Simulation of a particular set of routines (i.e. start of the day, hourly, and end of the day routines) is hierarchical. All world execution routines (e.g. _world_daily_I_ - start of the day) call subroutines in their child containers (e.g. _world_daily_I_ calls _basin_daily_I_ which calls _hillslope_daily_I_,...,etc.). Temporal events refer to events which initiate a change or new processes in the simulation sequence. Events currently implemented are shown in the table below. Numerous options can be specified and all options must be preceded by the date (year month day hour) on which the event needs to occur.
 
 
