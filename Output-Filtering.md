@@ -3,6 +3,7 @@
 
 1.  [About](#about)    
 2. [Output Filter Content](#construct-the-output-filter)     
+    * [Filter Rules](#rules-for-using-output-filters)    
     * [Filter Parts](#there-are-3-parts-to-a-filter)     
     * [Level and Variable composition](#level-and-variable-composition)    
         * [Sub-Level Output](#sublevel-output)    
@@ -28,6 +29,7 @@ Output filters allow users to extract data for specific time intervals (e.g., da
 ### Construct the Output Filter 
 
 An output filter is a yaml, text file (or R object) which includes the [output filter conditions](https://github.com/RHESSys/RHESSys/wiki/Output-Filtering#output-filter-conditions).    
+
 #### Rules for using Output Filters
   
 
