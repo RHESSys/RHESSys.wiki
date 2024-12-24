@@ -18,7 +18,36 @@ Simulation Timing - RHESSys continues to simulate daily and hourly routines betw
 RHESSys simulation begins on the command line start date and runs on a daily or hourly timestep (depending on the process being simulated) through the end date on the command line - and the TEC file events determine when something happens during the simulation (i.e. print out results). The simulation continues until the next TEC event (e.g. print daily output) and then executes the TEC command. Once finished with the TEC command, RHESSys simulation continues until reaching either another TEC event or the end date. If there are no events specified in the TEC file, the simulation simply proceeds from the start date to the end date specified on the command line, without printing any results. No events in the TEC file is not normal operation - if no print events are included in the TECfile, then results will not be printed to an output file. Also, a TEC event must be included for each temporal level of results desired, i.e. if monthly and/or yearly results are desired, then the print_monthly_on and print_yearly_on TEC events must be included.    
 
 #### Use with [Output Filter](https://github.com/RHESSys/RHESSys/wiki/Output-Filtering)    
-ℹ️ Note: when using an Output Filter, the temporal timestep specified in the Output Filter MUST be accompanied by the corresponding temporal TEC event, i.e. if monthly is the specified temporal timestep in the Output Filter, the TECfile must include a print_monthly_on event.
+ℹ️ Note: when using an Output Filter, the temporal timestep specified in the Output Filter MUST be accompanied by the corresponding temporal TEC event, i.e. if monthly is the specified temporal timestep in the Output Filter, the TECfile must include a print_monthly_on event.    
+
+**The following output filter file with these 2 filters - basin daily & stratum monthly:**    
+
+    filter:     
+      timestep: daily    
+      output:    
+        format: csv    
+        path: "../out"    
+        filename: "XXX_basin_daily"    
+      basin:    
+        ids: 1    
+        variables: hill.gw_Qout, patch.streamflow, stratum.epv.proj_lai    
+
+    filter:     
+      timestep: monthly    
+      output:    
+        format: csv    
+        path: "../out"    
+        filename: "XXX_stratum_monthly"    
+      stratum:    
+        ids: 1    
+        variables: totalc, height     
+
+**Require that daily & monthly events are included in that simulations corresponding TECfile:**    
+
+    2015 10 1 1 print_daily_on
+    2015 10 1 2 print_daily_growth_on
+    2015 10 1 3 print_monthly_on    
+
 
 [Back to top](#tec-file-instructions-and-Format)    
 
