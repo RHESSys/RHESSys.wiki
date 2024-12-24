@@ -150,9 +150,9 @@ XXX_stratum.csv will contain height and lai for 2 stratum, ID 135119011 & ID 136
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Output-Filtering)    
 
 #### Level and Variable composition    
-You need to know where your variables of choice are actually processed within RHESSys (i.e. Photosynthesis is processed at the Stratum level), or if the output you are eventually after is actually comprised of several variables (i.e. Patch level ET is actually the combination of six separate variables - see table above).    
-You may be able to combine those variables in the output filter so that only the actual variable you want is output to the results file, i.e. Soil Evaporation is the combination of Patch level variables _exfiltration_sat_zone_ & _exfiltration_unsat_zone_ (rather than outputting each variable, these can be combined in the output filter as **soil_evap=exfiltration_sat_zone+exfiltration_unsat_zone** so that only the variable **soil_evap** is written to the results file - this can help cut down on the size of the output file, and/or reduce the need for post processing actions).   
-(👉 unlike the zone, patch, and stratum levels, variables can not be combined or renamed when aggregated to the Basin level)
+You need to know where your variables of choice are actually processed within RHESSys (i.e. Photosynthesis is processed at the Stratum level, Soil Carbon is processed at the patch level), or if the output you are eventually after is actually comprised of several variables (i.e. Patch level ET is actually the combination of six separate variables - see table above).    
+You may be able to combine those variables in the output filter so that only the actual variable you want is output to the results file, i.e. Soil Evaporation is the combination of Patch level variables _exfiltration_sat_zone_ & _exfiltration_unsat_zone_ (rather than outputting each variable, these can be combined in a patch output filter as **soil_evap=exfiltration_sat_zone+exfiltration_unsat_zone** so that only the variable **soil_evap** is written to the results file - this can help cut down on the size of the output file, and/or reduce the need for post processing actions).   
+(👉 unlike the zone, patch, and stratum levels, variables can not be combined or renamed when aggregated to the Basin level - at the basin level you would have to output each variable and combine them post processing).
 
 When output is needed at a spatial level other than the level that variable is internally processed at - the processing level must be included as a prefix to that variable name (the level name + the variable name):   
 
@@ -171,7 +171,7 @@ However, if outputting a variable at the level it is actually being processed at
 for patch level output of a variable like _streamflow_ that is processed at the patch level, the variable name to list when setting the output filter _level_ to _patch_ is just the variable name _streamflow_.   
 
 ##### SubRoutine output    
-FOR EXAMPLE: _nitrification_ (code variable name sminn_to_nitrate) is processed at the **PATCH** level, in the **N**itrogen **D**aily **F**lux (abbreviated as ndf) subroutine.    
+FOR EXAMPLE: _nitrification_ (actual code variable name sminn_to_nitrate) is processed at the **PATCH** level, in the **N**itrogen **D**aily **F**lux (abbreviated as ndf) subroutine.    
 Therefore, for **BASIN** level output, include the prefix of both the sub-level name it is processed at (patch) and the subroutine prefix (ndf) of the processing level - so to output nitrification at the BASIN level, the variable would be listed as: **patch.ndf.sminn_to_nitrate**    
 For **PATCH** level output (the level this sub-routine is processed at), include just the subroutine prefix before the variable name: **ndf.sminn_to_nitrate**    
   
