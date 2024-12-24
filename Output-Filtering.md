@@ -79,7 +79,7 @@ Basin|if you want <br>Stream Dissolved Organic Nitrogen|output both & add <br> h
 Basin|if you want<br>TOTAL Carbon|output both & add<br>stratum.cs.totalc and patch.totalc|output each at basin level & combine post processing (see what variables make up [cs.totalc](https://github.com/RHESSys/RHESSys/wiki/Output-Variable-Information#total-stratum-carbon) & [totalc](https://github.com/RHESSys/RHESSys/wiki/Output-Variable-Information#total-patch-carbon)    
 Stratum|Biomass=|cs.totalc|simple name reassignment of the output variable    
 Stratum|plant_resp=|cdf.total_mr + cdf.total_gr   |Plant respiration     
-Stratum|canopy_store=|rain_stored + snow_stored | Precipitation interception   
+Stratum|canopy_store=|rain_stored + snow_stored | Precipitation interception by the vegetation canopy   
 Stratum|Gpsn=|cdf.psn_to_cpool|Gross Photosynthesis   
 Stratum|Npsn=|cdf.psn_to_cpool - cdf.total_mr - cdf.total_gr|Net Photosynthesis  
 Stratum|stemc=|cs.live_stemc + cs.dead_stemc | Stem carbon    
