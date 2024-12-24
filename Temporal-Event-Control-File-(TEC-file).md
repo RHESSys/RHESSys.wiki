@@ -42,7 +42,7 @@ RHESSys simulation begins on the command line start date and runs on a daily or 
         ids: 1    
         variables: totalc, height     
 
-**Require that daily & monthly events are included in that simulations corresponding TECfile:**    
+**Requires that daily & monthly events are included in that simulations corresponding TECfile:**    
 
     2015 10 1 1 print_daily_on
     2015 10 1 2 print_daily_growth_on
