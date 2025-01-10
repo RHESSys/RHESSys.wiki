@@ -1,4 +1,4 @@
-Definition files (also referred to as default files) can be thought of as parameters describing typical soil, vegetation, and land use characteristics. The specific definition files that will be used, and the values used for each variable within those definition files, will vary depending on the project at hand.
+Definition files (also referred to as default files) can be thought of as parameters describing typical soil, vegetation, and land use characteristics. The specific definition files that will be used, and the values used for each variable within those definition files, will vary depending on the project at hand. While the default files provided reflect general parameter values, [sensitivity analysis/calibration](https://github.com/RHESSys/ParameterLibrary/wiki) is typically necessary to fine tune values as characteristics can vary significantly across different ecosystems due to differences in species composition, soil properties, and climate.    
 
 1. [Basin Definition File Parameters](#basin-definition-file-parameters)  
 2. [Hillslope Definition File Parameters](#hillslope-definition-file-parameters)    
