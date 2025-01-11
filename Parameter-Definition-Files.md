@@ -257,7 +257,7 @@ epc.phenology.type|	Phenology type|	EVERGREEN or<br> DECIDUOUS | EVER-<br>GREEN
 epc.max_lai ([Use code default value](https://github.com/RHESSys/RHESSys/wiki/Information#canopy-strata-definition-file-parameter-epcmax_lai))|	Maximum leaf area|	meters2/kg C | 30|[Additional Info](https://github.com/RHESSys/RHESSys/wiki/Information#canopy-strata-definition-file-parameter-epcmax_lai)       
 epc.proj_sla|	Specific leaf area|	meters2/kg C | 9
 epc.lai_ratio|	All-sided LAI / one-sided LAI ratio|	dimension-<br>less | 2.6
-epc.proj_swa|	Specific wood area |m/m <br>1/kg C | 1.4|(i.e pai per kg C of stem biomass)    
+epc.proj_swa|	Specific wood area |m/m <br>1/kg C | 1.4|(i.e Plant Area Index (PAI) per kg C of stem biomass)    
 epc.leaf_turnover|	Annual leaf turnover fraction|range 0-1 | 0.27 | percent of leaves that die annually
 epc.day_leafon|	Start of growing season|range 1-365 | 91
 epc.day_leafoff|	Beginning of leaf drop|	range 1-365| 260
