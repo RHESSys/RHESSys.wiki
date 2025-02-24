@@ -145,13 +145,13 @@ phen.pheno_flag	  | (0 or 1) | flag to prevent green-up more than once per year 
 
 #### Stratum: Ecophysiological Variables
 
-Variable Name|Units|Description
-|--------------------|---------------------------|-----------------|
+Variable Name|Units|Description|Notes
+|--------------------|---------------------------|-----------------|---------|
 epv.height	| meters |       
 epv.all_pai	         | (DIM) | all-sided plant area index 
 epv.proj_pai	        | (DIM) | projected plant area index 
 epv.all_lai	         | (DIM) | live all-sided leaf area index 
-epv.proj_lai	        | (DIM) | live projected leaf area index 
+epv.proj_lai	        | (DIM) | live projected leaf area index |same results as lai output at patch level
 epv.proj_sla_sunlit	        | (DIM) | live projected leaf area index 
 epv.proj_sla_shade	        | (DIM) | live projected leaf area index 
 epv.proj_lai_sunlit	        | (DIM) | live projected leaf area index 
