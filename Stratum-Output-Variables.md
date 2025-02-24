@@ -151,7 +151,8 @@ epv.height	| meters |
 epv.all_pai	         | (DIM) | all-sided plant area index 
 epv.proj_pai	        | (DIM) | projected plant area index 
 epv.all_lai	         | (DIM) | live all-sided leaf area index 
-epv.proj_lai	        | (DIM) | live projected leaf area index |when aggregated to basin level, results are same for patch/stratum epv.proj_sla_sunlit	        | (DIM) | live projected leaf area index 
+epv.proj_lai	        | (DIM) | live projected leaf area index |when aggregated to basin level, results are same for patch/stratum     
+epv.proj_sla_sunlit	        | (DIM) | live projected leaf area index 
 epv.proj_sla_shade	        | (DIM) | live projected leaf area index 
 epv.proj_lai_sunlit	        | (DIM) | live projected leaf area index 
 epv.proj_lai_shade	        | (DIM) | live projected leaf area index 
