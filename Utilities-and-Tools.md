@@ -7,8 +7,9 @@ Recommended that users download and add the RHESSysIOinR package to their R work
 1. [mkdate](#make-date-r-function) : Make Date R Function (required to run readin_rhessys_output)    
 2. [cal.wyd](#calculate-water-year-day-r-function) : Calculate Water Year Day R Function (required to run readin_rhessys_output)    
 3. [readin_rhessys_output](#readin-rhessys-output-r-function) : Read In RHESSys Output R Function    
-4. [rhessys_diff](#rhessys-difference-r-function) : Calculate Difference R Function    
-5. [watbal](#water-balance-r-functions) : Calculate the Basin Daily Water Balance
+4. [pct_diff](#calculate-percent-difference) : Calculate the percent difference between 2 variables        
+5. [rhessys_diff](#rhessys-difference-r-function) : Calculate Difference R Function    
+6. [watbal](#water-balance-r-functions) : Calculate the Basin Daily Water Balance
 
 ## Make Date R function    
 mkdate = function(x) {    
@@ -166,6 +167,25 @@ return(a)
 
 [Back to the top](#top)
 ***
+
+## Calculate Percent Difference    
+i.e. use this to check soil N stability after a spin-up run:    
+
+a = max(bd$soil_ns.totaln)    
+b = min(bd$soil_ns.totaln)    
+##### Percent Difference Function    
+pct_diff <- function(a, b) {    
+  diff <- abs(a - b)                           
+  avg <- (a + b) / 2                           
+  pct_diff <- (diff / avg) * 100               
+  return(pct_diff)    
+}    
+
+stbl_soiln = pct_diff(a,b)    
+stbl_soiln    
+***    
+
+
 ## RHESSys Difference R function    
 rhessys_diff = function(a, b) {    
 
