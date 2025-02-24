@@ -87,8 +87,8 @@ littern | |
 
 #### Daily variables
 
-Variable Name|Units|Description
-|--------------------|---------------------------|-----------------|          
+Variable Name|Units|Description|Notes
+|--------------------|---------------------------|-----------------|---------|          
 mpar | |
 x | |
 y | |
@@ -156,7 +156,7 @@ Kdown_direct_subcanopy|          Kj/(m^2*day)|
 Kdown_diffuse_subcanopy|                 Kj/(m^2*day)| 
 Ksat_vertical|           meters/day|   
 lna|                     unitless|     
-lai|                     unitless|     
+lai|                     unitless|live projected leaf area index|same results as lai output at stratum level     
 Lup_soil|                Kj/(m^2*day)| 
 Lup|            		 Kj/(m^2*day)|
 Lstar_canopy|            Kj/(m^2*day)| 
