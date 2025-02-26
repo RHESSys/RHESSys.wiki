@@ -158,6 +158,10 @@ As in the above example importing the DEM:
         G> r.in.ascii input=soils.asc output=soils nv=0    
         G> r.in.ascii input=veg.asc output=veg nv=0    
 
+Import TIF data with r.in.gdal    
+(i.e. to incorporate LANDSAT Tif data obtained from GloVis into GRASS - use the r.in.gdal program in GRASS to import the TIF files into your GRASS location.)
+
+
 ##### Display the maps (as in the above example displaying the DEM):    
 
         G> d.rast soils     
