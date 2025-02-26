@@ -1,9 +1,11 @@
 #### Default files    
 The default files describe characteristics of the variables associated with each object (level) of the spatial hierarchy. The definition parameters are assigned values that stay constant through time and describe the performance of the parameters associated with an object. For example, the _patch_ object would have default files associated with it that describe the characteristics of the soil type identified in each _patch_. Such parameter files are associated with each level of the spatial hierarchy. A library of commonly used parameter files assigned to specific soil, vegetation, and land use types have been developed based on extensive literature research. These can be obtained from the [RHESSys Parameter Library](https://github.com/RHESSys/ParameterLibrary).     
-We request and encourage users to contribute parameter default files they define from established literature values and calibration, for specific vegetation types as well as for specific locations. Please include associated details to identify the default file, such as vegetation name and location, i.e. 
+(We request and encourage users to contribute parameter default files they define from established literature values and calibration, for specific vegetation types as well as for specific locations. Please include associated details to identify the default file, such as default file type, specific name and location values defined for, i.e. veg_DougFir_hjaOR.def - this tells users it is a vegetation default file with values for Douglas fir in the H.J. Andrews LTER in Oregon.)
 
 
-* The basin and hillslope definition file structures primarily contain definition file identifiers (ID). The definition identifier maintains consistency of every object from basin through strata associated with that basin/hillslope definition identifier. Hillslope def files have optional groundwater and routing timestep parameters that can be included.
+* The basin default file primarily contains a definition file identifier (ID). The definition identifier maintains consistency of every object from basin through strata associated with that basin/hillslope definition identifier. Hillslope def files have .    
+
+* The Hillslope default file may include parameters associated with the timing, drainage, and movement groundwater flow and storage.     
 
 * The zone default file contains atmospheric parameters associated with zone objects.  The values provided in the standard zone default file (and set in the code) are likely to be reasonably invariant for many environments, therefore, is a good first source in the absence of atmospheric research specific to a study site.
 
