@@ -10,7 +10,7 @@
     + [[Temporal Data|Climate Inputs]]    
 + **Generate RHESSys input files**    
     + Parameter Definition Files    
-        + [[Structure/Contents|Parameter Definition Files]]    
+        + [[Structure/Contents|Parameter Default Files]]    
         + <a href="https://github.com/RHESSys/ParameterLibrary"> Download from the Parameter Library</a>    
     + Landscape representation    
         + [[Worldfile|Worldfile]]    
