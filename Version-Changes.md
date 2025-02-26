@@ -1,6 +1,6 @@
 # Changes for RHESSys version 5.18
-## Definition files
-Definition files (i.e. veg_douglasfir.def) are now read by exact parameter name rather than by expected line position as in versions prior to rhessys5.18.
+## Default files
+Default files (i.e. veg_douglasfir.def) are now read by exact parameter name rather than by expected line position as in versions prior to rhessys5.18.
 
 For additional information and tools to correct existing def files, see the [Default Files](https://github.com/RHESSys/RHESSys/wiki/RHESSys-input-files#default-files) section on the [RHESSys Input Files](https://github.com/RHESSys/RHESSys/wiki/RHESSys-input-files) page.
 
