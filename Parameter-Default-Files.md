@@ -1,12 +1,12 @@
 Parameter Default files (parameter definition files) can be thought of as parameters describing typical soil, vegetation, and land use characteristics. The specific default files that will be used, and the values used for each variable within those default files, will vary depending on the project at hand. While the typical default files available reflect general parameter values, [sensitivity analysis/calibration](https://github.com/RHESSys/ParameterLibrary/wiki) is typically necessary to fine tune values as characteristics can vary significantly across different ecosystems due to differences in species composition, soil properties, and climate.    
 
-1. [Basin Default File Parameters](#basin-definition-file-parameters)  
-2. [Hillslope Default File Parameters](#hillslope-definition-file-parameters)    
-3. [Zone Default File Parameters](#zone-definition-file-parameters) 
-4. [Soil Default File Parameters](#soil-definition-file-parameters) (aka Patch def file params)
-5. [Landuse Default File Parameters](#landuse-definition-file-parameters)
-6. [Canopy Strata Default File Parameters](#canopy-strata-definition-file-parameters)    
-7. [Fire Default File Parameters](#fire-definition-file-parameters)
+1. [Basin Default File Parameters](#basin-default-file-parameters)  
+2. [Hillslope Default File Parameters](#hillslope-default-file-parameters)    
+3. [Zone Default File Parameters](#zone-default-file-parameters) 
+4. [Soil Default File Parameters](#soil-default-file-parameters) (aka Patch def file params)
+5. [Landuse Default File Parameters](#landuse-default-file-parameters)
+6. [Canopy Strata Default File Parameters](#canopy-strata-default-file-parameters)    
+7. [Fire Default File Parameters](#fire-default-file-parameters)
 
 #### Default files
 The Default files contain parameters that describe characteristics of the variables associated with each object (level) of the spatial hierarchy. Each parameter is assigned a value that stays constant through time, these control the performance of the parameters associated with an object. For example, the patch object would have default files associated with it that describe the characteristics of the soil type identified in each patch. Such parameter files are associated with each level of the spatial hierarchy. A library of commonly used parameter files assigned to specific soil, vegetation, and land use types has been developed based on extensive literature research and calibration. These can be obtained from the [RHESSys Parameter Library](https://github.com/RHESSys/ParameterLibrary).    
@@ -59,14 +59,14 @@ The default values defined in the code for each definition file parameter are li
 
 Other than the required default_ID for each definition file type, all parameters are optional - if a parameter is not included then the default value set in the code is used.
 
-## Basin Definition File Parameters    
-  
-Variable Name|	Description|	Units| Default Value    
-|-------|----------------------------|-----------|----------|    
-basin_default_ID|Unique identifier used by basin objects to indicate basin definition files|unique value for each definition file|1    
-wyday_start|Day of year marking start of the water year|Day of year|274 (Oct 1)    
+## Basin Default File Parameters    
 
-## Hillslope Definition File Parameters    
+  Variable Name | Description|	Units| Default Value  | Notes  
+|-------|---------|-----------|----|------------------------|    
+basin_default_ID|Unique identifier |whole number  |1  |must use a unique # for each basin default file associated with a project; # corresponds to ID used in worldfile      
+wyday_start|Day of year marking start of the water year|Day of year|274<br>(Oct 1)|only used when employing dynamic phenology in a vegetation default file; should only be used with expert knowledge of the impact         
+
+## Hillslope Default File Parameters    
   
 Variable Name|	Description|	Units| Default Value|Notes    
 |-------|----------------------------|-----------|----------|-----------------|
@@ -80,7 +80,7 @@ gw_loss_fast_coeff|Fast groundwater loss coefficient  |  | 3.0*gw_loss_coeff|Con
 
 ## Zone Definition File Parameters   
 
-Variable Name|	Description|	Units| Default Value|Notes    
+Variable Name|	Default|	Units| Default Value|Notes    
 |-------|----------------------------|-----------|----------|-----------------------------|
 zone_default_ID| Identifier used by zone objects to indicate their zone definition files| unique value for<br> each default file | 1    
 atm_trans_lapse_rate|	Lapse rate of atmospheric transmissivity with elevation|	1/metre   | 0.000029
@@ -124,7 +124,7 @@ atm_C02| Atmospheric CO2 concentration | ppm | 322|Default based on preindustria
      
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)
 
-## Soil Definition File Parameters    
+## Soil Default File Parameters    
 [[Parameterizing areas of rock or water]]  
 
 Variable Name| Description|Units|Default Value |Notes   
@@ -189,7 +189,7 @@ understory_height_thresh | | | 4
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)    
 
-## Landuse Definition File Parameters  
+## Landuse Default File Parameters  
 
 Variable Name| Description|Units|Default Value| Notes   
 ----------------|----------|------|---|----------------------------| 
@@ -212,7 +212,7 @@ routing_threshold| The threshold a patch within a family must exceed to move wat
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)
 
-## Canopy Strata Definition File Parameters    
+## Canopy Strata Default File Parameters    
 [[Parameterizing areas of rock or water]]    
 
 |Variable Name|Description|Units|Default<br>Value|Notes| 
@@ -361,13 +361,9 @@ epc.<br>alternative_ra_surface | | | 0 |
 epc.<br>zero_turnover_sprouts | suppress turnover of sprouting vegetation for the initial period of growth |0 = off<br> 1 = on|1|number of years turnover suppressed based on value used for epc.leaf_turnover (i.e. if leaf turnover set to 0.25, then turnover of resprouting vegetation will be suppressed for the first 4 years, i.e. 1/.25); Plants with age less than 1/leaf_turnover will not have any turn over; account for change in rz_storage as roots grow
 
 
-
-
-
-
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)    
 
-## Fire Definition File Parameters    
+## Fire Default File Parameters    
 (Use default value for all parameters NOT in bold italics)      
 Use the [EstimateWindDistrExample.R script](https://github.com/RHESSys/RHESSys/tree/develop/FIRE) (included with code download under RHESSys/FIRE directory) in Rstudio to estimate the values for the following parameters (uses wind speed and wind direction observational data to generate estimates):    
 wind_shift, p_rvm, mean1_rvm, kappa1_rvm, mean2_rvm, kappa2_rvm, mean_log_wind, sd_log_wind    
