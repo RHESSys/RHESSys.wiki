@@ -61,7 +61,6 @@ The Global Visualization Viewer (GloVis) is an online tool developed by the Unit
 
      
 Landsat imagery can be downloaded using the USGS GloVis website    
-(If using GRASS GIS, to incorporate LANDSAT data into GRASS - use the r.in.gdal program in GRASS to import the TIF files into your GRASS location.)
 
 Generating LAI maps from LANDSAT DATA - coming soon.....    
 
