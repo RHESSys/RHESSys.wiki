@@ -72,4 +72,6 @@ Generating LAI maps from LANDSAT DATA - coming soon.....
 The USGS NWIS (National Water Information System) is a comprehensive database and web portal maintained by the United States Geological Survey (USGS) that provides access to a wide range of water-related data for rivers, streams, lakes, groundwater, and water quality across the United States.    
 The USGS NWIS database contains information on various aspects of water resources, including: Streamflow data, Groundwater data, Water quality data, Water use data, Water well data    
 
+**_Santa Barbara Coastal Long Term Ecological Research_** [SBC LTER](https://sbclter.msi.ucsb.edu/)    
+The SBC LTER is based at UCSB's Marine Science Institute and is part of the NSF LTER Network    
 [Back to the top](#top)   
