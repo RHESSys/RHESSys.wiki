@@ -70,7 +70,7 @@ Other than the required default_ID for each definition file type, all parameters
   Variable Name | Description|	Units| Default Value  | Notes  
 |-------|---------|-----------|----|------------------------|    
 basin_default_ID|Unique identifier |whole number  |1  |must use a unique # for each basin default file associated with a project; # corresponds to ID used in worldfile      
-wyday_start|Day of year marking start of the water year|Day of year|274<br>(Oct 1)|only used when employing dynamic phenology in a vegetation default file; should only be used with expert knowledge of the impact         
+wyday_start|Day of year marking start of the water year|Day of year|274<br>(Oct 1)|only used when employing dynamic phenology in a vegetation default file; should not be used unless certain expertise is involved          
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)
 ## Hillslope Default File Parameters    
