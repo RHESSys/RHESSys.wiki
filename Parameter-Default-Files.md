@@ -1,17 +1,21 @@
-Definition files (also referred to as default files) can be thought of as parameters describing typical soil, vegetation, and land use characteristics. The specific definition files that will be used, and the values used for each variable within those definition files, will vary depending on the project at hand. While the default files provided reflect general parameter values, [sensitivity analysis/calibration](https://github.com/RHESSys/ParameterLibrary/wiki) is typically necessary to fine tune values as characteristics can vary significantly across different ecosystems due to differences in species composition, soil properties, and climate.    
+Parameter Default files (parameter definition files) can be thought of as parameters describing typical soil, vegetation, and land use characteristics. The specific default files that will be used, and the values used for each variable within those default files, will vary depending on the project at hand. While the typical default files available reflect general parameter values, [sensitivity analysis/calibration](https://github.com/RHESSys/ParameterLibrary/wiki) is typically necessary to fine tune values as characteristics can vary significantly across different ecosystems due to differences in species composition, soil properties, and climate.    
 
-1. [Basin Definition File Parameters](#basin-definition-file-parameters)  
-2. [Hillslope Definition File Parameters](#hillslope-definition-file-parameters)    
-3. [Zone Definition File Parameters](#zone-definition-file-parameters) 
-4. [Soil Definition File Parameters](#soil-definition-file-parameters) (aka Patch def file params)
-5. [Landuse Definition File Parameters](#landuse-definition-file-parameters)
-6. [Canopy Strata Definition File Parameters](#canopy-strata-definition-file-parameters)    
-7. [Fire Definition File Parameters](#fire-definition-file-parameters)
+1. [Basin Default File Parameters](#basin-definition-file-parameters)  
+2. [Hillslope Default File Parameters](#hillslope-definition-file-parameters)    
+3. [Zone Default File Parameters](#zone-definition-file-parameters) 
+4. [Soil Default File Parameters](#soil-definition-file-parameters) (aka Patch def file params)
+5. [Landuse Default File Parameters](#landuse-definition-file-parameters)
+6. [Canopy Strata Default File Parameters](#canopy-strata-definition-file-parameters)    
+7. [Fire Default File Parameters](#fire-definition-file-parameters)
 
-#### Definition files
-The definition (aka default) files describe characteristics of the variables associated with each object (level) of the spatial hierarchy. The definition parameters are assigned values that stay constant through time and describe the performance of the parameters associated with an object. For example, the patch object would have definition files associated with it that describe the characteristics of the soil type identified in each patch. Such parameter files are associated with each level of the spatial hierarchy. A library of commonly used parameter files assigned to specific soil, vegetation, and land use types have been developed based on extensive literature research. These can be obtained from the [RHESSys Parameter Library](https://github.com/RHESSys/ParameterLibrary).    
+#### Default files
+The Default files contain parameters that describe characteristics of the variables associated with each object (level) of the spatial hierarchy. Each parameter is assigned a value that stays constant through time, these control the performance of the parameters associated with an object. For example, the patch object would have default files associated with it that describe the characteristics of the soil type identified in each patch. Such parameter files are associated with each level of the spatial hierarchy. A library of commonly used parameter files assigned to specific soil, vegetation, and land use types has been developed based on extensive literature research and calibration. These can be obtained from the [RHESSys Parameter Library](https://github.com/RHESSys/ParameterLibrary).    
 
-* The basin and hillslope definition file structures primarily contain definition file identifiers (ID). The definition identifier maintains consistency of every object from basin through strata associated with that basin/hillslope definition identifier. Hillslope def files have optional groundwater and routing timestep parameters that can be included.    
+Each level of the spatial hierarchy contains (at minimum) a default identifier (ID) number. This ID number maintains consistency of every object from basin through strata for all IDs associated with a level (i.e. when using multiple soil types in a watershed, the patch level would have multiple soil IDs associated with it).    
+
+* The basin default file structure primarily contains the default file identifiers (ID). 
+
+* The Hillslope default file may include parameters associated with the timing, drainage, and movement groundwater flow and storage.    
 
 * The zone default file contains atmospheric parameters associated with zone objects. The values provided in the standard zone default file (and set in the code) are likely to be reasonably invariant for many environments, therefore, is a good first source in the absence of atmospheric research specific to a study site.
 
