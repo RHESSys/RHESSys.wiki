@@ -13,13 +13,18 @@ The Default files contain parameters that describe characteristics of the variab
 
 Each level of the spatial hierarchy contains (at minimum) a default identifier (ID) number. This ID number maintains consistency of every object from basin through strata for all IDs associated with a level (i.e. when using multiple soil types in a watershed, the patch level would have multiple soil IDs associated with it).    
 
-* The basin default file structure primarily contains the default file identifiers (ID). 
+Default ID numbers must be whole numbers, and are unique to a spatial level. The same number can be used in default files at different spatial levels, but when a spatial level is associated with multiple default files, each respective default file for that level must have a different number (i.e. two soil files using ID numbers 1 and 2, and three vegetation files using ID numbers 1, 2, and 3 is acceptable).
 
-* The Hillslope default file may include parameters associated with the timing, drainage, and movement groundwater flow and storage.    
+* The basin default file structure primarily contains only the default file identifier (ID). 
+
+* The Hillslope default file can include parameters associated with the timing, drainage, and movement of groundwater flow and storage associated with the hillslope object.    
+💁‍♀️ Code legacy requires that the object/level is still named hillslope, but with current code and practice - this level is actually a [subbasin]([Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files).     
 
 * The zone default file contains atmospheric parameters associated with zone objects. The values provided in the standard zone default file (and set in the code) are likely to be reasonably invariant for many environments, therefore, is a good first source in the absence of atmospheric research specific to a study site.
 
-* The soil and land use default files associated with the patch object address the routing and input of water at the patch level. Soil default files describe characteristics of particular soil types. Land use default files account for additional nitrogen and water inputs from developed areas.    
+* The soil file associated with the patch object addresses the routing and input of water at the patch level. Soil default files describe characteristics of particular soil types.    
+
+* Land use default files can characterize an area as undeveloped or developed by altering infiltration due to roads and accounting for additional nitrogen and water inputs from irrigation and septic tanks.    
 
 * The stratum default files describe characteristics of different vegetation types and associated processes such as carbon allocation, radiation interception, respiration, stomatal physiology, phenology, etc...    
 
