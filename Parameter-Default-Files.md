@@ -78,9 +78,9 @@ gw_loss_fast_coeff|Fast groundwater loss coefficient  |  | 3.0*gw_loss_coeff|Con
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)
 
-## Zone Definition File Parameters   
+## Zone Default File Parameters   
 
-Variable Name|	Default|	Units| Default Value|Notes    
+Variable Name|	Description|	Units| Default Value|Notes    
 |-------|----------------------------|-----------|----------|-----------------------------|
 zone_default_ID| Identifier used by zone objects to indicate their zone definition files| unique value for<br> each default file | 1    
 atm_trans_lapse_rate|	Lapse rate of atmospheric transmissivity with elevation|	1/metre   | 0.000029
