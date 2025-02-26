@@ -74,7 +74,7 @@
     + <a href="https://github.com/RHESSys/RHESSys/wiki/Worldfile-Header"> Worldfile Header</a>    
     + <a href="https://github.com/RHESSys/RHESSys/wiki/Flowtable"> Flowtable</a>    
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Climate-Inputs"> Climate</a>    
-+ <a href="https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files"> Definition (Default) Files</a>    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Parameter-Default-Files"> Parameter Default Files</a>    
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29"> Temporal Event Control (TEC) file</a>    
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Output-Filtering"> Output Filter</a>    
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Design-Strategies"> Model Design Strategies</a>    
