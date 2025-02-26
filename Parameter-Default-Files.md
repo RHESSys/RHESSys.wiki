@@ -18,11 +18,11 @@ Default ID numbers must be whole numbers, and are unique to a spatial level. The
 * The basin default file structure primarily contains only the default file identifier (ID). 
 
 * The Hillslope default file can include parameters associated with the timing, drainage, and movement of groundwater flow and storage associated with the hillslope object.    
-💁‍♀️ Code legacy requires that the object/level is still named hillslope, but with current code and practice - this level is actually a [subbasin]([Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files).     
+💁‍♀️ Code legacy requires that the object/level is still named hillslope, but with [current code and practice](https://github.com/RHESSys/RHESSys/wiki/Parallelization#hillslope-object) - this level actually referse to the subbasins within the full watershed basin.     
 
 * The zone default file contains atmospheric parameters associated with zone objects. The values provided in the standard zone default file (and set in the code) are likely to be reasonably invariant for many environments, therefore, is a good first source in the absence of atmospheric research specific to a study site.
 
-* The soil file associated with the patch object addresses the routing and input of water at the patch level. Soil default files describe characteristics of particular soil types.    
+* Soil default files describe characteristics of particular soil types associated with the patch object. Soil files address the routing and input of water at the patch level, vertical soil moisture processing, soil biogeochemistry, litter processes, and fluxes such as infiltration, saturation zone recharge, and soil nutrient cycling.    
 
 * Land use default files can characterize an area as undeveloped or developed by altering infiltration due to roads and accounting for additional nitrogen and water inputs from irrigation and septic tanks.    
 
