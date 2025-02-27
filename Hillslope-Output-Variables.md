@@ -1,7 +1,12 @@
 ## Hillslope **OUTPUT FILTER** variables     
-(for output filter _level_ name _hillslope_)     
+(for output filter _level_ name basin)     
+(hillslope variables can only be output at the basin level, can not use the _level_ name hillslope in a filter)    
 
 [Back to Filter Information](https://github.com/RHESSys/RHESSys/wiki/Output-Filtering)    
+
+These are output variables available with an OUTPUT FILTER: when -of OutputFilterFileName.yml is used on the command line.    
+Limited predetermined (historical) STANDARD output variables are generated when the -h command line option is used - in lieu of the -of command line option.
+Only one command line output option can be used in a RHESSys run - either historical Standard output (-b, -h, -z, -p, -c) OR Output Filter output (-of).
 
 ## Daily Hillslope Output    
 
