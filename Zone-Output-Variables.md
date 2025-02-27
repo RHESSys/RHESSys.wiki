@@ -3,6 +3,10 @@
 
 [Back to Filter Information](https://github.com/RHESSys/RHESSys/wiki/Output-Filtering)    
 
+These are output variables available with an _OUTPUT FILTER_: when **-of OutputFilterFileName.yml** is used on the command line.    
+Limited predetermined (historical) _STANDARD_ output variables are generated when the -z command line option is used - in lieu of the -of command line option.    
+Only one command line output option can be used in a RHESSys run - either historical Standard output (-b, -h, -z, -p, -c) OR Output Filter output (-of).    
+
 ## Meterological variables    
 
 These variables must all be preceeded with the prefix metv (i.e. metv.prcp)    
