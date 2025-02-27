@@ -11,6 +11,7 @@
 3. [Examples of some readjusted variables](#examples-of-some-readjusted-variables)    
 3. [Example Filters](https://github.com/RHESSys/RHESSys/tree/develop/util/OutputFilters)    
 4. [List of Output Variables](https://github.com/RHESSys/RHESSys/wiki/Output-Filters)    
+    * [Hillslope](https://github.com/RHESSys/RHESSys/wiki/Hillslope-Output-Variables)    
     * [Patch](https://github.com/RHESSys/RHESSys/wiki/Patch-Output-Filter-Variables)    
     * [Stratum](https://github.com/RHESSys/RHESSys/wiki/Stratum-Output-Variables)    
 5. [Run RHESSys with an Output Filter](#run-rhessys-with-an-output-filter)    
