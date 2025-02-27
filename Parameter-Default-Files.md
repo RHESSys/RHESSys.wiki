@@ -134,59 +134,59 @@ atm_C02| Atmospheric CO2 concentration | ppm | 322|Default based on preindustria
 ## Soil Default File Parameters    
 [[Parameterizing areas of rock or water]]  
 
-Variable Name| Description|Units|Default<br>Value |&nbsp;&nbsp;&nbsp;&nbsp;Notes&nbsp;&nbsp;&nbsp;   
+Variable Name| Description|Units|Default<br>Value |Notes   
 |-------|-------------------|----|-----|----------------------------------------------------|
-patch_default_ID | Unique Identifier in the soil default file used by patch objects to indicate associated soil default files |	Whole number | 3| •  the soil default file is associated with the patch level object <br> • generally called a soil default file as it contains parameters for soil characteristics <br> • ID parameter in the default file is named patch_default_ID <br> • must use a unique # for each soil default file being referenced in project <br> • # corresponds to the soil_parm_ID state variable used in the worldfile within the patch level object <br> • not to be confused with the patch level object worldfile state variable patch_ID           
-theta_psi_curve|	Choice of theta-psi curve|	1 or 2| 1
-Ksat_0|	Saturated hydraulic conductivity at surface|	metres/day | 3
+patch_default_ID | Unique Identifier<br>in the soil default<br>file used by patch<br>objects to indicate<br>associated soil files |	Whole number | 3| •  the soil default file is associated with the patch level object <br> • generally called a soil default file as it contains parameters for soil characteristics <br> • ID parameter in the default file is named patch_default_ID <br> • must use a unique # for each soil default file being referenced in project <br> • # corresponds to the soil_parm_ID state variable used in the worldfile within the patch level object <br> • not to be confused with the patch level object worldfile state variable patch_ID           
+theta_psi_curve| Choice of <br>theta-psi curve|	1 or 2| 1
+Ksat_0|	Saturated hydraulic<br>conductivity at surface|	metres/day | 3
 Ksat_0_v | | | 3
 cap_rise_max | | | 0.8
-m|	Decay of saturated hydraulic conductivity with saturation deficit|	1/ (metre of water) | 0.12
+m| Decay of saturated<br>hydraulic conductivity <br>with saturation deficit|	1/ (metre of water) | 0.12
 m_v | | | 0.12
 porosity_0|	Porosity at soil surface|	range (0 - 1) | 0.435
-porosity_decay|	Porosity scaling parameter with depth - porosity decays as|	1/metre | 4000
-P3|	Van.G. parameter - should be renamed - only used if theta_psi_curve is 2;|	dimension<br>less | 0
-pore_size_index|	Soil pore size index|	dimensionless | 0.204
-psi_air_entry|	Soil air entry pressure|	metres of water | 0.218
-psi_max|	Maximum soil water tension, psi, >psi_air_entry|	metres of<br> water | 0.001
+porosity_decay|	Porosity scaling<br> parameter with depth -<br> porosity decays as|	1/metre | 4000
+P3| Van.G. parameter - <br>should be renamed -<br>only used if<br> theta_psi_curve is 2;|	dimension<br>less | 0
+pore_size_index|	Soil pore<br> size index|	dimensionless | 0.204
+psi_air_entry|	Soil air <br>entry pressure|	metres of water | 0.218
+psi_max|	Maximum soil water tension,<br> psi, >psi_air_entry|	metres of<br> water | 0.001
 soil_depth|	Maximum soil depth|	metres | 200|**This is actually depth to bedrock**
-m_z|	Decay of saturated conductivity with actual soil depth. If porosity does not scale with depth then m_z should be m/porosity_0|	1/metres | m/<br>porosity_0
+m_z|	Decay of saturated<br> conductivity with<br> actual soil depth. |	1/metres | m/<br>porosity_0|If porosity does not scale with depth then m_z should be m/porosity_0    
 mz_v | | | m_v/<br>porosity_0
 soil_water_cap | | |formula
-detention_store_size|	Surface detention storage capacity|	metres of<br> water | 0
-deltaZ|	Soil depth over which soil heat flux is computed - use 0 to ignore heat flux model|	metres | 1
-active_zone_z|	Active zone for potential exfiltration calculations - a large number will cause saturation deficit to be used|	metres | 5
-maximum_snow_<br>energy_deficit|	Maximum degree day energy deficit accumulation for snowpack|	º C days | -10 |Delayed Onset of Snowmelt: Increasing maximum energy deficit (from -10 to -20) allows snowpack to accumulate more cold content (negative energy) before it starts melting; allows snowpack to "hold" onto more cold energy, delaying point it begins to melt, especially after winter when temps begin to rise.    
-snow_water_capacity|	Snowpack water holding capacity|	metres of<br> water | 0
-snow_light_ext_coef|	Radiation extinction coefficient through the snowpack - a high value will assume complete radiation absorption by snowpack|	dimension<br>less | 10000
-snow_melt_Tcoef|	Temperature melt coefficient|	metres of<br> water / º C | 0.05
-max_heat_capacity|	Maximum soil heat capacity - 0 will ignore heat flux model|	J/m3/º K | 0
-min_heat_capacity|	Minimum soil heat capacity - 0 will ignore heat flux model|	J/m3/º K | 0
+detention_store_size|	Surface detention<br> storage capacity|	metres of<br> water | 0
+deltaZ|	Soil depth over <br>which soil heat <br>flux is computed - <br>use 0 to ignore <br>heat flux model|	metres | 1
+active_zone_z|	Active zone for <br>potential exfiltration<br> calculations|	metres | 5|a large number will cause saturation deficit to be used    
+maximum_snow_<br>energy_deficit|	Maximum degree day<br>energy deficit<br>accumulation for snowpack|	º C days | -10 |Delayed Onset of Snowmelt: Increasing maximum energy deficit (from -10 to -20) allows snowpack to accumulate more cold content (negative energy) before it starts melting; allows snowpack to "hold" onto more cold energy, delaying point it begins to melt, especially after winter when temps begin to rise.    
+snow_water_capacity|	Snowpack water<br> holding capacity|	metres of<br> water | 0
+snow_light_ext_coef|	Radiation extinction<br> coefficient through<br> the snowpack |	dimension<br>less | 10000|a high value will assume complete radiation absorption by snowpack    
+snow_melt_Tcoef|	Temperature melt <br>coefficient|	metres of<br> water / º C | 0.05
+max_heat_capacity|	Maximum soil <br>heat capacity |	J/m3/º K | 0|0 will ignore heat flux model    
+min_heat_capacity|	Minimum soil <br>heat capacity |	J/m3/º K | 0|0 will ignore heat flux model
 albedo|	Soil albedo|	range (0 - 1) |0.28
-N03_adsorption_rate|	Maximum nitrate absorbed per kilogram of soil_The proportion of available N that can be leached i.e. % nitrate N that is temorary and should be replaced_|	range<br>(0 - 1) | 0 
-N_decay|	The decay rate of nitrogen throughout the profile|	kg N/m | 0.12
+N03_adsorption_rate|	Maximum nitrate absorbed <br>per kilogram of soil<br> |	range<br>(0 - 1) | 0 |The proportion of available N that can be leached i.e. % nitrate N that is temporary and should be replaced    
+N_decay|	The decay rate of <br>nitrogen throughout<br> the profile|	kg N/m | 0.12
 fixed_t_mult | | | -999
 fixed_w_mult | | | -999
-nitrif_parm_smax |parameters to reduce sensitivity to water stress from NGAS model (Parton et al, 1996 Global Biogeochemical cycles, 10:3, 401-412)| | 0.68
-sand|	Fraction of the soil that is sand, where sand + clay + silt must equal 1|	range<br> (0 - 1) | 0.7
-clay|	Fraction of the soil that is clay, where sand + clay + silt must equal 1|	range<br>(0 - 1) | 0.1
-silt|	Fraction of the soil that is silt, where sand + clay + silt must equal 1|	range<br>(0 - 1) | 0.2
-sat_to_gw_coeff| the amount of water moving from the saturated store to the groundwater store; bypasses roots|% | 0.0
+nitrif_parm_smax |parameters to reduce<br> sensitivity to water<br> stress from NGAS model| | 0.68| (Parton et al, 1996 Global Biogeochemical cycles, 10:3, 401-412)
+sand|	Fraction of the <br>soil that is sand |	range<br> (0 - 1) | 0.7|sand + clay + silt must equal 1    
+clay|	Fraction of the <br>soil that is clay |	range<br>(0 - 1) | 0.1 |sand + clay + silt must equal 1    
+silt|	Fraction of the <br>soil that is silt |	range<br>(0 - 1) | 0.2 |sand + clay + silt must equal 1    
+sat_to_gw_coeff| the amount of water<br> moving from the <br>saturated store to<br> the groundwater store;<br> bypasses roots|% | 0.0
 snow_albedo_flag| | | age
 bats_b | | | 2
 bats_r3 | | | 0.3
 fs_spill | | | 1
 fs_percolation | | | 1
 fs_threshold | | | 0.2
-theta_mean_std_p1 | relationship between mean soil moisture and its variance () | | 0
-theta_mean_std_p2 | relationship between mean soil moisture and its variance () | | 0
+theta_mean_std_p1 | relationship between<br> mean soil moisture<br> and its variance () | | 0
+theta_mean_std_p2 | relationship between<br> mean soil moisture<br> and its variance () | | 0
 gl_c |cuticular conductance|m/s | 0.0062
 gsurf_slope | slope of soil moisture vs soil moisture conductance (to evaporation) curve | | 0.01
-gsurf_intercept | intercept of soil moisture vs soil moisture conductance (to evaporation) curve | | 0.001
+gsurf_intercept | intercept of soil <br>moisture vs soil <br>moisture conductance <br>(to evaporation) curve | | 0.001
 p4 | | | -1.5
-DOM_decay_rate | decay of dissolved organic matter with soil depth (distribution of total with depth) | | 0.05 
+DOM_decay_rate | decay of dissolved <br>organic matter with <br>soil depth (distribution<br> of total with depth) | | 0.05 
 NH4_adsorption_rate | | | 0.000005
-DON_production_rate | DON production as a function of mineralization rate | | 0.03
+DON_production_rate | DON production as <br>a function of <br>mineralization rate | | 0.03
 DOC_adsorption_rate | | | 0.000023
 DON_adsorption_rate | | | 0.000001
 interval_size | | | INTERVAL_SIZE
