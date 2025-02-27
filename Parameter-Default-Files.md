@@ -134,7 +134,7 @@ atm_C02| Atmospheric CO2 concentration | ppm | 322|Default based on preindustria
 ## Soil Default File Parameters    
 [[Parameterizing areas of rock or water]]  
 
-Variable Name| Description|Units|Default<br>Value |Notes   
+Variable Name|Description|Units|Default<br>Value|                    Notes                    |   
 |-------|-------------------|--|--|----------------------------------------------------------------------------------------|
 patch_default_ID | Unique Identifier<br>in the soil default<br>file used by patch<br>objects to indicate<br>associated soil files |	Whole number | 3| • soil def file associated with patch level object <br> • generally called soil def file as  contains parameters for soil characteristics <br> • ID parameter in def file named patch_default_ID <br> • must use unique # for each soil def file being referenced in project <br> • # corresponds to soil_parm_ID state variable used in worldfile within patch level object <br> • not to be confused with the patch level object state variable patch_ID in the worldfile    
 theta_psi_curve| Choice of <br>theta-psi curve|	1 or 2| 1
