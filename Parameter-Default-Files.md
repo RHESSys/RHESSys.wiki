@@ -136,6 +136,10 @@ atm_C02| Atmospheric CO2 concentration | ppm | 322|Default based on preindustria
 
 Variable Name|Description|Units|Default<br>Value|Notes                                                    |   
 |---|---|---|---|-----------------------------------------------------------------------------------------|
+
+
+| variable name    	| Description                                      | Units        	| Default Value 	| Notes                                                                                                                                                                                                                                                                                                                                                                                                                                    	|
+|------------------	|---------------------------------------|-------|------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
 patch_default_ID | Unique Identifier in the soil default file used by patch objects to indicate associated soil files |	Whole number | 3| ▪️  Soil def file associated with patch level object ▪️  Generally called soil def file as  contains parameters for soil characteristics ▪️  ID parameter in def file named patch_default_ID ▪️   must use unique # for each soil def file being referenced in project ▪️   # corresponds to soil_parm_ID state variable used in worldfile within patch level object ▪️   not to be confused with the patch level object state variable patch_ID in the worldfile    
 theta_psi_curve| Choice of <br>theta-psi curve|	1 or 2| 1
 Ksat_0|	Saturated hydraulic<br>conductivity at surface|	metres/day | 3
