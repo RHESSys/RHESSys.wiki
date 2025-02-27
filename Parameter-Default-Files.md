@@ -148,7 +148,7 @@ porosity_decay|	Porosity scaling<br> parameter with depth -<br> porosity decays 
 P3| Van.G. parameter,<br>(should be renamed)<br>only used if<br> theta_psi_curve is 2;|	dimension<br>less | 0
 pore_size_index|	Soil pore<br> size index|	dimension<br>less | 0.204
 psi_air_entry|	Soil air <br>entry pressure|	metres of water | 0.218
-psi_max|	Maximum soil water<br>tension, psi |	metres of<br> water | 0.001| > psi_air_entry
+psi_max|	Maximum soil <br>water tension |	metres of<br> water | 0.001| > psi_air_entry
 soil_depth|	Maximum soil depth|	metres | 200|**This is actually depth to bedrock**
 m_z|	Decay of saturated<br> conductivity with<br> actual soil depth. |	1/metres | m/<br>porosity_0|If porosity does not scale with depth then m_z should be m/porosity_0    
 mz_v | | | m_v/<br>porosity_0
