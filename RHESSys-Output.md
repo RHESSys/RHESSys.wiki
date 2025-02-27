@@ -3,8 +3,7 @@
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Zone-Output-Variables"> Zone Variables</a>    
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Patch-Output-Variables"> Patch Variables</a>
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Stratum-Output-Variables"> Canopy Stratum Variables</a>
-
-
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Output-Filtering#examples-of-some-readjusted-variables"> Combinations for output of desired variable</a>     
 ***
 
 ***
