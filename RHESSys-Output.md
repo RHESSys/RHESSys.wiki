@@ -1,18 +1,21 @@
-
-+ <a href="https://github.com/RHESSys/RHESSys/wiki/Output-Filtering"> Output Filter output</a>    
-    + <a href="https://github.com/RHESSys/RHESSys/wiki/Output-Filtering#using-an-output-filter---how-to"> How To Use</a>    
-    + <a href="https://github.com/RHESSys/RHESSys/wiki/Output-Filters"> Output Filter Variables</a>
-
-
-
-***
-
-***
+## Output Filter variables    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Hillslope-Output-Variables"> Hillslope Variables</a>    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Zone-Output-Variables"> Zone Variables</a>    
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Patch-Output-Variables"> Patch Variables</a>
++ <a href="https://github.com/RHESSys/RHESSys/wiki/Stratum-Output-Variables"> Canopy Stratum Variables</a>
 
 
 ***
 
+***
 
+
+***
+
+### Standard output variables    
+#### Not Recommended    
+These pages refer to standard legacy output - the method used prior to the implementation of Output Filters.    
+While RHESSys is still capable of outputting in this format - Output Filters are now the recommended method to use.    
 
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Standard-(legacy)-output"> Standard RHESSys output (legacy)</a>    
     + <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#generating-rhessys-output"> Generating output</a>    
