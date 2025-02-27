@@ -190,9 +190,9 @@ DON_production_rate | DON production as <br>a function of <br>mineralization rat
 DOC_adsorption_rate | | | 0.000023
 DON_adsorption_rate | | | 0.000001
 interval_size | | | INTERVAL<br>_SIZE
-recompute_gamma_flag | | | 1
-overstory_height_thresh | | | 6
-understory_height_thresh | | | 4
+recompute_<br>gamma_flag | | | 1
+overstory_<br>height_thresh | | | 6
+understory_<br>height_thresh | | | 4
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)    
 
