@@ -1,5 +1,8 @@
 ## Hillslope **OUTPUT FILTER** variables     
-(for output filter level name _hillslope_)     
+(for output filter _level_ name _hillslope_)     
+
+[Back to Filter Information](https://github.com/RHESSys/RHESSys/wiki/Output-Filtering)    
+
 ## Daily Hillslope Output    
 
 ⚠️ Hillslope variables can only be aggregated FROM the hillslope level to Basin level - but can not be output AT the Hillslope level.    
