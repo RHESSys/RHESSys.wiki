@@ -136,7 +136,7 @@ atm_C02| Atmospheric CO2 concentration | ppm | 322|Default based on preindustria
 
 Variable Name| Description|Units|Default<br>Value |Notes   
 |-------|-------------------|--|--|----------------------------------------------------------------------------------------|
-patch_default_ID | Unique Identifier<br>in the soil default<br>file used by patch<br>objects to indicate<br>associated soil files |	Whole number | 3| •  the soil default file is associated with the patch level object <br> • generally called a soil default file as it contains parameters for soil characteristics <br> • ID parameter in the default file is named patch_default_ID <br> • must use a unique # for each soil default file being referenced in project <br> • # corresponds to the soil_parm_ID state variable used in the worldfile within the patch level object <br> • not to be confused with the patch level object worldfile state variable patch_ID           
+patch_default_ID | Unique Identifier<br>in the soil default<br>file used by patch<br>objects to indicate<br>associated soil files |	Whole number | 3| • soil def file associated with patch level object <br> • generally called soil def file as  contains parameters for soil characteristics <br> • ID parameter in def file named patch_default_ID <br> • must use unique # for each soil def file being referenced in project <br> • # corresponds to soil_parm_ID state variable used in worldfile within patch level object <br> • not to be confused with the patch level object state variable patch_ID in the worldfile    
 theta_psi_curve| Choice of <br>theta-psi curve|	1 or 2| 1
 Ksat_0|	Saturated hydraulic<br>conductivity at surface|	metres/day | 3
 Ksat_0_v | | | 3
