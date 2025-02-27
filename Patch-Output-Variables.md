@@ -1,5 +1,7 @@
 ## Patch OUTPUT FILTER variables     
-(for output filter level name _patch_)    
+(for output filter _level_ name patch)    
+
+[Back to Filter Information](https://github.com/RHESSys/RHESSys/wiki/Output-Filtering)    
 
 Name reassignment can be used in the output filter at the patch level in order to simplify output names for user convenience, i.e.    
 swe=snowpack.water_equivalent_depth    
