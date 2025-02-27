@@ -138,12 +138,12 @@ Variable Name|Description|Units|Default<br>Value|Notes                          
 |---|---|---|---|-----------------------------------------------------------------------------------------|
 patch_default_ID | Unique Identifier in the soil default file used by patch objects to indicate associated soil files |	Whole number | 3| ▪️  Soil default file associated with patch level object in worldfile ▪️  Generally called soil def file as contains parameters for soil characteristics ▪️  ID parameter in def file named patch_default_ID ▪️   must use unique number for each soil def file being referenced in project ▪️ soil default ID number corresponds to soil_parm_ID state variable value used in worldfile within patch level object ▪️ patch_default_ID in soil default file not to be confused with the patch level object state variable _patch_ID_ in the worldfile    
 theta_psi_curve| Choice of <br>theta-psi curve|	1 or 2| 1
-Ksat_0|	Saturated hydraulic<br>conductivity at surface|	metres/day | 3
+Ksat_0|	Saturated hydraulic<br>conductivity at surface|	metres<br>/day | 3
 Ksat_0_v | | | 3
 cap_rise_max | | | 0.8
 m| Decay of saturated<br>hydraulic conductivity <br>with saturation deficit|	1/ (metre of water) | 0.12
 m_v | | | 0.12
-porosity_0|	Porosity at soil surface|	range (0 - 1) | 0.435
+porosity_0|	Porosity at soil surface|	range<br> (0 - 1) | 0.435
 porosity_decay|	Porosity scaling<br> parameter with depth -<br> porosity decays as|	1/metre | 4000
 P3| Van.G. parameter - <br>should be renamed -<br>only used if<br> theta_psi_curve is 2;|	dimension<br>less | 0
 pore_size_index|	Soil pore<br> size index|	dimension<br>less | 0.204
