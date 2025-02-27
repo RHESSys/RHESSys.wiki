@@ -146,7 +146,7 @@ m_v | | | 0.12
 porosity_0|	Porosity at soil surface|	range (0 - 1) | 0.435
 porosity_decay|	Porosity scaling<br> parameter with depth -<br> porosity decays as|	1/metre | 4000
 P3| Van.G. parameter - <br>should be renamed -<br>only used if<br> theta_psi_curve is 2;|	dimension<br>less | 0
-pore_size_index|	Soil pore<br> size index|	dimensionless | 0.204
+pore_size_index|	Soil pore<br> size index|	dimension<br>less | 0.204
 psi_air_entry|	Soil air <br>entry pressure|	metres of water | 0.218
 psi_max|	Maximum soil water tension,<br> psi, >psi_air_entry|	metres of<br> water | 0.001
 soil_depth|	Maximum soil depth|	metres | 200|**This is actually depth to bedrock**
@@ -162,7 +162,7 @@ snow_light_ext_coef|	Radiation extinction<br> coefficient through<br> the snowpa
 snow_melt_Tcoef|	Temperature melt <br>coefficient|	metres of<br> water / º C | 0.05
 max_heat_capacity|	Maximum soil <br>heat capacity |	J/m3/º K | 0|0 will ignore heat flux model    
 min_heat_capacity|	Minimum soil <br>heat capacity |	J/m3/º K | 0|0 will ignore heat flux model
-albedo|	Soil albedo|	range (0 - 1) |0.28
+albedo|	Soil albedo|	range<br> (0 - 1) |0.28
 N03_adsorption_rate|	Maximum nitrate absorbed <br>per kilogram of soil<br> |	range<br>(0 - 1) | 0 |The proportion of available N that can be leached i.e. % nitrate N that is temporary and should be replaced    
 N_decay|	The decay rate of <br>nitrogen throughout<br> the profile|	kg N/m | 0.12
 fixed_t_mult | | | -999
