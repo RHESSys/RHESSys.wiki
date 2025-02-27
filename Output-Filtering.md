@@ -10,7 +10,7 @@
         * [Sub-Routine Output](#subroutine-output)     
 3. [Examples of some readjusted variables](#examples-of-some-readjusted-variables)    
 3. [Example Filters](https://github.com/RHESSys/RHESSys/tree/develop/util/OutputFilters)    
-4. [List of Output Variables](https://github.com/RHESSys/RHESSys/wiki/Output-Filters)    
+4. List of Output Variables for each object       
     * [Hillslope](https://github.com/RHESSys/RHESSys/wiki/Hillslope-Output-Variables)    
     * [Zone](https://github.com/RHESSys/RHESSys/wiki/Zone-Output-Variables)    
     * [Patch](https://github.com/RHESSys/RHESSys/wiki/Patch-Output-Variables)    
