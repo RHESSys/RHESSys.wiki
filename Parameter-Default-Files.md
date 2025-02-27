@@ -69,7 +69,7 @@ Other than the required default_ID for each definition file type, all parameters
 
   Variable Name | Description|	Units| Default Value  | Notes  
 |-------|---------|-----------|----|------------------------|    
-basin_default_ID|Unique identifier |whole number  |1  |must use a unique # for each basin default file associated with a project; # corresponds to ID used in worldfile      
+basin_default_ID|Unique identifier |whole number  |1  |must use a unique # for each basin default file being referenced in project (usually only 1 basin default file is used); # corresponds to basin_parm_ID state variable used in worldfile       
 wyday_start|Day of year marking start of the water year|Day of year|274<br>(Oct 1)|only used when employing dynamic phenology in a vegetation default file; should not be used unless certain expertise is involved          
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)
@@ -77,8 +77,8 @@ wyday_start|Day of year marking start of the water year|Day of year|274<br>(Oct 
   
 Variable Name|	Description|	Units| Default Value|Notes    
 |-------|----------------------------|-----------|----------|-----------------|
-hillslope_default_ID|Identifier used by hillslope objects to indicate hillslope definition files|unique value for each definition file| 1 
-gw_loss_coeff| Percent of groundwater store lost to stream |  | 1
+hillslope_default_ID|Unique Identifier |Whole number| 1 |must use a unique # for each hillslope default file being referenced in project; # corresponds to hill_parm_ID state variable used in worldfile - not to be confused with the spatial hillslope_ID     
+gw_loss_coeff| Percent of groundwater store lost to stream |  | 1 |
 n_routing_timesteps|Number of routing timesteps  |  | 24
 gw_loss_fast_threshold|Fast groundwater loss threshold  |  | -1|Any amount of groundwater storage over the threshold is routed at the faster loss coefficient 
 gw_loss_fast_coeff|Fast groundwater loss coefficient  |  | 3.0*gw_loss_coeff|Controls the proportion of "fast" groundwater that contributes to baseflow, defaulted to 3x gw_loss_coeff; Other params sensitive to this param: gw_loss_coeff, sat_to_gw_coef (in soil def file);<br>This param matters when gw_loss_fast_threshold is > 0 
@@ -88,8 +88,8 @@ gw_loss_fast_coeff|Fast groundwater loss coefficient  |  | 3.0*gw_loss_coeff|Con
 ## Zone Default File Parameters   
 
 Variable Name|	Description|	Units| Default Value|Notes    
-|-------|----------------------------|-----------|----------|-----------------------------|
-zone_default_ID| Identifier used by zone objects to indicate their zone definition files| unique value for<br> each default file | 1    
+|-------|----------------------------|------|-----|--------------------------|    
+zone_default_ID| Unique Identifier | Whole number | 1 |must use a unique # for each zone default file being referenced in project; # corresponds to zone_parm_ID state variable used in worldfile - not to be confused with the spatial zone_ID       
 atm_trans_lapse_rate|	Lapse rate of atmospheric transmissivity with elevation|	1/metre   | 0.000029
 dewpoint_lapse_rate|	Lapse rate of dewpoint with elevation|	º C /metre | 0.0015
 max_effective_lai |Maximum effective lai to be used with lai temperature adjustment|	metres/metres | 10
@@ -136,7 +136,7 @@ atm_C02| Atmospheric CO2 concentration | ppm | 322|Default based on preindustria
 
 Variable Name| Description|Units|Default Value |Notes   
 |-------|----------------------------|-----------|----------|-----------------------------|
-patch_default_ID | Identifier used by patch objects to indicate their patch default files |	unique value for each default file | 3
+patch_default_ID | Unique Identifier in the soil default file used by patch objects to indicate associated soil default files |	Whole number | 3| the soil default file is associated with the patch level object and is generally called a soil default file as it contains parameters for soil characteristics - but the ID parameter in the default file is named patch_default_ID - this ID is not to be confused with the patch level object ID; must use a unique # for each soil default file being referenced in project; # corresponds to the soil_parm_ID state variable used in the worldfile within the patch level object - not to be confused with the spatial patch_ID           
 theta_psi_curve|	Choice of theta-psi curve|	1 or 2| 1
 Ksat_0|	Saturated hydraulic conductivity at surface|	metres/day | 3
 Ksat_0_v | | | 3
@@ -200,7 +200,7 @@ understory_height_thresh | | | 4
 
 Variable Name| Description|Units|Default Value| Notes   
 ----------------|----------|------|---|----------------------------| 
-landuse_default_ID|	Identifier used by land use objects to indicate their land use default files|	unique value for each default file|1
+landuse_default_ID| Unique Identifier|	Whole number | 1 |must use a unique # for each land use default file being referenced in project; # corresponds to the landuse_parm_ID used in the worldfile within the patch level object        
 irrigation|	Irrigation application rate|	m/m2/year|0/365
 fertilizer_NO3|	Fertilizer input rate as NO3|	kg/m2/year|0/365
 fertilizer_NH4|	Fertilizer input rate as NH4|	kg/m2/year|0/365
@@ -224,7 +224,7 @@ routing_threshold| The threshold a patch within a family must exceed to move wat
 
 |Variable Name|Description|Units|Default<br>Value|Notes| 
 -----|----------------------------------------------|-|-:|---------------------|
-|stratum_default_ID|	Identifier used by stratum objects to indicate their stratum default files|unique value for<br> each default file |7| |
+|stratum_default_ID | Unique Identifier in the vegetation default file used by stratum objects to indicate associated veg (stratum) default files|Whole number |7|  the veg default file is associated with the canopy strata level object, it is generally called a veg default file as it contains parameters for vegetation characteristics - but the ID parameter in the default file is named stratum_default_ID - this ID is not to be confused with the canopy strata level object ID; must use a unique # for each veg default file being referenced in project; # corresponds to the  veg_parm_ID state variable used in the worldfile within the canopy strata level object - not to be confused with the canopy_strata_ID |    
 epc.veg.type|Vegetation type|	TREE or GRASS | TREE
 K_absorptance|	incomingDirect radiation absorption coefficient|range 0-1| 0.8
 K_reflectance|	incoming Direct radiation reflection coefficient i.e albedo|range 0-1| 0.1
@@ -378,7 +378,7 @@ wind_shift, p_rvm, mean1_rvm, kappa1_rvm, mean2_rvm, kappa2_rvm, mean_log_wind, 
 
 Variable Name| Description|Units|Default Value|Notes    
 -------------|------------|-----|-------------|-----|        
-fire_parm_ID|||1|   
+fire_parm_ID|Unique identifier|Whole number|1| must use a unique # for each fire default file being referenced in project; # corresponds to the fire_parm_ID state variable used in worldfile found within the patch level object   
 ndays_average|how many days to include in the averaging of patch moisture and load status||30|Probably not worth tweaking     
 load_k1|k1 for the fuel load sigmoid function||3.9|related to how fuel load and fuel moisture are related to fire spread
 moisture_k1|k1 for the fuel moisture sigmoid function||3.8|related to how fuel load and fuel moisture are related to fire spread
