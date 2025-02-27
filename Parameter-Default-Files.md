@@ -189,7 +189,7 @@ NH4_adsorption_rate | | | 0.000005
 DON_production_rate | DON production as <br>a function of <br>mineralization rate | | 0.03
 DOC_adsorption_rate | | | 0.000023
 DON_adsorption_rate | | | 0.000001
-interval_size | | | INTERVAL_SIZE
+interval_size | | | INTERVAL<br>_SIZE
 recompute_gamma_flag | | | 1
 overstory_height_thresh | | | 6
 understory_height_thresh | | | 4
