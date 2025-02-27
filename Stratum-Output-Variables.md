@@ -1,5 +1,7 @@
 ## Canopy Stratum **OUTPUT FILTER** variables     
-(for output filter level name _stratum_)    
+(for output filter _level_ name stratum)    
+
+[Back to Filter Information](https://github.com/RHESSys/RHESSys/wiki/Output-Filtering)    
 
 These are output variables available with an _OUTPUT FILTER_: when **-of OutputFilterFileName.yml** is used on the command line.    
 Limited predetermined (historical) _STANDARD_ output variables are generated when the -c command line option is used - in lieu of the -of command line option.    
