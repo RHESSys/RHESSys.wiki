@@ -12,7 +12,8 @@
 ***
 
 ### Standard output variables    
-#### Not Recommended    
+#### Not Recommended - this is the older way of generating output    
+But for users not yet implementing output filters, you can still find information for generating output the 'old' way: using the -b, -h, -z, -p, -c on the command line    
 These pages refer to standard legacy output - the method used prior to the implementation of Output Filters.    
 While RHESSys is still capable of outputting in this format - Output Filters are now the recommended method to use.    
 
