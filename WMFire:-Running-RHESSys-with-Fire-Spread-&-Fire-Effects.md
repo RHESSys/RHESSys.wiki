@@ -49,8 +49,8 @@ Give each of these ascii files the same prefix followed by the raster type, i.e.
 Note: RHESSys7.4 only uses the patch & DEM maps, RHESSys7.5 uses all four maps    
 2. Note the number of rows and columns in the header information of the exported raster ascii files (these should be the same numbers for all maps - you will need this information for the fire definition file).    
 3. Delete the header information from the exported raster ascii files.    
-4. Edit the [fire.def](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files#fire-definition-file-parameters) file parameters **n_rows** and **n_cols** to include the accurate information for the number of rows/columns of the exported raster ascii files (noted from the header information).    
-5. In the [fire.def](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files#fire-definition-file-parameters) file, edit the wind parameter values for    
+4. Edit the [fire.def](https://github.com/RHESSys/RHESSys/wiki/Parameter-Default-Files#fire-default-file-parameters) file parameters **n_rows** and **n_cols** to include the accurate information for the number of rows/columns of the exported raster ascii files (noted from the header information).    
+5. In the [fire.def](https://github.com/RHESSys/RHESSys/wiki/Parameter-Default-Files#fire-default-file-parameters) file, edit the wind parameter values for    
     **mean_log_wind, sd_log_wind, mean1_rvm, mean2_rvm, kappa1_rvm, kappa2_rvm, p_rvm, wind_shift**.    
 An R(studio) script - [EstimateWindDistrExample.R](https://github.com/RHESSys/RHESSys/blob/develop/FIRE/EstimateWindDistrExample.R) contains tools to calculate the necessary wind parameter values. EstimateWindDistrExample.R is included in the util/FIRE subdirectory included with the RHESSys code download.     
 6. Add the state variable **fire_parm_ID** into each patch of the worldfile - it must be included within the patch level, immediately after the **landuse_parm_ID** state variable. The **fire_parm_ID** state variable value must match the **fire_parm_ID** value assigned in the **fire.def** file, i.e.:    
