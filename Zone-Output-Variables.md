@@ -13,6 +13,23 @@ These variables must all be preceeded with the prefix metv (i.e. metv.prcp)
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
+x|meters|
+y|meters|
+z|meters|
+x|x_utm|
+cloud|0-1|
+rain_duration|hours per day|
+rain|meters of water|
+snow|meters of water|
+relative_humidity|0-1|
+vpd_max|Pa|
+wind|meters/second|wind speed
+wind_direction|degrees|
+
+
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
 metv.abshd|           (kg/m3)| absolute humidity deficit 
 metv.dayl|            (s)|     daylength 
 metv.dayl_ravg|       (s)| 21 day running average of daylength 
