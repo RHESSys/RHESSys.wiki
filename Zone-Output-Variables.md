@@ -9,7 +9,7 @@ Only one command line output option can be used in a RHESSys run - either histor
 
 ## Meterological variables    
 
-These variables must all be preceeded with the prefix metv (i.e. metv.prcp)    
+  
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -24,9 +24,12 @@ snow|meters of water|
 relative_humidity|0-1|
 vpd_max|Pa|
 wind|meters/second|wind speed
-wind_direction|degrees|
+wind_direction|degrees|    
 
 
+
+
+These variables must all be preceeded with the prefix metv (i.e. metv.prcp)  
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
