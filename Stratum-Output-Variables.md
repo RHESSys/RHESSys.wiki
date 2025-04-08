@@ -408,12 +408,7 @@ ndf.livecrootn_to_retransn	        | (kgN/m2/d) |
 
 
 #### Stratum: Carbon State Variables (including sums for sources and sinks)    
-Plant carbon is not a direct output, the following variables must be combined to compute plantc:    
-cs.frootc + cs.leafc + cs.live_stemc + cs.dead_stemc + cs.live_crootc + cs.dead_crootc    
-Stratum level output can be defined as an arithmetic expression in an output filter:    
-plantc = cs.frootc + cs.leafc + cs.live_stemc + cs.dead_stemc + cs.live_crootc + cs.dead_crootc    
-so that plantc is the resultant output variable rather than each component.    
-However, arithmetic expression is not available at the basin level - so for basin level plantc, each component must be output and combined in post processing        
+   
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -421,7 +416,8 @@ cs.num_resprout	  | (num years) | running index of years of resprouting
 cs. age	  | (num years) | 
 cs.mortality_fract	    |   |percentage lost to carbonhydrate storage mortality this year 
 cs.preday_totalc	    | (kgC/m2) | previous days plant carbon total 
-cs.totalc	           | (kgC/m2) |  total amount of carbon stored in the ecosystem, including both live vegetation components (plantc) and non-living organic matter such as litter and woody debris    
+cs.totalc	           | (kgC/m2) |  total amount of carbon stored in the ecosystem, including both live vegetation components (plantc) and non-living organic matter such as litter and woody debris     
+cs.total_plantc | (kgC/m2) | total carbon of the plant only; [variables that make up total_plantc](https://github.com/RHESSys/RHESSys/wiki/Output-Variable-Information#total-plant-carbon)       
 cs.net_psn	          | (kgC/m2)  | net photosynthesis (psn-respiration) 
 cs.nppcum	          | (kgC/m2) | cumulative daily npp (net_psn) 
 cs.cpool	          | (kgC/m2) | temporary plant C pool 
