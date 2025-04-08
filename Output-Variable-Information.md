@@ -18,7 +18,7 @@ However, if you want Above Ground Biomass at the **BASIN** level, you would have
 
 #### Total Stratum Carbon    
 Total Carbon at the **Stratum** level: **_cs.totalc_**    
-Note this is Above & Below ground Coarse Woody Debris Carbon added to Total Plant Carbon (see below)         
+This variable combines above & below ground Coarse Woody Debris Carbon with all the variables that are added together to produce Total Plant Carbon (see below)         
 
 Variables +|Variables +|Variables
 |-------------|--------------|-------------|
