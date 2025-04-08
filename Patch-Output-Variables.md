@@ -64,6 +64,8 @@ soilc ||
 litterc ||
 soiln ||
 littern ||
+
+
 # Monthly Output    
 
 Variable Name|Units|Description
@@ -90,7 +92,8 @@ num_threshold ||
 soilc ||
 litterc ||
 soiln ||
-littern ||
+littern ||    
+
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Patch-Output-Filter-Variables)    
 
 # Daily Output    
