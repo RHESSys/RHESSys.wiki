@@ -15,6 +15,7 @@ legacy/_Standard_ output (-b, -h, -z, -p, -c command line options)
 Name reassignment can be used in the output filter at the patch level in order to simplify output names for user convenience, i.e.    
 swe=snowpack.water_equivalent_depth    
 
+* [Yearly Output](#yearly-output)
 * [Monthly Output](#monthly-output)    
 * [Daily Output](#daily-output)    
 
