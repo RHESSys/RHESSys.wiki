@@ -10,7 +10,32 @@ Only one command line output option can be used in a RHESSys run - either histor
 Name reassignment can be used in the output filter at the stratum level in order to simplify output names for user convenience, i.e.    
 lai=epv.proj_lai    
 
-### Monthly Stratum output variables    
+* [Yearly Output](#yearly-stratum-output-variables)    
+* [Monthly Output](#monthly-stratum-output-variables)    
+* [Daily Output](#daily-stratum-output-variables)
+
+# Yearly Stratum Output Variables    
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|     
+lai ||
+gpsn ||
+resp ||
+totalc ||
+total_plantc ||
+totaln ||
+total_plantn ||
+cpool ||
+lwp ||
+height ||
+minNSC ||
+fe_prop_c_consumed ||
+fe_prop_c_mortality ||
+fe_prop_c_mortality_leaf ||
+length ||    
+
+
+# Monthly Stratum output variables    
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|     
 resp|kgC/m2  |  respiration
@@ -21,13 +46,20 @@ minNSC |  | minimum Non Structural Carbohydrate
 stemc |  | stem carbon
 rootc |  | root carbon
 leafc |  | leaf carbon
-totalc |  | total amount of carbon stored in the ecosystem, including both live vegetation components (plantc) and non-living organic matter such as litter and woody debris    
+totalc |  | total amount of carbon stored in the ecosystem, including both live vegetation components (plantc) and non-living organic matter such as litter and woody debris
+total_plantc ||
+cpool | |    
 totaln |  | total nitrogen
+total_plantn
 height |  | height
+fe_prop_c_consumed | |
+fe_prop_c_mortality | |
+fe_prop_c_mortality_leaf | |
+length | |
 
 
 
-### Daily Stratum output variables   
+# Daily Stratum output variables   
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|    
