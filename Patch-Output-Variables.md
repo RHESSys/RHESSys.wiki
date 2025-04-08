@@ -22,48 +22,75 @@ Output from a filter is in meters of water
 (Traditional standard output without using a filter (i.e. XXX_basin.daily) is in millimeters of water, as the calculation is done internally before it is written to the standard output file)    
 
 
+# Yearly Output
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|  
+burn ||
+pcp ||
+snowin ||
+trans ||
+trans ||
+maxtrans ||
+day7trans ||
+et ||
+snowpack ||
+theta ||
+streamflow ||
+length ||
+denitrif ||
+nitrif ||
+mineralized ||
+uptake ||
+lai ||
+peaklaiday ||
+leach ||
+DOC_loss ||
+DON_loss ||
+stream_NO3 ||
+stream_NH4 ||
+PET ||
+psn ||
+num_threshold ||
+meltday ||
+wyd ||
+rec_wyd ||
+peaksweday ||
+potential_recharge ||
+potential_recharge_wyd ||
+recharge ||
+recharge_wyd ||
+soilc ||
+litterc ||
+soiln ||
+littern ||
 # Monthly Output    
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|  
-burn| |
-et| |
-trans| |
-day7trans| |
-day7pet| |
-maxtrans| |
-maxpet | |
-PET| | 
-lai| |
-snowpack| |
-sm_deficit| |
-stream_DOC| |
-stream_DON| |
-stream_NO3| |
-stream_NH4| |
-streamflow| |
-leach| |
-denitrif | |
-nitrif | |
-psn | |
-DOC_loss | |
-DON_loss | |
-theta | |
-uptake | |
-mineralized| |
-pcp | |
-potential_recharge| |
-potential_recharge_wyd| |
-recharge| |
-recharge_wyd| |
-snowin | |
-Qin_total| |
-Qout_total | |
-soilc | |
-litterc | |
-soiln | |
-littern | |
-
+burn  ||
+et||
+snowpack ||
+theta  ||
+streamflow||
+length ||
+denitrif ||
+nitrif ||
+mineralized ||
+uptake ||
+lai   ||
+leach   ||
+DOC_loss||
+DON_loss||
+stream_NO3||
+stream_NH4 ||
+PET ||
+psn ||
+num_threshold ||
+soilc ||
+litterc ||
+soiln ||
+littern ||
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Patch-Output-Filter-Variables)    
 
 # Daily Output    
