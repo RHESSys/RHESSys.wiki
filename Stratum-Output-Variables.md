@@ -34,6 +34,9 @@ fe_prop_c_mortality ||
 fe_prop_c_mortality_leaf ||
 length ||    
 
+[Back to top](https://github.com/RHESSys/RHESSys/wiki/Stratum-Output-Variables#monthly-stratum-output-variables)    
+[Back to top](#canopy-stratum-output-filter-variables)     
+
 
 # Monthly Stratum output variables    
 Variable Name|Units|Description
