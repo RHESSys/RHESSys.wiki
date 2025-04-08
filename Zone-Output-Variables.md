@@ -3,13 +3,29 @@
 
 [Back to Filter Information](https://github.com/RHESSys/RHESSys/wiki/Output-Filtering)    
 
-These are output variables available with an _OUTPUT FILTER_: when **-of OutputFilterFileName.yml** is used on the command line.    
-Limited predetermined (historical) _STANDARD_ output variables are generated when the -z command line option is used - in lieu of the -of command line option.    
-Only one command line output option can be used in a RHESSys run - either historical Standard output (-b, -h, -z, -p, -c) OR Output Filter output (-of).    
+These are output variables available with an _OUTPUT FILTER_: when **-of OutputFilterFileName.yml** is used on the command line.   
+ 
+ℹ️ Output Filters give the user more control and more options over desired output.    
+Only limited predetermined (legacy/_STANDARD_) zone output variables are generated when the -z command line option is used rather than the -of command line option.    
+Only one command line output option can be used in a RHESSys run - either:    
+**Output Filter output (-of command line option)** (RECOMMENDED)     
+OR    
+legacy/_Standard_ output (-b, -h, -z, -p, -c command line options)    
+ 
 
-## Meterological variables    
+# Monthly and Yearly Output    
+(only these variables are available at both the monthly and yearly timestep)    
 
-  
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|
+K_direct||
+K_diffuse||
+precip||
+tmax||
+tmin||
+
+   
+# Daily Output
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
@@ -41,12 +57,12 @@ effective_lai| area wt. average m^2/m^2|
 lai||
 total_stemc||
 height||
-Kdown_diffuse | Kj/(m^2*day) |
+Kdown_diffuse | Kj/(m^2*day) |Diffuse incoming solar radiation    
 Kdown_diffuse_calc |Kj/(m^2*day) |
 Kdown_diffuse_adjustment  |0-1 |
 Kdown_diffuse_flat  |Kj/(m^2*day) |
 Kdown_diffuse_flat_calc |Kj/(m^2*day) |
-Kdown_direct   |Kj/(m^2*day) |
+Kdown_direct   |Kj/(m^2*day) |Direct incoming solar radiation
 Kdown_direct_calc Kj/(m^2*day) |
 Kdown_direct_adjustment   |0-1 |
 Kdown_direct_flat  | Kj/(m^2*day)|
@@ -61,7 +77,7 @@ ndep_NH4  |kg/m2/day   |
 PAR_direct |umol(m^2*day) |
 PAR_diffuse    |umol(m^2*day) |
 precip_lapse_rate   |m water /m/m |
-radrat   | ratio |
+radrat   | ratio |ratio of actual solar radiation received at the surface to the potential solar radiation under clear-sky conditions
 rain |m water |
 rain_hourly_total  | m water |
 relative_humidity   | 0 - 1  |
@@ -80,7 +96,11 @@ wind |m/s|
 wind_direction  |  degrees |    
 
 
+**Zone Substructures**    
+The following variables require the substructure prefix as part of the variable name.    
+For example, variables in the Meteorologic variable substructure require the prefix _metv._ before the variable name, i.e. vapor pressure deficit = _metv.vpd_     
 
+#### _Meteorologic Variables_    
 These variables must all be preceeded with the prefix metv (i.e. metv.prcp)  
 
 Variable Name|Units|Description
