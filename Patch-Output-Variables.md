@@ -31,7 +31,6 @@ burn ||
 pcp ||
 snowin ||
 trans ||
-trans ||
 maxtrans ||
 day7trans ||
 et ||
