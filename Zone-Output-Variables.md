@@ -69,13 +69,13 @@ Kdown_direct_flat  | Kj/(m^2*day)|
 Kdown_direct_flat_calc |  Kj/(m^2*day) |
 LAI_temp_adjustment |0 - 1  |
 LAI_scalar |DIM|
-Ldown |W/m2 |
+Ldown |W/m2 |longwave radiation
 Ldown_night  | W/m2 |
 Ldown_day  | W/m2  |
 ndep_NO3  |kg/m2/day |
 ndep_NH4  |kg/m2/day   |
-PAR_direct |umol(m^2*day) |
-PAR_diffuse    |umol(m^2*day) |
+PAR_direct |umol(m^2*day) |Photosynthetically Active Radiation — the portion of sunlight that plants use for photosynthesis received directly from the sun
+PAR_diffuse    |umol(m^2*day) |Photosynthetically Active Radiation — the portion of sunlight that plants use for photosynthesis that has been scattered by molecules, aerosols, or clouds in the atmosphere
 precip_lapse_rate   |m water /m/m |
 radrat   | ratio |ratio of actual solar radiation received at the surface to the potential solar radiation under clear-sky conditions
 rain |m water |
