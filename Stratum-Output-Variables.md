@@ -29,9 +29,9 @@ cpool ||
 lwp ||
 height ||
 minNSC ||
-fe_prop_c_consumed ||
-fe_prop_c_mortality ||
-fe_prop_c_mortality_leaf ||
+fe_prop_c_consumed ||fire effects output
+fe_prop_c_mortality ||fire effects output
+fe_prop_c_mortality_leaf ||fire effects output
 length ||    
 
 [Back to top](#canopy-stratum-output-filter-variables)     
@@ -54,9 +54,9 @@ cpool | |
 totaln |  | total nitrogen
 total_plantn
 height |  | height
-fe_prop_c_consumed | |
-fe_prop_c_mortality | |
-fe_prop_c_mortality_leaf | |
+fe_prop_c_consumed | |fire effects output
+fe_prop_c_mortality | |fire effects output
+fe_prop_c_mortality_leaf | |fire effects output
 length | |
 
 [Back to top](#canopy-stratum-output-filter-variables) 
