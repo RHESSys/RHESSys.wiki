@@ -34,7 +34,6 @@ fe_prop_c_mortality ||
 fe_prop_c_mortality_leaf ||
 length ||    
 
-[Back to top](https://github.com/RHESSys/RHESSys/wiki/Stratum-Output-Variables#monthly-stratum-output-variables)    
 [Back to top](#canopy-stratum-output-filter-variables)     
 
 
@@ -60,7 +59,7 @@ fe_prop_c_mortality | |
 fe_prop_c_mortality_leaf | |
 length | |
 
-
+[Back to top](#canopy-stratum-output-filter-variables) 
 
 # Daily Stratum output variables   
 
@@ -106,8 +105,9 @@ transpiration_sat_zone|                           m water/day|
 wind|                                             1/meters|     
 canopy_drip|      |
 
+[Back to top](#canopy-stratum-output-filter-variables)      
 
- 
+
 **Stratum Substructures**    
 The following variables require the substructure prefix as part of the variable name.
 For example, variables in the Ecophysiological substructure require the prefix _epv._ before the variable name, i.e. vegetation height = _epv.height_
@@ -155,6 +155,8 @@ ns.frootn_store	     | (kgN/m2) | fine root N  stored from this years growth
 ns.cwdn	            | (kgN/m2) | coarse woody debris N
 ns.fire_snk	    |    (kgC/m2) | SUM of nitrogen loss due to fire 
 
+[Back to top](#canopy-stratum-output-filter-variables)    
+
 #### Stratum: struct phenology_struct
 
 Variable Name|Units|Description
@@ -178,6 +180,9 @@ phen.nretdays	     | (days) | days between allocations
 phen.gwseasonday	  | (day) | day within the growing season 
 phen.lfseasonday	  | (day) | day within litter fall period 
 phen.pheno_flag	  | (0 or 1) | flag to prevent green-up more than once per year in drought/dynamic mode 
+
+
+[Back to top](#canopy-stratum-output-filter-variables)    
 
 #### Stratum: Ecophysiological Variables
 
@@ -206,6 +211,9 @@ epv.day_livestem_turnover	  | (kgC/m2/day) | livestem turnover to dead wood
 epv.day_livecroot_turnover	  | (kgC/m2/day) | livestem turnover to dead wood 
 epv.day_deadleaf_turnover	  | (kgC/m2/day) | dead grass turnover to soil 
 
+
+[Back to top](#canopy-stratum-output-filter-variables)     
+
 #### Stratum: Carbon Daily Fluxes
 
 Variable Name|Units|Description
@@ -228,6 +236,8 @@ cdf.DOC_to_gw	    | (kgC/m2/day) |
 cdf.trans_sunlit	 | (m/m2/s) |  
 cdf.trans_shade	  | (m/m2/s ) |
 
+[Back to top](#canopy-stratum-output-filter-variables)    
+
 #### _Stratum:_ _Daily Phenology Fluxes_
 
 Variable Name|Units|Description
@@ -246,6 +256,8 @@ cdf.livestemc_transfer_to_livestemc	   | (kgC/m2/d) |
 cdf.deadstemc_transfer_to_deadstemc	   | (kgC/m2/d) | 
 cdf.livecrootc_transfer_to_livecrootc	 | (kgC/m2/d) | 
 cdf.deadcrootc_transfer_to_deadcrootc	 | (kgC/m2/d) | 
+
+[Back to top](#canopy-stratum-output-filter-variables)    
 
 #### _Stratum:_ _Daily Growth Fluxes_
 
@@ -279,6 +291,8 @@ cdf.deadcrootc_store_to_deadcrootc_transfer	  | (kgC/m2/d) |
 cdf.gresp_store_to_gresp_transfer	          | (kgC/m2/d) | 
 cdf.carbohydrate_transfer				 | (kg/m2/day) | 
 cdf.storage_transfer_prop				 | 0-1 |  
+
+[Back to top](#canopy-stratum-output-filter-variables)     
 
 #### _Stratum:_ _Turnover of Live Wood to Dead Wood_
 
@@ -316,6 +330,9 @@ cdf.cpool_deadcroot_gr	            | (kgC/m2/d) |
 cdf.transfer_deadcroot_gr	         | (kgC/m2/d) | 
 cdf.transfer_gr	        | (kgC/m2/d) |
 cdf.total_gr	        | (kgC/m2/d) |
+
+
+[Back to top](#canopy-stratum-output-filter-variables)     
 
 #### Daily Nitrogen Flux Variables
 #### _Stratum:_ _Daily Flux to Plant Pool_
@@ -363,6 +380,8 @@ ndf.npool_to_livecrootn_store	    | (kgN/m2/d) |
 ndf.npool_to_deadcrootn	            | (kgN/m2/d) | 
 ndf.npool_to_deadcrootn_store	    | (kgN/m2/d) | 
 
+[Back to top](#canopy-stratum-output-filter-variables)    
+
 #### _Stratum:_ _Annual Turnover of Storage to Transfer_
 
 Variable Name|Units|Description
@@ -383,6 +402,10 @@ ndf.livestemn_to_deadstemn	         | (kgN/m2/d) |
 ndf.livestemn_to_retransn	          | (kgN/m2/d) | 
 ndf.livecrootn_to_deadcrootn	       | (kgN/m2/d) |
 ndf.livecrootn_to_retransn	        | (kgN/m2/d) | 
+
+
+[Back to top](#canopy-stratum-output-filter-variables)     
+
 
 #### Stratum: Carbon State Variables (including sums for sources and sinks)    
 Plant carbon is not a direct output, the following variables must be combined to compute plantc:    
@@ -429,6 +452,9 @@ cs.frootc_store	     | (kgC/m2) | fine root C  stored from this years growth
 cs.gresp_store	     | (kgC/m2) | growth respiration C stored from this years growth 
 cs.cwdc	            | (kgC/m2) | coarse woody debris C
 
+
+[Back to top](#canopy-stratum-output-filter-variables)     
+
 #### _Stratum:_ _Sink for Respiration and Fire Losses_
 
 Variable Name|Units|Description
@@ -469,4 +495,6 @@ fe.canopy_subtarget_prop_mort  | |
 fe.canopy_subtarget_prop_mort_consumed | | 
 fe.canopy_subtarget_prop_c_consumed | | 
 fe.canopy_subtarget_c | | 
-fe.understory_c_consumed | | 
+fe.understory_c_consumed | |     
+
+[Back to top](#canopy-stratum-output-filter-variables) 
