@@ -13,19 +13,71 @@ Only one command line output option can be used in a RHESSys run - either histor
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
-x|meters|
-y|meters|
-z|meters|
-x|x_utm|
-cloud|0-1|
-rain_duration|hours per day|
-rain|meters of water|
-snow|meters of water|
-relative_humidity|0-1|
-vpd_max|Pa|
-wind|meters/second|wind speed
-wind_direction|degrees|    
-
+x| meters  |
+y |   meters  |
+z |   meters  |
+x_utm|meters   |
+y_utm|meters   |
+z_utm|meters   |
+rain_interpolate|| rain after interpolation
+tmax_interpolate|| tmax after interpolation
+tmin_interpolate ||tmin after interpolation
+area| m2|
+aspect|    degrees|
+atm_trans| 0 - 1  |
+base_station_effective_lai|    m^2 / m^2|
+cloud | 0 - 1  |
+cloud_fraction| 0 - 1|
+cloud_opacity | 0 - 1|
+CO2| ppm |
+cos_aspect| DIM |
+cos_slope| DIM |
+rain_duration| hours/day  |
+Delta_T | C degrees|
+e_dewpoint| Pa|
+e_horizon | cos of angle to normal of flat|
+e_horizon_topog | cos of angle to normal of flat|
+effective_lai| area wt. average m^2/m^2|
+lai||
+total_stemc||
+height||
+Kdown_diffuse | Kj/(m^2*day) |
+Kdown_diffuse_calc |Kj/(m^2*day) |
+Kdown_diffuse_adjustment  |0-1 |
+Kdown_diffuse_flat  |Kj/(m^2*day) |
+Kdown_diffuse_flat_calc |Kj/(m^2*day) |
+Kdown_direct   |Kj/(m^2*day) |
+Kdown_direct_calc Kj/(m^2*day) |
+Kdown_direct_adjustment   |0-1 |
+Kdown_direct_flat  | Kj/(m^2*day)|
+Kdown_direct_flat_calc |  Kj/(m^2*day) |
+LAI_temp_adjustment |0 - 1  |
+LAI_scalar |DIM|
+Ldown |W/m2 |
+Ldown_night  | W/m2 |
+Ldown_day  | W/m2  |
+ndep_NO3  |kg/m2/day |
+ndep_NH4  |kg/m2/day   |
+PAR_direct |umol(m^2*day) |
+PAR_diffuse    |umol(m^2*day) |
+precip_lapse_rate   |m water /m/m |
+radrat   | ratio |
+rain |m water |
+rain_hourly_total  | m water |
+relative_humidity   | 0 - 1  |
+sin_aspect |DIM|
+sin_slope |DIM|
+slope| degrees |
+snow |m water |
+snow_hourly_total||
+surface_Tday   |deg C |
+surface_Tnight |deg C |
+tdewpoint |degrees C |
+vpd_max   |Pa |
+w_horizon  |cos of angle to normal of flat |
+w_horizon_topog  |cos of angle to normal of flat |
+wind |m/s|
+wind_direction  |  degrees |    
 
 
 
