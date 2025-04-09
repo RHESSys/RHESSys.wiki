@@ -135,7 +135,7 @@ Filter 2: Daily Stratum output of variables in the Stratum Ecophysiological (epv
       output:    
         format: csv    
         path: "../out"    
-        filename: "XXX_basin"    
+        filename: "XXX_basin_daily"    
       basin:    
         ids: 1    
         variables: hill.gw_Qout, patch.streamflow, stratum.epv.proj_lai    
@@ -145,13 +145,15 @@ Filter 2: Daily Stratum output of variables in the Stratum Ecophysiological (epv
           output:    
             format: csv    
             path: "../out"    
-            filename: "XXX_stratum"    
+            filename: "XXX_stratum_daily"    
           stratum:    
             ids: 1:162:135119:13511901:135119011, 1:162:136790:13679001:136790021    
-            variables: epv.height, epv.proj_lai 
+            variables: height=epv.height, lai=epv.proj_lai 
 
 These filters will produce two output files in csv format, written to the out directory: XXX_basin.csv, XXX_stratum.csv.    
-XXX_stratum.csv will contain height and lai for 2 stratum, ID 135119011 & ID 136790021 (the first stratum in patch 13511901 and the first stratum in patch 13679002).    
+* XXX_basin_daily.csv will contain daily output for gw_Qout, streamflow, epv.proj_lai    
+    * the variable names in the basin output file will not include the level name prefix
+* XXX_stratum_daily.csv will contain daily height and lai for 2 stratum, ID 135119011 & ID 136790021 (the first stratum in patch 13511901 and the first stratum in patch 13679002).    
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Output-Filtering)    
 
