@@ -96,7 +96,7 @@ hourly_streamflow_DOC|   kgN/m2/day|
 ### Hillslope Substructures    
 The following variables require the substructure prefix as part of the variable name.    
 For example, variables in the Groundwater Substructure require the prefix _**gw.**_ before the variable name, i.e. groundwater storage = gw.storage    
-These variables must still include the _**hill.**_ prefix and output at the Basin level. To output groundwater storage, the variable must be listed in the Basin level output filter variable list as hill.gw.storage    
+These variables must still include the _**hill.**_ prefix and be output at the Basin level. To output groundwater storage, the variable must be listed in the Basin level output filter variable list as hill.gw.storage    
 
 
 Variable Name|Units|Description
