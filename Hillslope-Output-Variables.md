@@ -24,7 +24,9 @@ legacy/_Standard_ output (-b, -h, -z, -p, -c command line options)
 
 
 
-# Daily Hillslope Output
+# Daily Hillslope Output    
+(can only output at the Basin level - must use _**hill.**_ before each variable below, i.e. _hill.base_flow_, in the Basin Filter variable list)    
+
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|         
 x|                            meters|  
@@ -43,3 +45,28 @@ hourly_streamflow_NO3|   kgN/m2/day|
 hourly_streamflow_NH4|   kgN/m2/day|           
 hourly_streamflow_DON|   kgN/m2/day|           
 hourly_streamflow_DOC|   kgN/m2/day| 
+
+
+### Hillslope Substructures    
+The following variables require the substructure prefix as part of the variable name.    
+For example, variables in the Groundwater Substructure require the prefix _**gw.**_ before the variable name, i.e. groundwater storage = gw.storage    
+These variables must still include the _**hill.**_ prefix and output at the Basin level. To output groundwater storage, the variable must be listed in the Basin level output filter variable list as hill.gw.storage    
+
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|    
+gw.storage      |  m (water)|
+ gw.NO3  |  kgN/m2 |      
+gw.NH4  |  kgN/m2 |      
+gw.DOC  |  kgC/m2 |
+gw.DON  |  kgN/m2 |
+gw.Qout | m/m2/day|
+gw.NO3out |        kgN/m2/day|
+gw.NH4out |        kgN/m2/day|
+gw.DONout |        kgN/m2/day|
+gw.DOCout |        kgC/m2/day|
+gw.hourly_Qout |   m/m2/day  |
+gw.hourly_NO3out | kgN/m2/day|
+gw.hourly_NH4out | kgN/m2/day|
+gw.hourly_DONout | kgN/m2/day|
+gw.hourly_DOCout | kgC/m2/day|
