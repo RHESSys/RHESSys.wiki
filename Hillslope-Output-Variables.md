@@ -10,7 +10,7 @@
 * [Yearly Hillslope Output](#yearly-hillslope-output)    
 * [Monthly Hillslope Output](#monthly-hillslope-output)    
 * [Daily Hillslope Output](#daily-hillslope-output)    
-    * [Groundwater Substructure](#hillslope-substructures)
+    * [Groundwater Substructure](#daily-hillslope-substructures)
 
 
 ***
@@ -93,7 +93,7 @@ hourly_streamflow_DOC|   kgN/m2/day|
 
 [Back to top](#hillslope-output-filter-variables)    
 
-### Hillslope Substructures    
+### Daily Hillslope Substructures    
 The following variables require the substructure prefix as part of the variable name.    
 For example, variables in the Groundwater Substructure require the prefix _**gw.**_ before the variable name, i.e. groundwater storage = gw.storage    
 These variables must still include the _**hill.**_ prefix and be output at the Basin level. To output groundwater storage, the variable must be listed in the Basin level output filter variable list as hill.gw.storage    
