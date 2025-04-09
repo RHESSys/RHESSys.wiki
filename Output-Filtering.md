@@ -95,15 +95,18 @@ Patch|precip=|total_water_in|Precipitation
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Output-Filtering)    
  
-#### Output Filter Conditions    
+## Output Filter Conditions    
 There are three parts to a filter:    
-1️⃣ **timestep**: specify daily, monthly, yearly    
-2️⃣ **output**:     
-   * **_format_**: specify the output format wanted (i.e. csv, netcdf),     
-   * **_path_**: specify the path where to write the output to (i.e. the _out_ directory),     
-   * **_filename_**: specify the prefix to give to the output filename (if _csv_ format with a filename prefix of _W8_basin_daily_ is designated, a file titled _W8_basin_daily.csv_ will be produced in the directory specified for path)    
+### 1️⃣ **timestep**:    
+   * specify one of the following: _daily_, _monthly_, _yearly_    
+### 2️⃣ **output**:     
+   * **_format_**: specify the type of file to write output to (i.e. csv or netcdf),     
+   * **_path_**: specify the path (directory) where the output file will be written to (i.e. the _out_ directory),     
+   * **_filename_**: specify a prefix for the output filename    
+        * (i.e. if **format** is set to _csv_ & **filename** is set to _W8_basin_daily_, a file named _W8_basin_daily.csv_ will be produced in the directory that **path** is set to)    
 
-3️⃣ **level_name**: 👉  simply list the spatial level wanted: _basin_, _zone_, _patch_, _stratum_ (don't write the word _level_ - just specify the name of the spatial level of output wanted; _hillslope_ is not available - can only output _hillslope_ variables at _basin_ level)   
+### 3️⃣ **level_name**:    
+👉  simply list the spatial level wanted: _basin_, _zone_, _patch_, _stratum_ (do not include the word _level_ - just specify the name of the spatial level of output wanted; _hillslope_ is not available - can only output _hillslope_ variables at _basin_ level)   
    * **_ids_**: indicate what spatial ID's (ids) to output    
        * to output all ID's for a spatial level, use 1    
        * to output only specific locations (i.e. specific patches or stratum), give the hierarchal nested ID of the location of interest, this is the ID of the location wanted, preceded by the ID's of each of it's parent containers (i.e. to output a particular patch, give the basin/hillslope/zone ID's that it lives in before the actual patch ID - the patch 'address'      
@@ -112,9 +115,9 @@ There are three parts to a filter:
         (BasinID:HillslopeID:ZoneID:PatchID:StratumID, BasinID:HillslopeID:ZoneID:PatchID:StratumID)    
        * ℹ️  A worldfile typically has one basin, with multiple hillslopes and numerous zones/patches/stratum. If you are requesting Basin output, the **_ids:_** option would just be 1 since there is only 1 basin; if you want zone/patch/stratum output and you want ALL patches or stratum, _ids:_ would be 1 - **BUT** if you only wanted output for specific patches you would list the 'address' of those patches in a patch filter: the basinID, hillslopeID, zoneID, and patchID for each patch you want output for - so if you wanted output for patch 123 that lives in zone 123, that lives in hillslope 12, that lives in basin 1 - you would define the **_ids:_** options as: 1:12:123:123 . Multiple ID's can be included (i.e. you can list 3 patches, 10 stratum, 2 zones etc...) by separating 'addresses' by a comma.    
        * to output ALL ID's of a level that occur in the parent container of that level, only list the 'address' up to that levels parent container, i.e. in a _patch level filter_ - if you want output for all patches in a particular hillslope, list only the BasinID:HillslopeID for the **ids:** option. For example, a worldfile with aspatial patches (MSR) (where each _Patch Family_ contains 3 patches), in a patch level filter:    
-            * 1:12 will print results for all patches in hillslope 12    
-            * 1:12:123 will print results for all patches in zone 123 (results for all 3 patches)    
-            * 1:12:123:12301 will print results only for patch 12301 (no results for the other two patches - 12302 or 12303)         
+            * 1:12 will print results for all patch families/patches in hillslope 12    
+            * 1:12:123 will print results for all patches in zone 123 (results for all 3 patches in patch family 123)    
+            * 1:12:123:12301 will print results only for patch 12301 in patch family 123 (no results for the other two patches - 12302 or 12303)         
        
    * **_variables_**: list the variables you want to output    
        * Most processing inside RHESSys is done at the sub-levels to basin, i.e. in the patch or stratum levels.    
@@ -123,7 +126,7 @@ There are three parts to a filter:
        * Spatial aggregation: To have output variables aggregated to the level of a parent container, _variables_ must be designated by the spatial level the processing is done at followed by a dot (.) then the exact variable name. For example - LAI is processed at the patch/stratum level, so if you want patch level LAI aggregated to **Basin** level output - list _basin_ for the Output Filter **_level_**, then the Output Filter _**variable**_ must be written as _**patch.lai**_. (But - If requesting **Patch** level _lai_ output (rather than basin level output), then you just list the name of the variable and don't need the prefix - since lai is processed within that spatial level already).   
 
 Example output filter text file containing two filters:    
-Filter 1: Daily Basin output (hillslope, patch, & stratum variables aggregated to Basin level spatial output)    
+Filter 1: Daily Basin output (a hillslope, a patch, & a stratum variable aggregated to Basin level spatial output)    
 Filter 2: Daily Stratum output of variables in the Stratum Ecophysiological (epv) subroutine for two specific stratum (note the basinID:hillslopeID:zoneID:patchID:stratumID are listed for 2 specific stratum):
 
 
