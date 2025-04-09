@@ -3,13 +3,15 @@
 
 [Back to Filter Information](https://github.com/RHESSys/RHESSys/wiki/Output-Filtering)    
 
-All variables from each of the sub-levels (hillslope, zone, patch, canopy strata) are available aggregated to the basin area with an _OUTPUT FILTER_: when **-of OutputFilterFileName.yml** is used on the command line.    
+Basin level output represents an aggregated summary of variables from the lower spatial hierarchy levels. Aggregated values (e.g., sums or averages) from all lower levels are scaled by area.    
+    
+All state variables from each of the sub-levels (hillslope, zone, patch, canopy strata) are available aggregated to the basin area with an _OUTPUT FILTER_: when **-of OutputFilterFileName.yml** is used on the command line.    
 
-    ℹ️ Output Filters give the user more control and more options over desired output.    
-    Only limited predetermined (legacy/_STANDARD_) basin output variables are generated when the -b command line option is used rather than 
-    the -of command line option.    
+    ℹ️ Output Filters give the user more control and more options over desired output. An Output Filter can output any state variable, 
+    compared to the limited number of predetermined (legacy/STANDARD) basin output variables that are generated when the -b command line 
+    option is used rather than the -of command line option.    
     Only one command line output option can be used in a RHESSys run - either:    
-    **Output Filter output (-of command line option)** (RECOMMENDED)     
+    Output Filter output (-of command line option) (RECOMMENDED)     
     OR    
     legacy/_Standard_ output (-b, -h, -z, -p, -c command line options)    
 
@@ -37,6 +39,7 @@ All variables from each of the sub-levels (hillslope, zone, patch, canopy strata
     * Variable name reassignment is not available at the Basin level    
     * Arithmetic expression is not available at the Basin level - variables can not be combined (i.e. added together, multiplied, etc...)    
     * If the desired output is a combination of multiple different variables, each variable must be output separately at the Basin level and combined post processing (i.e. if you want Stream Nitrate, output both hill.streamflow_NO3 and hill.gw.NO3out and combine post processing)    
+    * If a variable is already combined at a sub-level, that combined variable is also available at the Basin level (i.e. Total plant carbon (cs.total_plantc) is a stratum variable that is the result of combining 22 variables. As this variable is already produced at the stratum level, it is also available aggregated to the Basin level, so there is no need to output all 22 variables necessary for total plant carbon, only the variable stratum.cs.total_plantc must be output at Basin level.)    
     * The sub-level name must be included as a prefix to its associated variable, i.e.     
         * streamflow is a Patch level variable - to output at the Basin level the variable must be listed as patch.streamflow    
         * if a variable is a sub-structure of a level, both the level and the sub-structure names must be included: soil nitrogen is a sub structure variable at the patch level - to output it at the Basin level the variable must be listed as patch.soil_ns.totaln   
