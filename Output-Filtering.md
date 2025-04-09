@@ -159,8 +159,15 @@ These filters will produce two output files in csv format, written to the out di
 
 #### Level and Variable composition    
 You need to know where your variables of choice are actually processed within RHESSys (i.e. Photosynthesis is processed at the Stratum level, Soil Carbon is processed at the patch level), or if the output you are eventually after is actually comprised of several variables (i.e. Patch level ET is actually the combination of six separate variables - see table above).    
-You may be able to combine those variables in the output filter so that only the actual variable you want is output to the results file, i.e. Soil Evaporation is the combination of Patch level variables _exfiltration_sat_zone_ & _exfiltration_unsat_zone_ (rather than outputting each variable, these can be combined in a patch output filter as **soil_evap=exfiltration_sat_zone+exfiltration_unsat_zone** so that only the variable **soil_evap** is written to the results file - this can help cut down on the size of the output file, and/or reduce the need for post processing actions).   
-👉 unlike the Zone, Patch, and Stratum levels, variables can not be combined or renamed when aggregated to the Basin level - at the Basin level you would have to output each variable and combine them post processing unless the combined variable already exists at its processing level (i.e. total plant carbon (cs.total_plantc) is a stratum variable that is the combination of 22 stratum variables and has already been computed, so total plant carbon can also be output at the Basin level).
+
+You may be able to combine those variables in the output filter so that only the actual variable you want is output to the results file    
+* i.e. Soil Evaporation is the combination of Patch level variables _exfiltration_sat_zone_ & _exfiltration_unsat_zone_    
+* rather than outputting each variable, these can be combined in a patch output filter as **soil_evap=exfiltration_sat_zone+exfiltration_unsat_zone** so that only the variable **soil_evap** is written to the results file    
+* this can help cut down on the size of the output file, and/or reduce the need for post processing actions). 
+
+👉  unlike the Zone, Patch, and Stratum levels, variables can not be combined or renamed when aggregated to the Basin level    
+* at the Basin level you would have to output each variable and combine them post processing unless the combined variable already exists at its processing level    
+    * i.e. total plant carbon (cs.total_plantc) is a stratum variable that is the combination of 22 stratum variables and has already been computed, so total plant carbon can also be output at the Basin level as stratum.cs.total_plantc.
 
 When output is needed at a spatial level other than the level that variable is internally processed at - the processing level must be included as a prefix to that variable name (the level name + the variable name):   
 
