@@ -4,12 +4,18 @@
 
 [Back to Filter Information](https://github.com/RHESSys/RHESSys/wiki/Output-Filtering)    
 
-ℹ️ Output Filters give the user more control and more options over desired output.    
-Only limited predetermined (legacy/_STANDARD_) hillslope output variables are generated when the -h command line option is used rather than the -of command line option.    
-Only one command line output option can be used in a RHESSys run - either:    
-**Output Filter output (-of command line option)** (RECOMMENDED)     
-OR    
-legacy/_Standard_ output (-b, -h, -z, -p, -c command line options)  
+
+
+* [Rules for Hillslope Output](#rules-for-hillslope-output)    
+* [Yearly Hillslope Output](#yearly-hillslope-output)    
+* [Monthly Hillslope Output](#monthly-hillslope-output)    
+* [Daily Hillslope Output](#daily-hillslope-output)    
+    * [Groundwater Substructure](#hillslope-substructures)
+
+
+***
+
+### Rules for Hillslope Output    
 
 * Hillslope variables can only be aggregated FROM the hillslope level to Basin level - but can not be output AT the Hillslope level.    
 * If hillslope associated output variables are desired for a specific hillslope - you may want to run just the specific hillslope as a single basin (i.e. make a worldfile where just the hillslope of interest is used as the basin).    
@@ -21,6 +27,44 @@ legacy/_Standard_ output (-b, -h, -z, -p, -c command line options)
         * Run hillslope2 with a Basin level output filter listing the variable hill.streamflow_NO3    
         * etc... for each hillslope    
         * This would then give you the nitrate for each individual hillslope (aka subbasin)    
+
+
+***
+
+
+# Yearly Hillslope Output    
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|     
+gw_Qout||
+gw_storage||
+num_threshold||
+et||
+streamflow||
+length ||
+denitrif||
+DOC_loss||
+DON_loss||
+stream_NO3||
+stream_NH4||
+psn||    
+
+
+
+# Monthly Hillslope Output    
+
+Variable Name|Units|Description
+|--------------------|---------------------------|-----------------|  
+snowpack||
+et||
+streamflow||
+length ||
+denitrif||
+DOC_loss||
+DON_loss||
+stream_NO3||
+stream_NH4||
+psn||
 
 
 
