@@ -95,8 +95,8 @@ Patch|precip=|total_water_in|Precipitation
 
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Output-Filtering)    
  
-## Output Filter Conditions    
-There are three parts to a filter:    
+# Output Filter Conditions    
+## There are three parts to a filter:    
 ### 1️⃣ **timestep**:    
    * specify one of the following: _daily_, _monthly_, _yearly_    
 ### 2️⃣ **output**:     
@@ -124,8 +124,8 @@ There are three parts to a filter:
        * Must use the variable names associated with the temporal/spatial level of output    
        * Some variables are parts of subroutines - so the variable name may require the subroutine abbreviation & the variable name    
        * Spatial aggregation: To have output variables aggregated to the level of a parent container, _variables_ must be designated by the spatial level the processing is done at followed by a dot (.) then the exact variable name. For example - LAI is processed at the patch/stratum level, so if you want patch level LAI aggregated to **Basin** level output - list _basin_ for the Output Filter **_level_**, then the Output Filter _**variable**_ must be written as _**patch.lai**_. (But - If requesting **Patch** level _lai_ output (rather than basin level output), then you just list the name of the variable and don't need the prefix - since lai is processed within that spatial level already).   
-
-Example output filter text file containing two filters:    
+***
+#### Example output filter text file containing two filters:    
 Filter 1: Daily Basin output (a hillslope, a patch, & a stratum variable aggregated to Basin level spatial output)    
 Filter 2: Daily Stratum output of variables in the Stratum Ecophysiological (epv) subroutine for two specific stratum (note the basinID:hillslopeID:zoneID:patchID:stratumID are listed for 2 specific stratum):
 
@@ -160,7 +160,7 @@ These filters will produce two output files in csv format, written to the out di
 #### Level and Variable composition    
 You need to know where your variables of choice are actually processed within RHESSys (i.e. Photosynthesis is processed at the Stratum level, Soil Carbon is processed at the patch level), or if the output you are eventually after is actually comprised of several variables (i.e. Patch level ET is actually the combination of six separate variables - see table above).    
 You may be able to combine those variables in the output filter so that only the actual variable you want is output to the results file, i.e. Soil Evaporation is the combination of Patch level variables _exfiltration_sat_zone_ & _exfiltration_unsat_zone_ (rather than outputting each variable, these can be combined in a patch output filter as **soil_evap=exfiltration_sat_zone+exfiltration_unsat_zone** so that only the variable **soil_evap** is written to the results file - this can help cut down on the size of the output file, and/or reduce the need for post processing actions).   
-(👉 unlike the zone, patch, and stratum levels, variables can not be combined or renamed when aggregated to the Basin level - at the basin level you would have to output each variable and combine them post processing).
+👉 unlike the Zone, Patch, and Stratum levels, variables can not be combined or renamed when aggregated to the Basin level - at the Basin level you would have to output each variable and combine them post processing unless the combined variable already exists at its processing level (i.e. total plant carbon (cs.total_plantc) is a stratum variable that is the combination of 22 stratum variables and has already been computed, so total plant carbon can also be output at the Basin level).
 
 When output is needed at a spatial level other than the level that variable is internally processed at - the processing level must be included as a prefix to that variable name (the level name + the variable name):   
 
