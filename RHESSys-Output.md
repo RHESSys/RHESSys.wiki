@@ -19,7 +19,7 @@ These pages refer to standard legacy output - the method used prior to the imple
 While RHESSys is still capable of outputting in this format - Output Filters are now the recommended method to use.    
 
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Standard-(legacy)-output"> Standard RHESSys output (legacy)</a>    
-    + <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#generating-rhessys-output"> Generating output</a>    
+    + <a href="https://github.com/RHESSys/RHESSys/wiki/Standard-(legacy)-output#generating-rhessys-output"> Generating output</a>    
     + <a href="https://github.com/RHESSys/RHESSys/wiki/looking-at-rhessys-output"> Looking at output</a>    
         + <a href="https://github.com/RHESSys/RHESSysIOinR"> RHESSysIOinR package</a>    
     + <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#output-file-maintenance"> Output File Maintenance</a>    
