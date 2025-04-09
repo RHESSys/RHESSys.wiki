@@ -5,12 +5,13 @@
 
 These are output variables available with an _OUTPUT FILTER_: when **-of OutputFilterFileName.yml** is used on the command line.   
  
-ℹ️ Output Filters give the user more control and more options over desired output.    
-Only limited predetermined (legacy/_STANDARD_) zone output variables are generated when the -z command line option is used rather than the -of command line option.    
-Only one command line output option can be used in a RHESSys run - either:    
-**Output Filter output (-of command line option)** (RECOMMENDED)     
-OR    
-legacy/_Standard_ output (-b, -h, -z, -p, -c command line options)    
+    ℹ️ Output Filters give the user more control and more options over desired output.    
+    Only limited predetermined (legacy/_STANDARD_) zone output variables are generated when the -z command line option is used rather than 
+    the -of command line option.    
+    Only one command line output option can be used in a RHESSys run - either:    
+    **Output Filter output (-of command line option)** (RECOMMENDED)     
+    OR    
+    legacy/_Standard_ output (-b, -h, -z, -p, -c command line options)    
  
 
 # Monthly and Yearly Output    
