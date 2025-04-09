@@ -4,9 +4,14 @@
 [Back to Filter Information](https://github.com/RHESSys/RHESSys/wiki/Output-Filtering)    
 
 These are output variables available with an _OUTPUT FILTER_: when **-of OutputFilterFileName.yml** is used on the command line.    
-Limited predetermined (historical) _STANDARD_ output variables are generated when the -c command line option is used - in lieu of the -of command line option.    
-Only one command line output option can be used in a RHESSys run - either historical Standard output (-b, -h, -z, -p, -c) OR Output Filter output (-of).   
 
+    ℹ️ Output Filters give the user more control and more options over desired output.    
+    Only limited predetermined (legacy/_STANDARD_) stratum output variables are generated when the -c command line option is used rather than 
+    the -of command line option.    
+    Only one command line output option can be used in a RHESSys run - either:    
+    **Output Filter output (-of command line option)** (RECOMMENDED)     
+    OR    
+    legacy/_Standard_ output (-b, -h, -z, -p, -c command line options)  
 Name reassignment can be used in the output filter at the stratum level in order to simplify output names for user convenience, i.e.    
 lai=epv.proj_lai    
 
