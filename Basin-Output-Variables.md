@@ -20,21 +20,23 @@ All state variables from each of the sub-levels (hillslope, zone, patch, canopy 
     * All **daily** sub-level variables can be aggregated to Basin level at a daily timestep    
     * Only variables that are available for a sub-level at a monthly timestep can also be output for Basin level at a monthly timestep    
     * Only variables that are available for a sub-level at a yearly timestep can also be output for Basin level at a yearly timestep    
-        * [Hillslope](https://github.com/RHESSys/RHESSys/wiki/Hillslope-Output-Variables)    
-            * [Yearly](https://github.com/RHESSys/RHESSys/wiki/Hillslope-Output-Variables#yearly-hillslope-output)    
-            * [Monthly](https://github.com/RHESSys/RHESSys/wiki/Hillslope-Output-Variables#monthly-hillslope-output)    
-            * [Daily](https://github.com/RHESSys/RHESSys/wiki/Hillslope-Output-Variables#daily-hillslope-output)    
-        * [Zone](https://github.com/RHESSys/RHESSys/wiki/Zone-Output-Variables)    
-            * [Yearly/Monthly](https://github.com/RHESSys/RHESSys/wiki/Zone-Output-Variables#monthly-and-yearly-output)    
-            * [Daily](https://github.com/RHESSys/RHESSys/wiki/Zone-Output-Variables#daily-output)    
-        * [Patch](https://github.com/RHESSys/RHESSys/wiki/Patch-Output-Variables)    
-            * [Yearly](https://github.com/RHESSys/RHESSys/wiki/Patch-Output-Variables#yearly-output)    
-            * [Monthly](https://github.com/RHESSys/RHESSys/wiki/Patch-Output-Variables#monthly-output)    
-            * [Daily](https://github.com/RHESSys/RHESSys/wiki/Patch-Output-Variables#daily-output)    
-        * [Stratum](https://github.com/RHESSys/RHESSys/wiki/Stratum-Output-Variables)     
-            * [Yearly](https://github.com/RHESSys/RHESSys/wiki/Stratum-Output-Variables#yearly-stratum-output-variables)    
-            * [Monthly](https://github.com/RHESSys/RHESSys/wiki/Stratum-Output-Variables#monthly-stratum-output-variables)    
-            * [Daily](https://github.com/RHESSys/RHESSys/wiki/Stratum-Output-Variables#daily-stratum-output-variables)    
+
+    * [Hillslope](https://github.com/RHESSys/RHESSys/wiki/Hillslope-Output-Variables)    
+        * [Yearly](https://github.com/RHESSys/RHESSys/wiki/Hillslope-Output-Variables#yearly-hillslope-output)    
+        * [Monthly](https://github.com/RHESSys/RHESSys/wiki/Hillslope-Output-Variables#monthly-hillslope-output)    
+        * [Daily](https://github.com/RHESSys/RHESSys/wiki/Hillslope-Output-Variables#daily-hillslope-output)    
+    * [Zone](https://github.com/RHESSys/RHESSys/wiki/Zone-Output-Variables)    
+        * [Yearly/Monthly](https://github.com/RHESSys/RHESSys/wiki/Zone-Output-Variables#monthly-and-yearly-output)    
+        * [Daily](https://github.com/RHESSys/RHESSys/wiki/Zone-Output-Variables#daily-output)    
+    * [Patch](https://github.com/RHESSys/RHESSys/wiki/Patch-Output-Variables)    
+        * [Yearly](https://github.com/RHESSys/RHESSys/wiki/Patch-Output-Variables#yearly-output)    
+        * [Monthly](https://github.com/RHESSys/RHESSys/wiki/Patch-Output-Variables#monthly-output)    
+        * [Daily](https://github.com/RHESSys/RHESSys/wiki/Patch-Output-Variables#daily-output)    
+    * [Stratum](https://github.com/RHESSys/RHESSys/wiki/Stratum-Output-Variables)     
+        * [Yearly](https://github.com/RHESSys/RHESSys/wiki/Stratum-Output-Variables#yearly-stratum-output-variables)    
+        * [Monthly](https://github.com/RHESSys/RHESSys/wiki/Stratum-Output-Variables#monthly-stratum-output-variables)    
+        * [Daily](https://github.com/RHESSys/RHESSys/wiki/Stratum-Output-Variables#daily-stratum-output-variables)    
+
 * Only code defined named variables can be output at the Basin level    
     * Variable name reassignment is not available at the Basin level    
     * Arithmetic expression is not available at the Basin level - variables can not be combined (i.e. added together, multiplied, etc...)    
