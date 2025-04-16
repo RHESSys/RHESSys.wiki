@@ -1,4 +1,14 @@
+Output Filters give the user more control and more options over desired output. An Output Filter can output any and/or select state variables (compared to the limited number of predetermined variables that are generated with Legacy/Standard options).    
+Only **one** command line option style can be used to generate output from a RHESSys run - either:    
+1. **Output Filter (-of command line option) (RECOMMENDED)**      
+OR    
+1. legacy/_Standard_ (-b, -h, -z, -p, -c command line options)    
+
+
+
 ## Output Filter variables    
+
+
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Basin-Output-Variables"> Basin Variables</a>    
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Hillslope-Output-Variables"> Hillslope Variables</a>    
 + <a href="https://github.com/RHESSys/RHESSys/wiki/Zone-Output-Variables"> Zone Variables</a>    
