@@ -17,9 +17,9 @@ All state variables from each of the sub-levels (hillslope, zone, patch, canopy 
 
 
 * Not every state variable is available at every temporal level, i.e. there are variables that can only be output at a daily timestep, and selected variables available at a monthly or yearly timestep.     
-    * All **daily** sub-level variables can be aggregated to Basin level    
-    * Only variables that are available at a monthly timestep for a sub-level can also be output at Basin level at a monthly timestep    
-    * Only variables that are available at a yearly timestep for a sub-level can also be output at Basin level at a yearly timestep    
+    * All **daily** sub-level variables can be aggregated to Basin level at a daily timestep    
+    * Only variables that are available for a sub-level at a monthly timestep can also be output for Basin level at a monthly timestep    
+    * Only variables that are available for a sub-level at a yearly timestep can also be output for Basin level at a yearly timestep    
         * [Hillslope](https://github.com/RHESSys/RHESSys/wiki/Hillslope-Output-Variables)    
             * [Yearly](https://github.com/RHESSys/RHESSys/wiki/Hillslope-Output-Variables#yearly-hillslope-output)    
             * [Monthly](https://github.com/RHESSys/RHESSys/wiki/Hillslope-Output-Variables#monthly-hillslope-output)    
@@ -38,7 +38,7 @@ All state variables from each of the sub-levels (hillslope, zone, patch, canopy 
 * Only code defined named variables can be output at the Basin level    
     * Variable name reassignment is not available at the Basin level    
     * Arithmetic expression is not available at the Basin level - variables can not be combined (i.e. added together, multiplied, etc...)    
-    * If the desired output is a combination of multiple different variables, each variable must be output separately at the Basin level and combined post processing (i.e. if you want Stream Nitrate, output both hill.streamflow_NO3 and hill.gw.NO3out and combine post processing)    
+    * If the desired output is a combination of multiple different variables, each variable must be output separately at the Basin level and combined post processing (i.e. if you want Basin level Stream Nitrate, output both hill.streamflow_NO3 and hill.gw.NO3out and combine post processing)    
     * If a variable is already combined at a sub-level, that combined variable is also available at the Basin level (i.e. Total plant carbon (cs.total_plantc) is a stratum variable that is the result of [combining 22 variables](https://github.com/RHESSys/RHESSys/wiki/Output-Variable-Information#total-plant-carbon). As this variable is already produced at the stratum level, it is also available aggregated to the Basin level, so there is no need to output all 22 variables necessary for total plant carbon, only the variable stratum.cs.total_plantc must be output at Basin level.)    
     * The sub-level name must be included as a prefix to its associated variable, i.e.     
         * streamflow is a Patch level variable - to output at the Basin level the variable must be listed as patch.streamflow    
