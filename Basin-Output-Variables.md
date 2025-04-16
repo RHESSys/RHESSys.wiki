@@ -7,13 +7,13 @@ Basin level output represents an aggregated summary of variables from the lower 
     
 All state variables from each of the sub-levels (hillslope, zone, patch, canopy strata) are available aggregated to the basin area with an _OUTPUT FILTER_: when **-of OutputFilterFileName.yml** is used on the command line.    
 
-    ℹ️ Output Filters give the user more control and more options over desired output. An Output Filter can output any state variable, 
-    compared to the limited number of predetermined (legacy/STANDARD) basin output variables that are generated when the -b command line 
-    option is used rather than the -of command line option.    
-    Only one command line output option can be used in a RHESSys run - either:    
-    Output Filter output (-of command line option) (RECOMMENDED)     
+    ℹ️ Output Filters give the user more control and more options over desired output. An Output Filter can output any and/or select state 
+    variable (compared to the limited number of predetermined basin output variables that are generated with the legacy/STANDARD -b command 
+    line option).    
+    Only **one** command line output option style can be used to generate output from a RHESSys run - either:    
+    1. Output Filter (-of command line option) (RECOMMENDED)     
     OR    
-    legacy/_Standard_ output (-b, -h, -z, -p, -c command line options)    
+    2. legacy/_Standard_ (-b, -h, -z, -p, -c command line options)    
 
 
 * Not every state variable is available at every temporal level, i.e. there are variables that can only be output at a daily timestep, and selected variables available at a monthly or yearly timestep.     
