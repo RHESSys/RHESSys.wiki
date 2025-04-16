@@ -35,5 +35,5 @@ While RHESSys is still capable of outputting in this format - Output Filters are
     + <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#output-file-maintenance"> Output File Maintenance</a>    
     + <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#output-design"> Output Design</a>    
     + <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#spatialtemporal-output-options"> Spatial/Temporal combination output options</a>    
-        + <a href="https://github.com/RHESSys/RHESSys/wiki/RHESSys-output#output-variables"> Standard RHESSys Output Variables</a>  
+        + <https://github.com/RHESSys/RHESSys/wiki/Standard-(legacy)-output#spatialtemporal-output-options"> Standard RHESSys Output Variables</a>  
 ***
