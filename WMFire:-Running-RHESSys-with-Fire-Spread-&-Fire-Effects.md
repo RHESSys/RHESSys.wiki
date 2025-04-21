@@ -40,7 +40,7 @@ Make sure you have the associated libwmfire.dylib within the directory where RHE
 
 
 ### Running RHESSys-WMFire    
-At this time, the firespread model works with the standard implementation of the model - as of 6/1/2023 the Multiscale Routing implementation is under testing and will be ready very soon.    
+The firespread model works with both the standard implementation and the Multiscale Routing implementation of the model.
 
 1. Export the patch, DEM, hillslope, and zone maps (that were used to generate the worldfile that will be used to run RHESSys with WMFire) as _**ascii**_ files.    
 Null values MUST be exported as -9999; i.e. if exporting from GRASS gis:    
