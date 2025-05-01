@@ -54,16 +54,17 @@ Set this parameter value to simulate the historic fire frequency (fire return in
 The natural fire rotation (or FRI) for the area of interest can be determined with data from [LANDFIRE](https://www.landfire.gov/). ([Notes on downloading the data](https://github.com/RHESSys/RHESSys/wiki/Landfire-Data)).      
 The mean_ign parameter value can be calibrated for by running the model multiple times with a potential value. The model must be run many times with a potential mean_ign value as each instance of ignition is random, and may or may not produce a fire. An average over many attempts is necessary to determine if a mean_ign value actually produces a particular FRI. For example:        
 Run the model for 100 years, repeat the simulation 100 times with the same **mean_ign** value (i.e. 2.5), output the FireSizes.txt file (by setting fire_write parameter to 1).    
+To find the modeled FRI - you need the total number of pixels burned over all simulations, the total number of years over all simulations, and the number of pixels in the watershed.    
 Calculate the AVERAGE number of pixels burned over 100 years (from the _Size_ variable in the _FireSizes.txt_ output file) across all 100 runs (i.e. the average number of pixels that burn over 100 years: in run 1 - 8160 pixels burned over 100 years, in run 2 - 10450 pixels burned over 100 years (so that is a total of 200 years run), etc... (8160+10450)/200 = 93.05 AVERAGE number of pixels that burn over a 100 year simulation).   
-To find the modeled FRI - you need the total number of pixels burned over the simulation period, the number of years simulated, and the number of pixels in the watershed:    
+ 
 
 ```
 FRI = (Pixels in watershed / (total pixels burned over all simulations/total years of all simulations)         
 ```    
 For example:    
 total watershed pixels=6062    
-total number of pixels burned over two simulations=18610 (8160+10450)    
-two 100 year simulations=200    
+total number of pixels burned over all (two) simulations=18610 (8160+10450)    
+total number of years simulated over all (two 100 year) simulations=200    
 6062/(18610/200) =  65.14777 FRI    
 
 i.e. in R/Rstudio:    
