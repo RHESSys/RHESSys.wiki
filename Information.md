@@ -33,10 +33,10 @@ Size|Year|Month|Wind Direction|Wind Speed|Number of ignitions
 0   |1984|11   |3.64495       |2.19864   |3    
 
 > NOTE: To convert Size output to hectares burned - multiply the Size in pixels by 0.09, i.e.  if model Size output variable is 25: 25*0.09=2.25 hectare size fire.    
-NOTE: To calculate a fire return interval: FRI = (Pixels in watershed * years simulated) / total pixels burned    
+NOTE: To calculate a fire return interval: FRI = Pixels in watershed/(total pixels burned over all runs/total simulation years of all runs)    
 If running a mixed resolution watershed, i.e. riparian area is 30meters and upland area is 90meters - account for the number of pixels -
 a 30 meter patch is one pixel, a 90 meter patch (30x30m) is nine pixels    
-To calculate percent of watershed burned: # of pixels burned/# of pixels in watershed    
+To calculate percent of watershed burned: (# of pixels burned/# of pixels in watershed)*100    
 
 * fire_write 2 = outputs three grids of burn/grid iteration, will produce grids for every month (so this can generate a lot of files!)        
 * fire_write 3 = outputs all grids that RHESSys fed into WMfire, this will generate the most detailed fire output--this is additional WMFire output, not RHESSys     
@@ -50,20 +50,30 @@ Use in conjunction with fire_write parameter when it is set to 1
 * When running multiple simulations at the same time, create a unique fire.def file for each simulation, assign a different number to the fire_size_name parameter in each fire.def file - also generate a header file for each instance referring to the associated fire.def file    
 
 ### Fire Definition File Parameter mean_ign    
-Set this value to simulate the historic fire frequency (fire return interval - FRI) for the area being modeled.    
+Set this parameter value to simulate the historic fire frequency (fire return interval - FRI) for the area being modeled.    
 The natural fire rotation (or FRI) for the area of interest can be determined with data from [LANDFIRE](https://www.landfire.gov/). ([Notes on downloading the data](https://github.com/RHESSys/RHESSys/wiki/Landfire-Data)).      
 The mean_ign parameter value can be calibrated for by running the model multiple times with a potential value. The model must be run many times with a potential mean_ign value as each instance of ignition is random, and may or may not produce a fire. An average over many attempts is necessary to determine if a mean_ign value actually produces a particular FRI. For example:        
 Run the model for 100 years, repeat the simulation 100 times with the same **mean_ign** value (i.e. 2.5), output the FireSizes.txt file (by setting fire_write parameter to 1).    
-Calculate the average number of total pixels burned over 100 years (from the _Size_ variable in the _FireSizes.txt_ output file) across all 100 runs (i.e. the average number of total pixels that burn over 100 years: in run 1 - 8160 pixels burned over 100 years, in run 2 - 10450 pixels burned over 100 years, etc... (8160+10450)/2 = 9305 average number of total pixels burned over 100 years).   
+Calculate the AVERAGE number of pixels burned over 100 years (from the _Size_ variable in the _FireSizes.txt_ output file) across all 100 runs (i.e. the average number of pixels that burn over 100 years: in run 1 - 8160 pixels burned over 100 years, in run 2 - 10450 pixels burned over 100 years (so that is a total of 200 years run), etc... (8160+10450)/200 = 93.05 AVERAGE number of pixels that burn over a 100 year simulation).   
 To find the modeled FRI - you need the total number of pixels burned over the simulation period, the number of years simulated, and the number of pixels in the watershed:    
 
 ```
-FRI = (Pixels in watershed * years simulated) / total pixels burned     
+FRI = (Pixels in watershed / (total pixels burned over all simulations/total years of all simulations)         
 ```    
-For example, in a watershed with 6062 pixels, where the total number of pixels burned over a 100 year simulation is 9305:
+For example:    
+total watershed pixels=6062    
+total number of pixels burned over two simulations=18610 (8160+10450)    
+two 100 year simulations=200    
+6062/(18610/200) =  65.14777 FRI    
 
+i.e. in R/Rstudio:    
+FS = all FireSize.txt files    
+number_ws_pixels = 6062    
+total_years = length(FS$month)/12    
+mean_pix_burned = sum(FS$size)/total_years    
+wrf_fri = number_ws_pixels/mean_pix_burned    
 ```
-FRI = (6062*100)/9305    
+FRI = 6062/93.05    
 65 year Fire Return Interval (produced by the mean_ign parameter value used in the fire definition file)
 ```    
 
