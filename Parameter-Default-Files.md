@@ -223,7 +223,7 @@ routing_threshold| The threshold a patch within a family must exceed to move wat
 [[Parameterizing areas of rock or water]]    
 
 |Variable Name|Description|Units|Default<br>Value|Notes| 
------|----------------------------------------------|-|-:|---------------------|
+-----|----------------------------------------------|-|--:|---------------------|
 |stratum_default_ID | Unique Identifier in the vegetation default file used by stratum objects to indicate associated veg (stratum) default files|Whole number |7|  the veg default file is associated with the canopy strata level object, it is generally called a veg default file as it contains parameters for vegetation characteristics - but the ID parameter in the default file is named stratum_default_ID - this ID is not to be confused with the canopy strata level object ID; must use a unique # for each veg default file being referenced in project; # corresponds to the  veg_parm_ID state variable used in the worldfile within the canopy strata level object - not to be confused with the canopy_strata_ID |    
 epc.veg.type|Vegetation type|	TREE or GRASS | TREE
 K_absorptance|	incomingDirect radiation absorption coefficient|range 0-1| 0.8
@@ -319,7 +319,7 @@ epc.coef_CO2 | | | 1.0
 epc.<br>root_growth_<br>direction |root C to depth curve |per kg root C | 0.7|Allometric shape parameter determining rate of change in rooting depth per unit C;<br>increasing value will increase depth    
 epc.root_distrib_parm |root C to depth curve |per kg root C | 19|Allometric coefficient determining vertical distribution of rooting depth; depth and lateral extent of plant roots;<br>decreasing value will increase depth  
 epc.max_root_depth | | | 9999|recommend not setting & let model determine    
-epc.crown_ratio |Ratio of crown length to total height of tree | | 0.6|(length of tree from base of live crown to top); proportion of the tree's height that contributes to photosynthesis and transpiration; affects overall productivity & energy balance. Influences light interception, growth, & evapotranspiration processes.    
+epc.crown_ratio |Ratio of crown length to total height of tree | | 0.6 Tree<br>1.0 Grass|(length of tree from base of live crown to top); proportion of the tree's height that contributes to photosynthesis and transpiration; affects overall productivity & energy balance. Influences light interception, growth, & evapotranspiration processes.    
 epc.max_stem_density | | | 1.5 
 epc.<br>resprout_stem_<br>density | | | 0.03
 understory_mort | | | 1
