@@ -431,7 +431,7 @@ snowpack.surface_age	| days |
 snowpack.sublimation	| m water |
 snowpack.T	| degrees C |
 snowpack.water_depth	| m water |
-snowpack.water_equivalent_depth	| m water |snowpack
+snowpack.water_equivalent_depth	| m water |snowpack on ground
 snowpack.overstory_fraction	| percent |
 snowpack.overstory_height	| m |
 snowpack.Rnet	| net SW+LW radiation in Kj/m2/d |
