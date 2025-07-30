@@ -85,7 +85,7 @@ relative_humidity   | 0 - 1  |
 sin_aspect |DIM|
 sin_slope |DIM|
 slope| degrees |
-snow |m water |
+snow |m water |amount of snow fall
 snow_hourly_total||
 surface_Tday   |deg C |
 surface_Tnight |deg C |
