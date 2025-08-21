@@ -41,7 +41,7 @@ tmax_interpolate|| tmax after interpolation
 tmin_interpolate ||tmin after interpolation
 area| m2|
 aspect|    degrees|
-atm_trans| 0 - 1  |
+atm_trans| 0 - 1  | atmospheric transmissivity: used to attenuate solar radiation due to "cloudiness"    
 base_station_effective_lai|    m^2 / m^2|
 cloud | 0 - 1  |
 cloud_fraction| 0 - 1|
