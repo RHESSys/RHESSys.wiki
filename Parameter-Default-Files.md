@@ -342,8 +342,8 @@ epc.gs_npp_intercpt | | | 197|important for senescence
 epc.<br>max_storage_percent |Maximum NSC storage percent| | 0.2|Max % of plant total structural C that NSC pool is allowed - once reached additional carbon not allocated to NSC pool; should be greater than 0.1 (some where between 0.2 and 0.3 is probably right)
 epc.<br>min_percent_leafg |Minimum % of total biomass stored for leaf growth | | =|epc.leaf_turnover<br>(this should be less than 0.01 but prob closer to 0.001; controls when depletion of NSC storage to maintain leaf growth is triggered (as threshold percent of leaves of total biomass - if leaf biomass percent falls below this threshold the NSC pool is accessed))    
 epc.dickenson_pa |leaf to root allocation parameter |per LAI | 0.25
-epc.waring_pa | | | 0.8
-epc.waring_pb | | | 2.5
+epc.waring_pa |Waring allocation strategy parameter a | | 0.8|If using Waring allocation routine: this is the allocation shape parameter determining maximum value of C allocated to fine roots; If using Combined allocation routine: epc.waring_pa acts like epc.dickenson_pa
+epc.waring_pb |Waring allocation strategy parameter b| | 2.5|Allocation shape parameter determining degree to which preferential allocation to roots should be modified by resource limitation    
 epc.branch_turnover |annual branch turnover|0-1 | 0.0|proportion of branches that turn over every year
 epc.Tacclim | | | 0
 epc.Tacclim_intercpt | | | 3.22
