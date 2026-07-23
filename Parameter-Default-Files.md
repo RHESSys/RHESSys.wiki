@@ -127,7 +127,7 @@ search_x|Search x grid direction | |3376<br>the default value is for DayMet data
 search_y|Search y grid direction | |4638|Resolution of climate grid in y direction used to search for base stations
 res_patch|Patch resolution | |100|Patch resolution for climate grid interpolation, used to calculate inverse distance weighting method
 grid_interpolation|Climate grid interpolation flag | |0<br>change the default to not do interpolation NREN 2019/1019|Interpolate gridded netcdf data from multiple base stations to individual patches
-atm_C02| Atmospheric CO2 concentration | ppm | 322|Default based on preindustrial value -  change atm_CO2 value to reflect CO2 level during period of simulation interest    
+atm_CO2| Atmospheric CO2 concentration | ppm | 322|Default based on 1969/1970 value -  change atm_CO2 value to reflect CO2 level during period of simulation interest    
      
 [Back to top](https://github.com/RHESSys/RHESSys/wiki/Parameter-Definition-Files)
 
