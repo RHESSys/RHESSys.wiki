@@ -28,7 +28,7 @@ Output from a filter is in meters of water
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|  
-burn |pspread|occurrence of fire (if > 0 a fire occured)
+burn |pspread|occurrence of fire (if > 0 a fire occurred)
 pcp ||
 snowin ||
 trans ||
@@ -71,7 +71,8 @@ littern ||
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|  
-burn  |pspread|occurrence of fire (if > 0 a fire occured)et||
+burn  |pspread|occurrence of fire (if > 0 a fire occurred)
+et||
 snowpack ||
 theta  ||
 streamflow||
@@ -358,7 +359,7 @@ Tsoil	| deg C |
 
 Variable Name|Units|Description
 |--------------------|---------------------------|-----------------|
-burn	| pspread |occurrence of fire (if > 0 a fire occured)
+burn	| pspread |occurrence of fire (if > 0 a fire occurred)
 net_plant_psn	| kgC/m2 net carbon flux into patch |
 preday_totalc	| kgC/m2 total carbon |
 totalc	| kgC/m2 total carbon |total soil and litter carbon (soil_cs.totalc + both above and below ground litter carbon pools)        
