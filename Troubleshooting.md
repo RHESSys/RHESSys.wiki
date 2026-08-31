@@ -23,8 +23,8 @@
     `eval "$(/opt/homebrew/bin/brew shellenv)"`    
     `brew --version `    
     `brew update`
-4) Using homebrew, install packages: llvm (clang), bison, flex, pkg-config, libbsd, glib, netcdf, libxml2    
-    `brew install llvm bison flex pkg-config libbsd glib netcdf libxml2`
+4) Using homebrew, install packages: llvm (clang), libomp (LLVM's OpenMP runtime library), bison, flex, pkg-config, libbsd, glib, netcdf, libxml2    
+    `brew install llvm libomp bison flex pkg-config libbsd glib netcdf libxml2`
 
 
 #### Issues with compiling RHESSys after updating Mac operating system (i.e. to Ventura)    
