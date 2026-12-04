@@ -166,8 +166,8 @@ RHESSys can take both natural timeseries inputs (i.e. precipitation, n-depositio
 .lapse_rate_precip_default |average daily precipitation lapse rate with elevation| m⁻¹ (fractional change per meter of elevation)    
 .LAI_scalar | zone and seasonal scaling of LAI; only applied to stratum of non-zero height | Unitless    
 .base_station_effective_lai |     | m2/m2    
-.cloud_fraction |    | 0-1    
-.cloud_opacity |     |0-1    
+.cloud_fraction | fraction of sky covered by clouds; used in LW rad to determine atmospheric emissivity; default assumes 1 on any day with precipitation if not used     | 0 (completely clear) to 1 (100% overcast)   
+.cloud_opacity | cloud density/optical thickness; captures whether thin high cirrus clouds or thick storm clouds are overhead      |0 (transparent clouds) to 1 (max attenuation of incoming sunlight)   
 .Delta_T |      | °C/day    
 .dewpoint |     | °C       
 .tdewpoint |     | °C   
