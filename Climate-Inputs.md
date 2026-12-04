@@ -163,7 +163,7 @@ RHESSys can take both natural timeseries inputs (i.e. precipitation, n-depositio
 .lapse_rate_tmin | minimum daily temperature lapse rate with elevation | °C/m    
 .lapse_rate_tmax | maximum daily temperature lapse rate with elevation | °C/m   
 .lapse_rate_tavg | average daily temperature lapse rate with elevation | °C/m    
-.lapse_rate_precip_default |        | m⁻¹ (fractional change per meter)    
+.lapse_rate_precip_default |average daily precipitation lapse rate with elevation| m⁻¹ (fractional change per meter of elevation)    
 .LAI_scalar | zone and seasonal scaling of LAI; only applied to stratum of non-zero height | Unitless    
 .base_station_effective_lai |     | m2/m2    
 .cloud_fraction |    | 0-1    
